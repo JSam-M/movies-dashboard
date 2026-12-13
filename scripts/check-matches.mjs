@@ -9,7 +9,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import Papa from 'papaparse'
-import { tmdbClient } from './tmdb-client.mjs'
+import { parsePin, tmdbClient } from './tmdb-client.mjs'
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), 'utf8')
@@ -22,7 +22,7 @@ try { tmdb = tmdbClient(process.env.TMDB_API_KEY) } catch (e) { console.error(e.
 
 const ratings = exists('public', 'ratings.json') ? JSON.parse(read('public', 'ratings.json')).films ?? {} : {}
 const pins = exists('data', 'imdb-ids.json')
-  ? Object.fromEntries(Object.entries(JSON.parse(read('data', 'imdb-ids.json'))).filter(([k]) => !k.startsWith('_')))
+  ? Object.fromEntries(Object.entries(JSON.parse(read('data', 'imdb-ids.json'))).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [k, parsePin(v)]))
   : {}
 
 // ---- What was logged by hand, per film ----
@@ -89,12 +89,17 @@ async function worker() {
     const f = queue.shift()
     const r = ratings[f.key] ?? {}
     try {
-      let tmdbId = null, source = 'automatic match'
-      if (pins[f.key]) { tmdbId = await tmdb.idForImdb(pins[f.key]); source = 'pinned' }
-      else if (r.tmdbId) tmdbId = r.tmdbId
+      let tmdbId = null, type = 'movie', source = 'automatic match'
+      const pin = pins[f.key]
+      if (pin) {
+        source = 'pinned'
+        if (pin.details) { const hit = await tmdb.findImdb(pin.imdb); tmdbId = hit?.id ?? null; type = hit?.type ?? 'movie' }
+        else tmdbId = r.tmdbId ?? null   // rating-only pin: the film keeps its own entry
+      }
+      else if (r.tmdbId) { tmdbId = r.tmdbId; type = r.tmdbType ?? 'movie' }
       else if (r.imdbId) tmdbId = await tmdb.idForImdb(r.imdbId)
 
-      const current = tmdbId ? await tmdb.details(tmdbId) : null
+      const current = tmdbId ? await tmdb.details(tmdbId, type) : null
       const issues = current ? problems(f, current) : ['no match found']
       checked++
       if (!issues.length) continue

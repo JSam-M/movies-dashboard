@@ -29,13 +29,13 @@ async function search(name: string, year?: number): Promise<string | null> {
 }
 
 /** Poster for a known TMDB id: the film the ratings job matched (or the owner pinned). */
-export async function findPosterById(id: number): Promise<string | null> {
+export async function findPosterById(id: number, type: 'movie' | 'tv' = 'movie'): Promise<string | null> {
   const key = process.env.TMDB_API_KEY
   if (!key) return null
   const isToken = key.startsWith('eyJ')
   const params = new URLSearchParams()
   if (!isToken) params.set('api_key', key)
-  const res = await fetch(`${API}/movie/${id}?${params}`, {
+  const res = await fetch(`${API}/${type}/${id}?${params}`, {
     headers: isToken ? { Authorization: `Bearer ${key}`, accept: 'application/json' } : { accept: 'application/json' },
     next: { revalidate: MONTH },
   })

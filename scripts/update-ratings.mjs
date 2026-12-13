@@ -23,7 +23,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import Papa from 'papaparse'
-import { tmdbClient } from './tmdb-client.mjs'
+import { tmdbClient, parsePin } from './tmdb-client.mjs'
 
 // The *_BASE overrides exist only for testing against a local fake.
 const TMDB = process.env.TMDB_API_BASE || 'https://api.themoviedb.org/3'
@@ -99,7 +99,9 @@ async function findImdbId(f) {
 async function tmdbByImdb(imdbId) {
   const r = await tmdb(`/find/${imdbId}`, { external_source: 'imdb_id' })
   const m = r.movie_results?.[0]
-  return m ? { tmdbId: m.id, tmdb: m.vote_average || null } : { tmdbId: null, tmdb: null }
+  if (m) return { tmdbId: m.id, tmdbType: 'movie', tmdb: m.vote_average || null }
+  const t = r.tv_results?.[0]   // an anthology IMDb lists as a series
+  return t ? { tmdbId: t.id, tmdbType: 'tv', tmdb: t.vote_average || null } : { tmdbId: null, tmdbType: 'movie', tmdb: null }
 }
 
 const parseNum = s => { const n = parseFloat(String(s ?? '').replace(/,/g, '')); return Number.isFinite(n) ? n : null }
@@ -117,11 +119,11 @@ for (const r of rows) {
 
 // Pinned ids: keys starting with "_" are notes, not films.
 const pins = fs.existsSync(PINS)
-  ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(PINS, 'utf8'))).filter(([k]) => !k.startsWith('_')))
+  ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(PINS, 'utf8'))).filter(([k]) => !k.startsWith('_')).map(([k, v]) => [k, parsePin(v)]))
   : {}
-for (const [k, id] of Object.entries(pins)) {
+for (const [k, { imdb: id }] of Object.entries(pins)) {
   if (!films.has(k)) console.warn(`  Pinned film not on the list (check the name and year): ${k}`)
-  if (!/^tt\d+$/.test(id)) { console.error(`Pinned id for ${k} is not an IMDb id (tt followed by digits): ${id}`); process.exit(1) }
+  if (!/^tt\d+$/.test(id ?? '')) { console.error(`Pinned id for ${k} is not an IMDb id (tt followed by digits): ${id}`); process.exit(1) }
 }
 
 const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).films ?? {} : {}
@@ -136,9 +138,14 @@ async function worker() {
     const [k, f] = queue.shift()
     const before = previous[k] ?? {}
     try {
-      let { tmdbId, imdbId } = before
-      const pin = pins[k]
-      if (pin && pin !== imdbId) ({ tmdbId, imdbId } = { ...(await tmdbByImdb(pin)), imdbId: pin })
+      let { tmdbId, imdbId, tmdbType = 'movie' } = before
+      const pinned = pins[k]
+      const pin = pinned?.imdb
+      if (pin && pin !== imdbId) {
+        // A rating-only pin keeps the film's own TMDB entry (poster and details); only the IMDb id changes.
+        if (pinned.details) ({ tmdbId, tmdbType } = await tmdbByImdb(pin))
+        imdbId = pin
+      }
       else if (!imdbId) ({ tmdbId, imdbId } = await findImdbId(f))
 
       // OMDb out of requests for today: an unchanged film keeps last run's entry; a newly
@@ -165,15 +172,16 @@ async function worker() {
 
       // No IMDb rating: keep TMDB's current score as the stand-in.
       let tmdbScore = null
-      if (rating == null && !tmdbId && imdbId) tmdbId = (await tmdbByImdb(imdbId)).tmdbId   // matched via OMDb's title search
-      if (rating == null && tmdbId) tmdbScore = (await tmdb(`/movie/${tmdbId}`)).vote_average || null
+      if (rating == null && !tmdbId && imdbId) ({ tmdbId, tmdbType } = await tmdbByImdb(imdbId))   // matched via OMDb's title search
+      if (rating == null && tmdbId) tmdbScore = (await tmdb(`/${tmdbType}/${tmdbId}`)).vote_average || null
 
       const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
+      if (tmdbType === 'tv') entry.tmdbType = 'tv'
       if (pin) {
         entry.pinned = true
         if (found) entry.imdbTitle = `${o.Title} (${o.Year})`   // to confirm the pin points at the intended film
-        if (tmdbId) {
-          const d = await client.details(tmdbId)
+        if (tmdbId && pinned.details) {
+          const d = await client.details(tmdbId, tmdbType)
           entry.meta = { year: d.year, overview: d.overview, genre: d.genre, director: d.director, runtime: d.runtime }
         }
       }

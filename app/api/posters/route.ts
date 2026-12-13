@@ -21,8 +21,8 @@ export async function GET(req: Request) {
     const year = parseInt(key.slice(sep + 1)) || undefined
     try {
       // Prefer the exact film the ratings job matched; fall back to a search by name.
-      const id = onList.get(key)?.tmdbId
-      return [key, id ? await findPosterById(id) : await findPoster(name, year)] as const
+      const m = onList.get(key)
+      return [key, m?.tmdbId ? await findPosterById(m.tmdbId, m.tmdbType) : await findPoster(name, year)] as const
     } catch {
       failed = true
       return [key, null] as const

@@ -1,24 +1,33 @@
 {
- "_how": "Pin a film's IMDb id when the weekly lookup matches the wrong film. Key: the film's Name|Release year exactly as in movies.csv. Value: the tt… code from the film's IMDb address (imdb.com/title/tt0068646/ → tt0068646). Saving this file on main re-runs the ratings job.",
+ "_how": "Pin a film's IMDb id when the weekly lookup matches the wrong film. Key: the film's Name|Release year exactly as in movies.csv. Value: the tt… code from the film's IMDb address (imdb.com/title/tt0068646/ → tt0068646). Saving this file on main re-runs the ratings job. To take only the rating from an IMDb entry and keep the film's own details (one part of a film IMDb lists whole), write { \"imdb\": \"tt…\", \"details\": false }.",
  "_example: The Godfather|1972": "tt0068646",
+ "100|2021": "tt8458736",
  "Ayogya|2018": "tt9304360",
+ "Black|2024": "tt33298502",
  "Burning|2021": "tt7282468",
  "DC|2026": "tt37501035",
+ "David|2024": "tt12993628",
  "Dia|2020": "tt11235142",
  "Dragon|2025": "tt32080876",
  "Drishyam 3|2026": "tt14113634",
+ "Gangs of Wasseypur - Part 2|2012": {
+  "imdb": "tt1954470",
+  "details": false
+ },
  "June|2019": "tt8638640",
  "KD|2018": "tt8747560",
  "Kadal|2013": "tt2344672",
  "Kesari|2023": "tt6264938",
+ "Last Summer|2021": "tt7957694",
  "Lover|2024": "tt28566478",
  "Ludo|2019": "tt7212754",
  "Master|2021": "tt10579952",
+ "Monster|2003": "tt9077038",
+ "Navarasa|2016": "tt13357946",
  "Petta|2024": "tt8959820",
  "Photograph|2018": "tt7778680",
  "Revenge|2018": "tt6738136",
  "The Batman|2022": "tt1877830",
  "The Professor|2018": "tt6865690",
- "Writer|2021": "tt14452368",
- "100|2021": "tt8458736"
+ "Writer|2021": "tt14452368"
 }

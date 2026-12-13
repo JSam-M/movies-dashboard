@@ -19,6 +19,8 @@ export interface Movie {
   ratingSource: 'imdb' | 'tmdb'
   /** The film's TMDB id when the ratings job has matched it; posters use it. */
   tmdbId?: number
+  /** 'tv' when that TMDB entry is a series (an anthology IMDb lists as one). */
+  tmdbType?: 'movie' | 'tv'
   releaseYear: number
   overview: string
   apiStatus: string
@@ -36,7 +38,7 @@ let cachedMovies: Movie[] | null = null
 interface RatingMeta { year?: number; overview?: string; genre?: string; director?: string; runtime?: number }
 interface RatingsFile {
   updatedAt?: string
-  films?: Record<string, { tmdbId?: number | null; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta }>
+  films?: Record<string, { tmdbId?: number | null; tmdbType?: 'movie' | 'tv'; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta }>
 }
 let cachedRatings: RatingsFile | null = null
 
@@ -93,7 +95,7 @@ export function getMovies(): Movie[] {
     if (!r) continue
     if (r.imdb && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
     else if (r.tmdb && r.tmdb > 0) m.tmdbRating = r.tmdb
-    if (r.tmdbId) m.tmdbId = r.tmdbId
+    if (r.tmdbId) { m.tmdbId = r.tmdbId; m.tmdbType = r.tmdbType ?? 'movie' }
     // A pinned film (data/imdb-ids.json) brings its own facts, replacing the CSV's wrong match.
     const meta = r.meta
     if (meta) {

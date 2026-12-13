@@ -22,14 +22,24 @@ export function tmdbClient(rawKey) {
     }
   }
 
-  /** TMDB id for an IMDb id, or null. */
-  async function idForImdb(imdbId) {
+  /** TMDB entry for an IMDb id: a film, or a series (some anthologies are listed as one), or null. */
+  async function findImdb(imdbId) {
     const r = await get(`/find/${imdbId}`, { external_source: 'imdb_id' })
-    return r.movie_results?.[0]?.id ?? null
+    const m = r.movie_results?.[0]
+    if (m) return { id: m.id, type: 'movie', score: m.vote_average || null }
+    const t = r.tv_results?.[0]
+    return t ? { id: t.id, type: 'tv', score: t.vote_average || null } : null
   }
 
-  /** The facts the site shows about a film, from TMDB. */
-  async function details(tmdbId) {
+  /** TMDB film id for an IMDb id, or null. */
+  async function idForImdb(imdbId) {
+    const hit = await findImdb(imdbId)
+    return hit?.type === 'movie' ? hit.id : null
+  }
+
+  /** The facts the site shows about a film (or a series), from TMDB. */
+  async function details(tmdbId, type = 'movie') {
+    if (type === 'tv') return seriesDetails(tmdbId)
     const d = await get(`/movie/${tmdbId}`, { append_to_response: 'credits' })
     const directors = (d.credits?.crew ?? []).filter(c => c.job === 'Director').map(c => c.name)
     return {
@@ -50,7 +60,31 @@ export function tmdbClient(rawKey) {
     }
   }
 
-  return { get, idForImdb, details }
+  async function seriesDetails(tmdbId) {
+    const d = await get(`/tv/${tmdbId}`, { append_to_response: 'credits,external_ids' })
+    const creators = (d.created_by ?? []).map(c => c.name)
+    const directors = creators.length ? creators : (d.credits?.crew ?? []).filter(c => c.job === 'Director').map(c => c.name)
+    const perEpisode = d.episode_run_time?.[0] || d.last_episode_to_air?.runtime || 0
+    return {
+      tmdbId: d.id,
+      type: 'tv',
+      imdbId: d.external_ids?.imdb_id || null,
+      title: d.name,
+      originalTitle: d.original_name,
+      releaseDate: d.first_air_date || '',
+      year: parseInt((d.first_air_date || '').slice(0, 4)) || 0,
+      language: languageName(d.original_language),
+      runtime: perEpisode * (d.number_of_episodes || 1),
+      genre: (d.genres ?? []).map(g => g.name).join(', '),
+      director: directors.join(', '),
+      overview: d.overview || '',
+      posterPath: d.poster_path || null,
+      tmdbScore: d.vote_average || null,
+      votes: d.vote_count || 0,
+    }
+  }
+
+  return { get, findImdb, idForImdb, details }
 }
 
 const names = new Intl.DisplayNames(['en'], { type: 'language' })
@@ -58,4 +92,13 @@ export function languageName(code) {
   if (!code) return ''
   if (code === 'cn') return 'Cantonese'
   try { return names.of(code) ?? code } catch { return code }
+}
+
+/**
+ * A pin from data/imdb-ids.json: "tt…", or { "imdb": "tt…", "details": false } to take only the
+ * rating from that IMDb entry and keep the film's own details (e.g. one part of a film IMDb lists whole).
+ */
+export function parsePin(v) {
+  if (typeof v === 'string') return { imdb: v, details: true }
+  return { imdb: v?.imdb, details: v?.details !== false }
 }
