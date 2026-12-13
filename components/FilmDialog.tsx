@@ -1,7 +1,8 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Movie } from '@/lib/movies'
+import Poster from '@/components/Poster'
 
 export function filmMeta(m: Movie, withDirector = false) {
   const parts = [String(m.releaseYear), m.language, m.runtime]
@@ -9,8 +10,29 @@ export function filmMeta(m: Movie, withDirector = false) {
   return parts.filter(Boolean).join(', ')
 }
 
-export default function FilmDialog({ movie, onClose }: { movie: Movie; onClose: () => void }) {
+interface Props {
+  movie: Movie
+  onClose: () => void
+  /** Whether the site has posters switched on (TMDB_API_KEY set). */
+  postersOn?: boolean
+  /** Poster path if the caller already has it; omitted means look it up. */
+  posterPath?: string | null
+}
+
+export default function FilmDialog({ movie, onClose, postersOn = false, posterPath }: Props) {
   const closeRef = useRef<HTMLButtonElement>(null)
+  const [poster, setPoster] = useState<string | null | undefined>(posterPath)
+
+  useEffect(() => {
+    if (!postersOn || posterPath !== undefined) return
+    let live = true
+    const key = `${movie.name}|${movie.releaseYear}`
+    fetch(`/api/posters?f=${encodeURIComponent(key)}`)
+      .then(r => r.ok ? r.json() : { posters: {} })
+      .then(({ posters }) => { if (live) setPoster(posters?.[key] ?? null) })
+      .catch(() => { if (live) setPoster(null) })
+    return () => { live = false }
+  }, [postersOn, posterPath, movie.name, movie.releaseYear])
   const onCloseRef = useRef(onClose)
   onCloseRef.current = onClose
 
@@ -43,13 +65,18 @@ export default function FilmDialog({ movie, onClose }: { movie: Movie; onClose: 
           </svg>
         </button>
 
-        <h2 id="film-dialog-title" className="font-display pr-10" style={{ fontSize: 'var(--step-4)', lineHeight: 1.05 }}>
-          {movie.name}
-        </h2>
-        <p className="num" style={{ marginTop: 'var(--s-3)', color: 'var(--text-muted)' }}>
-          {filmMeta(movie)}
-          {director && director !== 'N/A' && <>. Directed by <span style={{ color: 'var(--text)' }}>{director}</span></>}
-        </p>
+        <div className="flex flex-col sm:flex-row sm:items-end gap-x-6 gap-y-4">
+          {postersOn && <Poster path={poster} title={movie.name} width={128} eager />}
+          <div className="min-w-0">
+            <h2 id="film-dialog-title" className="font-display pr-10" style={{ fontSize: 'var(--step-4)', lineHeight: 1.05 }}>
+              {movie.name}
+            </h2>
+            <p className="num" style={{ marginTop: 'var(--s-3)', color: 'var(--text-muted)' }}>
+              {filmMeta(movie)}
+              {director && director !== 'N/A' && <>. Directed by <span style={{ color: 'var(--text)' }}>{director}</span></>}
+            </p>
+          </div>
+        </div>
 
         <dl className="flex gap-8" style={{ marginTop: 'var(--s-5)' }}>
           <div>

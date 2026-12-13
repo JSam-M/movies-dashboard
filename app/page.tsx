@@ -390,7 +390,10 @@ export default function DiscoverPage() {
       )}
 
       <ScrollJump />
-      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} />}
+      {selectedMovie && (
+        <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} postersOn={postersOn}
+          posterPath={posters[posterKey(selectedMovie)]} />
+      )}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
       {chatOpen && <ChatPanel movies={allMovies} initialMessage={initialMsg} onClose={() => { setChatOpen(false); setInitialMsg('') }} />}
     </div>

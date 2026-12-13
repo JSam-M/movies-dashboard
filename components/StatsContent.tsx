@@ -12,6 +12,7 @@ interface Props {
   movies: Movie[]
   allEntries: Movie[]
   watchYears: number[]
+  postersOn?: boolean
 }
 
 // One neutral mark colour for every single-series chart; text stays in text tokens.
@@ -81,7 +82,7 @@ const COLS: { key: SortCol; label: string; num?: boolean }[] = [
   { key: 'runtime', label: 'Runtime', num: true }, { key: 'language', label: 'Language' },
 ]
 
-function CatalogueSection({ movies }: { movies: Movie[] }) {
+function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: boolean }) {
   const [sortCol, setSortCol] = React.useState<SortCol>('tmdbRating')
   const [sortDir, setSortDir] = React.useState<'asc'|'desc'>('desc')
   const [selectedMovie, setSelectedMovie] = React.useState<Movie|null>(null)
@@ -102,7 +103,7 @@ function CatalogueSection({ movies }: { movies: Movie[] }) {
   return (
     <Section title="The full catalogue" id="section-catalogue"
       intro="Every film on the list. Sort by any column; choose a title for its synopsis.">
-      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} />}
+      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} postersOn={postersOn} />}
 
       {sorted.length === 0 && <p style={{ color: 'var(--text-muted)' }}>No films match the current filters.</p>}
 
@@ -169,7 +170,7 @@ function CatalogueSection({ movies }: { movies: Movie[] }) {
   )
 }
 
-export default function StatsContent({ movies, allEntries, watchYears }: Props) {
+export default function StatsContent({ movies, allEntries, watchYears, postersOn = false }: Props) {
   const names = new Set(movies.map(m => m.name))
   let entries = allEntries.filter(e => names.has(e.name))
   if (watchYears.length > 0) {
@@ -388,7 +389,7 @@ export default function StatsContent({ movies, allEntries, watchYears }: Props) 
         </Section>
       )}
 
-      <CatalogueSection movies={movies} />
+      <CatalogueSection movies={movies} postersOn={postersOn} />
     </div>
   )
 }

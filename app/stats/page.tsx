@@ -19,6 +19,7 @@ export default function StatsPage() {
   const [chatOpen,    setChatOpen]    = useState(false)
   const [sidebarOpen, setSidebarOpen] = useState(false)
   const [aboutOpen,   setAboutOpen]   = useState(false)
+  const [postersOn,   setPostersOn]   = useState(false)
 
   // Film multi-select
   const [filmQuery,    setFilmQuery]    = useState('')
@@ -38,7 +39,8 @@ export default function StatsPage() {
   useEffect(() => {
     fetch('/api/movies')
       .then(r => r.json())
-      .then(({ movies, allEntries: ae }) => {
+      .then(({ movies, allEntries: ae, posters: p }) => {
+        setPostersOn(!!p)
         setAllMovies(movies); setAllEntries(ae)
         setFiltered(movies); setLoading(false)
       })
@@ -230,7 +232,7 @@ export default function StatsPage() {
 
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
-          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} />
+          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} />
         </div>
       </main>
 
