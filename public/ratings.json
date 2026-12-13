@@ -796,10 +796,20 @@
    "votes": 317968
   },
   "Black|2024": {
-   "tmdbId": 1249423,
-   "imdbId": "tt28131427",
-   "imdb": 7.1,
-   "votes": 6080
+   "tmdbId": 1340332,
+   "imdbId": "tt33298502",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.864,
+   "pinned": true,
+   "meta": {
+    "year": 2024,
+    "overview": "Vasanth and Aaranya, a couple move into a serene row house, eager for peace and privacy, but a violent storm leaves them trapped inside, unsettling supernatural disturbances threaten to unravel their marriage. Vasanth must uncover the truth behind these supernatural occurrences before everything falls apart.",
+    "genre": "Mystery, Thriller, Horror",
+    "director": "Balasubramani KG",
+    "runtime": 115
+   },
+   "imdbPending": true
   },
   "Bohemian Rhapsody|2018": {
    "tmdbId": 424694,
@@ -1174,10 +1184,13 @@
    "votes": 8095
   },
   "David|2024": {
-   "tmdbId": 1339755,
-   "imdbId": "tt31123164",
+   "tmdbId": null,
+   "imdbId": "tt12993628",
    "imdb": null,
-   "votes": null
+   "votes": null,
+   "tmdb": null,
+   "pinned": true,
+   "imdbPending": true
   },
   "Dead Poets Society|1989": {
    "tmdbId": 207,
@@ -1644,7 +1657,12 @@
   },
   "Gangs of Wasseypur - Part 2|2012": {
    "tmdbId": 126400,
-   "imdbId": null
+   "imdbId": "tt1954470",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.8,
+   "pinned": true,
+   "imdbPending": true
   },
   "Garuda Gamana Vrishabha Vahana|2021": {
    "tmdbId": 678466,
@@ -2541,10 +2559,20 @@
    "votes": 107319
   },
   "Last Summer|2021": {
-   "tmdbId": 785537,
-   "imdbId": "tt13067004",
-   "imdb": 6.2,
-   "votes": 4377
+   "tmdbId": 502292,
+   "imdbId": "tt7957694",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 5.995,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "Standing on the precipice of adulthood, a group of friends navigate new relationships, while reexamining others, during their final summer before college.",
+    "genre": "Romance, Comedy",
+    "director": "William Bindley",
+    "runtime": 109
+   },
+   "imdbPending": true
   },
   "Leap Year|2010": {
    "tmdbId": 25195,
@@ -3025,10 +3053,20 @@
    "votes": 101729
   },
   "Monster|2003": {
-   "tmdbId": 504,
-   "imdbId": "tt0340855",
-   "imdb": 7.3,
-   "votes": 174102
+   "tmdbId": 562696,
+   "imdbId": "tt9077038",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.5,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A compassionate man faces a test of his faith from a rat that shows no sign of leaving his home.",
+    "genre": "Drama, Comedy, Family",
+    "director": "Nelson Venkatesan",
+    "runtime": 139
+   },
+   "imdbPending": true
   },
   "Moon|2009": {
    "tmdbId": 17431,
@@ -3091,10 +3129,21 @@
    "votes": 382078
   },
   "Navarasa|2016": {
-   "tmdbId": 382730,
-   "imdbId": "tt5500928",
-   "imdb": 4.4,
-   "votes": 28
+   "tmdbId": 120395,
+   "imdbId": "tt13357946",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 5.4,
+   "tmdbType": "tv",
+   "pinned": true,
+   "meta": {
+    "year": 2021,
+    "overview": "From amusement to awe, the nine human emotions of Indian aesthetic theory are explored in this anthology series.",
+    "genre": "Drama",
+    "director": "Mani Ratnam",
+    "runtime": 306
+   },
+   "imdbPending": true
   },
   "Nayakan|1987": {
    "tmdbId": 29971,
