@@ -33,10 +33,20 @@
    "votes": 463499
   },
   "100|2021": {
-   "tmdbId": 690907,
-   "imdbId": "tt15767350",
-   "imdb": 5.5,
-   "votes": 113
+   "tmdbId": 534963,
+   "imdbId": "tt8458736",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.6,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A young cop, who works in a police control room, tries to solve the mysterious case of a kidnapped girl.",
+    "genre": "Action",
+    "director": "Sam Anton",
+    "runtime": 141
+   },
+   "imdbPending": true
   },
   "12 Angry Men|1957": {
    "tmdbId": 389,
@@ -584,10 +594,20 @@
    "votes": 1497908
   },
   "Ayogya|2018": {
-   "tmdbId": 543413,
-   "imdbId": "tt8842764",
-   "imdb": 5.7,
-   "votes": 181
+   "tmdbId": 581104,
+   "imdbId": "tt9304360",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A corrupt inspector Karnan reforms and strives for justice after a life-altering event prompts a change of heart",
+    "genre": "Action, Crime, Drama",
+    "director": "Venkat Mohan",
+    "runtime": 150
+   },
+   "imdbPending": true
   },
   "Ayyappanum Koshiyum|2020": {
    "tmdbId": 657996,
@@ -867,10 +887,20 @@
    "votes": 212051
   },
   "Burning|2021": {
-   "tmdbId": 858058,
-   "imdbId": "tt14671620",
-   "imdb": 7.1,
-   "votes": 669
+   "tmdbId": 491584,
+   "imdbId": "tt7282468",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.377,
+   "pinned": true,
+   "meta": {
+    "year": 2018,
+    "overview": "Deliveryman Jong-su is out on a job when he runs into Hae-mi, a girl who once lived in his neighborhood. She asks if he'd mind looking after her cat while she's away on a trip to Africa. On her return, she introduces to Jong-su an enigmatic young man named Ben, who she met during her trip. One day Ben tells Jong-su about his most unusual hobby.",
+    "genre": "Mystery, Drama, Thriller",
+    "director": "Lee Chang-dong",
+    "runtime": 148
+   },
+   "imdbPending": true
   },
   "C/o Kancharapalem|2018": {
    "tmdbId": 544795,
@@ -1092,11 +1122,20 @@
    "votes": 302270
   },
   "DC|2026": {
-   "tmdbId": 1408207,
-   "imdbId": "tt34491649",
+   "tmdbId": 1479832,
+   "imdbId": "tt37501035",
    "imdb": null,
    "votes": null,
-   "tmdb": 8.1
+   "tmdb": 7.5,
+   "pinned": true,
+   "meta": {
+    "year": 2026,
+    "overview": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
+    "genre": "Romance, Action, Drama",
+    "director": "Arun Matheswaran",
+    "runtime": 142
+   },
+   "imdbPending": true
   },
   "Dada|2023": {
    "tmdbId": 965979,
@@ -1215,10 +1254,20 @@
    "votes": 19421
   },
   "Dia|2020": {
-   "tmdbId": 675586,
-   "imdbId": "tt11774496",
-   "imdb": 7,
-   "votes": 214
+   "tmdbId": 672128,
+   "imdbId": "tt11235142",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.3,
+   "pinned": true,
+   "meta": {
+    "year": 2020,
+    "overview": "Dia tells the story of a young, introvert girl whose routine life brightens up when she falls for Rohith, one of her fellow college mates. Being an introvert girl and trying to express her love becomes the biggest challenge of her life. This romantic drama will make you lose yourself in the emotional journey of a girl falling in love.",
+    "genre": "Drama, Romance",
+    "director": "K. S. Ashoka",
+    "runtime": 137
+   },
+   "imdbPending": true
   },
   "Dil Bechara|2020": {
    "tmdbId": 645484,
@@ -1291,10 +1340,20 @@
    "tmdb": 8.071
   },
   "Dragon|2025": {
-   "tmdbId": 1087192,
-   "imdbId": "tt26743210",
-   "imdb": 7.7,
-   "votes": 142540
+   "tmdbId": 1273049,
+   "imdbId": "tt32080876",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.341,
+   "pinned": true,
+   "meta": {
+    "year": 2025,
+    "overview": "Raghavan transforms from a school topper into a “bad boy” to score girls in college, but ends up a heartbroken dropout. He then cons his way into a successful finance career, but the lies keep building and maintaining the facade proves tricky.",
+    "genre": "Comedy, Romance, Drama",
+    "director": "Ashwath Marimuthu",
+    "runtime": 157
+   },
+   "imdbPending": true
   },
   "Dream Girl|2019": {
    "tmdbId": 579224,
@@ -1309,11 +1368,20 @@
    "votes": 45985
   },
   "Drishyam 3|2026": {
-   "tmdbId": 1269325,
-   "imdbId": "tt27050858",
+   "tmdbId": 847742,
+   "imdbId": "tt14113634",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.813
+   "tmdb": 6.194,
+   "pinned": true,
+   "meta": {
+    "year": 2026,
+    "overview": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+    "genre": "Crime, Drama, Thriller",
+    "director": "Jeethu Joseph",
+    "runtime": 157
+   },
+   "imdbPending": true
   },
   "Drishyam: The Conclusion|2026": {
    "tmdbId": 1269325,
@@ -2145,10 +2213,20 @@
    "tmdb": null
   },
   "June|2019": {
-   "tmdbId": 637613,
-   "imdbId": "tt11689428",
-   "imdb": 5.7,
-   "votes": 53
+   "tmdbId": 580896,
+   "imdbId": "tt8638640",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.7,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "The life story of a girl named June from 16 years of her age until she turned 26, thereby giving an insight into those ten years of her life.",
+    "genre": "Family, Drama",
+    "director": "Ahammed Khabeer",
+    "runtime": 141
+   },
+   "imdbPending": true
   },
   "Juno|2007": {
    "tmdbId": 7326,
@@ -2193,10 +2271,20 @@
    "votes": 173287
   },
   "KD|2018": {
-   "tmdbId": 551859,
-   "imdbId": "tt8103460",
-   "imdb": 3.4,
-   "votes": 98
+   "tmdbId": 589964,
+   "imdbId": "tt8747560",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 8,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "As his children plot his death to claim their inheritance, an aging patriarch leaves home, befriending a spunky boy who adds direction to his life.",
+    "genre": "Drama",
+    "director": "Madhumita",
+    "runtime": 119
+   },
+   "imdbPending": true
   },
   "KGF : Chapter 1|2018": {
    "tmdbId": 564147,
@@ -2217,10 +2305,20 @@
    "votes": 11483
   },
   "Kadal|2013": {
-   "tmdbId": 215968,
-   "imdbId": "tt3134214",
-   "imdb": 5.2,
-   "votes": 395
+   "tmdbId": 147815,
+   "imdbId": "tt2344672",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 5.7,
+   "pinned": true,
+   "meta": {
+    "year": 2013,
+    "overview": "A wrongdoer is caught red-handed and he is not going to forgive the man who exposed him.",
+    "genre": "Action, Drama, Romance",
+    "director": "Mani Ratnam",
+    "runtime": 164
+   },
+   "imdbPending": true
   },
   "Kadaseela Biriyani|2021": {
    "tmdbId": 877587,
@@ -2301,10 +2399,20 @@
    "votes": 31200
   },
   "Kesari|2023": {
-   "tmdbId": 1298061,
-   "imdbId": "tt28510734",
+   "tmdbId": 498448,
+   "imdbId": "tt6264938",
    "imdb": null,
-   "votes": 114
+   "votes": null,
+   "tmdb": 7.112,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "In 1897, an army of 21 Sikhs battles 10,000 Afghans to prevent the Saragarhi Fort from being taken down.",
+    "genre": "Action, Drama, History, War",
+    "director": "Anurag Singh",
+    "runtime": 151
+   },
+   "imdbPending": true
   },
   "Kill Bill: Vol. 1|2003": {
    "tmdbId": 24,
@@ -2566,10 +2674,20 @@
    "votes": 170918
   },
   "Lover|2024": {
-   "tmdbId": 972355,
-   "imdbId": "tt19367094",
+   "tmdbId": 1219158,
+   "imdbId": "tt28566478",
    "imdb": null,
-   "votes": 42
+   "votes": null,
+   "tmdb": 7.143,
+   "pinned": true,
+   "meta": {
+    "year": 2024,
+    "overview": "An alcoholic designer struggles to save his six-year relationship while facing personal challenges and misunderstandings. As their bond is tested, he begins to confront his past and question whether love alone is enough to hold them together.",
+    "genre": "Romance, Drama",
+    "director": "Prabhuram Vyas",
+    "runtime": 145
+   },
+   "imdbPending": true
   },
   "Lubber Pandhu|2024": {
    "tmdbId": 1097000,
@@ -2591,10 +2709,20 @@
    "votes": 12933
   },
   "Ludo|2019": {
-   "tmdbId": 718697,
-   "imdbId": "tt10112128",
-   "imdb": 7.6,
-   "votes": 20
+   "tmdbId": 658412,
+   "imdbId": "tt7212754",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.19,
+   "pinned": true,
+   "meta": {
+    "year": 2020,
+    "overview": "Ludo is about the butterfly effect and how, despite all the chaos and crowd of the world, all our lives are inextricably connected. From a resurfaced sex tape to a rogue suitcase of money, four wildly different stories overlap at the whims of fate, chance and one eccentric criminal.",
+    "genre": "Crime, Comedy",
+    "director": "Anurag Basu",
+    "runtime": 150
+   },
+   "imdbPending": true
   },
   "Maanaadu|2021": {
    "tmdbId": 535156,
@@ -2725,10 +2853,20 @@
    "votes": 36128
   },
   "Master|2021": {
-   "tmdbId": 758902,
-   "imdbId": "tt12151820",
-   "imdb": 6.4,
-   "votes": 3608
+   "tmdbId": 626392,
+   "imdbId": "tt10579952",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.634,
+   "pinned": true,
+   "meta": {
+    "year": 2021,
+    "overview": "An alcoholic professor is sent to a juvenile school, where he clashes with a gangster, who uses the children of the school for criminal activities.",
+    "genre": "Action, Drama",
+    "director": "Lokesh Kanagaraj",
+    "runtime": 179
+   },
+   "imdbPending": true
   },
   "Materialists|2025": {
    "tmdbId": 1136867,
@@ -3286,16 +3424,36 @@
    "votes": 106884
   },
   "Petta|2024": {
-   "tmdbId": 1317591,
-   "imdbId": "tt26887171",
-   "imdb": 3.4,
-   "votes": 1729
+   "tmdbId": 534993,
+   "imdbId": "tt8959820",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.225,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A hostel warden becomes the target of a dreaded politician and his gangster son, but little do they realise that it is they who should fear him.",
+    "genre": "Action",
+    "director": "Karthik Subbaraj",
+    "runtime": 172
+   },
+   "imdbPending": true
   },
   "Photograph|2018": {
-   "tmdbId": 596610,
-   "imdbId": "tt8901498",
+   "tmdbId": 514586,
+   "imdbId": "tt7778680",
    "imdb": null,
-   "votes": null
+   "votes": null,
+   "tmdb": 6.68,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A struggling street photographer, pressured to marry by his grandmother, convinces a shy stranger to pose as his fiancée. The pair develops a connection that transforms them in ways that they could not expect.",
+    "genre": "Drama, Romance",
+    "director": "Ritesh Batra",
+    "runtime": 111
+   },
+   "imdbPending": true
   },
   "Piku|2015": {
    "tmdbId": 332835,
@@ -3545,10 +3703,20 @@
    "votes": 17360
   },
   "Revenge|2018": {
-   "tmdbId": 533274,
-   "imdbId": "tt8499212",
-   "imdb": 5.5,
-   "votes": 745
+   "tmdbId": 467938,
+   "imdbId": "tt6738136",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.5,
+   "pinned": true,
+   "meta": {
+    "year": 2017,
+    "overview": "Jen's romantic getaway with her wealthy married boyfriend is disrupted when his friends arrive for an impromptu hunting trip. Tension mounts at the house until the situation culminates in an unexpected way.",
+    "genre": "Action, Horror, Thriller, Drama",
+    "director": "Coralie Fargeat",
+    "runtime": 108
+   },
+   "imdbPending": true
   },
   "Revolutionary Road|2008": {
    "tmdbId": 4148,
@@ -4158,10 +4326,20 @@
    "votes": 303205
   },
   "The Batman|2022": {
-   "tmdbId": 886396,
-   "imdbId": "tt21197740",
-   "imdb": 6.8,
-   "votes": 6785
+   "tmdbId": 414906,
+   "imdbId": "tt1877830",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.676,
+   "pinned": true,
+   "meta": {
+    "year": 2022,
+    "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+    "genre": "Crime, Mystery, Thriller",
+    "director": "Matt Reeves",
+    "runtime": 177
+   },
+   "imdbPending": true
   },
   "The Best You Can|2025": {
    "tmdbId": 1238379,
@@ -4687,10 +4865,20 @@
    "votes": 331012
   },
   "The Professor|2018": {
-   "tmdbId": 525021,
-   "imdbId": "tt8415152",
-   "imdb": 7.1,
-   "votes": 137
+   "tmdbId": 467956,
+   "imdbId": "tt6865690",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.812,
+   "pinned": true,
+   "meta": {
+    "year": 2019,
+    "overview": "A world-weary college professor is given a life-changing diagnosis and decides to throw all pretense and conventions to the wind and live his life as boldly and freely as possible with a biting sense of humor, a reckless streak and a touch of madness.",
+    "genre": "Comedy, Drama",
+    "director": "Wayne Roberts",
+    "runtime": 90
+   },
+   "imdbPending": true
   },
   "The Red Sea Diving Resort|2019": {
    "tmdbId": 465003,
@@ -5302,10 +5490,20 @@
    "votes": 243857
   },
   "Writer|2021": {
-   "tmdbId": 611698,
-   "imdbId": "tt9685342",
-   "imdb": 6.2,
-   "votes": 5192
+   "tmdbId": 874207,
+   "imdbId": "tt14452368",
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.5,
+   "pinned": true,
+   "meta": {
+    "year": 2021,
+    "overview": "A writer at a police station gets trapped in an illegal custody case involving an innocent PHD student. With his guilt and regret looming large, can he save the young man?",
+    "genre": "Drama",
+    "director": "Franklin Jacob",
+    "runtime": 150
+   },
+   "imdbPending": true
   },
   "X|2022": {
    "tmdbId": 760104,
