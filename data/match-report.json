@@ -3,74 +3,6 @@
  "films": 882,
  "flagged": [
   {
-   "key": "100|2021",
-   "name": "100",
-   "pinned": false,
-   "logged": {
-    "language": "Tamil",
-    "year": null,
-    "firstWatched": "2019-06-13"
-   },
-   "current": {
-    "tmdbId": 690907,
-    "imdbId": "tt15767350",
-    "title": "100",
-    "year": 2021,
-    "language": "Kannada",
-    "runtime": 120,
-    "director": "Ramesh Aravind",
-    "score": 3.3
-   },
-   "issues": [
-    "released 2021-11-19, after it was watched (2019-06-13)",
-    "in Kannada, logged as Tamil"
-   ],
-   "strong": true,
-   "suggestion": {
-    "tmdbId": 534963,
-    "imdbId": "tt8458736",
-    "title": "100",
-    "year": 2019,
-    "language": "Tamil",
-    "runtime": 141,
-    "director": "Sam Anton",
-    "score": 10.7,
-    "problems": []
-   },
-   "alternatives": [
-    {
-     "tmdbId": 10035,
-     "imdbId": "tt0214388",
-     "title": "100 Girls",
-     "year": 2000,
-     "language": "English",
-     "runtime": 95,
-     "director": "Michael Davis",
-     "score": 7.4
-    },
-    {
-     "tmdbId": 546630,
-     "imdbId": "tt8129794",
-     "title": "100 Things",
-     "year": 2018,
-     "language": "German",
-     "runtime": 111,
-     "director": "Florian David Fitz",
-     "score": 7.3
-    },
-    {
-     "tmdbId": 402693,
-     "imdbId": "tt5089786",
-     "title": "100 Meters",
-     "year": 2016,
-     "language": "Spanish",
-     "runtime": 108,
-     "director": "Marcel Barrena",
-     "score": 7.3
-    }
-   ]
-  },
-  {
    "key": "A Little Prayer|2025",
    "name": "A Little Prayer",
    "pinned": false,
@@ -252,44 +184,6 @@
      "runtime": 130,
      "director": "George Cukor",
      "score": 7
-    }
-   ]
-  },
-  {
-   "key": "Gangs of Wasseypur - Part 2|2012",
-   "name": "Gangs of Wasseypur - Part 2",
-   "pinned": true,
-   "logged": {
-    "language": "Hindi",
-    "year": 2012,
-    "firstWatched": "2020-08-19"
-   },
-   "current": {
-    "tmdbId": 225574,
-    "imdbId": "tt2024469",
-    "title": "Non-Stop",
-    "year": 2014,
-    "language": "English",
-    "runtime": 107,
-    "director": "Jaume Collet-Serra",
-    "score": 7.9
-   },
-   "issues": [
-    "from 2014, logged as 2012",
-    "in English, logged as Hindi"
-   ],
-   "strong": true,
-   "suggestion": null,
-   "alternatives": [
-    {
-     "tmdbId": 126400,
-     "imdbId": null,
-     "title": "Gangs of Wasseypur - Part 2",
-     "year": 2012,
-     "language": "Hindi",
-     "runtime": 160,
-     "director": "Anurag Kashyap",
-     "score": 15
     }
    ]
   },

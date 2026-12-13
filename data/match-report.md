@@ -1,14 +1,12 @@
 # Film match check
 
-882 films checked on 2026-12-13. 26 don't fit what was logged; 12 of them clearly. Fix one by adding `"Name|Release year": "tt…"` to data/imdb-ids.json.
+882 films checked on 2026-12-13. 24 don't fit what was logged; 10 of them clearly. Fix one by adding `"Name|Release year": "tt…"` to data/imdb-ids.json.
 
 | Film | Logged | Matched to | Problem | Suggested |
 |---|---|---|---|---|
-| 100 (2021) | Tamil, no year, watched 2019-06-13 | 100 (2021, Kannada, 120 min, Ramesh Aravind) tt15767350 | released 2021-11-19, after it was watched (2019-06-13); in Kannada, logged as Tamil | 100 (2019, Tamil, 141 min, Sam Anton) tt8458736 |
 | A Little Prayer (2025) | English, 2023, watched 2026-08-04 | A Little Prayer (2025, English, 91 min, Angus MacLachlan) tt22004186 | from 2025, logged as 2023 | none |
 | Black Friday (2004) | Hindi, 2007, watched 2020-10-12 | Black Friday (2004, Hindi, 162 min, Anurag Kashyap) tt0400234 | from 2004, logged as 2007 | none |
 | David (2024) | Tamil, no year, watched 2019-04-28 | David (For Now) (2024, Spanish, 15 min, Humberto Flores Jáuregui) tt31123164 | released 2024-10-18, after it was watched (2019-04-28); only 15 min long; in Spanish, logged as Tamil | David (1997, English, 173 min, Robert Markowitz) tt0118933 |
-| Gangs of Wasseypur - Part 2 (2012) (pinned) | Hindi, 2012, watched 2020-08-19 | Non-Stop (2014, English, 107 min, Jaume Collet-Serra) tt2024469 | from 2014, logged as 2012; in English, logged as Hindi | none |
 | Heroin(e) (2017) | English, 2017, watched 2026-07-14 | Heroin(e) (2017, English, 39 min, Elaine McMillion Sheldon) tt7389366 | only 39 min long | none |
 | Last Summer (2021) | English, no year, watched 2019-06-02 | Last Summer (2021, Turkish, 101 min, Ozan Açıktan) tt13067004 | released 2021-07-09, after it was watched (2019-06-02); in Turkish, logged as English | Last Summer (1969, English, 95 min, Frank Perry) tt0064573 |
 | Navarasa (2016) | Tamil, 2021, watched 2021-08-07 | Navarasa Thilagam (2016, Tamil, 149 min, Kamran) tt5500928 | from 2016, logged as 2021 | none |
