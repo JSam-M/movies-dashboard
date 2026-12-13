@@ -10,7 +10,7 @@ interface Message { role: 'user' | 'assistant'; content: string; disambiguate?: 
 interface Props { movies: Movie[]; onClose: () => void; initialMessage?: string }
 
 const QUICK_PROMPTS = [
-  'I loved Parasite — what should I watch?',
+  'I loved Parasite. What should I watch?',
   'Recommend Tamil films from your collection',
   'Something feel-good for tonight',
   'Best films under 2 hours',
@@ -22,7 +22,7 @@ function formatMessage(text: string) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g)
   return parts.map((p, i) => {
     if (p.startsWith('**') && p.endsWith('**'))
-      return <strong key={i} className="font-semibold text-[var(--text)]">{p.slice(2, -2)}</strong>
+      return <strong key={i} className="font-display" style={{ fontWeight: 400, fontSize: '1.125em' }}>{p.slice(2, -2)}</strong>
     return <span key={i}>{p}</span>
   })
 }
@@ -31,7 +31,7 @@ export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
   const [messages, setMessages] = useState<Message[]>([
     {
       role: 'assistant',
-      content: `Hi! I can recommend films from this collection of ${movies.length} films based on your taste.\n\nTell me what you enjoy — name a few films you love, a mood you're in, or a genre you prefer.`,
+      content: `Name a film you loved, a mood, a language or a genre, and I'll suggest something from these ${movies.length} films.`,
     },
   ])
   const [input, setInput]     = useState('')
@@ -39,7 +39,15 @@ export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
   const bottomRef             = useRef<HTMLDivElement>(null)
   const inputRef              = useRef<HTMLInputElement>(null)
 
-  useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: 'smooth' }) }, [messages, loading])
+  useEffect(() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    bottomRef.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' })
+  }, [messages, loading])
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [onClose])
   useEffect(() => { inputRef.current?.focus() }, [])
   useEffect(() => { track('chat_open') }, [])
   useEffect(() => {
@@ -73,7 +81,7 @@ export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
       } else if (needsApi.error === 'overloaded') {
         setMessages(prev => [...prev, { role: 'assistant', content: hResult }])
       } else {
-        setMessages(prev => [...prev, { role: 'assistant', content: needsApi.message || 'Sorry, something went wrong.' }])
+        setMessages(prev => [...prev, { role: 'assistant', content: needsApi.message || 'That request didn\'t go through. Try asking again.' }])
       }
     } catch {
       // Network error — fall back to heuristic
@@ -85,134 +93,101 @@ export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-end p-4 sm:p-6 pointer-events-none">
-      <div className="absolute inset-0 bg-black/20 backdrop-blur-sm pointer-events-auto" onClick={onClose} />
-      <div
-        className="relative pointer-events-auto flex flex-col rounded-3xl overflow-hidden w-full sm:w-[420px]"
-        style={{
-          height: '85vh',
-          maxHeight: '680px',
-          background: 'var(--modal-bg)',
-          backdropFilter: 'blur(40px) saturate(1.8)',
-          border: '1px solid var(--glass-border)',
-          boxShadow: '0 32px 80px rgba(0,0,0,0.18), 0 8px 24px rgba(0,0,0,0.08)',
-          animation: 'fadeUp 0.35s cubic-bezier(0.16,1,0.3,1) forwards',
-        }}
-      >
-        {/* Header */}
-        <div className="flex items-center gap-3 px-5 py-4 border-b border-black/7">
-          <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0"
-            style={{ background: 'linear-gradient(135deg,#0071e3,#34aadc)' }}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5">
-              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
-            </svg>
+    <div className="fixed inset-0 z-50 flex items-end justify-end sm:p-6">
+      <div className="dialog-scrim absolute inset-0 animate-fade-in" onClick={onClose} aria-hidden="true" />
+      <div role="dialog" aria-modal="true" aria-labelledby="chat-title"
+        className="dialog relative flex flex-col overflow-hidden w-full sm:w-[440px] animate-fade-up max-sm:rounded-b-none"
+        style={{ height: 'min(85dvh, 700px)' }}>
+
+        <div className="flex items-center gap-3" style={{ padding: 'var(--s-3) var(--s-2) var(--s-3) var(--s-5)', boxShadow: '0 1px 0 var(--line)' }}>
+          <div className="min-w-0">
+            <h2 id="chat-title" className="font-display" style={{ fontSize: 'var(--step-2)', lineHeight: 1.1 }}>Ask the collection</h2>
+            <p className="num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{movies.length} films to choose from</p>
           </div>
-          <div>
-            <p className="font-body text-[0.85rem] font-semibold text-[var(--text)]">Film Recommender</p>
-            <p className="font-body text-[0.7rem] text-[var(--sub)]">{movies.length} films in collection</p>
-          </div>
-          <button onClick={onClose} className="ml-auto p-1.5 rounded-full hover:bg-black/5 transition-colors">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+          <button type="button" onClick={onClose} className="icon-btn ml-auto" aria-label="Close">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
               <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
             </svg>
           </button>
         </div>
 
-        {/* Messages */}
-        <div className="flex-1 overflow-y-auto px-4 py-4 space-y-3">
+        <div className="flex-1 overflow-y-auto" style={{ padding: 'var(--s-5)' }} aria-live="polite">
+          <div className="flex flex-col" style={{ gap: 'var(--s-5)' }}>
           {messages.map((m, i) => (
-            <div key={i} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-              {m.role === 'assistant' && (
-                <div className="w-6 h-6 rounded-full mr-2 mt-1 flex-shrink-0"
-                  style={{ background: 'linear-gradient(135deg,#0071e3,#34aadc)' }} />
-              )}
-              <div className={`max-w-[85%] font-body text-[0.85rem] leading-relaxed ${m.role === 'user' ? 'chat-bubble-user px-4 py-3' : m.disambiguate ? '' : 'chat-bubble-ai px-4 py-3'}`}
-                style={{ whiteSpace: 'pre-wrap' }}>
-                {m.disambiguate ? (
-                  <div className="chat-bubble-ai px-4 py-3">
-                    <p className="text-[var(--sub)] mb-3">{m.content}</p>
-                    <div className="flex flex-col gap-2">
-                      {m.disambiguate.map(opt => (
-                        <button key={opt.name} onClick={() => send(`I liked "${opt.name}" — recommend similar films from the catalogue.`)}
-                          className="text-left px-3 py-2.5 rounded-2xl transition-all hover:opacity-80"
-                          style={{ background: 'var(--fill)', border: '1px solid var(--fill-border)' }}>
-                          <span className="font-medium text-[var(--text)] text-[0.85rem]">{opt.name}</span>
-                          <span className="text-[var(--muted)] text-[0.72rem] ml-2">{opt.year} · {opt.language}</span>
+            <div key={i} className={m.role === 'user' ? 'self-end max-w-[85%]' : 'self-start max-w-full'}>
+              <p className="sr-only">{m.role === 'user' ? 'You said:' : 'Reply:'}</p>
+              {m.disambiguate ? (
+                <div>
+                  <p style={{ marginBottom: 'var(--s-3)' }}>Which one did you mean?</p>
+                  <ul className="flex flex-col" style={{ gap: 'var(--s-2)' }}>
+                    {m.disambiguate.map(opt => (
+                      <li key={opt.name}>
+                        <button type="button" className="btn w-full" style={{ justifyContent: 'space-between', fontWeight: 400 }}
+                          onClick={() => send(`I liked "${opt.name}". Recommend similar films from the catalogue.`)}>
+                          <span className="font-display" style={{ fontSize: 'var(--step-1)' }}>{opt.name}</span>
+                          <span className="num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{opt.year}, {opt.language}</span>
                         </button>
-                      ))}
-                      <button onClick={() => inputRef.current?.focus()}
-                        className="text-left px-3 py-2 rounded-2xl transition-all hover:opacity-80 text-[0.8rem] text-[var(--muted)]"
-                        style={{ border: '1px solid var(--fill-border)' }}>
-                        Something else
-                      </button>
-                    </div>
-                  </div>
-                ) : formatMessage(m.content)}
-              </div>
+                      </li>
+                    ))}
+                    <li>
+                      <button type="button" className="btn btn-quiet" onClick={() => inputRef.current?.focus()}>None of these</button>
+                    </li>
+                  </ul>
+                </div>
+              ) : (
+                <div style={{
+                  whiteSpace: 'pre-wrap', lineHeight: 1.5,
+                  ...(m.role === 'user'
+                    ? { background: 'var(--sunk)', padding: 'var(--s-3) var(--s-4)', borderRadius: 'var(--r-m)' }
+                    : {}),
+                }}>
+                  {formatMessage(m.content)}
+                </div>
+              )}
             </div>
           ))}
           {loading && (
-            <div className="flex justify-start">
-              <div className="w-6 h-6 rounded-full mr-2 flex-shrink-0"
-                style={{ background: 'linear-gradient(135deg,#0071e3,#34aadc)' }} />
-              <div className="chat-bubble-ai px-4 py-3">
-                <div className="flex gap-1.5 items-center h-4">
-                  {[0, 1, 2].map(i => (
-                    <div key={i} className="w-1.5 h-1.5 rounded-full"
-                      style={{ background:'var(--blue)', opacity:0.6, animation: `pulse-dot 1.2s ease ${i * 0.2}s infinite` }} />
-                  ))}
-                </div>
-              </div>
-            </div>
+            <p role="status" style={{ color: 'var(--text-muted)' }}>Looking through the collection…</p>
           )}
           {messages.length === 1 && (
-            <div className="pt-2 space-y-2">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--muted)] px-1">Quick start</p>
-              <div className="flex flex-wrap gap-2">
+            <div>
+              <p id="chat-starters" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginBottom: 'var(--s-2)' }}>Or start with one of these</p>
+              <ul className="flex flex-wrap" style={{ gap: 'var(--s-2)' }} aria-labelledby="chat-starters">
                 {QUICK_PROMPTS.map(q => (
-                  <button key={q} onClick={() => send(q)}
-                    className="px-3 py-1.5 rounded-full font-body text-[0.75rem] text-[var(--sub)] transition-all hover:bg-white hover:shadow-sm"
-                    style={{ background: 'var(--fill)', border: '1px solid var(--fill-border)' }}>
-                    {q}
-                  </button>
+                  <li key={q}>
+                    <button type="button" onClick={() => send(q)} className="btn" style={{ fontSize: 'var(--step--1)', fontWeight: 400, whiteSpace: 'normal', textAlign: 'left', paddingTop: 'var(--s-2)', paddingBottom: 'var(--s-2)' }}>
+                      {q}
+                    </button>
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
           )}
           <div ref={bottomRef} />
+          </div>
         </div>
 
-        {/* Input */}
-        <div className="px-4 pb-4 pt-2 border-t border-black/7">
-          <div className="flex gap-2 items-center">
+        <form onSubmit={e => { e.preventDefault(); send() }} style={{ padding: 'var(--s-3) var(--s-4) var(--s-4)', boxShadow: '0 -1px 0 var(--line)' }}>
+          <label htmlFor="chat-input" className="sr-only">Your message</label>
+          <div className="flex gap-2">
             <input
+              id="chat-input"
               ref={inputRef}
               value={input}
               onChange={e => setInput(e.target.value)}
-              onKeyDown={e => e.key === 'Enter' && !e.shiftKey && send()}
-              placeholder="Name a film you love…"
-              className="flex-1 px-4 py-2.5 rounded-2xl font-body text-[0.85rem] text-[var(--text)] outline-none transition-all"
-              style={{ background: 'var(--fill)', border: '1px solid var(--fill-border)' }}
+              className="field"
+              autoComplete="off"
+              enterKeyHint="send"
+              placeholder="e.g. I loved Premam"
             />
-            <button
-              onClick={() => send()}
-              disabled={!input.trim() || loading}
-              className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 transition-all"
-              style={{
-                background: input.trim() && !loading ? 'linear-gradient(135deg,#0071e3,#34aadc)' : 'var(--fill-border)',
-                boxShadow: input.trim() && !loading ? '0 2px 8px rgba(0,113,227,0.3)' : 'none',
-              }}
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={input.trim() && !loading ? 'white' : '#86868b'} strokeWidth="2.5">
-                <line x1="22" y1="2" x2="11" y2="13" />
-                <polygon points="22 2 15 22 11 13 2 9 22 2" />
-              </svg>
+            <button type="submit" disabled={!input.trim() || loading} className="btn btn-primary flex-shrink-0" style={{ minWidth: '6.5rem' }}>
+              {loading ? 'Asking…' : 'Send'}
             </button>
           </div>
-          <p className="font-body text-[0.6rem] text-[var(--muted)] text-center mt-2">
-            Recommends only from films in this collection
+          <p style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>
+            Suggestions come only from films in this collection.
           </p>
-        </div>
+        </form>
       </div>
     </div>
   )

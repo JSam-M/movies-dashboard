@@ -36,8 +36,8 @@ interface AnalyticsData {
   chatTrend: { week: string; opens: number; queries: number }[]
 }
 
-const QUAL = ['#0071e3', '#5856d6', '#34c759', '#ff9500', '#ff3b30', '#af52de', '#32ade6', '#ff2d55']
-const DEVICE_COLOR: Record<string, string> = { desktop: '#0071e3', mobile: '#34c759', tablet: '#ff9500', unknown: '#86868b' }
+const QUAL = ['var(--chart)', '#5856d6', '#34c759', '#ff9500', '#ff3b30', '#af52de', '#32ade6', '#ff2d55']
+const DEVICE_COLOR: Record<string, string> = { desktop: 'var(--chart)', mobile: '#34c759', tablet: '#ff9500', unknown: 'var(--text-muted)' }
 
 const tt = {
   contentStyle: {
@@ -96,7 +96,7 @@ function trendCalc(current: number, prev: number) {
 function Section({ eyebrow, title, children }: { eyebrow: string; title: string; children: ReactNode }) {
   return (
     <div className="mb-14">
-      <p className="font-body text-[0.6rem] font-semibold tracking-[0.14em] uppercase text-[var(--sub)] mb-1">{eyebrow}</p>
+      <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">{eyebrow}</p>
       <p className="font-display text-[1.5rem] font-light text-[var(--text)] mb-6">{title}</p>
       {children}
     </div>
@@ -124,7 +124,7 @@ function KPICard({ value, label, sub, dot, trend, isText }: {
       </div>
       <div>
         <div className={`font-light leading-none tracking-tight text-[var(--text)] ${long ? 'font-body text-[0.95rem] leading-snug' : 'font-display text-[2.4rem]'}`}>{value}</div>
-        <div className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mt-2">{label}</div>
+        <div className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mt-2">{label}</div>
         {sub && <div className="font-body text-[0.6rem] text-[var(--muted)] mt-0.5">{sub}</div>}
       </div>
     </div>
@@ -155,7 +155,7 @@ function DayHourHeatmap({ data }: { data: { day: number; hour: number; count: nu
                 <div
                   key={d.hour}
                   style={{
-                    height: '26px', borderRadius: '4px', background: '#0071e3',
+                    height: '26px', borderRadius: '4px', background: 'var(--chart)',
                     opacity: d.count === 0 ? 0.05 : 0.08 + (d.count / max) * 0.82,
                   }}
                   title={`${label} ${fmtHour(d.hour)}: ${d.count} views`}
@@ -167,7 +167,7 @@ function DayHourHeatmap({ data }: { data: { day: number; hour: number; count: nu
         <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginTop: '10px', justifyContent: 'flex-end' }}>
           <span style={{ fontSize: '0.55rem', color: 'var(--muted)' }}>Less</span>
           {[0.05, 0.25, 0.5, 0.75, 0.9].map(op => (
-            <div key={op} style={{ width: '14px', height: '14px', borderRadius: '3px', background: '#0071e3', opacity: op }} />
+            <div key={op} style={{ width: '14px', height: '14px', borderRadius: '3px', background: 'var(--chart)', opacity: op }} />
           ))}
           <span style={{ fontSize: '0.55rem', color: 'var(--muted)' }}>More</span>
         </div>
@@ -183,7 +183,7 @@ function ChatFunnel({ totalViews, chatOpens, chatQueries }: {
   const qps = chatOpens > 0 ? (chatQueries / chatOpens).toFixed(1) : '—'
   const maxVal = totalViews || 1
   const steps = [
-    { label: 'Page Views', value: totalViews, color: '#0071e3', note: '' },
+    { label: 'Page Views', value: totalViews, color: 'var(--chart)', note: '' },
     { label: 'Chat Opens', value: chatOpens, color: '#5856d6', note: `${openRate}% of visits` },
     { label: 'Queries Sent', value: chatQueries, color: '#34c759', note: `${qps} per session` },
   ]
@@ -207,13 +207,13 @@ function ChatFunnel({ totalViews, chatOpens, chatQueries }: {
       </div>
       <div className="flex items-center gap-6 pt-5" style={{ borderTop: '1px solid var(--separator)' }}>
         <div>
-          <p className="font-display text-[2.2rem] font-light" style={{ color: '#0071e3' }}>{openRate}%</p>
-          <p className="font-body text-[0.6rem] font-semibold tracking-[0.1em] uppercase text-[var(--sub)] mt-1">Chat Rate</p>
+          <p className="font-display text-[2.2rem] font-light" style={{ color: 'var(--chart)' }}>{openRate}%</p>
+          <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mt-1">Chat Rate</p>
         </div>
         <div style={{ width: '1px', height: '48px', background: 'var(--separator)' }} />
         <div>
           <p className="font-display text-[2.2rem] font-light" style={{ color: '#5856d6' }}>{qps}</p>
-          <p className="font-body text-[0.6rem] font-semibold tracking-[0.1em] uppercase text-[var(--sub)] mt-1">Queries / Session</p>
+          <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mt-1">Queries / Session</p>
         </div>
       </div>
     </div>
@@ -259,13 +259,13 @@ function DeviceBreakdown({ data }: { data: { type: string; count: number }[] }) 
             <span className="font-body text-[0.75rem] text-[var(--sub)] capitalize">{icons[d.type] ?? ''} {d.type}</span>
             <div className="flex items-center gap-3">
               <span className="font-body text-[0.7rem] text-[var(--muted)]">{d.count.toLocaleString()}</span>
-              <span className="font-display text-[1.4rem] font-light" style={{ color: DEVICE_COLOR[d.type] ?? '#86868b', minWidth: '3.5ch', textAlign: 'right' }}>
+              <span className="font-display text-[1.4rem] font-light" style={{ color: DEVICE_COLOR[d.type] ?? 'var(--text-muted)', minWidth: '3.5ch', textAlign: 'right' }}>
                 {Math.round(d.count / total * 100)}%
               </span>
             </div>
           </div>
           <div className="h-[4px] rounded-full overflow-hidden" style={{ background: 'var(--fill)' }}>
-            <div className="h-full rounded-full" style={{ width: `${d.count / total * 100}%`, background: DEVICE_COLOR[d.type] ?? '#86868b' }} />
+            <div className="h-full rounded-full" style={{ width: `${d.count / total * 100}%`, background: DEVICE_COLOR[d.type] ?? 'var(--text-muted)' }} />
           </div>
         </div>
       ))}
@@ -281,7 +281,7 @@ function Nav({ onAbout }: { onAbout: () => void }) {
         <div onDoubleClick={() => router.push('/analytics')} style={{ position: 'absolute', left: '50%', transform: 'translateX(-50%)', width: '33%', height: '100%', touchAction: 'manipulation', cursor: 'default', zIndex: 0 }} />
         <div className="flex items-center gap-2" style={{ position: 'relative', zIndex: 1 }}>
           <Link href="/" className="flex items-center gap-2 hover:opacity-70 transition-opacity">
-            <div style={{ width: '22px', height: '22px', borderRadius: '6px', background: '#0071e3', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Georgia,serif', fontSize: '12px', fontWeight: 300, color: 'white', letterSpacing: '-0.5px', flexShrink: 0 }}>fc</div>
+            <div style={{ width: '22px', height: '22px', borderRadius: '6px', background: 'var(--chart)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'Georgia,serif', fontSize: '12px', fontWeight: 300, color: 'white', letterSpacing: '-0.5px', flexShrink: 0 }}>fc</div>
             <span className="font-display text-[1rem] font-light text-[var(--text)] hidden sm:inline">Film Collection</span>
           </Link>
         </div>
@@ -329,7 +329,7 @@ export default function AnalyticsPage() {
       <div className="flex-1 flex items-center justify-center p-4">
         <div className="glass rounded-3xl p-10 w-full max-w-sm">
           <div className="mb-8">
-            <p className="font-body text-[0.6rem] font-semibold tracking-[0.16em] uppercase text-[var(--sub)] mb-2">Internal</p>
+            <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-2">Internal</p>
             <p className="font-display text-[2.2rem] font-light text-[var(--text)] leading-none mb-3">Analytics</p>
             <p className="font-body text-[0.8rem] text-[var(--muted)] leading-relaxed">Site analytics for Film Collection. Enter the password to continue.</p>
           </div>
@@ -376,7 +376,7 @@ export default function AnalyticsPage() {
 
         {/* Header */}
         <div className="mb-12 pb-8" style={{ borderBottom: '1px solid var(--separator)' }}>
-          <p className="font-body text-[0.6rem] font-semibold tracking-[0.16em] uppercase text-[var(--sub)] mb-2">Internal Dashboard</p>
+          <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-2">Internal Dashboard</p>
           <h1 className="font-display text-[3rem] sm:text-[3.5rem] font-light text-[var(--text)] leading-none mb-3">Analytics</h1>
           <p className="font-body text-[0.85rem] text-[var(--muted)]">
             Film Collection · All-time · {data.totalViews.toLocaleString()} total views
@@ -386,7 +386,7 @@ export default function AnalyticsPage() {
         {/* ── Key Metrics ── */}
         <Section eyebrow="Overview" title="Key Metrics">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-4">
-            <KPICard value={data.totalViews.toLocaleString()} label="Total Views" dot="#0071e3" trend={trend7} />
+            <KPICard value={data.totalViews.toLocaleString()} label="Total Views" dot="var(--chart)" trend={trend7} />
             <KPICard value={data.uniqueVisitors.toLocaleString()} label="Unique Visitors" sub={`${returnRate}% returned`} dot="#5856d6" />
             <KPICard value={data.sessionStats.totalSessions.toLocaleString()} label="Total Sessions" sub={`${data.sessionStats.avgPages} pages/session`} dot="#34c759" />
             <KPICard value={data.avgDailyViews} label="Avg Daily Views" sub={`${data.dailyViews.length} active days`} dot="#ff9500" />
@@ -405,12 +405,12 @@ export default function AnalyticsPage() {
           <div className="glass rounded-2xl p-5 sm:p-7 mb-6">
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 mb-7">
               <div>
-                <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)]">Daily Views — Last {withRolling.length} Days</p>
+                <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)]">Daily Views — Last {withRolling.length} Days</p>
                 <p className="font-body text-[0.7rem] text-[var(--muted)] mt-1">with 7-day rolling average</p>
               </div>
               <div className="flex items-center gap-4">
                 <div className="flex items-center gap-2">
-                  <div className="w-6 h-[2px] rounded-full" style={{ background: '#0071e3' }} />
+                  <div className="w-6 h-[2px] rounded-full" style={{ background: 'var(--chart)' }} />
                   <span className="font-body text-[0.65rem] text-[var(--muted)]">Daily</span>
                 </div>
                 <div className="flex items-center gap-2">
@@ -423,15 +423,15 @@ export default function AnalyticsPage() {
               <AreaChart data={withRolling} margin={{ left: 0, right: 8, top: 8, bottom: 44 }}>
                 <defs>
                   <linearGradient id="viewsGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#0071e3" stopOpacity={0.18} />
-                    <stop offset="95%" stopColor="#0071e3" stopOpacity={0} />
+                    <stop offset="5%" stopColor="var(--chart)" stopOpacity={0.18} />
+                    <stop offset="95%" stopColor="var(--chart)" stopOpacity={0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="var(--separator)" vertical={false} />
-                <XAxis dataKey="date" tick={{ fontFamily: 'inherit', fontSize: 9, fill: '#86868b' }} axisLine={false} tickLine={false} angle={-45} textAnchor="end" interval={tickInterval} tickFormatter={fmtDate} />
-                <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: '#86868b' }} axisLine={false} tickLine={false} allowDecimals={false} />
+                <XAxis dataKey="date" tick={{ fontFamily: 'inherit', fontSize: 9, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} angle={-45} textAnchor="end" interval={tickInterval} tickFormatter={fmtDate} />
+                <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} allowDecimals={false} />
                 <Tooltip {...tt} labelFormatter={fmtDateLong} formatter={(val: number, name: string) => [val, name === 'count' ? 'Views' : '7-day avg']} />
-                <Area type="monotone" dataKey="count" name="count" stroke="#0071e3" strokeWidth={2} fill="url(#viewsGrad)" dot={false} />
+                <Area type="monotone" dataKey="count" name="count" stroke="var(--chart)" strokeWidth={2} fill="url(#viewsGrad)" dot={false} />
                 <Area type="monotone" dataKey="avg" name="avg" stroke="#ff9500" strokeWidth={1.5} strokeDasharray="4 3" fill="none" dot={false} />
               </AreaChart>
             </ResponsiveContainer>
@@ -440,17 +440,17 @@ export default function AnalyticsPage() {
           {/* Monthly + comparison */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             <div className="glass rounded-2xl p-5 sm:p-6 sm:col-span-2">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Monthly Views</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Monthly Views</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-5">Last 12 months</p>
               <ResponsiveContainer width="100%" height={180}>
                 <BarChart data={data.monthlyViews} margin={{ left: 0, right: 8, top: 4, bottom: 0 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="var(--separator)" vertical={false} />
-                  <XAxis dataKey="month" tickFormatter={fmtMonth} tick={{ fontFamily: 'inherit', fontSize: 9, fill: '#86868b' }} axisLine={false} tickLine={false} />
-                  <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: '#86868b' }} axisLine={false} tickLine={false} allowDecimals={false} />
+                  <XAxis dataKey="month" tickFormatter={fmtMonth} tick={{ fontFamily: 'inherit', fontSize: 9, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} allowDecimals={false} />
                   <Tooltip {...tt} formatter={(v: number) => [v, 'Views']} labelFormatter={fmtMonth} />
                   <Bar dataKey="count" name="Views" radius={[4, 4, 0, 0]}>
                     {data.monthlyViews.map((_, i) => (
-                      <Cell key={i} fill="#0071e3" opacity={i === data.monthlyViews.length - 1 ? 0.5 : 0.85} />
+                      <Cell key={i} fill="var(--chart)" opacity={i === data.monthlyViews.length - 1 ? 0.5 : 0.85} />
                     ))}
                   </Bar>
                 </BarChart>
@@ -459,7 +459,7 @@ export default function AnalyticsPage() {
 
             <div className="flex flex-col gap-4">
               <div className="glass rounded-2xl p-5 flex flex-col justify-between flex-1">
-                <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)]">Last 7 Days</p>
+                <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)]">Last 7 Days</p>
                 <div>
                   <p className="font-display text-[2rem] sm:text-[2.4rem] font-light text-[var(--text)] leading-none">{data.last7.toLocaleString()}</p>
                   <p className="font-body text-[0.6rem] mt-1" style={{ color: trend7.dir === 'up' ? '#34c759' : trend7.dir === 'down' ? '#ff3b30' : 'var(--muted)' }}>
@@ -468,7 +468,7 @@ export default function AnalyticsPage() {
                 </div>
               </div>
               <div className="glass rounded-2xl p-5 flex flex-col justify-between flex-1">
-                <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)]">Last 30 Days</p>
+                <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)]">Last 30 Days</p>
                 <div>
                   <p className="font-display text-[2rem] sm:text-[2.4rem] font-light text-[var(--text)] leading-none">{data.last30.toLocaleString()}</p>
                   <p className="font-body text-[0.6rem] mt-1" style={{ color: trend30.dir === 'up' ? '#34c759' : trend30.dir === 'down' ? '#ff3b30' : 'var(--muted)' }}>
@@ -484,21 +484,21 @@ export default function AnalyticsPage() {
         <Section eyebrow="Audience" title="Visitor Trends">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">New vs Returning</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">New vs Returning</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-4">Unique visitors per week</p>
               {data.newVsReturning.length > 0 ? (
                 <>
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="flex items-center gap-2"><div className="w-3 h-3 rounded-sm" style={{ background: '#0071e3' }} /><span className="font-body text-[0.65rem] text-[var(--muted)]">New</span></div>
+                    <div className="flex items-center gap-2"><div className="w-3 h-3 rounded-sm" style={{ background: 'var(--chart)' }} /><span className="font-body text-[0.65rem] text-[var(--muted)]">New</span></div>
                     <div className="flex items-center gap-2"><div className="w-3 h-3 rounded-sm" style={{ background: '#5856d6' }} /><span className="font-body text-[0.65rem] text-[var(--muted)]">Returning</span></div>
                   </div>
                   <ResponsiveContainer width="100%" height={180}>
                     <BarChart data={data.newVsReturning} margin={{ left: 0, right: 8, top: 4, bottom: 0 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--separator)" vertical={false} />
-                      <XAxis dataKey="week" tickFormatter={fmtWeek} tick={{ fontFamily: 'inherit', fontSize: 9, fill: '#86868b' }} axisLine={false} tickLine={false} />
-                      <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: '#86868b' }} axisLine={false} tickLine={false} allowDecimals={false} />
+                      <XAxis dataKey="week" tickFormatter={fmtWeek} tick={{ fontFamily: 'inherit', fontSize: 9, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} />
+                      <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} allowDecimals={false} />
                       <Tooltip {...tt} labelFormatter={fmtWeek} formatter={(v: number, name: string) => [v, name === 'new' ? 'New' : 'Returning']} />
-                      <Bar dataKey="new" name="new" stackId="a" fill="#0071e3" />
+                      <Bar dataKey="new" name="new" stackId="a" fill="var(--chart)" />
                       <Bar dataKey="returning" name="returning" stackId="a" fill="#5856d6" radius={[4, 4, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
@@ -509,7 +509,7 @@ export default function AnalyticsPage() {
             </div>
 
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Devices</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Devices</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-5">How visitors browse</p>
               <DeviceBreakdown data={data.deviceBreakdown ?? []} />
             </div>
@@ -520,7 +520,7 @@ export default function AnalyticsPage() {
         <Section eyebrow="Origin" title="Where Visitors Come From">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Top Countries</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Top Countries</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-5">by page views</p>
               <RankedList
                 label="Run migration to enable country tracking"
@@ -532,7 +532,7 @@ export default function AnalyticsPage() {
               />
             </div>
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Traffic Sources</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Traffic Sources</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-5">referrer hostname · Direct = no referrer</p>
               <RankedList
                 label="Run migration to enable referrer tracking"
@@ -551,7 +551,7 @@ export default function AnalyticsPage() {
           <div className="glass rounded-2xl p-5 sm:p-7">
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2 mb-6">
               <div>
-                <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)]">Views by Day & Hour</p>
+                <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)]">Views by Day & Hour</p>
                 <p className="font-body text-[0.7rem] text-[var(--muted)] mt-1">UTC · darker = more traffic</p>
               </div>
             </div>
@@ -563,12 +563,12 @@ export default function AnalyticsPage() {
         <Section eyebrow="Engagement" title="Chat Analytics">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Conversion Funnel</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Conversion Funnel</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-5">View → Chat → Query</p>
               <ChatFunnel totalViews={data.totalViews} chatOpens={data.chatOpens} chatQueries={data.chatQueries} />
             </div>
             <div className="glass rounded-2xl p-5 sm:p-6">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">Weekly Chat Trend</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-1">Weekly Chat Trend</p>
               <p className="font-body text-[0.7rem] text-[var(--muted)] mb-4">Opens and queries per week</p>
               {data.chatTrend.length > 0 ? (
                 <>
@@ -579,8 +579,8 @@ export default function AnalyticsPage() {
                   <ResponsiveContainer width="100%" height={180}>
                     <BarChart data={data.chatTrend} margin={{ left: 0, right: 8, top: 4, bottom: 0 }}>
                       <CartesianGrid strokeDasharray="3 3" stroke="var(--separator)" vertical={false} />
-                      <XAxis dataKey="week" tickFormatter={fmtWeek} tick={{ fontFamily: 'inherit', fontSize: 9, fill: '#86868b' }} axisLine={false} tickLine={false} />
-                      <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: '#86868b' }} axisLine={false} tickLine={false} allowDecimals={false} />
+                      <XAxis dataKey="week" tickFormatter={fmtWeek} tick={{ fontFamily: 'inherit', fontSize: 9, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} />
+                      <YAxis tick={{ fontFamily: 'inherit', fontSize: 10, fill: 'var(--text-muted)' }} axisLine={false} tickLine={false} allowDecimals={false} />
                       <Tooltip {...tt} labelFormatter={fmtWeek} formatter={(v: number, name: string) => [v, name === 'opens' ? 'Opens' : 'Queries']} />
                       <Bar dataKey="opens" name="opens" fill="#5856d6" radius={[2, 2, 0, 0]} />
                       <Bar dataKey="queries" name="queries" fill="#34c759" radius={[2, 2, 0, 0]} />
@@ -629,22 +629,22 @@ export default function AnalyticsPage() {
         <Section eyebrow="Records" title="Streaks & Milestones">
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div className="glass rounded-2xl p-5">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-3">Current Streak</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-3">Current Streak</p>
               <p className="font-display text-[2.4rem] font-light text-[var(--text)] leading-none">{data.streaks.current}</p>
               <p className="font-body text-[0.6rem] text-[var(--muted)] mt-1">active days</p>
             </div>
             <div className="glass rounded-2xl p-5">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-3">Longest Streak</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-3">Longest Streak</p>
               <p className="font-display text-[2.4rem] font-light text-[var(--text)] leading-none">{data.streaks.longest}</p>
               <p className="font-body text-[0.6rem] text-[var(--muted)] mt-1">consecutive days</p>
             </div>
             <div className="glass rounded-2xl p-5">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-3">This Month</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-3">This Month</p>
               <p className="font-display text-[2.4rem] font-light text-[var(--text)] leading-none">{data.streaks.activeDaysThisMonth}</p>
               <p className="font-body text-[0.6rem] text-[var(--muted)] mt-1">active days</p>
             </div>
             <div className="glass rounded-2xl p-5">
-              <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-3">Peak Day</p>
+              <p className="font-body text-[0.8125rem] font-semibold text-[var(--sub)] mb-3">Peak Day</p>
               <p className="font-body text-[1rem] font-light text-[var(--text)] leading-snug">{data.peakDay.count > 0 ? `${data.peakDay.count} views` : '—'}</p>
               <p className="font-body text-[0.6rem] text-[var(--muted)] mt-1">{data.peakDay.date !== '—' ? fmtDateLong(data.peakDay.date) : 'no data'}</p>
             </div>
@@ -653,7 +653,7 @@ export default function AnalyticsPage() {
 
         {/* Footer */}
         <div className="pt-6 text-center pb-8" style={{ borderTop: '1px solid var(--separator)' }}>
-          <p className="font-body text-[0.6rem] tracking-[0.12em] uppercase" style={{ color: 'var(--muted)' }}>
+          <p className="font-body text-[0.8125rem]" style={{ color: 'var(--muted)' }}>
             {data.totalViews.toLocaleString()} views · {new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}
           </p>
         </div>

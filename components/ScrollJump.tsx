@@ -36,29 +36,24 @@ export default function ScrollJump() {
   }, [])
 
   const jump = () => {
-    if (goingDown) window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' })
-    else window.scrollTo({ top: 0, behavior: 'smooth' })
+    const behavior: ScrollBehavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    window.scrollTo({ top: goingDown ? document.body.scrollHeight : 0, behavior })
   }
 
   if (!visible) return null
 
   return (
     <button
+      type="button"
       onClick={jump}
-      className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 transition-all hover:scale-[1.04]"
-      style={{
-        width: '36px', height: '36px', borderRadius: '9999px',
-        background: 'var(--modal-bg)',
-        backdropFilter: 'blur(12px)',
-        border: '1px solid rgba(0,0,0,0.08)',
-        boxShadow: '0 4px 16px rgba(0,0,0,0.1)',
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-        color: 'var(--sub)', fontSize: '0.85rem',
-        cursor: 'pointer',
-      }}
-      title={goingDown ? 'Jump to bottom' : 'Back to top'}
+      className="icon-btn fixed z-50 animate-fade-in"
+      style={{ left: 'var(--s-4)', bottom: 'var(--s-5)', background: 'var(--surface)', color: 'var(--text)', boxShadow: '0 0 0 1px var(--line), 0 4px 12px rgb(0 0 0 / 0.12)' }}
+      aria-label={goingDown ? 'Jump to bottom of page' : 'Back to top'}
     >
-      {goingDown ? '↓' : '↑'}
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true"
+        style={{ transform: goingDown ? 'none' : 'rotate(180deg)', transition: 'transform var(--t-fast) var(--ease)' }}>
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
     </button>
   )
 }

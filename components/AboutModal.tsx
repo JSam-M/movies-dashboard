@@ -1,163 +1,113 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 
 interface Props { onClose: () => void }
 
-function FeedbackTrigger() {
-  const [open, setOpen]     = useState(false)
+function FeedbackForm() {
   const [text, setText]     = useState('')
   const [status, setStatus] = useState<'idle'|'sending'|'done'|'error'>('idle')
 
-  const submit = async () => {
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault()
     if (!text.trim() || status === 'sending') return
     setStatus('sending')
     try {
       const res = await fetch('/api/feedback', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ body: text.trim() }),
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ body: text.trim() }),
       })
-      setStatus(res.ok ? 'done' : 'error')
-      if (res.ok) { setText(''); setTimeout(() => setStatus('idle'), 2000) }
-      else setTimeout(() => setStatus('idle'), 3000)
+      if (res.ok) { setText(''); setStatus('done') }
+      else setStatus('error')
     } catch {
       setStatus('error')
-      setTimeout(() => setStatus('idle'), 3000)
     }
   }
 
-  if (!open) return (
-    <button
-      onClick={() => setOpen(true)}
-      className="font-body text-[0.7rem] text-[var(--blue-text)] hover:opacity-70 transition-opacity"
-    >
-      Share feedback
-    </button>
+  if (status === 'done') return (
+    <div role="status">
+      <p style={{ fontWeight: 600 }}>Thanks, that&apos;s been sent.</p>
+      <button type="button" className="link" style={{ background: 'none', border: 0, font: 'inherit', marginTop: 'var(--s-2)', minHeight: '44px' }}
+        onClick={() => setStatus('idle')}>Send another note</button>
+    </div>
   )
 
   return (
-    <div className="w-full mt-4">
-      {status === 'done' ? (
-        <p className="font-body text-[0.7rem] text-[var(--sub)]">Thank you ✓</p>
-      ) : (
-        <div className="flex gap-2">
-          <input
-            value={text}
-            onChange={e => setText(e.target.value)}
-            onKeyDown={e => e.key === 'Enter' && submit()}
-            placeholder="Your thoughts…"
-            className="flex-1 rounded-xl font-body text-[0.75rem] outline-none"
-            style={{ background: 'var(--fill)', border: '1px solid var(--fill-border)', padding: '7px 10px' }}
-          />
-          <button
-            onClick={submit}
-            disabled={!text.trim()}
-            className="px-3 rounded-xl font-body text-[0.75rem] font-medium transition-all"
-            style={{
-              background: text.trim() ? '#0071e3' : 'var(--fill-border)',
-              color: text.trim() ? 'white' : 'var(--muted)',
-            }}
-          >
-            {status === 'sending' ? '…' : 'Send'}
-          </button>
-        </div>
+    <form onSubmit={submit} noValidate>
+      <label htmlFor="feedback" className="label">Share feedback</label>
+      <textarea id="feedback" value={text} onChange={e => { setText(e.target.value); if (status === 'error') setStatus('idle') }}
+        rows={3} className="field" style={{ resize: 'vertical' }}
+        placeholder="A film that's missing, a bug, anything"
+        aria-describedby={status === 'error' ? 'feedback-error' : undefined}
+        aria-invalid={status === 'error' || undefined} />
+      {status === 'error' && (
+        <p id="feedback-error" role="alert" style={{ color: 'var(--danger)', fontSize: 'var(--step--1)', marginTop: 'var(--s-2)' }}>
+          Error: your note didn&apos;t send. It&apos;s still here, so try again in a moment.
+        </p>
       )}
-      {status === 'error' && <p className="font-body text-[0.6rem] mt-1" style={{color:'#ff3b30'}}>Something went wrong. Try again.</p>}
-    </div>
+      <button type="submit" className="btn" disabled={!text.trim() || status === 'sending'}
+        style={{ marginTop: 'var(--s-3)', minWidth: '9rem' }}>
+        {status === 'sending' ? 'Sending…' : 'Send feedback'}
+      </button>
+    </form>
   )
 }
 
 export default function AboutModal({ onClose }: Props) {
+  const closeRef = useRef<HTMLButtonElement>(null)
+  const onCloseRef = useRef(onClose)
+  onCloseRef.current = onClose
+
   useEffect(() => {
-    const handler = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    const previous = document.activeElement as HTMLElement | null
+    closeRef.current?.focus()
+    const handler = (e: KeyboardEvent) => e.key === 'Escape' && onCloseRef.current()
     document.addEventListener('keydown', handler)
-    return () => document.removeEventListener('keydown', handler)
-  }, [onClose])
+    document.body.style.overflow = 'hidden'
+    return () => {
+      document.removeEventListener('keydown', handler)
+      document.body.style.overflow = ''
+      previous?.focus?.()
+    }
+  }, [])
 
   return (
-    <div
-      className="fixed inset-0 z-[150] flex items-center justify-center p-6 sm:p-8"
-      style={{ background: 'rgba(0,0,0,0.2)', backdropFilter: 'blur(16px)' }}
-      onClick={onClose}
-    >
-      <div
-        className="relative w-full animate-fade-up rounded-3xl"
-        style={{
-          maxWidth: '520px',
-          background: 'var(--modal-bg)',
-          padding: '48px 44px',
-          boxShadow: '0 32px 80px rgba(0,0,0,0.18), 0 8px 24px rgba(0,0,0,0.06)',
-          border: '1px solid var(--glass-border)',
-        }}
-        onClick={e => e.stopPropagation()}
-      >
-        <button
-          onClick={onClose}
-          className="absolute top-5 right-5 text-[var(--muted)] hover:text-[var(--text)] transition-colors p-1"
-        >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+    <div className="dialog-scrim fixed inset-0 z-[150] flex items-end sm:items-center justify-center p-4 sm:p-8 animate-fade-in" onClick={onClose}>
+      <div role="dialog" aria-modal="true" aria-labelledby="about-title"
+        className="dialog relative w-full animate-fade-up overflow-y-auto"
+        style={{ maxWidth: '36rem', maxHeight: 'calc(100dvh - 32px)', padding: 'var(--s-7) var(--s-6) var(--s-6)' }}
+        onClick={e => e.stopPropagation()}>
+        <button ref={closeRef} type="button" onClick={onClose} className="icon-btn absolute" style={{ top: 'var(--s-2)', right: 'var(--s-2)' }} aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
           </svg>
         </button>
 
-        <div
-          className="mb-8"
-          style={{
-            width: '36px', height: '36px', borderRadius: '12px',
-            background: '#0071e3',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontFamily: 'Georgia, serif', fontSize: '16px', fontWeight: 300,
-            color: 'white', letterSpacing: '-0.5px',
-          }}
-        >
-          fc
+        <h2 id="about-title" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.05 }}>Why this exists</h2>
+
+        <div className="measure" style={{ marginTop: 'var(--s-5)', fontSize: 'var(--step-1)', lineHeight: 1.55, display: 'grid', gap: 'var(--s-4)' }}>
+          <p>
+            I watch a lot of films. When people find out, the first thing they ask is, <em>&ldquo;can you share your list?&rdquo;</em> For years that list lived in a spreadsheet. This is the spreadsheet, given a proper home.
+          </p>
+          <p>
+            The second thing people ask is <em>&ldquo;what should I watch tonight?&rdquo;</em> The AI on this page knows every film here and can match your mood, your language, your taste. It only recommends films I&apos;ve actually watched.
+          </p>
+          <p>
+            And the third reason: I was curious about my own habits. The stats page is just for me.
+          </p>
         </div>
 
-        <p
-          className="font-body mb-1"
-          style={{ fontSize: '0.6rem', fontWeight: 600, letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--sub)' }}
-        >
-          Personal Archive · Since 2019
+        <h3 className="font-display" style={{ fontSize: 'var(--step-2)', marginTop: 'var(--s-7)' }}>Privacy</h3>
+        <p className="measure" style={{ marginTop: 'var(--s-2)', color: 'var(--text-muted)' }}>
+          This site keeps lightweight, anonymous visit stats (pages viewed, device type and country) tied to a
+          random ID that resets when you close your browser. No IP addresses are stored and no cookies are used.
+          Chat messages are processed by Anthropic&apos;s Claude API to generate recommendations. Feedback you share
+          below is posted as a public GitHub issue, so please don&apos;t include personal details.
         </p>
 
-        <h2 className="font-display text-[2rem] font-light text-[var(--text)] leading-tight mt-2 mb-6">
-          Why this exists
-        </h2>
-
-        <div className="space-y-4">
-          <p className="font-body text-[0.85rem] text-[var(--sub)] leading-relaxed">
-            I watch a lot of films. When people find out, the first thing they ask is — <em className="text-[var(--text)] not-italic">&ldquo;can you share your list?&rdquo;</em> For years, that list lived in a spreadsheet. This is the spreadsheet, made beautiful.
-          </p>
-          <p className="font-body text-[0.85rem] text-[var(--sub)] leading-relaxed">
-            The second thing people ask is <em className="text-[var(--text)] not-italic">&ldquo;what should I watch tonight?&rdquo;</em> The AI on this page knows every film here — it can match your mood, your language, your taste. It only recommends from films I&apos;ve actually watched.
-          </p>
-          <p className="font-body text-[0.85rem] text-[var(--sub)] leading-relaxed">
-            And the third reason — I was curious about my own habits. The stats page is just for me.
-          </p>
-        </div>
-
-        <div className="mt-6 pt-5" style={{ borderTop: '1px solid var(--separator)' }}>
-          <p
-            className="font-body mb-2"
-            style={{ fontSize: '0.6rem', fontWeight: 600, letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--sub)' }}
-          >
-            Privacy
-          </p>
-          <p className="font-body text-[0.7rem] text-[var(--muted)] leading-relaxed">
-            This site keeps lightweight, anonymous visit stats — pages viewed, device type, and country — tied to a
-            random ID that resets when you close your browser. No IP addresses are stored and no cookies are used.
-            Chat messages are processed by Anthropic&apos;s Claude API to generate recommendations. Feedback you share
-            below is posted as a public GitHub issue, so please don&apos;t include personal details.
-          </p>
-        </div>
-
-        <div
-          className="mt-6 pt-5 flex items-center justify-between"
-          style={{ borderTop: '1px solid var(--separator)' }}
-        >
-          <p className="font-body text-[0.7rem] text-[var(--muted)]">800+ films · 2019 – present</p>
-          <FeedbackTrigger />
+        <div style={{ marginTop: 'var(--s-6)' }}>
+          <FeedbackForm />
         </div>
       </div>
     </div>

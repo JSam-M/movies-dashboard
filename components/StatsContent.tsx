@@ -4,8 +4,9 @@ import type { Movie } from '@/lib/movies'
 import React from 'react'
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
-  PieChart, Pie, Cell, LineChart, Line, CartesianGrid
+  LineChart, Line, CartesianGrid
 } from 'recharts'
+import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 
 interface Props {
   movies: Movie[]
@@ -13,84 +14,79 @@ interface Props {
   watchYears: number[]
 }
 
-const QUAL = ['#0071e3','#ff9500','#34c759','#ff3b30','#5856d6','#ff2d55','#af52de','#32ade6','#30b0c7','#ffcc00']
+// One neutral mark colour for every single-series chart; text stays in text tokens.
+const MARK = 'var(--chart)'
+const AXIS = { axisLine: false, tickLine: false, tick: { fontSize: 13 } } as const
 
 const tt = {
   contentStyle: {
-    background:'var(--modal-bg)', border:'1px solid var(--fill-border)',
-    borderRadius:'12px', boxShadow:'0 4px 16px rgba(0,0,0,0.08)',
-    fontFamily:'inherit', fontSize:'12px'
+    background: 'var(--surface)', border: '1px solid var(--line)',
+    borderRadius: 'var(--r-s)', boxShadow: '0 4px 12px rgb(0 0 0 / 0.12)',
+    fontFamily: 'var(--font-text)', fontSize: '14px', color: 'var(--text)',
   },
-  labelStyle: { color:'var(--text)', fontWeight:500 },
-  itemStyle: { color:'var(--text)' },
-  cursor: { fill:'var(--fill)' }
+  labelStyle: { color: 'var(--text)', fontWeight: 600 },
+  itemStyle: { color: 'var(--text)' },
+  cursor: { fill: 'var(--sunk)' },
 }
 
-function scrollTo(id: string) {
-  const el = document.getElementById(id)
-  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-}
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+const monthLabel = (period: string) => { const [y, m] = period.split('-'); return `${MONTHS[+m - 1]} ${y}` }
 
-function RewatchedTooltip({ active, payload }: { active?: boolean; payload?: Array<{ payload: { fullName: string; times: number; allTime: number; isYearFiltered: boolean } }> }) {
-  if (!active || !payload?.length) return null
-  const d = payload[0].payload
+function Section({ title, intro, children, id }: { title: string; intro?: string; children: React.ReactNode; id?: string }) {
   return (
-    <div style={{
-      background: 'var(--modal-bg)', border: '1px solid var(--fill-border)',
-      borderRadius: '12px', boxShadow: '0 4px 16px rgba(0,0,0,0.08)',
-      fontFamily: 'inherit', fontSize: '12px', padding: '8px 12px',
-    }}>
-      <p style={{ color: 'var(--text)', fontWeight: 500, marginBottom: 4 }}>{d.fullName}</p>
-      {d.isYearFiltered ? (
-        <>
-          <p style={{ color: 'var(--text)' }}>{d.times}× this year</p>
-          <p style={{ color: 'var(--muted)' }}>{d.allTime}× all time</p>
-        </>
-      ) : (
-        <p style={{ color: 'var(--text)' }}>{d.times}× watched</p>
-      )}
-    </div>
+    <section id={id} aria-labelledby={id ? `${id}-h` : undefined} style={{ marginTop: 'var(--s-9)', scrollMarginTop: '96px' }}>
+      <h2 id={id ? `${id}-h` : undefined} className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>{title}</h2>
+      {intro && <p className="measure" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{intro}</p>}
+      <div style={{ marginTop: 'var(--s-5)' }}>{children}</div>
+    </section>
   )
 }
 
-function Section({ eyebrow, title, children, id }: { eyebrow: string; title: string; children: React.ReactNode; id?: string }) {
+function Panel({ title, children, className = '' }: { title: string; children: React.ReactNode; className?: string }) {
   return (
-    <div className="mb-14" id={id}>
-      <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-1">{eyebrow}</p>
-      <p className="font-display text-[1.5rem] font-light text-[var(--text)] mb-6">{title}</p>
+    <div className={`panel ${className}`} style={{ padding: 'var(--s-5)' }}>
+      <h3 style={{ fontSize: 'var(--step-0)', fontWeight: 600, marginBottom: 'var(--s-4)' }}>{title}</h3>
       {children}
     </div>
   )
 }
 
-function KPICard({ value, unit, label, sub, dot, sectionId }: {
-  value: string; unit?: string; label: string; sub?: string; dot: string; sectionId?: string
-}) {
-  const isText = value.length > 5
-  const clickable = !!sectionId
+/** Ranked horizontal bars in plain HTML: label, bar, value. Readable at any width. */
+function RankBars({ data, unit = 'films', note }: { data: { name: string; value: number; note?: string }[]; unit?: string; note?: string }) {
+  const max = Math.max(1, ...data.map(d => d.value))
+  if (data.length === 0) return <p style={{ color: 'var(--text-muted)' }}>No films match the current filters.</p>
   return (
-    <div
-      className={`glass rounded-2xl p-6 relative overflow-hidden transition-all${clickable ? ' cursor-pointer hover:bg-white/90' : ''}`}
-      style={{ height: '130px', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end' }}
-      onClick={() => sectionId && scrollTo(sectionId)}
-      title={clickable ? 'Click to view detail' : undefined}
-    >
-      <div className="absolute top-4 right-4 w-2 h-2 rounded-full" style={{ background: dot, opacity: 0.8 }} />
-      <div className={`font-light leading-none tracking-tight text-[var(--text)] ${isText ? 'font-body text-[1.1rem]' : 'font-display text-[2.4rem]'}`}>
-        {value}{unit && <sup className="font-body text-[0.75rem] text-[var(--muted)] align-super ml-0.5">{unit}</sup>}
-      </div>
-      <div className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mt-2">{label}</div>
-      {sub && <div className="font-body text-[0.6rem] text-[var(--muted)] mt-0.5">{sub}</div>}
-    </div>
+    <ul style={{ display: 'grid', gap: 'var(--s-2)' }} aria-label={note}>
+      {data.map(d => (
+        <li key={d.name} className="grid items-center gap-3" style={{ gridTemplateColumns: 'minmax(7rem, 38%) 1fr auto' }}>
+          <span className="truncate" title={d.name}>{d.name}</span>
+          <span aria-hidden="true" style={{ height: '16px', background: 'var(--sunk)', borderRadius: '0 4px 4px 0' }}>
+            <span style={{ display: 'block', height: '100%', width: `${(d.value / max) * 100}%`, background: MARK, borderRadius: '0 4px 4px 0', transition: 'width var(--t-reveal) var(--ease)' }} />
+          </span>
+          <span className="num" style={{ minWidth: '2.5rem', textAlign: 'right' }}>
+            {d.value}<span className="sr-only"> {unit}</span>
+            {d.note && <span style={{ color: 'var(--text-muted)', fontSize: 'var(--step--1)' }}> {d.note}</span>}
+          </span>
+        </li>
+      ))}
+    </ul>
   )
 }
 
+type SortCol = 'name'|'releaseYear'|'tmdbRating'|'timesWatched'|'genre'|'director'|'runtime'|'language'
+const COLS: { key: SortCol; label: string; num?: boolean }[] = [
+  { key: 'name', label: 'Film' }, { key: 'releaseYear', label: 'Year', num: true },
+  { key: 'tmdbRating', label: 'Rating', num: true }, { key: 'timesWatched', label: 'Watched', num: true },
+  { key: 'genre', label: 'Genre' }, { key: 'director', label: 'Director' },
+  { key: 'runtime', label: 'Runtime', num: true }, { key: 'language', label: 'Language' },
+]
+
 function CatalogueSection({ movies }: { movies: Movie[] }) {
-  const [sortCol, setSortCol] = React.useState<'name'|'releaseYear'|'tmdbRating'|'timesWatched'|'genre'|'director'|'runtime'|'language'>('tmdbRating')
+  const [sortCol, setSortCol] = React.useState<SortCol>('tmdbRating')
   const [sortDir, setSortDir] = React.useState<'asc'|'desc'>('desc')
   const [selectedMovie, setSelectedMovie] = React.useState<Movie|null>(null)
 
-  const handleSort = (col: typeof sortCol) => {
+  const handleSort = (col: SortCol) => {
     if (sortCol === col) setSortDir(d => d === 'desc' ? 'asc' : 'desc')
     else { setSortCol(col); setSortDir(col === 'name' || col === 'genre' || col === 'director' || col === 'language' ? 'asc' : 'desc') }
   }
@@ -101,118 +97,74 @@ function CatalogueSection({ movies }: { movies: Movie[] }) {
     return sortDir === 'asc' ? cmp : -cmp
   })
 
-  const arrow = (col: typeof sortCol) => sortCol === col ? (sortDir === 'asc' ? ' ↑' : ' ↓') : ''
-
-  const thStyle = (col: typeof sortCol): React.CSSProperties => ({
-    padding:'10px 14px', textAlign:'left', fontSize:'0.6rem', fontWeight:600,
-    letterSpacing:'0.12em', textTransform:'uppercase',
-    color: sortCol === col ? '#0071e3' : '#86868b',
-    cursor:'pointer', userSelect:'none', whiteSpace:'nowrap',
-    borderBottom:'1px solid var(--separator)', fontFamily:'inherit',
-  })
+  const cell: React.CSSProperties = { padding: 'var(--s-3)', color: 'var(--text-muted)', verticalAlign: 'baseline' }
 
   return (
-    <Section eyebrow="Browse" title="Complete Catalogue">
-      {/* Modal */}
-      {selectedMovie && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-8"
-          style={{background:'rgba(0,0,0,0.25)',backdropFilter:'blur(12px)'}}
-          onClick={() => setSelectedMovie(null)}>
-          <div className="relative w-full animate-fade-up rounded-3xl"
-            style={{maxWidth:'480px',background:'var(--modal-bg)',padding:'28px',boxShadow:'0 32px 80px rgba(0,0,0,0.18)',border:'1px solid var(--glass-border)'}}
-            onClick={e => e.stopPropagation()}>
-            <button onClick={() => setSelectedMovie(null)} className="absolute top-5 right-5 text-[var(--muted)] hover:text-[var(--text)] transition-colors">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-              </svg>
-            </button>
-            <div className="flex items-start justify-between mb-4 pr-8">
-              <div>
-                <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase px-2 py-1 rounded-full mb-3 inline-block"
-                  style={{background:'rgba(0,113,227,0.07)',color:'var(--blue-text)'}}>
-                  {selectedMovie.genre.split(',')[0].trim()}
-                </p>
-                <h2 className="font-display text-[1.5rem] font-light text-[var(--text)] leading-tight">{selectedMovie.name}</h2>
-                <p className="font-body text-[0.75rem] text-[var(--sub)] mt-1">
-                  {selectedMovie.releaseYear} · {selectedMovie.language} · {selectedMovie.runtime}
-                  {selectedMovie.timesWatched >= 2 && <span style={{color:'var(--gold)'}} className="ml-2">★ Watched {selectedMovie.timesWatched}×</span>}
-                </p>
-              </div>
-              <div className="text-right flex-shrink-0 ml-4">
-                <div className="font-display text-[2.2rem] font-light" style={{color:'var(--blue-text)'}}>{selectedMovie.tmdbRating.toFixed(1)}</div>
-                <div className="font-body text-[0.6rem] text-[var(--muted)]">IMDb</div>
-              </div>
-            </div>
-            <p className="font-body text-[0.85rem] text-[var(--sub)] leading-relaxed mb-5">{selectedMovie.overview || 'No overview available.'}</p>
-            <div className="flex flex-wrap gap-2 pt-4" style={{borderTop:'1px solid var(--separator)'}}>
-              <span className="font-body text-[0.7rem] text-[var(--sub)]">Director:</span>
-              <span className="font-body text-[0.7rem] text-[var(--text)]">{selectedMovie.director.split(',')[0].trim()}</span>
-              {selectedMovie.genre.split(',').slice(0,3).map(g => (
-                <span key={g} className="font-body text-[0.6rem] px-2 py-0.5 rounded-full"
-                  style={{background:'var(--fill)',color:'var(--sub)'}}>{g.trim()}</span>
+    <Section title="The full catalogue" id="section-catalogue"
+      intro="Every film on the list. Sort by any column; choose a title for its synopsis.">
+      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} />}
+
+      {sorted.length === 0 && <p style={{ color: 'var(--text-muted)' }}>No films match the current filters.</p>}
+
+      {sorted.length > 0 && (
+        <div className="hidden md:block overflow-x-auto">
+          <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+            <caption className="sr-only">Catalogue of {sorted.length} films, sorted by {COLS.find(c => c.key === sortCol)?.label.toLowerCase()}</caption>
+            <thead>
+              <tr style={{ borderBottom: '1px solid var(--text)' }}>
+                {COLS.map(c => (
+                  <th key={c.key} scope="col" aria-sort={sortCol === c.key ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}
+                    style={{ textAlign: 'left', padding: 0, fontWeight: 600, fontSize: 'var(--step--1)', whiteSpace: 'nowrap' }}>
+                    <button type="button" onClick={() => handleSort(c.key)} className="row-btn"
+                      style={{ minHeight: '44px', padding: '0 var(--s-3)', color: sortCol === c.key ? 'var(--text)' : 'var(--text-muted)', fontWeight: 600 }}>
+                      {c.label}
+                      <span aria-hidden="true" style={{ marginLeft: '4px', visibility: sortCol === c.key ? 'visible' : 'hidden' }}>{sortDir === 'asc' ? '↑' : '↓'}</span>
+                    </button>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {sorted.map(m => (
+                <tr key={m.name} className="row-btn" style={{ borderTop: '1px solid var(--line)' }} onClick={() => setSelectedMovie(m)}>
+                  <td style={{ ...cell, color: 'var(--text)' }}>
+                    <button type="button" className="font-display" onClick={e => { e.stopPropagation(); setSelectedMovie(m) }}
+                      style={{ background: 'none', border: 0, color: 'inherit', fontSize: 'var(--step-1)', textAlign: 'left', minHeight: '32px' }}>
+                      {m.name}
+                    </button>
+                  </td>
+                  <td style={cell} className="num">{m.releaseYear}</td>
+                  <td style={{ ...cell, color: 'var(--text)' }} className="num">{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}</td>
+                  <td style={cell} className="num">{m.timesWatched}</td>
+                  <td style={cell}>{m.genre.split(',').slice(0,2).map(g => g.trim()).join(', ')}</td>
+                  <td style={cell}>{m.director.split(',')[0].trim()}</td>
+                  <td style={cell} className="num">{m.runtime}</td>
+                  <td style={cell}>{m.language}</td>
+                </tr>
               ))}
-            </div>
-          </div>
+            </tbody>
+          </table>
         </div>
       )}
 
-      {/* Desktop table */}
-      <div className="glass rounded-2xl overflow-x-auto hidden sm:block">
-        <table style={{width:'100%',borderCollapse:'collapse',fontSize:'0.85rem'}}>
-          <thead>
-            <tr>
-              <th style={thStyle('name')} onClick={() => handleSort('name')}>Film{arrow('name')}</th>
-              <th style={thStyle('releaseYear')} onClick={() => handleSort('releaseYear')}>Year{arrow('releaseYear')}</th>
-              <th style={thStyle('tmdbRating')} onClick={() => handleSort('tmdbRating')}>Rating{arrow('tmdbRating')}</th>
-              <th style={thStyle('timesWatched')} onClick={() => handleSort('timesWatched')}>Watches{arrow('timesWatched')}</th>
-              <th style={thStyle('genre')} onClick={() => handleSort('genre')}>Genre{arrow('genre')}</th>
-              <th style={thStyle('director')} onClick={() => handleSort('director')}>Director{arrow('director')}</th>
-              <th style={thStyle('runtime')} onClick={() => handleSort('runtime')}>Runtime{arrow('runtime')}</th>
-              <th style={thStyle('language')} onClick={() => handleSort('language')}>Language{arrow('language')}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {sorted.map((m, i) => (
-              <tr key={m.name} style={{borderBottom: i < sorted.length-1 ? '1px solid var(--separator)' : 'none'}}
-                className="hover:bg-black/[0.02] transition-colors cursor-pointer"
-                onClick={() => setSelectedMovie(m)}>
-                <td style={{padding:'9px 14px',fontWeight:500,color:'var(--text)',fontFamily:'inherit'}}>
-                  {m.name}{m.timesWatched>=2 && <span style={{color:'var(--gold)',marginLeft:'4px'}}>★</span>}
-                </td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.releaseYear}</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.tmdbRating.toFixed(1)}</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.timesWatched}×</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.genre.split(',').slice(0,2).join(', ')}</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.director.split(',')[0].trim()}</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.runtime}</td>
-                <td style={{padding:'9px 14px',color:'var(--sub)',fontFamily:'inherit'}}>{m.language}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-
-      {/* Mobile card list */}
-      <div className="grid grid-cols-1 gap-2 sm:hidden">
+      <ul className="ledger md:hidden">
         {sorted.map(m => (
-          <button key={m.name} onClick={() => setSelectedMovie(m)}
-            className="glass rounded-xl px-4 py-3.5 flex items-center gap-3 hover:bg-white/90 transition-all text-left w-full">
-            <div className="font-display text-[1.5rem] font-light w-10 text-center flex-shrink-0" style={{color:'var(--blue-text)'}}>
-              {m.tmdbRating>0?m.tmdbRating.toFixed(1):'—'}
-            </div>
-            <div className="flex-1 min-w-0">
-              <p className="font-body text-[0.85rem] font-medium text-[var(--text)] truncate">
-                {m.name}{m.timesWatched>=2&&<span style={{color:'var(--gold)'}} className="ml-1">★</span>}
-              </p>
-              <p className="font-body text-[0.7rem] text-[var(--sub)]">{m.releaseYear} · {m.director.split(',')[0].trim()} · {m.runtime}</p>
-            </div>
-            {m.timesWatched>=2&&(
-              <span className="font-body text-[0.6rem] px-2 py-1 rounded-full font-semibold flex-shrink-0"
-                style={{background:'var(--gold-bg)',color:'var(--gold)'}}>{m.timesWatched}×</span>
-            )}
-          </button>
+          <li key={m.name}>
+            <button type="button" onClick={() => setSelectedMovie(m)} className="row-btn grid items-baseline grid-cols-[3rem_1fr] gap-x-3"
+              style={{ padding: 'var(--s-4) 0' }}>
+              <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
+                <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
+              </span>
+              <span className="min-w-0">
+                <span className="block font-display" style={{ fontSize: 'var(--step-1)' }}>{m.name}</span>
+                <span className="block num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>
+                  {filmMeta(m, true)}{m.timesWatched >= 2 && `. Watched ${m.timesWatched} times`}
+                </span>
+              </span>
+            </button>
+          </li>
         ))}
-      </div>
+      </ul>
     </Section>
   )
 }
@@ -246,14 +198,16 @@ export default function StatsContent({ movies, allEntries, watchYears }: Props) 
     if (!isNaN(y)) yearCount[y] = (yearCount[y]||0)+1
   })
   const peakEntry = Object.entries(yearCount).sort((a,b)=>+b[1]-+a[1])[0]
-  const peakYear  = peakEntry ? `${peakEntry[0]} · ${peakEntry[1]} films` : '—'
+  const peakYear  = peakEntry ? peakEntry[0] : 'None'
+  const peakYearCount = peakEntry ? Number(peakEntry[1]) : 0
 
   const dirCount: Record<string,number> = {}
   movies.forEach(m => m.director.split(',').forEach(d => {
     const t = d.trim(); if (t && t !== 'N/A') dirCount[t] = (dirCount[t]||0)+1
   }))
   const topDir    = Object.entries(dirCount).sort((a,b)=>b[1]-a[1])[0]
-  const topDirStr = topDir ? `${topDir[0].split(' ').pop()} · ${topDir[1]}` : '—'
+  const topDirStr = topDir ? topDir[0] : 'None'
+  const topDirCount = topDir ? topDir[1] : 0
 
   const monthData: Record<string,{movies:number,hours:number}> = {}
   entriesWithMins.forEach((e) => {
@@ -271,15 +225,17 @@ export default function StatsContent({ movies, allEntries, watchYears }: Props) 
   const annualData = Object.entries(yearCount).sort((a,b)=>+a[0]-+b[0])
     .map(([y,c]) => ({ year: y, films: c }))
 
-  const langData = Object.entries(movies.reduce((a,m)=>{a[m.language]=(a[m.language]||0)+1;return a},{} as Record<string,number>))
+  const langAll = Object.entries(movies.reduce((a,m)=>{a[m.language]=(a[m.language]||0)+1;return a},{} as Record<string,number>))
     .sort((a,b)=>b[1]-a[1]).map(([name,value])=>({name,value}))
+  const langOther = langAll.slice(8).reduce((t, l) => t + l.value, 0)
+  const langData = langOther > 0 ? [...langAll.slice(0, 8), { name: `${langAll.length - 8} other languages`, value: langOther }] : langAll
 
   const gc: Record<string,number> = {}
   movies.forEach(m => m.genre.split(',').forEach(g=>{const t=g.trim();if(t)gc[t]=(gc[t]||0)+1}))
   const genreData = Object.entries(gc).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([name,value])=>({name,value}))
 
   const dirData = Object.entries(dirCount).sort((a,b)=>b[1]-a[1]).slice(0,12)
-    .map(([name,value])=>({name:name.length>24?name.slice(0,21)+'\u2026':name,value}))
+    .map(([name,value])=>({name,value}))
 
   const ratingBuckets: Record<string,number> = {'<5':0,'5–6':0,'6–7':0,'7–8':0,'8–9':0,'9–10':0}
   movies.filter(m=>m.tmdbRating>0).forEach(m => {
@@ -303,7 +259,7 @@ export default function StatsContent({ movies, allEntries, watchYears }: Props) 
       : b.timesWatched - a.timesWatched)
     .slice(0, 8)
     .map(m => ({
-      name: m.name.length > 26 ? m.name.slice(0, 23) + '\u2026' : m.name,
+      name: m.name,
       fullName: m.name,
       times: watchYears.length > 0 ? (yearWatchCount[m.name] || 0) : m.timesWatched,
       allTime: m.timesWatched,
@@ -311,173 +267,128 @@ export default function StatsContent({ movies, allEntries, watchYears }: Props) 
       rating: m.tmdbRating,
     }))
 
+  const lead = [
+    { value: movies.length.toLocaleString(), label: 'films on the list', href: '#section-catalogue' },
+    { value: entries.length.toLocaleString(), label: 'viewings, counting rewatches', href: '#section-trends' },
+    { value: totalHours.toLocaleString(), label: `hours in front of a screen, about ${totalDays} days`, href: '#section-trends' },
+  ]
+  const ledger = [
+    { label: 'Average IMDb rating', value: avgRating, href: '#section-quality' },
+    { label: 'Rated 7.5 or higher', value: `${pctHighRated}% (${highRated} films)`, href: '#section-quality' },
+    { label: 'Watched more than once', value: `${rewatched.length} films`, href: '#section-rewatched' },
+    { label: 'Most-watched director', value: topDir ? `${topDirStr}, ${topDirCount} films` : 'None', href: '#section-directors' },
+    { label: 'Busiest year', value: peakEntry ? `${peakYear}, ${peakYearCount} viewings` : 'None', href: '#section-trends' },
+  ]
+  const januaryTicks = timelineData.map(d => d.period).filter(p => p.endsWith('-01'))
+
   return (
     <div>
-      <div className="mb-10 pb-8" style={{borderBottom:'1px solid var(--separator)'}}>
-        <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-2">Personal Archive</p>
-        <h1 className="font-display text-[2.8rem] font-light text-[var(--text)] leading-tight">My Film Stats</h1>
-      </div>
+      <header>
+        <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>My film stats</h1>
+        <p className="measure" style={{ fontSize: 'var(--step-1)', color: 'var(--text-muted)', marginTop: 'var(--s-3)' }}>
+          What the log says about how I watch: when, what, and how often I go back.
+          {watchYears.length > 0 && <> Showing viewings from <span className="num">{[...watchYears].sort().join(', ')}</span>.</>}
+        </p>
+      </header>
 
-      <Section eyebrow="Overview" title="At a Glance" id="section-overview">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-4">
-          <KPICard value={String(movies.length)}      label="Unique Films"    sectionId="section-catalogue"  dot="#0071e3" />
-          <KPICard value={String(entries.length)}     label="Total Watches"   sectionId="section-trends"     dot="#5856d6" sub="incl. rewatches" />
-          <KPICard value={avgRating}                  label="Avg IMDb Rating" sectionId="section-quality"    dot="#ff9500" sub="out of 10" />
-          <KPICard value={pctHighRated+'%'}           label="Rated ≥7.5"      sectionId="section-quality"    dot="#34c759" sub={`${highRated} films`} />
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-          <KPICard value={String(totalDays)} unit="d" label="Days in Cinema"  sectionId="section-trends"     dot="#ff3b30" sub={`${totalHours}h total`} />
-          <KPICard value={String(rewatched.length)}   label="Rewatched"       sectionId="section-rewatched"  dot="#af52de" sub="personal picks" />
-          <KPICard value={topDirStr}                  label="Top Director"    sectionId="section-directors"  dot="#32ade6" />
-          <KPICard value={peakYear}                   label="Peak Year"       sectionId="section-trends"     dot="var(--yellow)" />
-        </div>
-      </Section>
+      <section id="section-overview" aria-label="At a glance" className="grid lg:grid-cols-12 gap-x-12 gap-y-8" style={{ marginTop: 'var(--s-7)' }}>
+        <ul className="lg:col-span-7 grid sm:grid-cols-3 gap-6">
+          {lead.map(f => (
+            <li key={f.label}>
+              <a href={f.href} className="block no-underline" style={{ color: 'inherit' }}>
+                <span className="block font-display num" style={{ fontSize: 'clamp(3rem, 6vw, 4.5rem)', lineHeight: 1 }}>{f.value}</span>
+                <span className="block" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{f.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <dl className="lg:col-span-5 ledger" style={{ borderTop: '1px solid var(--text)' }}>
+          {ledger.map(r => (
+            <div key={r.label} className="flex items-baseline justify-between gap-4" style={{ padding: 'var(--s-3) 0' }}>
+              <dt style={{ color: 'var(--text-muted)' }}>{r.label}</dt>
+              <dd className="num text-right"><a href={r.href} className="link">{r.value}</a></dd>
+            </div>
+          ))}
+        </dl>
+      </section>
 
-      <Section eyebrow="Trends" title="Viewing Over Time" id="section-trends">
-        <div className="glass rounded-2xl p-4 sm:p-6 mb-4">
-          <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">Films per Month</p>
-          <ResponsiveContainer width="100%" height={220}>
-            <LineChart data={timelineData} margin={{left:0,right:8,top:4,bottom:40}}>
-              <CartesianGrid strokeDasharray="3 3" stroke="var(--separator)" />
-              <XAxis dataKey="period" tick={{fontFamily:'inherit',fontSize:9,fill:'#86868b'}} axisLine={false} tickLine={false} angle={-45} textAnchor="end" interval={5} />
-              <YAxis tick={{fontFamily:'inherit',fontSize:10,fill:'#86868b'}} axisLine={false} tickLine={false} />
-              <Tooltip {...tt} />
-              <Line type="monotone" dataKey="films" name="Films" stroke="#0071e3" strokeWidth={2} dot={false} />
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
-        <div className="glass rounded-2xl p-4 sm:p-6">
-          <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">Films per Year</p>
-          <ResponsiveContainer width="100%" height={200}>
-            <BarChart data={annualData} margin={{left:0,right:8,top:4,bottom:0}}>
-              <XAxis dataKey="year" tick={{fontFamily:'inherit',fontSize:11,fill:'#86868b'}} axisLine={false} tickLine={false} />
-              <YAxis tick={{fontFamily:'inherit',fontSize:10,fill:'#86868b'}} axisLine={false} tickLine={false} />
-              <Tooltip {...tt} />
-              <Bar dataKey="films" name="Films" radius={[4,4,0,0]} fill="#0071e3"
-                label={{position:'top',fontSize:10,fill:'#86868b',fontFamily:'inherit'}} />
-            </BarChart>
-          </ResponsiveContainer>
-        </div>
-      </Section>
-
-      <Section eyebrow="Composition" title="Language & Genre" id="section-composition">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
-          <div className="glass rounded-2xl p-4 sm:p-6 flex flex-col justify-center">
-            <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">By Language</p>
-            <div className="flex items-center gap-4">
-              <PieChart width={180} height={180}>
-                <Pie data={langData} cx={90} cy={90} innerRadius={56} outerRadius={82} dataKey="value" paddingAngle={2}>
-                  {langData.map((_,i)=><Cell key={i} fill={QUAL[i%QUAL.length]} />)}
-                </Pie>
+      <Section title="Viewing over time" id="section-trends">
+        <div className="grid lg:grid-cols-12 gap-6">
+          <Panel title="Films per month" className="lg:col-span-8">
+            <ResponsiveContainer width="100%" height={240}>
+              <LineChart data={timelineData} margin={{ left: -16, right: 8, top: 8, bottom: 0 }}>
+                <CartesianGrid vertical={false} stroke="var(--line)" />
+                <XAxis dataKey="period" {...AXIS} ticks={januaryTicks} tickFormatter={(p: string) => p.slice(0, 4)} />
+                <YAxis {...AXIS} allowDecimals={false} width={48} />
+                <Tooltip {...tt} labelFormatter={(p: string) => monthLabel(p)} cursor={{ stroke: 'var(--field-line)' }} />
+                <Line type="monotone" dataKey="films" name="Films" stroke={MARK} strokeWidth={2} dot={false} activeDot={{ r: 4, fill: MARK, stroke: 'var(--surface)', strokeWidth: 2 }} />
+              </LineChart>
+            </ResponsiveContainer>
+          </Panel>
+          <Panel title="Viewings per year" className="lg:col-span-4">
+            <ResponsiveContainer width="100%" height={240}>
+              <BarChart data={annualData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>
+                <XAxis dataKey="year" {...AXIS} tickFormatter={(y: string) => `’${String(y).slice(2)}`} />
+                <YAxis {...AXIS} allowDecimals={false} width={48} hide />
                 <Tooltip {...tt} />
-              </PieChart>
-              <div className="flex-1 space-y-2">
-                {langData.slice(0,6).map((l,i)=>(
-                  <div key={l.name} className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2 min-w-0">
-                      <div className="w-2 h-2 rounded-full flex-shrink-0" style={{background:QUAL[i%QUAL.length]}} />
-                      <span className="font-body text-[0.75rem] text-[var(--text)] truncate">{l.name}</span>
-                    </div>
-                    <span className="font-body text-[0.7rem] text-[var(--sub)] flex-shrink-0">{l.value}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-          <div className="glass rounded-2xl p-4 sm:p-6 flex flex-col justify-center">
-            <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">Top Genres</p>
-            <div className="space-y-1.5">
-              {(() => {
-                const max = genreData[0]?.value || 1
-                return genreData.map((item, i) => (
-                  <div key={item.name} className="flex items-center gap-3">
-                    <span className="font-body text-[0.75rem] text-[var(--text)] text-right flex-shrink-0"
-                      style={{width:'100px'}}>{item.name}</span>
-                    <div className="flex-1 h-[18px] rounded-[4px] overflow-hidden" style={{background:'var(--fill)'}}>
-                      <div className="h-full rounded-[4px] transition-all"
-                        style={{width:`${(item.value/max)*100}%`, background:`hsl(${210+i*8},${75-i*3}%,${50+i*2}%)`}} />
-                    </div>
-                    <span className="font-body text-[0.7rem] text-[var(--muted)] flex-shrink-0"
-                      style={{width:'24px'}}>{item.value}</span>
-                  </div>
-                ))
-              })()}
-            </div>
-          </div>
+                <Bar dataKey="films" name="Viewings" radius={[4,4,0,0]} fill={MARK} label={{ position: 'top', fontSize: 13 }} />
+              </BarChart>
+            </ResponsiveContainer>
+          </Panel>
         </div>
       </Section>
 
-      <Section eyebrow="Quality" title="Rating Distribution" id="section-quality">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
-          <div className="glass rounded-2xl p-4 sm:p-6 flex flex-col">
-            <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">Films by IMDb Score</p>
-            <div className="flex-1" style={{minHeight:'200px'}}>
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={ratingData} margin={{left:0,right:8,top:4,bottom:0}}>
-                  <XAxis dataKey="name" tick={{fontFamily:'inherit',fontSize:11,fill:'#86868b'}} axisLine={false} tickLine={false} />
-                  <YAxis tick={{fontFamily:'inherit',fontSize:10,fill:'#86868b'}} axisLine={false} tickLine={false} />
-                  <Tooltip {...tt} />
-                  <Bar dataKey="value" name="Films" radius={[4,4,0,0]} fill="#0071e3"
-                    label={{position:'top',fontSize:10,fill:'#86868b',fontFamily:'inherit'}} />
-                </BarChart>
-              </ResponsiveContainer>
-            </div>
-          </div>
-          <div className="glass rounded-2xl p-4 sm:p-6">
-            <p className="font-body text-[0.6rem] font-semibold tracking-[0.12em] uppercase text-[var(--sub)] mb-4">Highest Rated</p>
-            <div className="space-y-1.5">
+      <Section title="Language and genre" id="section-composition">
+        <div className="grid md:grid-cols-2 gap-6">
+          <Panel title="Films by language"><RankBars data={langData} note="Films by language" /></Panel>
+          <Panel title="Most common genres"><RankBars data={genreData} note="Films by genre" /></Panel>
+        </div>
+      </Section>
+
+      <Section title="Ratings" id="section-quality" intro="IMDb scores for the films on the list, not my own ratings.">
+        <div className="grid md:grid-cols-2 gap-6 items-start">
+          <Panel title="Films by IMDb score">
+            <ResponsiveContainer width="100%" height={220}>
+              <BarChart data={ratingData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>
+                <XAxis dataKey="name" {...AXIS} />
+                <YAxis {...AXIS} hide />
+                <Tooltip {...tt} />
+                <Bar dataKey="value" name="Films" radius={[4,4,0,0]} fill={MARK} label={{ position: 'top', fontSize: 13 }} />
+              </BarChart>
+            </ResponsiveContainer>
+          </Panel>
+          <Panel title="Highest rated">
+            <ol className="ledger">
               {[...movies].sort((a,b)=>b.tmdbRating-a.tmdbRating).slice(0,5).map((m,i)=>(
-                <div key={m.name} className="flex items-center gap-3">
-                  <span className="font-body text-[0.6rem] text-[var(--muted)] w-4">{i+1}</span>
-                  <div className="flex-1 min-w-0">
-                    <p className="font-body text-[0.85rem] font-medium text-[var(--text)] truncate">{m.name}</p>
-                    <p className="font-body text-[0.7rem] text-[var(--sub)]">{m.releaseYear} · {m.genre.split(',')[0]}</p>
-                  </div>
-                  <span className="font-display text-[1.2rem] font-light flex-shrink-0" style={{color:'var(--blue-text)'}}>{m.tmdbRating.toFixed(1)}</span>
-                </div>
+                <li key={m.name} className="grid items-baseline gap-3" style={{ gridTemplateColumns: '1.5rem 1fr auto', padding: 'var(--s-3) 0' }}>
+                  <span className="num" style={{ color: 'var(--text-muted)' }}>{i+1}</span>
+                  <span className="min-w-0">
+                    <span className="block font-display truncate" style={{ fontSize: 'var(--step-1)' }}>{m.name}</span>
+                    <span className="block num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{m.releaseYear}, {m.genre.split(',')[0].trim()}</span>
+                  </span>
+                  <span className="font-display num" style={{ fontSize: 'var(--step-2)' }}>{m.tmdbRating.toFixed(1)}</span>
+                </li>
               ))}
-            </div>
-          </div>
+            </ol>
+          </Panel>
         </div>
       </Section>
 
-      <Section eyebrow="Filmmakers" title="Top Directors" id="section-directors">
-        <div className="glass rounded-2xl p-4 sm:p-6">
-          <ResponsiveContainer width="100%" height={340}>
-            <BarChart data={[...dirData]} layout="vertical" margin={{left:0,right:36,top:0,bottom:0}}>
-              <XAxis type="number" tick={{fontFamily:'inherit',fontSize:9,fill:'#86868b'}} axisLine={false} tickLine={false} />
-              <YAxis type="category" dataKey="name" width={170} tick={{fontFamily:'inherit',fontSize:11,fill:'#86868b'}} axisLine={false} tickLine={false} />
-              <Tooltip {...tt} />
-              <Bar dataKey="value" name="Films" radius={[0,4,4,0]} fill="#32ade6"
-                label={{position:'right',fontSize:10,fill:'#86868b',fontFamily:'inherit'}} />
-            </BarChart>
-          </ResponsiveContainer>
-        </div>
+      <Section title="Directors I keep coming back to" id="section-directors">
+        <Panel title="Films per director, top 12"><RankBars data={dirData} note="Films per director" /></Panel>
       </Section>
 
       {topRewatched.length > 0 && (
-        <Section eyebrow="Personal Picks" title="Most Rewatched" id="section-rewatched">
-          <div className="glass rounded-2xl p-4 sm:p-6">
-            <ResponsiveContainer width="100%" height={280}>
-              <BarChart data={[...topRewatched]} layout="vertical" margin={{left:0,right:40,top:0,bottom:0}}>
-                <XAxis type="number" tick={{fontFamily:'inherit',fontSize:9,fill:'#86868b'}} axisLine={false} tickLine={false} />
-                <YAxis type="category" dataKey="name" width={180} tick={{fontFamily:'inherit',fontSize:11,fill:'#86868b'}} axisLine={false} tickLine={false} />
-                <Tooltip content={<RewatchedTooltip />} cursor={{ fill: 'var(--fill)' }} />
-                <Bar dataKey="times" radius={[0,4,4,0]} fill="#ff9500"
-                  label={{position:'right',fontSize:11,fill:'#86868b',fontFamily:'inherit',formatter:(v:number)=>`${v}×`}} />
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
+        <Section title="Most rewatched" id="section-rewatched"
+          intro={watchYears.length > 0 ? 'Viewings in the selected years, with the all-time count beside it.' : undefined}>
+          <Panel title="Times watched">
+            <RankBars unit="times" note="Times watched"
+              data={topRewatched.map(r => ({ name: r.fullName, value: r.times, note: r.isYearFiltered ? `(${r.allTime} all time)` : undefined }))} />
+          </Panel>
         </Section>
       )}
 
-      <div id="section-catalogue"><CatalogueSection movies={movies} /></div>
-
-      <div className="pt-6 text-center pb-8" style={{borderTop:'1px solid var(--separator)'}}>
-        <p className="font-body text-[0.6rem] tracking-[0.12em] uppercase text-[var(--muted)]">
-          {movies.length} films · {new Date().toLocaleDateString('en-US',{month:'long',year:'numeric'})}
-        </p>
-      </div>
+      <CatalogueSection movies={movies} />
     </div>
   )
 }
