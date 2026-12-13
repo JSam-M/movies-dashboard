@@ -54,12 +54,27 @@ export async function POST(req: NextRequest) {
 
     const rewrittenMessages = [...messages]
 
+    // A series named in the question ("I loved Dark…") is taken as a series, not fuzzy-matched to a film.
+    // Titles under 4 letters ("You") are skipped: they turn up inside ordinary sentences.
+    const qNormEarly = normalize(query)
+    const seriesNames = Array.from(new Set(getSeries().viewings.map(v => v.name)))
+    const referencedSeries = seriesNames
+      .filter(n => normalize(n).length >= 4 && qNormEarly.includes(normalize(n)))
+      .sort((a, b) => b.length - a.length)[0] ?? null
+    if (referencedSeries) {
+      const idx = rewrittenMessages.map((m: {role:string}) => m.role).lastIndexOf('user')
+      if (idx !== -1 && !/^I liked the series/.test(rewrittenMessages[idx].content)) {
+        rewrittenMessages[idx] = { ...rewrittenMessages[idx],
+          content: `${rewrittenMessages[idx].content}\n\n(I liked the series "${referencedSeries}". Recommend similar series from the SERIES list, plus a film or two from the catalogue if they fit.)` }
+      }
+    }
+
     // Detect a film title mentioned anywhere in the query
     let referencedFilm: Movie | null = null
     const qNorm = normalize(query)
 
     // 1. Substring match: find any catalogue title whose normalized form appears in the normalized query
-    const substringMatches = allMovies.filter(m => {
+    const substringMatches = referencedSeries ? [] : allMovies.filter(m => {
       const t = normalize(m.name)
       return t.length >= 3 && qNorm.includes(t)
     })
@@ -67,7 +82,7 @@ export async function POST(req: NextRequest) {
     // 2. Fuzzy match on first word of a short bare query (original behaviour, kept as fallback)
     const words = query.trim().split(/\s+/)
     const fuzzyMatches: Movie[] = []
-    if (words.length <= 4 && substringMatches.length === 0) {
+    if (!referencedSeries && words.length <= 4 && substringMatches.length === 0) {
       const qWord = normalize(words[0])
       if (qWord.length >= 3) {
         allMovies.forEach(m => {
@@ -144,7 +159,7 @@ export async function POST(req: NextRequest) {
     const systemPrompt = `Film and series recommender. Recommend ONLY from the catalogue and the series list below.
 Rules:
 - ONLY output films that appear in the catalogue — never name a film not in it.
-- Recommend films by default. Recommend from the SERIES list only when the user asks for a series, a show or something to binge; then format as **Name** (Series, Year, Language). Never name a series not in that list.
+- Recommend films by default. Recommend from the SERIES list when the user asks for a series, a show, a miniseries or something to binge, or names a series they liked; format those as **Name** (Series, Year, Language). Never name a series not in that list.
 - If the user asks to list or see films BY a specific director (e.g. "Films by X", "What Tarantino films do you have", "Show me X's films"), list ALL films in the catalogue where the Director field matches that director. Do not recommend films by other directors in this case.
 - If the user references a film not in the catalogue, use your knowledge of that film to infer their taste, then find thematically similar films that ARE in the catalogue. Do not mention the reference film is absent.
 - Start with exactly one short intro line referencing what the user liked or asked for (e.g. "Since you enjoyed X, you might like these:" or "For a feel-good night, here are some picks:"). Then list recommendations.

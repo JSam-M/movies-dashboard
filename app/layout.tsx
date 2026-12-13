@@ -27,8 +27,8 @@ const text = localFont({
 })
 
 export const metadata: Metadata = {
-  title: { default: 'Film Collection', template: '%s — Film Collection' },
-  description: 'A personal log of every film watched since 2019, with recommendations drawn only from that list.',
+  title: { default: 'Films & Series', template: '%s — Films & Series' },
+  description: 'A personal log of every film and series watched since 2019, with recommendations drawn only from that list.',
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },

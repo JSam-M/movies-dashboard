@@ -261,7 +261,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
   return (
     <div>
       <header>
-        <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>My film stats</h1>
+        <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>My viewing stats</h1>
         <p className="measure" style={{ fontSize: 'var(--step-1)', color: 'var(--text-muted)', marginTop: 'var(--s-3)' }}>
           What the log says about how I watch: when, what, and how often I go back.
           {watchYears.length > 0 && <> Showing viewings from <span className="num">{[...watchYears].sort().join(', ')}</span>.</>}

@@ -1,6 +1,6 @@
 # movies-dashboard
 
-A personal film collection dashboard with AI-powered recommendations, collection stats, and analytics. Built with Next.js (Vercel) and Streamlit (Streamlit Cloud), both reading from the same `movies.csv`.
+A personal films and series dashboard with AI-powered recommendations, collection stats, and analytics. Built with Next.js (Vercel) and Streamlit (Streamlit Cloud), both reading from the same `movies.csv`.
 
 **Live URLs:**
 - Next.js dashboard: `https://jsam.uk` (also `https://jsam-movies-dashboard.vercel.app`)

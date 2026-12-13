@@ -6,7 +6,7 @@ export default function SiteFooter({ total, note }: { total?: number; note?: str
       <div className="max-w-[1200px] mx-auto px-4 sm:px-8 flex flex-col sm:flex-row sm:items-end justify-between gap-6"
         style={{ paddingTop: 'var(--s-7)', paddingBottom: 'var(--s-8)' }}>
         <div>
-          <p className="font-display" style={{ fontSize: 'var(--step-3)', lineHeight: 1.1 }}>Film Collection</p>
+          <p className="font-display" style={{ fontSize: 'var(--step-3)', lineHeight: 1.1 }}>Films &amp; Series</p>
           <p className="num" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>
             {note ?? `${total} films logged since 2019.`}
           </p>

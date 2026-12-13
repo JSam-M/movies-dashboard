@@ -123,7 +123,7 @@ export default function StatsPage() {
 
   if (loading) return (
     <div className="min-h-screen flex items-center justify-center" role="status">
-      <p className="font-display" style={{ fontSize: 'var(--step-2)', color: 'var(--text-muted)' }}>Counting the films…</p>
+      <p className="font-display" style={{ fontSize: 'var(--step-2)', color: 'var(--text-muted)' }}>Counting what I&apos;ve watched…</p>
     </div>
   )
 
@@ -131,7 +131,7 @@ export default function StatsPage() {
     <button type="button" onClick={() => setSidebarOpen(!sidebarOpen)} className="btn"
       aria-expanded={sidebarOpen} aria-controls="stats-filters"
       aria-label={activeFilters > 0 ? `Filters, ${activeFilters} active` : 'Filters'}
-      style={{ marginLeft: 'var(--s-1)', padding: '0 var(--s-3)' }}>
+      style={{ marginLeft: 'var(--s-1)', padding: '0 var(--s-2)' }}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
         <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
       </svg>
@@ -252,7 +252,7 @@ export default function StatsPage() {
 
       <SiteFooter note={`${allMovies.length} films${seriesCount ? ` and ${seriesCount} series` : ''} logged since 2019.`} />
 
-      {chatOpen && <ChatPanel movies={allMovies} onClose={() => setChatOpen(false)} />}
+      {chatOpen && <ChatPanel movies={allMovies} seriesCount={seriesCount} onClose={() => setChatOpen(false)} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
       <ScrollJump />
 

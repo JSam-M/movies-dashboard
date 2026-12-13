@@ -212,6 +212,14 @@ button:disabled { cursor: not-allowed; }
   transition: color var(--t-fast) var(--ease);
 }
 .nav-link:hover { color: var(--text); }
+@media (max-width: 639px) { .nav-link { padding: 0 6px; } }   /* the nav items (plus Filters on stats) must fit a 360px phone */
+.site-brand { white-space: nowrap; }
+@media (max-width: 399px) {
+  .site-brand { white-space: normal; max-width: 4.6em; line-height: 1.05 !important; }   /* "Films &" over "Series" */
+  .nav-link { padding: 0 4px; }
+  .site-nav .icon-btn { width: 40px; }
+  .site-nav .btn { padding: 0 var(--s-2) !important; margin-left: 0 !important; }
+}
 @media (min-width: 640px) { .nav-link { padding: 0 var(--s-3); } }
 .nav-link[aria-current="page"] { color: var(--text); text-decoration: underline; text-underline-offset: 0.45em; text-decoration-thickness: 2px; }
 

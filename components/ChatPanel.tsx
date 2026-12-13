@@ -7,13 +7,13 @@ import { track } from '@/lib/track'
 
 interface DisambigOption { name: string; year: number; language: string }
 interface Message { role: 'user' | 'assistant'; content: string; disambiguate?: DisambigOption[] }
-interface Props { movies: Movie[]; onClose: () => void; initialMessage?: string }
+interface Props { movies: Movie[]; onClose: () => void; initialMessage?: string; /** Series on the list; the chat recommends them too. */ seriesCount?: number }
 
 const QUICK_PROMPTS = [
   'I loved Parasite. What should I watch?',
   'Recommend Tamil films from your collection',
   'Something feel-good for tonight',
-  'Best films under 2 hours',
+  'A series to binge',
   'Hidden gems with high ratings',
   'Great films to watch with family',
 ]
@@ -27,11 +27,12 @@ function formatMessage(text: string) {
   })
 }
 
-export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
+export default function ChatPanel({ movies, onClose, initialMessage, seriesCount = 0 }: Props) {
+  const pool = `${movies.length} films${seriesCount ? ` and ${seriesCount} series` : ''}`
   const [messages, setMessages] = useState<Message[]>([
     {
       role: 'assistant',
-      content: `Name a film you loved, a mood, a language or a genre, and I'll suggest something from these ${movies.length} films.`,
+      content: `Name a film or series you loved, a mood, a language or a genre, and I'll suggest something from these ${pool}.`,
     },
   ])
   const [input, setInput]     = useState('')
@@ -102,7 +103,7 @@ export default function ChatPanel({ movies, onClose, initialMessage }: Props) {
         <div className="flex items-center gap-3" style={{ padding: 'var(--s-3) var(--s-2) var(--s-3) var(--s-5)', boxShadow: '0 1px 0 var(--line)' }}>
           <div className="min-w-0">
             <h2 id="chat-title" className="font-display" style={{ fontSize: 'var(--step-2)', lineHeight: 1.1 }}>Ask the collection</h2>
-            <p className="num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{movies.length} films to choose from</p>
+            <p className="num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{pool} to choose from</p>
           </div>
           <button type="button" onClick={onClose} className="icon-btn ml-auto" aria-label="Close">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">

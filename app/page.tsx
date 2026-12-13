@@ -37,7 +37,7 @@ function seededRng(seed: number) {
   }
 }
 
-function getDailyChips(movies: Movie[]): string[] {
+function getDailyChips(movies: Movie[], series: SeriesViewing[] = []): string[] {
   const rand = Math.random.bind(Math)
   const pick = <T,>(arr: T[]): T => arr[Math.floor(rand() * arr.length)]
 
@@ -75,11 +75,28 @@ function getDailyChips(movies: Movie[]): string[] {
   if (gems.length)         chips.push(`I loved ${pick(gems).name}. What else would I like?`)
   if (topGenres.length)    chips.push(`Best ${pick(topGenres)} films`)
 
-  // Fill remaining slots from mood pool (pick 2, no duplicates)
-  const shuffledMood = [...moodPool].sort(() => rand() - 0.5)
-  shuffledMood.slice(0, Math.max(2, 6 - chips.length)).forEach(m => chips.push(m))
+  // Two of the six are about series, when there are any.
+  const shows = Array.from(new Map(series.map(v => [v.name, v])).values())
+  const seriesChips: string[] = []
+  if (shows.length) {
+    const loved = shows.filter(v => v.rating >= 8.3 && v.name.length >= 4)
+    const seriesGenres = Array.from(new Set(shows.flatMap(v => (v.show.genre ?? '').split(',').map(g => g.trim()))))
+      .filter(g => g && !g.includes('&') && shows.filter(v => (v.show.genre ?? '').includes(g)).length >= 5)
+    const pool = [
+      'A series to binge',
+      'A miniseries I can finish in a weekend',
+      loved.length ? `I loved ${pick(loved).name}. What else would I like?` : '',
+      seriesGenres.length ? `Best ${pick(seriesGenres).toLowerCase()} series` : '',
+    ].filter(Boolean).sort(() => rand() - 0.5)
+    seriesChips.push(...pool.slice(0, 2))
+  }
+  const filmChips = chips.slice(0, 4 - Math.max(0, seriesChips.length - 2))
 
-  return chips.slice(0, 6)
+  // Fill remaining slots from mood pool (no duplicates)
+  const shuffledMood = [...moodPool].sort(() => rand() - 0.5)
+  const out = [...filmChips.slice(0, 3), ...seriesChips]
+  shuffledMood.forEach(m => { if (out.length < 6) out.push(m) })
+  return out.slice(0, 6)
 }
 
 function getDailyPicks(movies: Movie[]): Movie[] {
@@ -137,7 +154,7 @@ export default function DiscoverPage() {
       .then(({ movies, stats: s, posters: p, series: sv }) => {
         setAllMovies(movies); setStats(s); setPostersOn(!!p); setSeries(sv ?? [])
         setDailyPicks(getDailyPicks(movies))
-        setQuickPrompts(getDailyChips(movies))
+        setQuickPrompts(getDailyChips(movies, sv ?? []))
         setLoading(false)
       })
       .catch(() => { setLoadError(true); setLoading(false) })
@@ -233,7 +250,7 @@ export default function DiscoverPage() {
         {/* HERO */}
         <section className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)', paddingBottom: 'var(--s-8)' }}>
           <h1 className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
-            A life in <em>cinema</em>
+            A life on <em>screen</em>
           </h1>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-8" style={{ marginTop: 'var(--s-6)' }}>
             <p className="lg:col-span-5 measure num" style={{ fontSize: 'var(--step-1)', lineHeight: 1.5, color: 'var(--text-muted)' }}>
@@ -254,7 +271,7 @@ export default function DiscoverPage() {
                   <ul className="flex flex-wrap" style={{ gap: 'var(--s-2)' }} aria-labelledby="try-these">
                     {quickPrompts.map(q => (
                       <li key={q}>
-                        <button type="button" className="btn" style={{ fontSize: 'var(--step--1)', fontWeight: 400 }} onClick={() => openChat(q)}>{q}</button>
+                        <button type="button" className="btn" style={{ fontSize: 'var(--step--1)', fontWeight: 400, whiteSpace: 'normal', textAlign: 'left', paddingBlock: 'var(--s-2)' }} onClick={() => openChat(q)}>{q}</button>
                       </li>
                     ))}
                   </ul>
@@ -465,7 +482,7 @@ export default function DiscoverPage() {
       )}
       {selectedSeries && <SeriesDialog v={selectedSeries} all={series} onClose={() => setSelectedSeries(null)} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
-      {chatOpen && <ChatPanel movies={allMovies} initialMessage={initialMsg} onClose={() => { setChatOpen(false); setInitialMsg('') }} />}
+      {chatOpen && <ChatPanel movies={allMovies} seriesCount={seriesShows.length} initialMessage={initialMsg} onClose={() => { setChatOpen(false); setInitialMsg('') }} />}
     </div>
   )
 }
