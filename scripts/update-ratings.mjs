@@ -141,10 +141,24 @@ async function worker() {
       if (pin && pin !== imdbId) ({ tmdbId, imdbId } = { ...(await tmdbByImdb(pin)), imdbId: pin })
       else if (!imdbId) ({ tmdbId, imdbId } = await findImdbId(f))
 
+      // OMDb out of requests for today: an unchanged film keeps last run's entry; a newly
+      // pinned film still gets its corrected details below, with TMDB's score until next run.
+      if (omdbStopped && !(pin && pin !== before.imdbId)) {
+        if (previous[k]) { next[k] = previous[k]; tally.kept++ } else tally.failed++
+        continue
+      }
+
       // No IMDb link on TMDB: fall back to OMDb's own title search, exact year only.
-      const o = imdbId
-        ? await omdb({ i: imdbId })
-        : (f.year ? await omdb({ t: f.name, y: String(f.year), type: 'movie' }) : { Response: 'False' })
+      let o = { Response: 'False' }
+      try {
+        o = imdbId
+          ? await omdb({ i: imdbId })
+          : (f.year ? await omdb({ t: f.name, y: String(f.year), type: 'movie' }) : o)
+      } catch (e) {
+        if (!(omdbStopped && pin)) throw e
+        o = { Response: 'Pending' }   // rating comes on the next run
+      }
+      if (o.Response === 'Pending') tally.pending = (tally.pending ?? 0) + 1
       const found = o.Response === 'True'
       if (found) imdbId = imdbId || o.imdbID
       const rating = found ? parseNum(o.imdbRating) : null
@@ -164,7 +178,9 @@ async function worker() {
         }
       }
       if (entry.tmdbId || entry.imdbId) next[k] = entry
-      if (!found) tally.notFound++
+      if (o.Response === 'Pending') entry.imdbPending = true
+      if (o.Response === 'Pending') { /* counted above */ }
+      else if (!found) tally.notFound++
       else if (rating == null) tally.noImdbRating++
       else tally.rated++
       if (before.imdb !== entry.imdb || before.tmdb !== entry.tmdb) tally.changed++
@@ -181,7 +197,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, worker))
 console.log(
   `${films.size} films: ${tally.rated} rated on IMDb (${tally.changed} new or changed), ` +
   `${tally.noImdbRating} on IMDb without a rating yet, ${tally.notFound} not found on IMDb, ${Object.keys(pins).length} pinned, ` +
-  `${tally.kept} kept from last run after an error, ${tally.failed} failed.`,
+  `${tally.kept} kept from last run, ${tally.pending ?? 0} pinned awaiting OMDb, ${tally.failed} failed.`,
 )
 if (omdbStopped) console.warn(`${omdbStopped}; films not reached keep their last rating and refresh next run.`)
 if (tally.failed + tally.kept > films.size * 0.5 && !omdbStopped) {
