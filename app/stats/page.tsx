@@ -10,6 +10,8 @@ import ScrollJump from '@/components/ScrollJump'
 import AboutModal from '@/components/AboutModal'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
+import SeriesStats from '@/components/SeriesStats'
+import type { SeriesViewing } from '@/lib/series'
 
 export default function StatsPage() {
   const [allMovies,   setAllMovies]   = useState<Movie[]>([])
@@ -21,6 +23,7 @@ export default function StatsPage() {
   const [aboutOpen,   setAboutOpen]   = useState(false)
   const [postersOn,   setPostersOn]   = useState(false)
   const [ratingsUpdated, setRatingsUpdated] = useState<string | null>(null)
+  const [series, setSeries] = useState<SeriesViewing[]>([])
 
   // Film multi-select
   const [filmQuery,    setFilmQuery]    = useState('')
@@ -40,8 +43,8 @@ export default function StatsPage() {
   useEffect(() => {
     fetch('/api/movies')
       .then(r => r.json())
-      .then(({ movies, allEntries: ae, posters: p, ratingsUpdated: ru }) => {
-        setPostersOn(!!p); setRatingsUpdated(ru ?? null)
+      .then(({ movies, allEntries: ae, posters: p, ratingsUpdated: ru, series: sv }) => {
+        setPostersOn(!!p); setRatingsUpdated(ru ?? null); setSeries(sv ?? [])
         setAllMovies(movies); setAllEntries(ae)
         setFiltered(movies); setLoading(false)
       })
@@ -86,6 +89,14 @@ export default function StatsPage() {
   }, [allMovies, allEntries, selectedFilms, selLanguages, selGenres, selDirectors, minRating, watchYears, rewatchFilter])
 
   useEffect(() => { applyFilters() }, [applyFilters])
+
+  // The same filters, applied to the series log (film and director picks don't apply to shows).
+  const filteredSeries = series.filter(v =>
+    (!watchYears.length || (v.year != null && watchYears.includes(v.year))) &&
+    (!selLanguages.length || selLanguages.includes(v.show.language ?? '')) &&
+    (!selGenres.length || selGenres.some(g => (v.show.genre ?? '').includes(g))) &&
+    (minRating <= 0 || v.rating >= minRating))
+  const seriesCount = new Set(series.map(v => v.name)).size
 
   const languages = Array.from(new Set(allMovies.map(m => m.language))).sort()
   const genres    = Array.from(new Set(allMovies.flatMap(m => m.genre.split(',').map(g => g.trim()).filter(Boolean)))).sort()
@@ -233,11 +244,13 @@ export default function StatsPage() {
 
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
-          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} ratingsUpdated={ratingsUpdated} />
+          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} ratingsUpdated={ratingsUpdated}
+            seriesCount={new Set(filteredSeries.map(v => v.name)).size} />
+          {series.length > 0 && <SeriesStats viewings={filteredSeries} all={series} />}
         </div>
       </main>
 
-      <SiteFooter total={allMovies.length} />
+      <SiteFooter note={`${allMovies.length} films${seriesCount ? ` and ${seriesCount} series` : ''} logged since 2019.`} />
 
       {chatOpen && <ChatPanel movies={allMovies} onClose={() => setChatOpen(false)} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
@@ -249,7 +262,7 @@ export default function StatsPage() {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
           </svg>
-          Ask for a film
+          Ask what to watch
         </button>
       )}
     </div>

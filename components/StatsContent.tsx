@@ -18,6 +18,8 @@ interface Props {
   watchYears: number[]
   postersOn?: boolean
   ratingsUpdated?: string | null
+  /** Series matching the filters, for the ledger's link down to the series section. */
+  seriesCount?: number
 }
 
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -132,7 +134,7 @@ function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; poste
   )
 }
 
-export default function StatsContent({ movies, allEntries, watchYears, postersOn = false, ratingsUpdated = null }: Props) {
+export default function StatsContent({ movies, allEntries, watchYears, postersOn = false, ratingsUpdated = null, seriesCount = 0 }: Props) {
   const store = usePosters(postersOn)
   const recent = movies.slice(0, 6) // the list arrives newest first
   const recentKeys = recent.map(posterKey).join('\n')
@@ -252,6 +254,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
     { label: 'Watched more than once', value: `${rewatched.length} films`, href: '#section-rewatched' },
     { label: 'Most-watched director', value: topDir ? `${topDirStr}, ${topDirCount} films` : 'None', href: '#section-directors' },
     { label: 'Busiest year', value: peakEntry ? `${peakYear}, ${peakYearCount} viewings` : 'None', href: '#section-trends' },
+    ...(seriesCount ? [{ label: 'Series watched', value: `${seriesCount} series`, href: '#section-series' }] : []),
   ]
   const januaryTicks = timelineData.map(d => d.period).filter(p => p.endsWith('-01'))
 

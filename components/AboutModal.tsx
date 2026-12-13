@@ -88,10 +88,10 @@ export default function AboutModal({ onClose }: Props) {
 
         <div className="measure" style={{ marginTop: 'var(--s-5)', fontSize: 'var(--step-1)', lineHeight: 1.55, display: 'grid', gap: 'var(--s-4)' }}>
           <p>
-            I watch a lot of films. When people find out, the first thing they ask is, <em>&ldquo;can you share your list?&rdquo;</em> For years that list lived in a spreadsheet. This is the spreadsheet, given a proper home.
+            I watch a lot of films. When people find out, the first thing they ask is, <em>&ldquo;can you share your list?&rdquo;</em> For years that list lived in a spreadsheet, with a second sheet for series. This is the spreadsheet, given a proper home.
           </p>
           <p>
-            The second thing people ask is <em>&ldquo;what should I watch tonight?&rdquo;</em> The AI on this page knows every film here and can match your mood, your language, your taste. It only recommends films I&apos;ve actually watched.
+            The second thing people ask is <em>&ldquo;what should I watch tonight?&rdquo;</em> The AI on this page knows every film and series here and can match your mood, your language, your taste. It only recommends what I&apos;ve actually watched.
           </p>
           <p>
             And the third reason: I was curious about my own habits. The stats page is just for me.

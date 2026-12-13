@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
 import { getUniqueMovies } from '@/lib/movies'
+import { getSeries } from '@/lib/series'
 import { rateLimit } from '@/lib/rateLimit'
 
 const client = new Anthropic()
@@ -25,6 +26,17 @@ function formatEntry(m: Movie): string {
   const director = m.director.split(',')[0].trim()
   const rw = m.timesWatched >= 2 ? '★' : ''
   return `${m.name}|${m.releaseYear}|${m.language}|${genre}|${director}|${m.tmdbRating > 0 ? m.tmdbRating : 'unrated'}${rw}`
+}
+
+/** One line per series on the list (about 100, so all of them go in). */
+function seriesCatalogue(): string {
+  const shows = new Map<string, string>()
+  for (const v of getSeries().viewings) {
+    const s = v.show
+    const years = s.firstAired ? s.firstAired.slice(0, 4) : ''
+    shows.set(v.name, `${v.name}|${years}|${s.language ?? ''}|${(s.genre ?? '').split(',')[0].trim()}|${(s.creators ?? '').split(',')[0].trim()}|${v.rating > 0 ? +v.rating.toFixed(1) : 'unrated'}`)
+  }
+  return [...shows.values()].join('\n')
 }
 
 export async function POST(req: NextRequest) {
@@ -129,9 +141,10 @@ export async function POST(req: NextRequest) {
 
     const catalogue = [...top400, ...extras].map(formatEntry).join('\n')
 
-    const systemPrompt = `Film recommender. Recommend ONLY from the catalogue below.
+    const systemPrompt = `Film and series recommender. Recommend ONLY from the catalogue and the series list below.
 Rules:
 - ONLY output films that appear in the catalogue — never name a film not in it.
+- Recommend films by default. Recommend from the SERIES list only when the user asks for a series, a show or something to binge; then format as **Name** (Series, Year, Language). Never name a series not in that list.
 - If the user asks to list or see films BY a specific director (e.g. "Films by X", "What Tarantino films do you have", "Show me X's films"), list ALL films in the catalogue where the Director field matches that director. Do not recommend films by other directors in this case.
 - If the user references a film not in the catalogue, use your knowledge of that film to infer their taste, then find thematically similar films that ARE in the catalogue. Do not mention the reference film is absent.
 - Start with exactly one short intro line referencing what the user liked or asked for (e.g. "Since you enjoyed X, you might like these:" or "For a feel-good night, here are some picks:"). Then list recommendations.
@@ -140,7 +153,9 @@ Rules:
 - Give 3-5 recommendations, or list all matching films when responding to a director listing request. ★=personally rewatched.
 - End with exactly one short closing line inviting refinement (e.g. "Want me to narrow it down by mood or language?").
 
-CATALOGUE (Name|Year|Language|Genre|Director|IMDb rating):\n${catalogue}`
+CATALOGUE (Name|Year|Language|Genre|Director|IMDb rating):\n${catalogue}
+
+SERIES (Name|First aired|Language|Genre|Creator|IMDb rating):\n${seriesCatalogue()}`
 
     const trimmedMessages = rewrittenMessages.slice(-4)
 

@@ -24,6 +24,8 @@ export interface SeriesShow {
   posterPath?: string | null
   imdb?: number | null
   tmdb?: number | null
+  /** Set instead of `seasons` in what the browser gets. */
+  seasonCount?: number
 }
 
 export interface SeriesViewing {
@@ -123,4 +125,12 @@ export function getSeries(): { viewings: SeriesViewing[]; updatedAt: string | nu
     })
   })
   return { viewings, updatedAt }
+}
+
+/** For the browser: the log without each show's per-season breakdown (already summed into each viewing). */
+export function getSeriesForClient(): SeriesViewing[] {
+  return getSeries().viewings.map(v => {
+    const { seasons: _omit, ...show } = v.show   // eslint-disable-line @typescript-eslint/no-unused-vars
+    return { ...v, show: { ...show, seasonCount: v.show.seasons?.length ?? 0 } }
+  })
 }

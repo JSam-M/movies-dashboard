@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useMemo } from 'react'
 import { track } from '@/lib/track'
 import type { Movie } from '@/lib/movies'
 import ChatPanel from '@/components/ChatPanel'
@@ -14,8 +14,14 @@ import Poster from '@/components/Poster'
 import RecentStrip from '@/components/RecentStrip'
 import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 import Link from 'next/link'
+import type { SeriesViewing } from '@/lib/series'
+import SeriesDialog, { sortKey as seriesSortKey, seasonsLabel } from '@/components/SeriesDialog'
 
 type SortKey = 'rating' | 'rewatched' | 'date'
+type Kind = 'all' | 'films' | 'series'
+/** One collection row: a film, or a series (its latest viewing stands for the show). */
+type Row = { kind: 'film'; m: Movie } | { kind: 'series'; v: SeriesViewing; times: number }
+const KIND_LABELS: Record<Kind, string> = { all: 'Everything', films: 'Films', series: 'Series' }
 type SortDir = 'desc' | 'asc'
 
 function getDailySeed(): number {
@@ -100,7 +106,10 @@ const SORT_LABELS: Record<SortKey, string> = { rating: 'Rating', rewatched: 'Tim
 
 export default function DiscoverPage() {
   const [allMovies,    setAllMovies]    = useState<Movie[]>([])
-  const [filtered,     setFiltered]     = useState<Movie[]>([])
+  const [filtered,     setFiltered]     = useState<Row[]>([])
+  const [series,       setSeries]       = useState<SeriesViewing[]>([])
+  const [kind,         setKind]         = useState<Kind>('all')
+  const [selectedSeries, setSelectedSeries] = useState<SeriesViewing|null>(null)
   const [loading,      setLoading]      = useState(true)
   const [loadError,    setLoadError]    = useState(false)
   const [chatOpen,     setChatOpen]     = useState(false)
@@ -125,8 +134,8 @@ export default function DiscoverPage() {
   useEffect(() => {
     fetch('/api/movies')
       .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json() })
-      .then(({ movies, stats: s, posters: p }) => {
-        setAllMovies(movies); setStats(s); setPostersOn(!!p)
+      .then(({ movies, stats: s, posters: p, series: sv }) => {
+        setAllMovies(movies); setStats(s); setPostersOn(!!p); setSeries(sv ?? [])
         setDailyPicks(getDailyPicks(movies))
         setQuickPrompts(getDailyChips(movies))
         setLoading(false)
@@ -143,21 +152,39 @@ export default function DiscoverPage() {
   const listRef = useRef<HTMLUListElement>(null)
   useLazyPosters(listRef, postersOn, requestPosters, [filtered])
 
+  // One row per show, from its latest viewing.
+  const seriesShows = useMemo(() => {
+    const byName = new Map<string, { v: SeriesViewing; times: number }>()
+    for (const v of [...series].sort((a, b) => seriesSortKey(a).localeCompare(seriesSortKey(b)))) {
+      const prev = byName.get(v.name)
+      byName.set(v.name, { v, times: Math.max(prev?.times ?? 0, v.timesWatched) })
+    }
+    return [...byName.values()]
+  }, [series])
+
   useEffect(() => {
-    let f = [...allMovies]
-    if (search)           f = f.filter(m => m.name.toLowerCase().includes(search.toLowerCase()) || m.director.toLowerCase().includes(search.toLowerCase()))
-    if (genres.length)    f = f.filter(m => genres.some(g => m.genre.includes(g)))
-    if (languages.length) f = f.filter(m => languages.includes(m.language))
-    if (showRewatched)    f = f.filter(m => m.timesWatched >= 2)
-    f = [...f].sort((a, b) => {
-      let diff = 0
-      if (sortKey === 'rating')    diff = a.tmdbRating - b.tmdbRating
-      if (sortKey === 'rewatched') diff = a.timesWatched - b.timesWatched
-      if (sortKey === 'date')      diff = a.releaseYear - b.releaseYear
-      return sortDir === 'desc' ? -diff : diff
+    const q = search.toLowerCase()
+    const rows: Row[] = [
+      ...(kind === 'series' ? [] : allMovies.map(m => ({ kind: 'film' as const, m }))),
+      ...(kind === 'films' ? [] : seriesShows.map(({ v, times }) => ({ kind: 'series' as const, v, times }))),
+    ].filter(r => {
+      const [name, people, genre, language, times] = r.kind === 'film'
+        ? [r.m.name, r.m.director, r.m.genre, r.m.language, r.m.timesWatched]
+        : [r.v.name, r.v.show.creators ?? '', r.v.show.genre ?? '', r.v.show.language ?? '', r.times]
+      if (q && !name.toLowerCase().includes(q) && !people.toLowerCase().includes(q)) return false
+      if (genres.length && !genres.some(g => genre.includes(g))) return false
+      if (languages.length && !languages.includes(language)) return false
+      if (showRewatched && times < 2) return false
+      return true
     })
-    setFiltered(f)
-  }, [search, genres, languages, showRewatched, sortKey, sortDir, allMovies])
+    const val = (r: Row) => {
+      if (sortKey === 'rating')    return r.kind === 'film' ? r.m.tmdbRating : r.v.rating
+      if (sortKey === 'rewatched') return r.kind === 'film' ? r.m.timesWatched : r.times
+      return r.kind === 'film' ? r.m.releaseYear : parseInt(r.v.show.firstAired ?? '') || 0
+    }
+    rows.sort((a, b) => sortDir === 'desc' ? val(b) - val(a) : val(a) - val(b))
+    setFiltered(rows)
+  }, [search, genres, languages, showRewatched, sortKey, sortDir, allMovies, seriesShows, kind])
 
   const openChat = (msg = '') => { setInitialMsg(msg); setChatOpen(true) }
 
@@ -172,11 +199,14 @@ export default function DiscoverPage() {
     else { setSortKey(key); setSortDir('desc') }
   }
 
-  const clearFilters = () => { setSearch(''); setGenres([]); setLanguages([]); setShowRewatched(false) }
-  const hasFilters = !!search || genres.length > 0 || languages.length > 0 || showRewatched
+  const clearFilters = () => { setSearch(''); setGenres([]); setLanguages([]); setShowRewatched(false); setKind('all') }
+  const hasFilters = !!search || genres.length > 0 || languages.length > 0 || showRewatched || kind !== 'all'
 
-  const allGenreOpts = Array.from(new Set(allMovies.flatMap(m => m.genre.split(',').map(g => g.trim()).filter(Boolean)))).sort()
-  const allLangOpts  = Array.from(new Set(allMovies.map(m => m.language))).sort()
+  const allGenreOpts = Array.from(new Set([...allMovies.map(m => m.genre), ...seriesShows.map(s => s.v.show.genre ?? '')].flatMap(g => g.split(',').map(x => x.trim()).filter(Boolean)))).sort()
+  const allLangOpts  = Array.from(new Set([...allMovies.map(m => m.language), ...seriesShows.map(s => s.v.show.language ?? '')].filter(Boolean))).sort()
+  const totalRows = (kind === 'series' ? 0 : allMovies.length) + (kind === 'films' ? 0 : seriesShows.length)
+  const countLabel = (films: number, shows: number) =>
+    [kind !== 'series' && `${films} ${films === 1 ? 'film' : 'films'}`, kind !== 'films' && `${shows} series`].filter(Boolean).join(' and ')
   const total = (stats.total as number) || allMovies.length
 
   if (loading || loadError) return (
@@ -207,7 +237,7 @@ export default function DiscoverPage() {
           </h1>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-8" style={{ marginTop: 'var(--s-6)' }}>
             <p className="lg:col-span-5 measure num" style={{ fontSize: 'var(--step-1)', lineHeight: 1.5, color: 'var(--text-muted)' }}>
-              {total} films watched since 2019, each one logged. Ask for tonight&apos;s film and the answer comes only from this list.
+              {total} films{seriesShows.length > 0 && <> and {seriesShows.length} series</>} watched since 2019, each one logged. Ask for tonight&apos;s pick and the answer comes only from this list.
             </p>
 
             <form onSubmit={handleAiSearch} className="lg:col-span-7 lg:row-span-2" style={{ marginTop: 'var(--s-5)' }} role="search" aria-label="Ask for a recommendation">
@@ -298,13 +328,15 @@ export default function DiscoverPage() {
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1" style={{ marginBottom: 'var(--s-5)' }}>
             <h2 id="collection-heading" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>The collection</h2>
             <p className="num" style={{ color: 'var(--text-muted)' }} aria-live="polite">
-              {filtered.length === allMovies.length ? `${allMovies.length} films` : `${filtered.length} of ${allMovies.length} films`}
+              {filtered.length === totalRows
+                ? countLabel(allMovies.length, seriesShows.length)
+                : `${filtered.length} of ${countLabel(allMovies.length, seriesShows.length)}`}
             </p>
           </div>
 
           <div className="grid gap-4 md:grid-cols-12" style={{ marginBottom: 'var(--s-6)', position: 'relative', zIndex: 20 }}>
             <div className="md:col-span-6">
-              <label htmlFor="collection-search" className="label">Search titles and directors</label>
+              <label htmlFor="collection-search" className="label">Search titles, directors and creators</label>
               <input id="collection-search" type="search" value={search} onChange={e => setSearch(e.target.value)}
                 className="field" autoComplete="off" placeholder="e.g. Nolan, or Premam" />
             </div>
@@ -312,6 +344,14 @@ export default function DiscoverPage() {
             <div className="md:col-span-3"><MultiSelect label="Language" options={allLangOpts} selected={languages} onChange={setLanguages} placeholder="Any language" /></div>
 
             <div className="md:col-span-12 flex flex-wrap items-end gap-x-6 gap-y-3">
+              <div role="group" aria-labelledby="kind-label">
+                <p id="kind-label" className="label">Show</p>
+                <div className="flex flex-wrap gap-2">
+                  {(['all', 'films', 'series'] as Kind[]).map(k => (
+                    <button key={k} type="button" className="btn" aria-pressed={kind === k} onClick={() => setKind(k)}>{KIND_LABELS[k]}</button>
+                  ))}
+                </div>
+              </div>
               <div role="group" aria-labelledby="sort-label">
                 <p id="sort-label" className="label">Sort by</p>
                 <div className="flex flex-wrap gap-2">
@@ -340,11 +380,11 @@ export default function DiscoverPage() {
             <>
               <div className="hidden md:grid num" aria-hidden="true"
                 style={{ gridTemplateColumns: postersOn ? '40px 4rem 1fr 5rem 8rem 9rem 5.5rem' : '4rem 1fr 5rem 8rem 9rem 5.5rem', gap: 'var(--s-4)', padding: '0 var(--s-3) var(--s-2)', fontSize: 'var(--step--1)', color: 'var(--text-muted)', borderBottom: '1px solid var(--text)' }}>
-                {postersOn && <span />}<span>Rating</span><span>Film</span><span>Year</span><span>Language</span><span>Genre</span><span>Runtime</span>
+                {postersOn && <span />}<span>Rating</span><span>{kind === 'series' ? 'Series' : kind === 'films' ? 'Film' : 'Title'}</span><span>Year</span><span>Language</span><span>Genre</span><span>{kind === 'series' ? 'Length' : 'Runtime'}</span>
               </div>
               <ul className="ledger" ref={listRef}>
-                {filtered.slice(0, 60).map(m => (
-                  <li key={m.name} data-poster-key={postersOn ? posterKey(m) : undefined}>
+                {filtered.slice(0, 60).map(r => r.kind === 'film' ? (() => { const m = r.m; return (
+                  <li key={`f-${m.name}|${m.releaseYear}`} data-poster-key={postersOn ? posterKey(m) : undefined}>
                     <button type="button" onClick={() => setSelectedMovie(m)}
                       className={postersOn
                         ? 'row-btn grid items-center grid-cols-[40px_3rem_1fr] md:grid-cols-[40px_4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4'
@@ -368,7 +408,32 @@ export default function DiscoverPage() {
                       <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{m.runtime}</span>
                     </button>
                   </li>
-                ))}
+                ) })() : (() => { const v = r.v; const sh = v.show; const year = sh.firstAired?.slice(0, 4) ?? ''; const n = sh.seasonCount ?? 0; return (
+                  <li key={`s-${v.name}`}>
+                    <button type="button" onClick={() => setSelectedSeries(v)}
+                      className={postersOn
+                        ? 'row-btn grid items-center grid-cols-[40px_3rem_1fr] md:grid-cols-[40px_4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4'
+                        : 'row-btn grid items-baseline grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4'}
+                      style={{ padding: postersOn ? 'var(--s-3)' : 'var(--s-4) var(--s-3)' }}>
+                      {postersOn && <Poster path={sh.posterPath ?? null} title={v.name} width={40} />}
+                      <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
+                        <span className="sr-only">IMDb </span>{v.rating > 0 ? v.rating.toFixed(1) : '–'}
+                      </span>
+                      <span className="min-w-0">
+                        <span className="block font-display truncate" style={{ fontSize: 'var(--step-1)' }}>{v.name}</span>
+                        <span className="block truncate num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginTop: '2px' }}>
+                          Series<span className="md:hidden">{year && `, ${year}`}{sh.language && `, ${sh.language}`}</span>
+                          {sh.creators ? `. ${sh.creators.split(',')[0].trim()}` : seasonsLabel(v) ? `. ${seasonsLabel(v)}` : ''}
+                          {r.times >= 2 && `. Watched ${r.times} times`}
+                        </span>
+                      </span>
+                      <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{year}</span>
+                      <span className="hidden md:block truncate" style={{ color: 'var(--text-muted)' }}>{sh.language}</span>
+                      <span className="hidden md:block truncate" style={{ color: 'var(--text-muted)' }}>{(sh.genre ?? '').split(',')[0].trim()}</span>
+                      <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{n ? `${n} ${n === 1 ? 'season' : 'seasons'}` : ''}</span>
+                    </button>
+                  </li>
+                ) })())}
               </ul>
               {filtered.length > 60 && (
                 <p className="num" style={{ marginTop: 'var(--s-5)', color: 'var(--text-muted)' }}>
@@ -381,7 +446,7 @@ export default function DiscoverPage() {
         </section>
       </main>
 
-      <SiteFooter total={total} />
+      <SiteFooter note={`${total} films${seriesShows.length ? ` and ${seriesShows.length} series` : ''} logged since 2019.`} />
 
       {!chatOpen && (
         <button type="button" onClick={() => openChat()} className="btn fixed z-50"
@@ -389,7 +454,7 @@ export default function DiscoverPage() {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
           </svg>
-          Ask for a film
+          Ask what to watch
         </button>
       )}
 
@@ -398,6 +463,7 @@ export default function DiscoverPage() {
         <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} postersOn={postersOn}
           posterPath={posters[posterKey(selectedMovie)]} />
       )}
+      {selectedSeries && <SeriesDialog v={selectedSeries} all={series} onClose={() => setSelectedSeries(null)} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
       {chatOpen && <ChatPanel movies={allMovies} initialMessage={initialMsg} onClose={() => { setChatOpen(false); setInitialMsg('') }} />}
     </div>
