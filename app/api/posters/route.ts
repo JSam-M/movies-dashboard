@@ -11,7 +11,7 @@ export const dynamic = 'force-dynamic'
 export async function GET(req: Request) {
   if (!postersEnabled()) return NextResponse.json({ posters: {} })
 
-  const wanted = new URL(req.url).searchParams.getAll('f').slice(0, 8)
+  const wanted = new URL(req.url).searchParams.getAll('f').slice(0, 20)
   const onList = new Set(getUniqueMovies().map(m => `${m.name}|${m.releaseYear}`))
 
   let failed = false

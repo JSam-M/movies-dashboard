@@ -12,6 +12,7 @@ import ThemeToggle from '@/components/ThemeToggle'
 import AboutModal from '@/components/AboutModal'
 
 interface AnalyticsData {
+  warnings?: string[]
   totalViews: number
   uniqueVisitors: number
   returningVisitors: number
@@ -317,7 +318,12 @@ export default function AnalyticsPage() {
     setLoading(true)
     const res = await fetch('/api/analytics', { headers: { 'x-analytics-password': pw } })
     if (res.status === 401) { setError('Wrong password'); setLoading(false); return }
-    const json = await res.json()
+    const json = await res.json().catch(() => ({}))
+    if (!res.ok) {
+      setError(json.error || `The analytics request failed (${res.status}).`)
+      setLoading(false)
+      return
+    }
     sessionStorage.setItem('analytics_pw', pw)
     setData(json); setAuthed(true); setLoading(false)
   }
@@ -340,7 +346,7 @@ export default function AnalyticsPage() {
             className="w-full px-4 py-3 rounded-xl font-body text-[0.9rem] text-[var(--text)] outline-none mb-3"
             style={{ background: 'var(--fill)', border: '1px solid var(--fill-border)' }}
           />
-          {error && <p className="font-body text-[0.75rem] mb-3" style={{ color: '#ff3b30' }}>{error}</p>}
+          {error && <p role="alert" className="font-body text-[0.8125rem] leading-snug mb-3" style={{ color: 'var(--danger)' }}>{error}</p>}
           <button onClick={() => tryFetch(password)} disabled={loading}
             className="w-full py-3 rounded-xl font-body text-[0.85rem] font-medium text-white transition-all"
             style={{ background: 'var(--blue)', opacity: loading ? 0.6 : 1 }}>
@@ -382,6 +388,15 @@ export default function AnalyticsPage() {
             Film Collection · All-time · {data.totalViews.toLocaleString()} total views
           </p>
         </div>
+
+        {data.warnings && data.warnings.length > 0 && (
+          <div role="alert" className="mb-12 p-4 rounded-[var(--r-m)]" style={{ border: '1px solid var(--danger)' }}>
+            <p className="font-body text-[0.9375rem] font-semibold text-[var(--text)] mb-1">These numbers may be wrong</p>
+            {data.warnings.map(w => (
+              <p key={w} className="font-body text-[0.875rem] leading-relaxed text-[var(--text)]">{w}</p>
+            ))}
+          </div>
+        )}
 
         {/* ── Key Metrics ── */}
         <Section eyebrow="Overview" title="Key Metrics">

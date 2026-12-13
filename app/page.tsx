@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef, useCallback } from 'react'
 import { track } from '@/lib/track'
 import type { Movie } from '@/lib/movies'
 import ChatPanel from '@/components/ChatPanel'
@@ -134,17 +134,46 @@ export default function DiscoverPage() {
       .catch(() => { setLoadError(true); setLoading(false) })
   }, [])
 
-  useEffect(() => {
-    if (!postersOn || dailyPicks.length === 0) return
-    const qs = dailyPicks.map(m => `f=${encodeURIComponent(posterKey(m))}`).join('&')
-    fetch(`/api/posters?${qs}`)
-      .then(r => r.ok ? r.json() : { posters: {} })
-      .then(({ posters: found }) => {
+  // One poster store for picks, list rows and the dialog. Keys already fetched
+  // (or in flight) are never requested again; requests go out in batches.
+  const requested = useRef<Set<string>>(new Set())
+  const requestPosters = useCallback((keys: string[]) => {
+    if (!postersOn) return
+    const fresh = keys.filter(k => !requested.current.has(k))
+    if (fresh.length === 0) return
+    fresh.forEach(k => requested.current.add(k))
+    for (let i = 0; i < fresh.length; i += 20) {
+      const batch = fresh.slice(i, i + 20)
+      fetch(`/api/posters?${batch.map(k => `f=${encodeURIComponent(k)}`).join('&')}`)
+        .then(r => r.ok ? r.json() : { posters: {} })
+        .catch(() => ({ posters: {} }))
         // Anything TMDb didn't answer for becomes null, so its slot settles instead of waiting forever.
-        setPosters(Object.fromEntries(dailyPicks.map(m => [posterKey(m), found?.[posterKey(m)] ?? null])))
+        .then(({ posters: found }) => setPosters(prev => ({ ...prev, ...Object.fromEntries(batch.map(k => [k, found?.[k] ?? null])) })))
+    }
+  }, [postersOn])
+
+  useEffect(() => { requestPosters(dailyPicks.map(posterKey)) }, [requestPosters, dailyPicks])
+
+  // List rows ask for their posters as they come within ~one screen of view.
+  const listRef = useRef<HTMLUListElement>(null)
+  useEffect(() => {
+    const list = listRef.current
+    if (!postersOn || !list) return
+    let pending: string[] = []
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return
+        const key = (e.target as HTMLElement).dataset.posterKey
+        if (key) pending.push(key)
+        io.unobserve(e.target)
       })
-      .catch(() => setPosters(Object.fromEntries(dailyPicks.map(m => [posterKey(m), null]))))
-  }, [postersOn, dailyPicks])
+      clearTimeout(timer)
+      timer = setTimeout(() => { requestPosters(pending); pending = [] }, 120)
+    }, { rootMargin: '600px 0px' })
+    list.querySelectorAll('[data-poster-key]').forEach(el => io.observe(el))
+    return () => { io.disconnect(); clearTimeout(timer) }
+  }, [postersOn, filtered, requestPosters])
 
   useEffect(() => {
     let f = [...allMovies]
@@ -208,7 +237,7 @@ export default function DiscoverPage() {
           <h1 className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
             A life in <em>cinema</em>
           </h1>
-          <div className="grid lg:grid-cols-12 gap-x-8" style={{ marginTop: 'var(--s-6)' }}>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-8" style={{ marginTop: 'var(--s-6)' }}>
             <p className="lg:col-span-5 measure num" style={{ fontSize: 'var(--step-1)', lineHeight: 1.5, color: 'var(--text-muted)' }}>
               {total} films watched since 2019, each one logged. Ask for tonight&apos;s film and the answer comes only from this list.
             </p>
@@ -246,7 +275,7 @@ export default function DiscoverPage() {
                 <p style={{ color: 'var(--text-muted)' }}>Six films rated 7 or higher, drawn fresh each day.</p>
               </div>
 
-              <div className="grid lg:grid-cols-12 gap-x-12 gap-y-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-8">
                 <button type="button" onClick={() => setSelectedMovie(featured)}
                   className="feature-btn lg:col-span-7 self-start flex flex-col sm:flex-row gap-x-8 gap-y-5">
                   {postersOn && <Poster path={posters[posterKey(featured)]} title={featured.name} width={200} eager />}
@@ -338,15 +367,18 @@ export default function DiscoverPage() {
           ) : (
             <>
               <div className="hidden md:grid num" aria-hidden="true"
-                style={{ gridTemplateColumns: '4rem 1fr 5rem 8rem 9rem 5.5rem', gap: 'var(--s-4)', padding: '0 var(--s-3) var(--s-2)', fontSize: 'var(--step--1)', color: 'var(--text-muted)', borderBottom: '1px solid var(--text)' }}>
-                <span>Rating</span><span>Film</span><span>Year</span><span>Language</span><span>Genre</span><span>Runtime</span>
+                style={{ gridTemplateColumns: postersOn ? '40px 4rem 1fr 5rem 8rem 9rem 5.5rem' : '4rem 1fr 5rem 8rem 9rem 5.5rem', gap: 'var(--s-4)', padding: '0 var(--s-3) var(--s-2)', fontSize: 'var(--step--1)', color: 'var(--text-muted)', borderBottom: '1px solid var(--text)' }}>
+                {postersOn && <span />}<span>Rating</span><span>Film</span><span>Year</span><span>Language</span><span>Genre</span><span>Runtime</span>
               </div>
-              <ul className="ledger">
+              <ul className="ledger" ref={listRef}>
                 {filtered.slice(0, 60).map(m => (
-                  <li key={m.name}>
+                  <li key={m.name} data-poster-key={postersOn ? posterKey(m) : undefined}>
                     <button type="button" onClick={() => setSelectedMovie(m)}
-                      className="row-btn grid items-baseline grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4"
-                      style={{ padding: 'var(--s-4) var(--s-3)' }}>
+                      className={postersOn
+                        ? 'row-btn grid items-center grid-cols-[40px_3rem_1fr] md:grid-cols-[40px_4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4'
+                        : 'row-btn grid items-baseline grid-cols-[3rem_1fr] md:grid-cols-[4rem_1fr_5rem_8rem_9rem_5.5rem] gap-x-4'}
+                      style={{ padding: postersOn ? 'var(--s-3)' : 'var(--s-4) var(--s-3)' }}>
+                      {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={40} />}
                       <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
                         <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
                       </span>

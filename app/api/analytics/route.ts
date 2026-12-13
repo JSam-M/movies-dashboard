@@ -47,10 +47,17 @@ export async function GET(req: NextRequest) {
     .order('created_at', { ascending: true })
 
   if (fullError) {
-    const { data: legacyViews } = await supabaseAdmin
+    const { data: legacyViews, error: legacyError } = await supabaseAdmin
       .from('page_views')
       .select('ip_hash, created_at, path')
       .order('created_at', { ascending: true })
+    if (legacyError) {
+      // Don't dress a failed read up as "0 views": say what went wrong.
+      return NextResponse.json(
+        { error: `Couldn't read page views from Supabase: ${legacyError.message || fullError.message}` },
+        { status: 503, headers: { 'Cache-Control': 'no-store' } },
+      )
+    }
     v = (legacyViews ?? []).map((r: { ip_hash: string; created_at: string; path: string }) => ({
       visitor_id: r.ip_hash,
       created_at: r.created_at,
@@ -60,11 +67,21 @@ export async function GET(req: NextRequest) {
     v = fullViews ?? []
   }
 
-  const { data: events } = await supabaseAdmin
+  const { data: events, error: eventsError } = await supabaseAdmin
     .from('chat_events')
     .select('event_type, created_at')
     .order('created_at', { ascending: true })
   const e: EventRow[] = events ?? []
+
+  const warnings: string[] = []
+  if (eventsError) warnings.push(`Chat events couldn't be read: ${eventsError.message}`)
+  if (v.length === 0 && !process.env.SUPABASE_SERVICE_ROLE_KEY) {
+    warnings.push(
+      'No page views came back and SUPABASE_SERVICE_ROLE_KEY is not set on the server. ' +
+      'If row-level security is on for page_views, the anon key can write rows but not read them. ' +
+      'Add the service role key in Vercel and redeploy.',
+    )
+  }
 
   // --- Visitor counts ---
   const visitorSeen: Record<string, number> = {}
@@ -263,6 +280,7 @@ export async function GET(req: NextRequest) {
     .map(([week, d]) => ({ week, ...d }))
 
   return NextResponse.json({
+    warnings,
     totalViews: v.length,
     uniqueVisitors,
     returningVisitors,

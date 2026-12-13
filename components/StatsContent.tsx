@@ -292,7 +292,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
         </p>
       </header>
 
-      <section id="section-overview" aria-label="At a glance" className="grid lg:grid-cols-12 gap-x-12 gap-y-8" style={{ marginTop: 'var(--s-7)' }}>
+      <section id="section-overview" aria-label="At a glance" className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-8" style={{ marginTop: 'var(--s-7)' }}>
         <ul className="lg:col-span-7 grid sm:grid-cols-3 gap-6">
           {lead.map(f => (
             <li key={f.label}>
@@ -314,7 +314,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
       </section>
 
       <Section title="Viewing over time" id="section-trends">
-        <div className="grid lg:grid-cols-12 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           <Panel title="Films per month" className="lg:col-span-8">
             <ResponsiveContainer width="100%" height={240}>
               <LineChart data={timelineData} margin={{ left: -16, right: 8, top: 8, bottom: 0 }}>
@@ -340,14 +340,14 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
       </Section>
 
       <Section title="Language and genre" id="section-composition">
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <Panel title="Films by language"><RankBars data={langData} note="Films by language" /></Panel>
           <Panel title="Most common genres"><RankBars data={genreData} note="Films by genre" /></Panel>
         </div>
       </Section>
 
       <Section title="Ratings" id="section-quality" intro="IMDb scores for the films on the list, not my own ratings.">
-        <div className="grid md:grid-cols-2 gap-6 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
           <Panel title="Films by IMDb score">
             <ResponsiveContainer width="100%" height={220}>
               <BarChart data={ratingData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>
