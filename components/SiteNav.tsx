@@ -26,7 +26,7 @@ export default function SiteNav({ current, onAbout, children }: Props) {
 
         <nav aria-label="Main" className="flex items-center relative z-[1]">
           <Link href="/" className="nav-link hidden md:inline-flex" aria-current={current === 'home' ? 'page' : undefined}>Collection</Link>
-          <Link href="/series" className="nav-link" aria-current={current === 'series' ? 'page' : undefined}>Series</Link>
+          <Link href="/series" className="nav-link" aria-current={current === 'series' ? 'page' : undefined}>Series log</Link>
           <Link href="/stats" className="nav-link" aria-current={current === 'stats' ? 'page' : undefined}>Stats</Link>
           <button type="button" onClick={onAbout} className="nav-link">About</button>
           {children}

@@ -11,7 +11,7 @@ import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
-import RecentStrip from '@/components/RecentStrip'
+import RecentStrip, { latestWatched } from '@/components/RecentStrip'
 import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 import Link from 'next/link'
 import type { SeriesViewing } from '@/lib/series'
@@ -162,8 +162,10 @@ export default function DiscoverPage() {
 
   // One poster store for the hero strip, picks, list rows and the dialog.
   const { posters, requestPosters } = usePosters(postersOn)
-  const recent = allMovies.slice(0, 5)
-  useEffect(() => { requestPosters([...recent, ...dailyPicks].map(posterKey)) }, [requestPosters, dailyPicks, allMovies]) // eslint-disable-line react-hooks/exhaustive-deps
+  const recent = useMemo(() => latestWatched(allMovies, series, 5), [allMovies, series])
+  useEffect(() => {
+    requestPosters([...recent.flatMap(r => r.kind === 'film' ? [r.m] : []), ...dailyPicks].map(posterKey))
+  }, [requestPosters, dailyPicks, recent])
 
   // List rows ask for their posters as they come within about a screen of view.
   const listRef = useRef<HTMLUListElement>(null)
@@ -279,7 +281,10 @@ export default function DiscoverPage() {
               )}
             </form>
 
-            <RecentStrip movies={recent} postersOn={postersOn} posters={posters} onSelect={setSelectedMovie}
+            <RecentStrip postersOn={postersOn}
+              items={recent.map(r => r.kind === 'film'
+                ? { key: `f-${posterKey(r.m)}`, title: r.m.name, poster: posters[posterKey(r.m)], onSelect: () => setSelectedMovie(r.m) }
+                : { key: `s-${r.v.name}`, title: r.v.name, poster: r.v.show.posterPath ?? null, onSelect: () => setSelectedSeries(r.v) })}
               className="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end"
               style={{ marginTop: 'var(--s-7)' }} />
           </div>
@@ -454,8 +459,10 @@ export default function DiscoverPage() {
               </ul>
               {filtered.length > 60 && (
                 <p className="num" style={{ marginTop: 'var(--s-5)', color: 'var(--text-muted)' }}>
-                  Showing the first 60 of {filtered.length}.{' '}
-                  <Link href="/stats#section-catalogue" className="link">See the full catalogue</Link>
+                  Showing the first 60 of {filtered.length}. Narrow it with the search or filters, or see{' '}
+                  {kind === 'series'
+                    ? <Link href="/series" className="link">the full series log</Link>
+                    : <><Link href="/stats#section-catalogue" className="link">every film in the catalogue</Link>{kind === 'all' && <> and <Link href="/series" className="link">the series log</Link></>}</>}.
                 </p>
               )}
             </>

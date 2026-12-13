@@ -8,11 +8,12 @@ import SiteFooter from '@/components/SiteFooter'
 import AboutModal from '@/components/AboutModal'
 import ScrollJump from '@/components/ScrollJump'
 import Poster from '@/components/Poster'
+import Link from 'next/link'
 import SeriesDialog, { watchedLabel, seasonsLabel, sortKey, hours } from '@/components/SeriesDialog'
 
-interface Props { viewings: SeriesViewing[]; updatedAt: string | null }
+interface Props { viewings: SeriesViewing[]; updatedAt: string | null; filmCount: number }
 
-export default function SeriesView({ viewings, updatedAt }: Props) {
+export default function SeriesView({ viewings, updatedAt, filmCount }: Props) {
   const [aboutOpen, setAboutOpen] = useState(false)
   const [open, setOpen] = useState<SeriesViewing | null>(null)
   useEffect(() => { track('page_view', '/series') }, [])
@@ -64,9 +65,9 @@ export default function SeriesView({ viewings, updatedAt }: Props) {
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
           <header>
-            <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>Series</h1>
+            <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>Series log</h1>
             <p className="measure num" style={{ fontSize: 'var(--step-1)', color: 'var(--text-muted)', marginTop: 'var(--s-3)' }}>
-              Every series watched, logged like the films: when I started, when I finished, and which seasons.
+              When I watched each series, season by season. To browse films and series together, use the <Link href="/" className="link">collection</Link>.
             </p>
           </header>
 
@@ -109,7 +110,7 @@ export default function SeriesView({ viewings, updatedAt }: Props) {
               <dl className="ledger" style={{ borderTop: '1px solid var(--text)' }}>
                 {ledger.map(r => (
                   <div key={r.label} className="flex items-baseline justify-between gap-4" style={{ padding: 'var(--s-3) 0' }}>
-                    <dt style={{ color: 'var(--text-muted)' }}>{r.label}</dt>
+                    <dt style={{ color: 'var(--text-muted)', whiteSpace: 'nowrap' }}>{r.label}</dt>
                     <dd className="num text-right">{r.value}</dd>
                   </div>
                 ))}
@@ -163,7 +164,7 @@ export default function SeriesView({ viewings, updatedAt }: Props) {
         </div>
       </main>
 
-      <SiteFooter note={`${shows.size} series logged alongside the films.`} />
+      <SiteFooter note={`${filmCount} films and ${shows.size} series logged since 2019.`} />
       <ScrollJump />
       {open && <SeriesDialog v={open} all={viewings} onClose={() => setOpen(null)} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}

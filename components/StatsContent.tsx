@@ -9,7 +9,9 @@ import {
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
 import { Section, Panel, RankBars, MARK, AXIS, tt } from '@/components/Report'
-import RecentStrip from '@/components/RecentStrip'
+import RecentStrip, { latestWatched } from '@/components/RecentStrip'
+import SeriesDialog, { hours as seriesHours } from '@/components/SeriesDialog'
+import type { SeriesViewing } from '@/lib/series'
 import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 
 interface Props {
@@ -20,6 +22,9 @@ interface Props {
   ratingsUpdated?: string | null
   /** Series matching the filters, for the ledger's link down to the series section. */
   seriesCount?: number
+  /** Series viewings matching the filters: their hours join the total, and they appear in Last watched. */
+  series?: SeriesViewing[]
+  allSeries?: SeriesViewing[]
 }
 
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -134,13 +139,14 @@ function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; poste
   )
 }
 
-export default function StatsContent({ movies, allEntries, watchYears, postersOn = false, ratingsUpdated = null, seriesCount = 0 }: Props) {
+export default function StatsContent({ movies, allEntries, watchYears, postersOn = false, ratingsUpdated = null, seriesCount = 0, series = [], allSeries = [] }: Props) {
   const store = usePosters(postersOn)
-  const recent = movies.slice(0, 6) // the list arrives newest first
-  const recentKeys = recent.map(posterKey).join('\n')
+  const recent = latestWatched(movies, series, 6) // films arrive newest first
+  const recentKeys = recent.flatMap(r => r.kind === 'film' ? [posterKey(r.m)] : []).join('\n')
   const { requestPosters } = store
   React.useEffect(() => { if (recentKeys) requestPosters(recentKeys.split('\n')) }, [recentKeys, requestPosters])
   const [recentPick, setRecentPick] = React.useState<Movie | null>(null)
+  const [recentSeries, setRecentSeries] = React.useState<SeriesViewing | null>(null)
   const names = new Set(movies.map(m => m.name))
   let entries = allEntries.filter(e => names.has(e.name))
   if (watchYears.length > 0) {
@@ -155,7 +161,10 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
 
   const totalMins  = entriesWithMins.reduce((s, e) => s + e.runtimeMins, 0)
   const totalHours = Math.round(totalMins / 60)
-  const totalDays  = (totalMins / 1440).toFixed(1)
+  // The headline counts series too (finished viewings, filtered like the films).
+  const seriesMins = series.filter(v => !v.inProgress).reduce((s, v) => s + v.minutes, 0)
+  const screenHours = Math.round((totalMins + seriesMins) / 60)
+  const screenDays = Math.round((totalMins + seriesMins) / 1440)
   const avgRating  = movies.filter(m => m.tmdbRating > 0).length > 0
     ? (movies.filter(m => m.tmdbRating > 0).reduce((s,m) => s + m.tmdbRating, 0) / movies.filter(m => m.tmdbRating > 0).length).toFixed(1)
     : '0'
@@ -246,7 +255,9 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
   const lead = [
     { value: movies.length.toLocaleString(), label: 'films on the list', href: '#section-catalogue' },
     { value: entries.length.toLocaleString(), label: 'viewings, counting rewatches', href: '#section-trends' },
-    { value: totalHours.toLocaleString(), label: `hours in front of a screen, about ${totalDays} days`, href: '#section-trends' },
+    { value: screenHours.toLocaleString(), label: seriesMins
+        ? `hours in front of a screen, about ${screenDays} days: ${totalHours.toLocaleString()} on films, ${seriesHours(seriesMins).toLocaleString()} on series`
+        : `hours in front of a screen, about ${screenDays} days`, href: seriesMins ? '#section-series' : '#section-trends' },
   ]
   const ledger = [
     { label: 'Average IMDb rating', value: avgRating, href: '#section-quality' },
@@ -280,19 +291,23 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
             </li>
           ))}
         </ul>
-        <RecentStrip movies={recent} postersOn={postersOn} posters={store.posters} onSelect={setRecentPick}
+        <RecentStrip postersOn={postersOn}
+          items={recent.map(r => r.kind === 'film'
+            ? { key: `f-${posterKey(r.m)}`, title: r.m.name, poster: store.posters[posterKey(r.m)], onSelect: () => setRecentPick(r.m) }
+            : { key: `s-${r.v.name}`, title: r.v.name, poster: r.v.show.posterPath ?? null, onSelect: () => setRecentSeries(r.v) })}
           style={{ marginTop: 'var(--s-7)' }} />
         </div>
         <dl className="lg:col-span-5 ledger" style={{ borderTop: '1px solid var(--text)' }}>
           {ledger.map(r => (
             <div key={r.label} className="flex items-baseline justify-between gap-4" style={{ padding: 'var(--s-3) 0' }}>
-              <dt style={{ color: 'var(--text-muted)' }}>{r.label}</dt>
+              <dt style={{ color: 'var(--text-muted)', whiteSpace: 'nowrap' }}>{r.label}</dt>
               <dd className="num text-right"><a href={r.href} className="link">{r.value}</a></dd>
             </div>
           ))}
         </dl>
       </section>
 
+      {recentSeries && <SeriesDialog v={recentSeries} all={allSeries} onClose={() => setRecentSeries(null)} />}
       {recentPick && <FilmDialog movie={recentPick} onClose={() => setRecentPick(null)} postersOn={postersOn}
         posterPath={store.posters[posterKey(recentPick)]} />}
 

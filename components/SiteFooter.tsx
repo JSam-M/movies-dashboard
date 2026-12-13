@@ -13,7 +13,7 @@ export default function SiteFooter({ total, note }: { total?: number; note?: str
         </div>
         <nav aria-label="Footer" className="flex gap-6">
           <Link href="/" className="link">Collection</Link>
-          <Link href="/series" className="link">Series</Link>
+          <Link href="/series" className="link">Series log</Link>
           <Link href="/stats" className="link">Stats</Link>
         </nav>
       </div>

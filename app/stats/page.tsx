@@ -245,7 +245,7 @@ export default function StatsPage() {
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
           <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} ratingsUpdated={ratingsUpdated}
-            seriesCount={new Set(filteredSeries.map(v => v.name)).size} />
+            seriesCount={new Set(filteredSeries.map(v => v.name)).size} series={filteredSeries} allSeries={series} />
           {series.length > 0 && <SeriesStats viewings={filteredSeries} all={series} />}
         </div>
       </main>

@@ -1,9 +1,10 @@
 import type { Metadata } from 'next'
 import { getSeries, getSeriesForClient } from '@/lib/series'
 import SeriesView from '@/components/SeriesView'
+import { getUniqueMovies } from '@/lib/movies'
 
 export const metadata: Metadata = {
-  title: 'Series',
+  title: 'Series log',
   description: 'Every series watched, with the seasons and dates.',
 }
 
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 export default function SeriesPage() {
   const { updatedAt } = getSeries()
   const viewings = getSeriesForClient()
-  return <SeriesView viewings={viewings} updatedAt={updatedAt} />
+  return <SeriesView viewings={viewings} updatedAt={updatedAt} filmCount={getUniqueMovies().length} />
 }

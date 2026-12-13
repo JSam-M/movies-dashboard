@@ -38,7 +38,7 @@ function FeedbackForm() {
       <label htmlFor="feedback" className="label">Share feedback</label>
       <textarea id="feedback" value={text} onChange={e => { setText(e.target.value); if (status === 'error') setStatus('idle') }}
         rows={3} className="field" style={{ resize: 'vertical' }}
-        placeholder="A film that's missing, a bug, anything"
+        placeholder="A film or series that's missing, a bug, anything"
         aria-describedby={status === 'error' ? 'feedback-error' : undefined}
         aria-invalid={status === 'error' || undefined} />
       {status === 'error' && (
