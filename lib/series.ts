@@ -5,7 +5,7 @@ import fs from 'fs'
 import path from 'path'
 import Papa from 'papaparse'
 
-export interface SeriesSeason { n: number; episodes: number; aired: string | null }
+export interface SeriesSeason { n: number; episodes: number; aired: string | null; minutes?: number }
 
 export interface SeriesShow {
   tmdbId?: number
@@ -110,10 +110,14 @@ export function getSeries(): { viewings: SeriesViewing[]; updatedAt: string | nu
     if (!inProgress) { seasons.forEach(n => seen.add(n)); counted.set(name, seen) }
 
     const episodes = seasons.reduce((sum, n) => sum + (all.find(s => s.n === n)?.episodes ?? 0), 0)
+    const minutes = seasons.reduce((sum, n) => {
+      const s = all.find(x => x.n === n)
+      return sum + (s?.minutes ?? (s?.episodes ?? 0) * (show.episodeRuntime ?? 0))
+    }, 0)
     viewings.push({
       no: parseInt(r['No.']) || i + 1, name, seasonsLogged, seasons, started, finished,
       year, inProgress, timesWatched, episodes,
-      minutes: episodes * (show.episodeRuntime ?? 0),
+      minutes,
       rating: show.imdb && show.imdb > 0 ? show.imdb : show.tmdb && show.tmdb > 0 ? show.tmdb : 0,
       show,
     })

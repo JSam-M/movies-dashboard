@@ -91,9 +91,19 @@ async function match(s) {
 
 async function details(id) {
   const d = await tmdb.get(`/tv/${id}`, { append_to_response: 'external_ids' })
-  const seasons = (d.seasons ?? [])
-    .filter(x => x.season_number > 0 && x.episode_count > 0)
-    .map(x => ({ n: x.season_number, episodes: x.episode_count, aired: x.air_date || null }))
+  // Each season's real running time, from its episodes (a finale can run twice as long as the rest).
+  const seasons = []
+  const lengths = []
+  for (const x of (d.seasons ?? []).filter(x => x.season_number > 0 && x.episode_count > 0)) {
+    let mins = []
+    try { mins = ((await tmdb.get(`/tv/${id}/season/${x.season_number}`)).episodes ?? []).map(e => e.runtime).filter(m => m > 0) } catch {}
+    lengths.push(...mins)
+    seasons.push({ n: x.season_number, episodes: x.episode_count, aired: x.air_date || null, mins })
+  }
+  const sorted = [...lengths].sort((a, b) => a - b)
+  const typical = sorted.length ? sorted[Math.floor(sorted.length / 2)] : (d.episode_run_time?.[0] || null)
+  // Episodes TMDB has no runtime for count at the show's typical length.
+  for (const x of seasons) { x.minutes = x.mins.reduce((a, b) => a + b, 0) + Math.max(0, x.episodes - x.mins.length) * (typical ?? 0); delete x.mins }
   return {
     tmdbId: d.id,
     imdbId: d.external_ids?.imdb_id || null,
@@ -102,7 +112,7 @@ async function details(id) {
     lastAired: d.last_air_date || null,
     ended: ['Ended', 'Canceled'].includes(d.status),
     seasons,
-    episodeRuntime: d.episode_run_time?.[0] || d.last_episode_to_air?.runtime || d.next_episode_to_air?.runtime || null,
+    episodeRuntime: typical,
     genre: (d.genres ?? []).map(g => g.name).join(', '),
     creators: (d.created_by ?? []).map(c => c.name).join(', '),
     network: d.networks?.[0]?.name ?? '',
