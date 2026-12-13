@@ -1,0 +1,2512 @@
+{
+ "checkedAt": "2026-12-13",
+ "films": 882,
+ "flagged": [
+  {
+   "key": "100|2021",
+   "name": "100",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": null,
+    "firstWatched": "2019-06-13"
+   },
+   "current": {
+    "tmdbId": 690907,
+    "imdbId": "tt15767350",
+    "title": "100",
+    "year": 2021,
+    "language": "Kannada",
+    "runtime": 120,
+    "director": "Ramesh Aravind",
+    "score": 3.3
+   },
+   "issues": [
+    "released 2021-11-19, after it was watched (2019-06-13)",
+    "in Kannada, logged as Tamil"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 10035,
+    "imdbId": "tt0214388",
+    "title": "100 Girls",
+    "year": 2000,
+    "language": "English",
+    "runtime": 95,
+    "director": "Michael Davis",
+    "score": 7.4,
+    "problems": [
+     "in English, logged as Tamil"
+    ]
+   },
+   "alternatives": [
+    {
+     "tmdbId": 402693,
+     "imdbId": "tt5089786",
+     "title": "100 Meters",
+     "year": 2016,
+     "language": "Spanish",
+     "runtime": 108,
+     "director": "Marcel Barrena",
+     "score": 7.3
+    },
+    {
+     "tmdbId": 14098,
+     "imdbId": "tt0899128",
+     "title": "100 Feet",
+     "year": 2008,
+     "language": "English",
+     "runtime": 105,
+     "director": "Eric Red",
+     "score": 7.3
+    },
+    {
+     "tmdbId": 37308,
+     "imdbId": "tt0063970",
+     "title": "100 Rifles",
+     "year": 1969,
+     "language": "English",
+     "runtime": 110,
+     "director": "Tom Gries",
+     "score": 7
+    }
+   ]
+  },
+  {
+   "key": "A Little Prayer|2025",
+   "name": "A Little Prayer",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2023,
+    "firstWatched": "2026-08-04"
+   },
+   "current": {
+    "tmdbId": 1043766,
+    "imdbId": "tt22004186",
+    "title": "A Little Prayer",
+    "year": 2025,
+    "language": "English",
+    "runtime": 91,
+    "director": "Angus MacLachlan",
+    "score": 10.6
+   },
+   "issues": [
+    "from 2025, logged as 2023"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1043766,
+     "imdbId": "tt22004186",
+     "title": "A Little Prayer",
+     "year": 2025,
+     "language": "English",
+     "runtime": 91,
+     "director": "Angus MacLachlan",
+     "score": 10.6
+    },
+    {
+     "tmdbId": 271208,
+     "imdbId": "tt0108047",
+     "title": "Say a Little Prayer",
+     "year": 1993,
+     "language": "English",
+     "runtime": 95,
+     "director": "Richard Lowenstein",
+     "score": 9.2
+    },
+    {
+     "tmdbId": 1297539,
+     "imdbId": "tt0010834",
+     "title": "Vagabond Luck",
+     "year": 1919,
+     "language": "English",
+     "runtime": 50,
+     "director": "Scott R. Dunlap",
+     "score": 7.2
+    }
+   ]
+  },
+  {
+   "key": "Black Friday|2004",
+   "name": "Black Friday",
+   "pinned": false,
+   "logged": {
+    "language": "Hindi",
+    "year": 2007,
+    "firstWatched": "2020-10-12"
+   },
+   "current": {
+    "tmdbId": 28740,
+    "imdbId": "tt0400234",
+    "title": "Black Friday",
+    "year": 2004,
+    "language": "Hindi",
+    "runtime": 162,
+    "director": "Anurag Kashyap",
+    "score": 11
+   },
+   "issues": [
+    "from 2004, logged as 2007"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 28740,
+     "imdbId": "tt0400234",
+     "title": "Black Friday",
+     "year": 2004,
+     "language": "Hindi",
+     "runtime": 162,
+     "director": "Anurag Kashyap",
+     "score": 11
+    },
+    {
+     "tmdbId": 297247,
+     "imdbId": "tt0218053",
+     "title": "Black Friday",
+     "year": 2001,
+     "language": "English",
+     "runtime": 90,
+     "director": "Darren Doane",
+     "score": 7.4
+    },
+    {
+     "tmdbId": 409365,
+     "imdbId": "tt6183434",
+     "title": "Black Friday",
+     "year": 2017,
+     "language": "English",
+     "runtime": 81,
+     "director": "Crescentia Volz",
+     "score": 7
+    }
+   ]
+  },
+  {
+   "key": "Burning|2021",
+   "name": "Burning",
+   "pinned": false,
+   "logged": {
+    "language": "Korean",
+    "year": null,
+    "firstWatched": "2019-06-18"
+   },
+   "current": {
+    "tmdbId": 858058,
+    "imdbId": "tt14671620",
+    "title": "Burning",
+    "year": 2021,
+    "language": "English",
+    "runtime": 86,
+    "director": "Eva Orner",
+    "score": 3.6
+   },
+   "issues": [
+    "released 2021-09-09, after it was watched (2019-06-18)",
+    "in English, logged as Korean"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 491584,
+    "imdbId": "tt7282468",
+    "title": "Burning",
+    "year": 2018,
+    "language": "Korean",
+    "runtime": 148,
+    "director": "Lee Chang-dong",
+    "score": 11.6,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 1632,
+     "imdbId": "tt0095647",
+     "title": "Mississippi Burning",
+     "year": 1988,
+     "language": "English",
+     "runtime": 128,
+     "director": "Alan Parker",
+     "score": 7.7
+    },
+    {
+     "tmdbId": 31225,
+     "imdbId": "tt0100332",
+     "title": "Paris Is Burning",
+     "year": 1991,
+     "language": "English",
+     "runtime": 78,
+     "director": "Jennie Livingston",
+     "score": 7.4
+    },
+    {
+     "tmdbId": 24124,
+     "imdbId": "tt0082118",
+     "title": "The Burning",
+     "year": 1981,
+     "language": "English",
+     "runtime": 91,
+     "director": "Tony Maylam",
+     "score": 7.3
+    }
+   ]
+  },
+  {
+   "key": "David|2024",
+   "name": "David",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": null,
+    "firstWatched": "2019-04-28"
+   },
+   "current": {
+    "tmdbId": 1339755,
+    "imdbId": "tt31123164",
+    "title": "David (For Now)",
+    "year": 2024,
+    "language": "Spanish",
+    "runtime": 15,
+    "director": "Humberto Flores Jáuregui",
+    "score": 0
+   },
+   "issues": [
+    "released 2024-10-18, after it was watched (2019-04-28)",
+    "only 15 min long",
+    "in Spanish, logged as Tamil"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 2734,
+    "imdbId": "tt0118933",
+    "title": "David",
+    "year": 1997,
+    "language": "English",
+    "runtime": 173,
+    "director": "Robert Markowitz",
+    "score": 7.9,
+    "problems": [
+     "in English, logged as Tamil"
+    ]
+   },
+   "alternatives": [
+    {
+     "tmdbId": 11615,
+     "imdbId": "tt0289992",
+     "title": "The Life of David Gale",
+     "year": 2003,
+     "language": "English",
+     "runtime": 130,
+     "director": "Alan Parker",
+     "score": 7.7
+    },
+    {
+     "tmdbId": 43899,
+     "imdbId": "tt0026266",
+     "title": "David Copperfield",
+     "year": 1935,
+     "language": "English",
+     "runtime": 130,
+     "director": "George Cukor",
+     "score": 7
+    },
+    {
+     "tmdbId": 42040,
+     "imdbId": "tt0089420",
+     "title": "King David",
+     "year": 1985,
+     "language": "English",
+     "runtime": 114,
+     "director": "Bruce Beresford",
+     "score": 6.9
+    }
+   ]
+  },
+  {
+   "key": "DC|2026",
+   "name": "DC",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2026,
+    "firstWatched": "2026-08-12"
+   },
+   "current": {
+    "tmdbId": 1408207,
+    "imdbId": "tt34491649",
+    "title": "Zero A.D.: The Birth of Christ",
+    "year": 2026,
+    "language": "English",
+    "runtime": 115,
+    "director": "Alejandro Monteverde",
+    "score": 6.5
+   },
+   "issues": [
+    "released 2026-12-03, after it was watched (2026-08-12)",
+    "in English, logged as Tamil"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 1479832,
+    "imdbId": "tt37501035",
+    "title": "DC",
+    "year": 2026,
+    "language": "Tamil",
+    "runtime": 142,
+    "director": "Arun Matheswaran",
+    "score": 14.8,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 1624054,
+     "imdbId": "tt39555309",
+     "title": "DC Air Disaster: Final Minutes Revealed",
+     "year": 2026,
+     "language": "English",
+     "runtime": 83,
+     "director": "",
+     "score": 10
+    },
+    {
+     "tmdbId": 1379579,
+     "imdbId": "tt27451332",
+     "title": "D*CKS",
+     "year": 2026,
+     "language": "English",
+     "runtime": 90,
+     "director": "Stu Gamble",
+     "score": 10
+    },
+    {
+     "tmdbId": 1717375,
+     "imdbId": null,
+     "title": "Dinosaur Improv: DCM '26",
+     "year": 2026,
+     "language": "English",
+     "runtime": 54,
+     "director": "",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "key": "Dia|2020",
+   "name": "Dia",
+   "pinned": false,
+   "logged": {
+    "language": "Kannada",
+    "year": 2020,
+    "firstWatched": "2020-04-01"
+   },
+   "current": {
+    "tmdbId": 675586,
+    "imdbId": "tt11774496",
+    "title": "The Day Began Yesterday",
+    "year": 2020,
+    "language": "Spanish",
+    "runtime": 31,
+    "director": "Julián Hernández",
+    "score": 4.5
+   },
+   "issues": [
+    "released 2020-10-28, after it was watched (2020-04-01)",
+    "only 31 min long",
+    "in Spanish, logged as Kannada"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 672128,
+    "imdbId": "tt11235142",
+    "title": "Dia",
+    "year": 2020,
+    "language": "Kannada",
+    "runtime": 137,
+    "director": "K. S. Ashoka",
+    "score": 14.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 378112,
+     "imdbId": "tt4500214",
+     "title": "Salma's Big Wish",
+     "year": 2019,
+     "language": "Spanish",
+     "runtime": 95,
+     "director": "Carlos Gutiérrez Medrano",
+     "score": 10.1
+    },
+    {
+     "tmdbId": 1508783,
+     "imdbId": null,
+     "title": "Dia Kembarku",
+     "year": 2020,
+     "language": "Malay",
+     "runtime": 0,
+     "director": "Isma Yusof",
+     "score": 8
+    },
+    {
+     "tmdbId": 1736892,
+     "imdbId": null,
+     "title": "Dia Bidadari Dari Syurga",
+     "year": 2020,
+     "language": "English",
+     "runtime": 0,
+     "director": "Izzman Hafiz",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "key": "Dragon|2025",
+   "name": "Dragon",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2025,
+    "firstWatched": "2025-03-04"
+   },
+   "current": {
+    "tmdbId": 1087192,
+    "imdbId": "tt26743210",
+    "title": "How to Train Your Dragon",
+    "year": 2025,
+    "language": "English",
+    "runtime": 125,
+    "director": "Dean DeBlois",
+    "score": 7.8
+   },
+   "issues": [
+    "released 2025-06-06, after it was watched (2025-03-04)",
+    "in English, logged as Tamil"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 1273049,
+    "imdbId": "tt32080876",
+    "title": "Dragon",
+    "year": 2025,
+    "language": "Tamil",
+    "runtime": 157,
+    "director": "Ashwath Marimuthu",
+    "score": 14.9,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 82702,
+     "imdbId": "tt1646971",
+     "title": "How to Train Your Dragon 2",
+     "year": 2014,
+     "language": "English",
+     "runtime": 102,
+     "director": "Dean DeBlois",
+     "score": 8
+    },
+    {
+     "tmdbId": 10191,
+     "imdbId": "tt0892769",
+     "title": "How to Train Your Dragon",
+     "year": 2010,
+     "language": "English",
+     "runtime": 98,
+     "director": "Dean DeBlois, Chris Sanders",
+     "score": 8
+    },
+    {
+     "tmdbId": 166428,
+     "imdbId": "tt2386490",
+     "title": "How to Train Your Dragon: The Hidden World",
+     "year": 2019,
+     "language": "English",
+     "runtime": 104,
+     "director": "Dean DeBlois",
+     "score": 7.9
+    }
+   ]
+  },
+  {
+   "key": "Drishyam 3|2026",
+   "name": "Drishyam 3",
+   "pinned": false,
+   "logged": {
+    "language": "Malayalam",
+    "year": 2026,
+    "firstWatched": "2026-06-18"
+   },
+   "current": {
+    "tmdbId": 1269325,
+    "imdbId": "tt27050858",
+    "title": "Drishyam: The Conclusion",
+    "year": 2026,
+    "language": "Hindi",
+    "runtime": 148,
+    "director": "Abhishek Pathak",
+    "score": 6.8
+   },
+   "issues": [
+    "released 2026-10-01, after it was watched (2026-06-18)",
+    "in Hindi, logged as Malayalam"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 847742,
+    "imdbId": "tt14113634",
+    "title": "Drishyam 3",
+    "year": 2026,
+    "language": "Malayalam",
+    "runtime": 157,
+    "director": "Jeethu Joseph",
+    "score": 14.8,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 1269325,
+     "imdbId": "tt27050858",
+     "title": "Drishyam: The Conclusion",
+     "year": 2026,
+     "language": "Hindi",
+     "runtime": 148,
+     "director": "Abhishek Pathak",
+     "score": 6.8
+    }
+   ]
+  },
+  {
+   "key": "Heroin(e)|2017",
+   "name": "Heroin(e)",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2017,
+    "firstWatched": "2026-07-14"
+   },
+   "current": {
+    "tmdbId": 475345,
+    "imdbId": "tt7389366",
+    "title": "Heroin(e)",
+    "year": 2017,
+    "language": "English",
+    "runtime": 39,
+    "director": "Elaine McMillion Sheldon",
+    "score": 13.1
+   },
+   "issues": [
+    "only 39 min long"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 475345,
+     "imdbId": "tt7389366",
+     "title": "Heroin(e)",
+     "year": 2017,
+     "language": "English",
+     "runtime": 39,
+     "director": "Elaine McMillion Sheldon",
+     "score": 13.1
+    }
+   ]
+  },
+  {
+   "key": "Kesari|2023",
+   "name": "Kesari",
+   "pinned": false,
+   "logged": {
+    "language": "Hindi",
+    "year": null,
+    "firstWatched": "2019-05-23"
+   },
+   "current": {
+    "tmdbId": 1298061,
+    "imdbId": "tt28510734",
+    "title": "The King",
+    "year": 2023,
+    "language": "Yoruba",
+    "runtime": 101,
+    "director": "Ibrahim Yekini Itele, Tope Adebayo",
+    "score": 2
+   },
+   "issues": [
+    "released 2023-08-25, after it was watched (2019-05-23)",
+    "in Yoruba, logged as Hindi"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 498448,
+    "imdbId": "tt6264938",
+    "title": "Kesari",
+    "year": 2019,
+    "language": "Hindi",
+    "runtime": 151,
+    "director": "Anurag Singh",
+    "score": 11.1,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 1519875,
+     "imdbId": "tt0268360",
+     "title": "Hind Kesari",
+     "year": 1935,
+     "language": "Hindi",
+     "runtime": 141,
+     "director": "Homi Wadia",
+     "score": 9.2
+    },
+    {
+     "tmdbId": 1462447,
+     "imdbId": null,
+     "title": "Kesari Chapter 3",
+     "year": 0,
+     "language": "Hindi",
+     "runtime": 0,
+     "director": "",
+     "score": 7
+    },
+    {
+     "tmdbId": 1137339,
+     "imdbId": "tt3562110",
+     "title": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+     "year": 2025,
+     "language": "Hindi",
+     "runtime": 135,
+     "director": "Karan Singh Tyagi",
+     "score": 5.8
+    }
+   ]
+  },
+  {
+   "key": "Last Summer|2021",
+   "name": "Last Summer",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": null,
+    "firstWatched": "2019-06-02"
+   },
+   "current": {
+    "tmdbId": 785537,
+    "imdbId": "tt13067004",
+    "title": "Last Summer",
+    "year": 2021,
+    "language": "Turkish",
+    "runtime": 101,
+    "director": "Ozan Açıktan",
+    "score": 3.9
+   },
+   "issues": [
+    "released 2021-07-09, after it was watched (2019-06-02)",
+    "in Turkish, logged as English"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 38096,
+    "imdbId": "tt0064573",
+    "title": "Last Summer",
+    "year": 1969,
+    "language": "English",
+    "runtime": 95,
+    "director": "Frank Perry",
+    "score": 10.9,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 3597,
+     "imdbId": "tt0119345",
+     "title": "I Know What You Did Last Summer",
+     "year": 1997,
+     "language": "English",
+     "runtime": 102,
+     "director": "Jim Gillespie",
+     "score": 10.8
+    },
+    {
+     "tmdbId": 502292,
+     "imdbId": "tt7957694",
+     "title": "The Last Summer",
+     "year": 2019,
+     "language": "English",
+     "runtime": 109,
+     "director": "William Bindley",
+     "score": 10.6
+    },
+    {
+     "tmdbId": 3600,
+     "imdbId": "tt0130018",
+     "title": "I Still Know What You Did Last Summer",
+     "year": 1998,
+     "language": "English",
+     "runtime": 100,
+     "director": "Danny Cannon",
+     "score": 10.6
+    }
+   ]
+  },
+  {
+   "key": "Lover|2024",
+   "name": "Lover",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2024,
+    "firstWatched": "2024-04-02"
+   },
+   "current": {
+    "tmdbId": 972355,
+    "imdbId": "tt19367094",
+    "title": "The Art of Understanding Lover",
+    "year": 2024,
+    "language": "Indonesian",
+    "runtime": 91,
+    "director": "Jeihan Angga",
+    "score": 6.3
+   },
+   "issues": [
+    "released 2024-09-05, after it was watched (2024-04-02)",
+    "in Indonesian, logged as Tamil"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 1219158,
+    "imdbId": "tt28566478",
+    "title": "Lover",
+    "year": 2024,
+    "language": "Tamil",
+    "runtime": 145,
+    "director": "Prabhuram Vyas",
+    "score": 14.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 1229958,
+     "imdbId": "tt30852970",
+     "title": "Lover, Stalker, Killer",
+     "year": 2024,
+     "language": "English",
+     "runtime": 90,
+     "director": "Sam Hobkinson",
+     "score": 11.1
+    },
+    {
+     "tmdbId": 1160340,
+     "imdbId": "tt23897308",
+     "title": "Kill Your Lover",
+     "year": 2023,
+     "language": "English",
+     "runtime": 77,
+     "director": "Alix Austin, Keir Siewert",
+     "score": 9.6
+    },
+    {
+     "tmdbId": 10995,
+     "imdbId": "tt0101316",
+     "title": "The Lover",
+     "year": 1992,
+     "language": "French",
+     "runtime": 115,
+     "director": "Jean-Jacques Annaud",
+     "score": 7.5
+    }
+   ]
+  },
+  {
+   "key": "Ludo|2019",
+   "name": "Ludo",
+   "pinned": false,
+   "logged": {
+    "language": "Hindi",
+    "year": 2020,
+    "firstWatched": "2020-12-16"
+   },
+   "current": {
+    "tmdbId": 718697,
+    "imdbId": "tt10112128",
+    "title": "Ludo",
+    "year": 2019,
+    "language": "English",
+    "runtime": 10,
+    "director": "Shieladitya Moulik",
+    "score": 8.3
+   },
+   "issues": [
+    "only 10 min long",
+    "in English, logged as Hindi"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 658412,
+    "imdbId": "tt7212754",
+    "title": "Ludo",
+    "year": 2020,
+    "language": "Hindi",
+    "runtime": 150,
+    "director": "Anurag Basu",
+    "score": 15.1,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 897829,
+     "imdbId": "tt11090214",
+     "title": "Ludovico Einaudi: Apple Music Live from the Steve Jobs Theater",
+     "year": 2019,
+     "language": "English",
+     "runtime": 70,
+     "director": "Paul Dugdale",
+     "score": 9
+    },
+    {
+     "tmdbId": 718697,
+     "imdbId": "tt10112128",
+     "title": "Ludo",
+     "year": 2019,
+     "language": "English",
+     "runtime": 10,
+     "director": "Shieladitya Moulik",
+     "score": 8.3
+    },
+    {
+     "tmdbId": 349138,
+     "imdbId": "tt3724898",
+     "title": "Ludo",
+     "year": 2015,
+     "language": "Bangla",
+     "runtime": 90,
+     "director": "Qaushiq Mukherjee, Nikon Basu",
+     "score": 7.9
+    }
+   ]
+  },
+  {
+   "key": "Navarasa|2016",
+   "name": "Navarasa",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2021,
+    "firstWatched": "2021-08-07"
+   },
+   "current": {
+    "tmdbId": 382730,
+    "imdbId": "tt5500928",
+    "title": "Navarasa Thilagam",
+    "year": 2016,
+    "language": "Tamil",
+    "runtime": 149,
+    "director": "Kamran",
+    "score": 9.2
+   },
+   "issues": [
+    "from 2016, logged as 2021"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 382730,
+     "imdbId": "tt5500928",
+     "title": "Navarasa Thilagam",
+     "year": 2016,
+     "language": "Tamil",
+     "runtime": 149,
+     "director": "Kamran",
+     "score": 9.2
+    },
+    {
+     "tmdbId": 549541,
+     "imdbId": "tt8737640",
+     "title": "Nartanasala",
+     "year": 2018,
+     "language": "Telugu",
+     "runtime": 115,
+     "director": "Srinivas Chakravarthi",
+     "score": 6.5
+    }
+   ]
+  },
+  {
+   "key": "Petta|2024",
+   "name": "Petta",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": null,
+    "firstWatched": "2019-03-03"
+   },
+   "current": {
+    "tmdbId": 1317591,
+    "imdbId": "tt26887171",
+    "title": "Petta Rap",
+    "year": 2024,
+    "language": "Tamil",
+    "runtime": 133,
+    "director": "SJ Sinu",
+    "score": 5.2
+   },
+   "issues": [
+    "released 2024-09-27, after it was watched (2019-03-03)"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 534993,
+    "imdbId": "tt8959820",
+    "title": "Petta",
+    "year": 2019,
+    "language": "Tamil",
+    "runtime": 172,
+    "director": "Karthik Subbaraj",
+    "score": 11,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 260439,
+     "imdbId": "tt3474468",
+     "title": "Bangaru Kodipetta",
+     "year": 2014,
+     "language": "Telugu",
+     "runtime": 179,
+     "director": "Pippalla Raj",
+     "score": 6.2
+    },
+    {
+     "tmdbId": 994562,
+     "imdbId": "tt0262219",
+     "title": "Akka Pettanam Chelleli Kapuram",
+     "year": 1993,
+     "language": "Telugu",
+     "runtime": 134,
+     "director": "Dasari Narayana Rao",
+     "score": 6.2
+    },
+    {
+     "tmdbId": 1317591,
+     "imdbId": "tt26887171",
+     "title": "Petta Rap",
+     "year": 2024,
+     "language": "Tamil",
+     "runtime": 133,
+     "director": "SJ Sinu",
+     "score": 5.2
+    }
+   ]
+  },
+  {
+   "key": "Photograph|2018",
+   "name": "Photograph",
+   "pinned": false,
+   "logged": {
+    "language": "Hindi",
+    "year": null,
+    "firstWatched": "2019-06-14"
+   },
+   "current": {
+    "tmdbId": 596610,
+    "imdbId": "tt8901498",
+    "title": "Photograph",
+    "year": 2018,
+    "language": "English",
+    "runtime": 7,
+    "director": "Emeara",
+    "score": 5.3
+   },
+   "issues": [
+    "only 7 min long",
+    "in English, logged as Hindi"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 514586,
+    "imdbId": "tt7778680",
+    "title": "Photograph",
+    "year": 2019,
+    "language": "Hindi",
+    "runtime": 111,
+    "director": "Ritesh Batra",
+    "score": 11,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 77363,
+     "imdbId": "tt1067224",
+     "title": "The Photograph",
+     "year": 2007,
+     "language": "Indonesian",
+     "runtime": 94,
+     "director": "Nan Achnas",
+     "score": 6.6
+    },
+    {
+     "tmdbId": 178680,
+     "imdbId": "tt0222271",
+     "title": "Photograph",
+     "year": 1896,
+     "language": "xx",
+     "runtime": 1,
+     "director": "Louis Lumière",
+     "score": 5.8
+    },
+    {
+     "tmdbId": 1187064,
+     "imdbId": null,
+     "title": "Photograph",
+     "year": 2016,
+     "language": "English",
+     "runtime": 1,
+     "director": "Seán Leahy",
+     "score": 5.2
+    }
+   ]
+  },
+  {
+   "key": "Stolen|2023",
+   "name": "Stolen",
+   "pinned": false,
+   "logged": {
+    "language": "Hindi",
+    "year": 2025,
+    "firstWatched": "2025-06-12"
+   },
+   "current": {
+    "tmdbId": 1156202,
+    "imdbId": "tt28494851",
+    "title": "Stolen",
+    "year": 2023,
+    "language": "Hindi",
+    "runtime": 94,
+    "director": "Karan Tejpal",
+    "score": 10.8
+   },
+   "issues": [
+    "from 2023, logged as 2025"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1156202,
+     "imdbId": "tt28494851",
+     "title": "Stolen",
+     "year": 2023,
+     "language": "Hindi",
+     "runtime": 94,
+     "director": "Karan Tejpal",
+     "score": 10.8
+    },
+    {
+     "tmdbId": 1509550,
+     "imdbId": "tt37578568",
+     "title": "Stolen Lives",
+     "year": 2025,
+     "language": "English",
+     "runtime": 105,
+     "director": "Mark McLoughlin",
+     "score": 10
+    },
+    {
+     "tmdbId": 1479030,
+     "imdbId": null,
+     "title": "Stolen",
+     "year": 2025,
+     "language": "English",
+     "runtime": 18,
+     "director": "Areeb Zuberi, Clark Baird",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "key": "The Batman|2022",
+   "name": "The Batman",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2022,
+    "firstWatched": "2022-04-20"
+   },
+   "current": {
+    "tmdbId": 886396,
+    "imdbId": "tt21197740",
+    "title": "Batman and Superman: Battle of the Super Sons",
+    "year": 2022,
+    "language": "English",
+    "runtime": 80,
+    "director": "Matt Peters",
+    "score": 10.3
+   },
+   "issues": [
+    "released 2022-10-17, after it was watched (2022-04-20)"
+   ],
+   "strong": true,
+   "suggestion": {
+    "tmdbId": 414906,
+    "imdbId": "tt1877830",
+    "title": "The Batman",
+    "year": 2022,
+    "language": "English",
+    "runtime": 177,
+    "director": "Matt Reeves",
+    "score": 16,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 736074,
+     "imdbId": "tt14402926",
+     "title": "Batman: The Long Halloween, Part Two",
+     "year": 2021,
+     "language": "English",
+     "runtime": 88,
+     "director": "Chris Palmer",
+     "score": 13.4
+    },
+    {
+     "tmdbId": 736073,
+     "imdbId": "tt14324650",
+     "title": "Batman: The Long Halloween, Part One",
+     "year": 2021,
+     "language": "English",
+     "runtime": 86,
+     "director": "Chris Palmer",
+     "score": 13.4
+    },
+    {
+     "tmdbId": 1784538,
+     "imdbId": null,
+     "title": "The Batman The Movie The Movie",
+     "year": 2022,
+     "language": "English",
+     "runtime": 3,
+     "director": "Žiga Šeruga",
+     "score": 11
+    }
+   ]
+  },
+  {
+   "key": "The Great Indian Kitchen|2021",
+   "name": "The Great Indian Kitchen",
+   "pinned": false,
+   "logged": {
+    "language": "Malayalam",
+    "year": 2021,
+    "firstWatched": "2021-01-31"
+   },
+   "current": {
+    "tmdbId": 786064,
+    "imdbId": "tt13299890",
+    "title": "The Great Indian Kitchen",
+    "year": 2022,
+    "language": "Malayalam",
+    "runtime": 100,
+    "director": "Jeo Baby",
+    "score": 9.7
+   },
+   "issues": [
+    "released 2022-07-08, after it was watched (2021-01-31)"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 786064,
+     "imdbId": "tt13299890",
+     "title": "The Great Indian Kitchen",
+     "year": 2022,
+     "language": "Malayalam",
+     "runtime": 100,
+     "director": "Jeo Baby",
+     "score": 9.7
+    }
+   ]
+  },
+  {
+   "key": "The Legend of Aang: The Last Airbender|2026",
+   "name": "The Legend of Aang: The Last Airbender",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2026,
+    "firstWatched": "2026-04-26"
+   },
+   "current": {
+    "tmdbId": 980431,
+    "imdbId": "tt18259538",
+    "title": "Avatar Aang: The Last Airbender",
+    "year": 2026,
+    "language": "English",
+    "runtime": 99,
+    "director": "Lauren Montgomery",
+    "score": 10.6
+   },
+   "issues": [
+    "released 2026-07-24, after it was watched (2026-04-26)"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 980431,
+     "imdbId": "tt18259538",
+     "title": "Avatar Aang: The Last Airbender",
+     "year": 2026,
+     "language": "English",
+     "runtime": 99,
+     "director": "Lauren Montgomery",
+     "score": 10.6
+    }
+   ]
+  },
+  {
+   "key": "The Odyssey: The Making of an Epic|2026",
+   "name": "The Odyssey: The Making of an Epic",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2026,
+    "firstWatched": "2026-07-25"
+   },
+   "current": {
+    "tmdbId": 1731494,
+    "imdbId": "tt43677301",
+    "title": "The Odyssey: The Making of an Epic",
+    "year": 2026,
+    "language": "English",
+    "runtime": 23,
+    "director": "",
+    "score": 12.7
+   },
+   "issues": [
+    "only 23 min long"
+   ],
+   "strong": true,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1731494,
+     "imdbId": "tt43677301",
+     "title": "The Odyssey: The Making of an Epic",
+     "year": 2026,
+     "language": "English",
+     "runtime": 23,
+     "director": "",
+     "score": 12.7
+    }
+   ]
+  },
+  {
+   "key": "Amelie|2001",
+   "name": "Amelie",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2001,
+    "firstWatched": "2021-04-03"
+   },
+   "current": {
+    "tmdbId": 194,
+    "imdbId": "tt0211915",
+    "title": "Amélie",
+    "year": 2001,
+    "language": "French",
+    "runtime": 122,
+    "director": "Jean-Pierre Jeunet",
+    "score": 12
+   },
+   "issues": [
+    "in French, logged as English"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 194,
+     "imdbId": "tt0211915",
+     "title": "Amélie",
+     "year": 2001,
+     "language": "French",
+     "runtime": 122,
+     "director": "Jean-Pierre Jeunet",
+     "score": 12
+    },
+    {
+     "tmdbId": 1602539,
+     "imdbId": null,
+     "title": "Inside the Making of - Amélie",
+     "year": 2001,
+     "language": "French",
+     "runtime": 13,
+     "director": "Jean-Pierre Jeunet",
+     "score": 8.2
+    },
+    {
+     "tmdbId": 76614,
+     "imdbId": "tt0469116",
+     "title": "Liebe Amelie",
+     "year": 2005,
+     "language": "German",
+     "runtime": 90,
+     "director": "Maris Pfeiffer",
+     "score": 6.3
+    }
+   ]
+  },
+  {
+   "key": "Ayogya|2018",
+   "name": "Ayogya",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": null,
+    "firstWatched": "2019-06-19"
+   },
+   "current": {
+    "tmdbId": 543413,
+    "imdbId": "tt8842764",
+    "title": "Ayogya",
+    "year": 2018,
+    "language": "Kannada",
+    "runtime": 155,
+    "director": "S. Mahesh Kumar",
+    "score": 7.3
+   },
+   "issues": [
+    "in Kannada, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 581104,
+    "imdbId": "tt9304360",
+    "title": "Ayogya",
+    "year": 2019,
+    "language": "Tamil",
+    "runtime": 150,
+    "director": "Venkat Mohan",
+    "score": 10.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 543413,
+     "imdbId": "tt8842764",
+     "title": "Ayogya",
+     "year": 2018,
+     "language": "Kannada",
+     "runtime": 155,
+     "director": "S. Mahesh Kumar",
+     "score": 7.3
+    },
+    {
+     "tmdbId": 1396778,
+     "imdbId": "tt34883341",
+     "title": "Ayogya 2",
+     "year": 2026,
+     "language": "Kannada",
+     "runtime": 152,
+     "director": "S. Mahesh Kumar",
+     "score": 2
+    }
+   ]
+  },
+  {
+   "key": "Black|2024",
+   "name": "Black",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2024,
+    "firstWatched": "2024-10-24"
+   },
+   "current": {
+    "tmdbId": 1249423,
+    "imdbId": "tt28131427",
+    "title": "Black Dog",
+    "year": 2024,
+    "language": "Chinese",
+    "runtime": 116,
+    "director": "Guan Hu",
+    "score": 11.2
+   },
+   "issues": [
+    "in Chinese, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1139817,
+     "imdbId": "tt28494829",
+     "title": "Officer Black Belt",
+     "year": 2024,
+     "language": "Korean",
+     "runtime": 108,
+     "director": "Jason Kim",
+     "score": 11.3
+    },
+    {
+     "tmdbId": 996154,
+     "imdbId": "tt15895490",
+     "title": "Black Lotus",
+     "year": 2023,
+     "language": "English",
+     "runtime": 93,
+     "director": "Todor Chapkanov",
+     "score": 10.2
+    },
+    {
+     "tmdbId": 505642,
+     "imdbId": "tt9114286",
+     "title": "Black Panther: Wakanda Forever",
+     "year": 2022,
+     "language": "English",
+     "runtime": 162,
+     "director": "Ryan Coogler",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "key": "Fukushima: A Nuclear Nightmare|2026",
+   "name": "Fukushima: A Nuclear Nightmare",
+   "pinned": false,
+   "logged": {
+    "language": "Japanese",
+    "year": 2026,
+    "firstWatched": "2026-03-16"
+   },
+   "current": {
+    "tmdbId": 1439660,
+    "imdbId": "tt35919514",
+    "title": "Fukushima: A Nuclear Nightmare",
+    "year": 2026,
+    "language": "English",
+    "runtime": 90,
+    "director": "James Jones, Megumi Inman",
+    "score": 11.8
+   },
+   "issues": [
+    "in English, logged as Japanese"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1439660,
+     "imdbId": "tt35919514",
+     "title": "Fukushima: A Nuclear Nightmare",
+     "year": 2026,
+     "language": "English",
+     "runtime": 90,
+     "director": "James Jones, Megumi Inman",
+     "score": 11.8
+    }
+   ]
+  },
+  {
+   "key": "Heidi|2015",
+   "name": "Heidi",
+   "pinned": false,
+   "logged": {
+    "language": "Swiss",
+    "year": 2015,
+    "firstWatched": "2020-11-09"
+   },
+   "current": {
+    "tmdbId": 365045,
+    "imdbId": "tt3700392",
+    "title": "Heidi",
+    "year": 2015,
+    "language": "German",
+    "runtime": 111,
+    "director": "Alain Gsponer",
+    "score": 12.3
+   },
+   "issues": [
+    "in German, logged as Swiss"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 365045,
+     "imdbId": "tt3700392",
+     "title": "Heidi",
+     "year": 2015,
+     "language": "German",
+     "runtime": 111,
+     "director": "Alain Gsponer",
+     "score": 12.3
+    },
+    {
+     "tmdbId": 1189160,
+     "imdbId": "tt4424818",
+     "title": "Heidi Slater",
+     "year": 2015,
+     "language": "English",
+     "runtime": 75,
+     "director": "Jean-Paul Bankes-Mercer",
+     "score": 10
+    },
+    {
+     "tmdbId": 28345,
+     "imdbId": "tt0028988",
+     "title": "Heidi",
+     "year": 1937,
+     "language": "English",
+     "runtime": 88,
+     "director": "Allan Dwan",
+     "score": 8.1
+    }
+   ]
+  },
+  {
+   "key": "June|2019",
+   "name": "June",
+   "pinned": false,
+   "logged": {
+    "language": "Malayalam",
+    "year": 2019,
+    "firstWatched": "2021-06-12"
+   },
+   "current": {
+    "tmdbId": 637613,
+    "imdbId": "tt11689428",
+    "title": "Endless June - Brazil’s New Political Culture",
+    "year": 2019,
+    "language": "Portuguese",
+    "runtime": 90,
+    "director": "Raul Mourão, Francisco Bosco",
+    "score": 10.2
+   },
+   "issues": [
+    "in Portuguese, logged as Malayalam"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 580896,
+    "imdbId": "tt8638640",
+    "title": "June",
+    "year": 2019,
+    "language": "Malayalam",
+    "runtime": 141,
+    "director": "Ahammed Khabeer",
+    "score": 14.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 536331,
+     "imdbId": "tt8885172",
+     "title": "April, May and June",
+     "year": 2019,
+     "language": "Dutch",
+     "runtime": 110,
+     "director": "Will Koopman",
+     "score": 10.8
+    },
+    {
+     "tmdbId": 814518,
+     "imdbId": "tt8870066",
+     "title": "June",
+     "year": 2019,
+     "language": "English",
+     "runtime": 9,
+     "director": "William Pisciotta",
+     "score": 9
+    },
+    {
+     "tmdbId": 1041788,
+     "imdbId": null,
+     "title": "June",
+     "year": 2020,
+     "language": "Cantonese",
+     "runtime": 8,
+     "director": "Chan Wai-lung",
+     "score": 8.2
+    }
+   ]
+  },
+  {
+   "key": "Kadal|2013",
+   "name": "Kadal",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2013,
+    "firstWatched": "2021-07-28"
+   },
+   "current": {
+    "tmdbId": 215968,
+    "imdbId": "tt3134214",
+    "title": "Kadal Kadannu Oru Maathukutty",
+    "year": 2013,
+    "language": "Malayalam",
+    "runtime": 133,
+    "director": "Ranjith",
+    "score": 10.5
+   },
+   "issues": [
+    "in Malayalam, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 147815,
+    "imdbId": "tt2344672",
+    "title": "Kadal",
+    "year": 2013,
+    "language": "Tamil",
+    "runtime": 164,
+    "director": "Mani Ratnam",
+    "score": 14.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 215968,
+     "imdbId": "tt3134214",
+     "title": "Kadal Kadannu Oru Maathukutty",
+     "year": 2013,
+     "language": "Malayalam",
+     "runtime": 133,
+     "director": "Ranjith",
+     "score": 10.5
+    },
+    {
+     "tmdbId": 507462,
+     "imdbId": "tt0255286",
+     "title": "Kadal",
+     "year": 1968,
+     "language": "Malayalam",
+     "runtime": 127,
+     "director": "M. Krishnan Nair",
+     "score": 7.2
+    },
+    {
+     "tmdbId": 1612649,
+     "imdbId": "tt11697348",
+     "title": "Kattu Kadal Athirukal",
+     "year": 2020,
+     "language": "Malayalam",
+     "runtime": 120,
+     "director": "Samad Mankada",
+     "score": 6
+    }
+   ]
+  },
+  {
+   "key": "KD|2018",
+   "name": "KD",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2019,
+    "firstWatched": "2021-06-06"
+   },
+   "current": {
+    "tmdbId": 551859,
+    "imdbId": "tt8103460",
+    "title": "The Secret of the Two Headed Dragon",
+    "year": 2018,
+    "language": "Czech",
+    "runtime": 100,
+    "director": "Dušan Rapoš",
+    "score": 9.5
+   },
+   "issues": [
+    "in Czech, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 589964,
+    "imdbId": "tt8747560",
+    "title": "K. D.",
+    "year": 2019,
+    "language": "Tamil",
+    "runtime": 119,
+    "director": "Madhumita",
+    "score": 13.5,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 633132,
+     "imdbId": "tt11881462",
+     "title": "Jiří Bělohlávek: But I just love conducting so much",
+     "year": 2019,
+     "language": "Czech",
+     "runtime": 106,
+     "director": "Roman Vávra",
+     "score": 10
+    },
+    {
+     "tmdbId": 551859,
+     "imdbId": "tt8103460",
+     "title": "The Secret of the Two Headed Dragon",
+     "year": 2018,
+     "language": "Czech",
+     "runtime": 100,
+     "director": "Dušan Rapoš",
+     "score": 9.5
+    },
+    {
+     "tmdbId": 723855,
+     "imdbId": null,
+     "title": "k.d. lang - Ingénue Redux - Live From the Majestic Theatre",
+     "year": 2018,
+     "language": "English",
+     "runtime": 103,
+     "director": "Daniel E. Catullo",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "key": "Leon: The Professional|1994",
+   "name": "Leon: The Professional",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 1994,
+    "firstWatched": "2021-02-09"
+   },
+   "current": {
+    "tmdbId": 101,
+    "imdbId": "tt0110413",
+    "title": "Léon: The Professional",
+    "year": 1994,
+    "language": "French",
+    "runtime": 111,
+    "director": "Luc Besson",
+    "score": 12
+   },
+   "issues": [
+    "in French, logged as English"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 101,
+     "imdbId": "tt0110413",
+     "title": "Léon: The Professional",
+     "year": 1994,
+     "language": "French",
+     "runtime": 111,
+     "director": "Luc Besson",
+     "score": 12
+    }
+   ]
+  },
+  {
+   "key": "Lokah: Chapter 1 - Chandra|2025",
+   "name": "Lokah: Chapter 1 - Chandra",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2025,
+    "firstWatched": "2025-08-30"
+   },
+   "current": {
+    "tmdbId": 1290190,
+    "imdbId": "tt33372494",
+    "title": "Lokah Chapter 1: Chandra",
+    "year": 2025,
+    "language": "Malayalam",
+    "runtime": 151,
+    "director": "Dominic Arun",
+    "score": 12
+   },
+   "issues": [
+    "in Malayalam, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1290190,
+     "imdbId": "tt33372494",
+     "title": "Lokah Chapter 1: Chandra",
+     "year": 2025,
+     "language": "Malayalam",
+     "runtime": 151,
+     "director": "Dominic Arun",
+     "score": 12
+    }
+   ]
+  },
+  {
+   "key": "Master|2021",
+   "name": "Master",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2021,
+    "firstWatched": "2021-01-29"
+   },
+   "current": {
+    "tmdbId": 758902,
+    "imdbId": "tt12151820",
+    "title": "The Yin Yang Master",
+    "year": 2021,
+    "language": "Chinese",
+    "runtime": 113,
+    "director": "Li Weiran",
+    "score": 11
+   },
+   "issues": [
+    "in Chinese, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 626392,
+    "imdbId": "tt10579952",
+    "title": "Master",
+    "year": 2021,
+    "language": "Tamil",
+    "runtime": 179,
+    "director": "Lokesh Kanagaraj",
+    "score": 15.1,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 758902,
+     "imdbId": "tt12151820",
+     "title": "The Yin Yang Master",
+     "year": 2021,
+     "language": "Chinese",
+     "runtime": 113,
+     "director": "Li Weiran",
+     "score": 11
+    },
+    {
+     "tmdbId": 68722,
+     "imdbId": "tt1560747",
+     "title": "The Master",
+     "year": 2012,
+     "language": "English",
+     "runtime": 137,
+     "director": "Paul Thomas Anderson",
+     "score": 7.8
+    },
+    {
+     "tmdbId": 11230,
+     "imdbId": "tt0080179",
+     "title": "Drunken Master",
+     "year": 1978,
+     "language": "Cantonese",
+     "runtime": 111,
+     "director": "Yuen Woo-ping",
+     "score": 7.5
+    }
+   ]
+  },
+  {
+   "key": "Monster|2003",
+   "name": "Monster",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": null,
+    "firstWatched": "2019-06-23"
+   },
+   "current": {
+    "tmdbId": 504,
+    "imdbId": "tt0340855",
+    "title": "Monster",
+    "year": 2003,
+    "language": "English",
+    "runtime": 109,
+    "director": "Patty Jenkins",
+    "score": 8.7
+   },
+   "issues": [
+    "in English, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 504,
+     "imdbId": "tt0340855",
+     "title": "Monster",
+     "year": 2003,
+     "language": "English",
+     "runtime": 109,
+     "director": "Patty Jenkins",
+     "score": 8.7
+    },
+    {
+     "tmdbId": 258230,
+     "imdbId": "tt3416532",
+     "title": "A Monster Calls",
+     "year": 2016,
+     "language": "English",
+     "runtime": 108,
+     "director": "J. A. Bayona",
+     "score": 7.8
+    },
+    {
+     "tmdbId": 303858,
+     "imdbId": "tt2241351",
+     "title": "Money Monster",
+     "year": 2016,
+     "language": "English",
+     "runtime": 99,
+     "director": "Jodie Foster",
+     "score": 7.8
+    }
+   ]
+  },
+  {
+   "key": "Neram|2013",
+   "name": "Neram",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2013,
+    "firstWatched": "2020-07-23"
+   },
+   "current": {
+    "tmdbId": 190742,
+    "imdbId": "tt2922382",
+    "title": "Neram",
+    "year": 2013,
+    "language": "Malayalam",
+    "runtime": 116,
+    "director": "Alphonse Puthren",
+    "score": 11.9
+   },
+   "issues": [
+    "in Malayalam, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 190742,
+     "imdbId": "tt2922382",
+     "title": "Neram",
+     "year": 2013,
+     "language": "Malayalam",
+     "runtime": 116,
+     "director": "Alphonse Puthren",
+     "score": 11.9
+    },
+    {
+     "tmdbId": 98904,
+     "imdbId": "tt10127926",
+     "title": "Adhe Neram Adhe Idam",
+     "year": 2009,
+     "language": "Tamil",
+     "runtime": 145,
+     "director": "M.Prabhu",
+     "score": 9
+    },
+    {
+     "tmdbId": 78392,
+     "imdbId": null,
+     "title": "Udhaya Neram",
+     "year": 2011,
+     "language": "Tamil",
+     "runtime": 0,
+     "director": "Gowri Manohar N G",
+     "score": 7
+    }
+   ]
+  },
+  {
+   "key": "Past Lives|2023",
+   "name": "Past Lives",
+   "pinned": false,
+   "logged": {
+    "language": "Korean",
+    "year": 2023,
+    "firstWatched": "2024-04-04"
+   },
+   "current": {
+    "tmdbId": 666277,
+    "imdbId": "tt13238346",
+    "title": "Past Lives",
+    "year": 2023,
+    "language": "English",
+    "runtime": 106,
+    "director": "Celine Song",
+    "score": 12.7
+   },
+   "issues": [
+    "in English, logged as Korean"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 666277,
+     "imdbId": "tt13238346",
+     "title": "Past Lives",
+     "year": 2023,
+     "language": "English",
+     "runtime": 106,
+     "director": "Celine Song",
+     "score": 12.7
+    },
+    {
+     "tmdbId": 1164820,
+     "imdbId": null,
+     "title": "Past Lives",
+     "year": 2023,
+     "language": "Filipino",
+     "runtime": 15,
+     "director": "Earl Justine Ogapong",
+     "score": 9
+    },
+    {
+     "tmdbId": 38368,
+     "imdbId": "tt1588895",
+     "title": "Uncle Boonmee Who Can Recall His Past Lives",
+     "year": 2010,
+     "language": "Thai",
+     "runtime": 114,
+     "director": "Apichatpong Weerasethakul",
+     "score": 7.3
+    }
+   ]
+  },
+  {
+   "key": "Police Destination Oasis|1981",
+   "name": "Police Destination Oasis",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 1981,
+    "firstWatched": "2025-09-07"
+   },
+   "current": {
+    "tmdbId": 167066,
+    "imdbId": "tt0082833",
+    "title": "Police Destination Oasis",
+    "year": 1981,
+    "language": "French",
+    "runtime": 94,
+    "director": "José Jara",
+    "score": 11.5
+   },
+   "issues": [
+    "in French, logged as English"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 167066,
+     "imdbId": "tt0082833",
+     "title": "Police Destination Oasis",
+     "year": 1981,
+     "language": "French",
+     "runtime": 94,
+     "director": "José Jara",
+     "score": 11.5
+    }
+   ]
+  },
+  {
+   "key": "Rental Family|2025",
+   "name": "Rental Family",
+   "pinned": false,
+   "logged": {
+    "language": "Japanese",
+    "year": 2025,
+    "firstWatched": "2026-01-16"
+   },
+   "current": {
+    "tmdbId": 1208348,
+    "imdbId": "tt14142060",
+    "title": "Rental Family",
+    "year": 2025,
+    "language": "English",
+    "runtime": 110,
+    "director": "Hikari",
+    "score": 12.5
+   },
+   "issues": [
+    "in English, logged as Japanese"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1208348,
+     "imdbId": "tt14142060",
+     "title": "Rental Family",
+     "year": 2025,
+     "language": "English",
+     "runtime": 110,
+     "director": "Hikari",
+     "score": 12.5
+    },
+    {
+     "tmdbId": 644476,
+     "imdbId": null,
+     "title": "Rental Family",
+     "year": 2018,
+     "language": "Japanese",
+     "runtime": 83,
+     "director": "Taichiro Natsume",
+     "score": 10
+    },
+    {
+     "tmdbId": 1499673,
+     "imdbId": null,
+     "title": "Rental Family",
+     "year": 2026,
+     "language": "Japanese",
+     "runtime": 89,
+     "director": "Ryunosuke Kosaka",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "key": "Revenge|2018",
+   "name": "Revenge",
+   "pinned": false,
+   "logged": {
+    "language": "French",
+    "year": 2017,
+    "firstWatched": "2025-10-27"
+   },
+   "current": {
+    "tmdbId": 533274,
+    "imdbId": "tt8499212",
+    "title": "Stalked by My Doctor: Patient's Revenge",
+    "year": 2018,
+    "language": "English",
+    "runtime": 88,
+    "director": "Doug Campbell",
+    "score": 9.7
+   },
+   "issues": [
+    "in English, logged as French"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 467938,
+    "imdbId": "tt6738136",
+    "title": "Revenge",
+    "year": 2017,
+    "language": "French",
+    "runtime": 108,
+    "director": "Coralie Fargeat",
+    "score": 15.7,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 455531,
+     "imdbId": "tt3982768",
+     "title": "Revenge",
+     "year": 2017,
+     "language": "French",
+     "runtime": 80,
+     "director": "Stéphane Roquet",
+     "score": 14.6
+    },
+    {
+     "tmdbId": 449207,
+     "imdbId": "tt6334074",
+     "title": "Revenge",
+     "year": 2017,
+     "language": "Filipino",
+     "runtime": 138,
+     "director": "Rommel Ricafort",
+     "score": 11.4
+    },
+    {
+     "tmdbId": 489634,
+     "imdbId": "tt7222296",
+     "title": "Revenge Girl",
+     "year": 2017,
+     "language": "Japanese",
+     "runtime": 110,
+     "director": "Koichiro Miki",
+     "score": 10.7
+    }
+   ]
+  },
+  {
+   "key": "Snowpiercer|2013",
+   "name": "Snowpiercer",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": 2013,
+    "firstWatched": "2022-05-04"
+   },
+   "current": {
+    "tmdbId": 110415,
+    "imdbId": "tt1706620",
+    "title": "Snowpiercer",
+    "year": 2013,
+    "language": "Korean",
+    "runtime": 127,
+    "director": "Bong Joon Ho",
+    "score": 13
+   },
+   "issues": [
+    "in Korean, logged as English"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 110415,
+     "imdbId": "tt1706620",
+     "title": "Snowpiercer",
+     "year": 2013,
+     "language": "Korean",
+     "runtime": 127,
+     "director": "Bong Joon Ho",
+     "score": 13
+    },
+    {
+     "tmdbId": 612154,
+     "imdbId": null,
+     "title": "Snowpiercer International Special Animation",
+     "year": 2013,
+     "language": "Korean",
+     "runtime": 5,
+     "director": "Se-Yun Ko",
+     "score": 8.2
+    }
+   ]
+  },
+  {
+   "key": "The Professor|2018",
+   "name": "The Professor",
+   "pinned": false,
+   "logged": {
+    "language": "English",
+    "year": null,
+    "firstWatched": "2019-05-31"
+   },
+   "current": {
+    "tmdbId": 525021,
+    "imdbId": "tt8415152",
+    "title": "Aldo Moro - il Professore",
+    "year": 2018,
+    "language": "Italian",
+    "runtime": 94,
+    "director": "Francesco Miccichè",
+    "score": 6.6
+   },
+   "issues": [
+    "in Italian, logged as English"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 467956,
+    "imdbId": "tt6865690",
+    "title": "The Professor",
+    "year": 2019,
+    "language": "English",
+    "runtime": 90,
+    "director": "Wayne Roberts",
+    "score": 11.6,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 9327,
+     "imdbId": "tt0117218",
+     "title": "The Nutty Professor",
+     "year": 1996,
+     "language": "English",
+     "runtime": 95,
+     "director": "Tom Shadyac",
+     "score": 10.8
+    },
+    {
+     "tmdbId": 411728,
+     "imdbId": "tt5932728",
+     "title": "The Professor and the Madman",
+     "year": 2019,
+     "language": "English",
+     "runtime": 124,
+     "director": "Farhad Safinia",
+     "score": 10.6
+    },
+    {
+     "tmdbId": 12107,
+     "imdbId": "tt0144528",
+     "title": "Nutty Professor II: The Klumps",
+     "year": 2000,
+     "language": "English",
+     "runtime": 107,
+     "director": "Peter Segal",
+     "score": 10.6
+    }
+   ]
+  },
+  {
+   "key": "Veera Dheera Sooran: Part 2|2025",
+   "name": "Veera Dheera Sooran: Part 2",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2025,
+    "firstWatched": "2025-04-03"
+   },
+   "current": {
+    "tmdbId": 1198208,
+    "imdbId": "tt29606499",
+    "title": "Veera Dheera Sooran: Part 2",
+    "year": 2025,
+    "language": "Hindi",
+    "runtime": 162,
+    "director": "S. U. Arunkumar",
+    "score": 11.8
+   },
+   "issues": [
+    "in Hindi, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 1198208,
+     "imdbId": "tt29606499",
+     "title": "Veera Dheera Sooran: Part 2",
+     "year": 2025,
+     "language": "Hindi",
+     "runtime": 162,
+     "director": "S. U. Arunkumar",
+     "score": 11.8
+    }
+   ]
+  },
+  {
+   "key": "Writer|2021",
+   "name": "Writer",
+   "pinned": false,
+   "logged": {
+    "language": "Tamil",
+    "year": 2021,
+    "firstWatched": "2022-02-12"
+   },
+   "current": {
+    "tmdbId": 611698,
+    "imdbId": "tt9685342",
+    "title": "A Writer's Odyssey",
+    "year": 2021,
+    "language": "Chinese",
+    "runtime": 130,
+    "director": "Lu Yang",
+    "score": 11.3
+   },
+   "issues": [
+    "in Chinese, logged as Tamil"
+   ],
+   "strong": false,
+   "suggestion": {
+    "tmdbId": 874207,
+    "imdbId": "tt14452368",
+    "title": "Writer",
+    "year": 2021,
+    "language": "Tamil",
+    "runtime": 150,
+    "director": "Franklin Jacob",
+    "score": 14.3,
+    "problems": []
+   },
+   "alternatives": [
+    {
+     "tmdbId": 611698,
+     "imdbId": "tt9685342",
+     "title": "A Writer's Odyssey",
+     "year": 2021,
+     "language": "Chinese",
+     "runtime": 130,
+     "director": "Lu Yang",
+     "score": 11.3
+    },
+    {
+     "tmdbId": 891018,
+     "imdbId": "tt14063278",
+     "title": "The Writer",
+     "year": 2021,
+     "language": "English",
+     "runtime": 6,
+     "director": "Margaret M. MacDonald",
+     "score": 8
+    },
+    {
+     "tmdbId": 1754438,
+     "imdbId": null,
+     "title": "The Writer",
+     "year": 2021,
+     "language": "English",
+     "runtime": 7,
+     "director": "Joel Nnogo, Blessing Okoh",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "key": "You are the apple of my eye|2011",
+   "name": "You are the apple of my eye",
+   "pinned": false,
+   "logged": {
+    "language": "Taiwanese",
+    "year": 2011,
+    "firstWatched": "2019-09-07"
+   },
+   "current": {
+    "tmdbId": 84111,
+    "imdbId": "tt2036416",
+    "title": "You Are the Apple of My Eye",
+    "year": 2011,
+    "language": "Chinese",
+    "runtime": 109,
+    "director": "Giddens Ko",
+    "score": 12.2
+   },
+   "issues": [
+    "in Chinese, logged as Taiwanese"
+   ],
+   "strong": false,
+   "suggestion": null,
+   "alternatives": [
+    {
+     "tmdbId": 84111,
+     "imdbId": "tt2036416",
+     "title": "You Are the Apple of My Eye",
+     "year": 2011,
+     "language": "Chinese",
+     "runtime": 109,
+     "director": "Giddens Ko",
+     "score": 12.2
+    },
+    {
+     "tmdbId": 1290182,
+     "imdbId": "tt33381920",
+     "title": "You Are the Apple of My Eye",
+     "year": 2025,
+     "language": "Korean",
+     "runtime": 102,
+     "director": "Cho Young-myoung",
+     "score": 3.9
+    }
+   ]
+  }
+ ]
+}
