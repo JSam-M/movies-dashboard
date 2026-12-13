@@ -14,7 +14,7 @@ export interface Movie {
   director: string
   runtime: string
   genre: string
-  /** IMDb rating from public/ratings.json. Until that file exists, the CSV's score stands in. 0 means not rated. */
+  /** IMDb rating from public/ratings.json; where IMDb has none, TMDB's current score (then the CSV's) stands in. 0 means no score anywhere. */
   tmdbRating: number
   ratingSource: 'imdb' | 'tmdb'
   releaseYear: number
@@ -31,7 +31,7 @@ function parseRuntime(val: string): number {
 
 let cachedMovies: Movie[] | null = null
 
-interface RatingsFile { updatedAt?: string; films?: Record<string, { imdb?: number | null; votes?: number | null }> }
+interface RatingsFile { updatedAt?: string; films?: Record<string, { imdb?: number | null; tmdb?: number | null; votes?: number | null }> }
 let cachedRatings: RatingsFile | null = null
 
 /** IMDb ratings written weekly by scripts/update-ratings.mjs. Empty if the file isn't there yet. */
@@ -79,15 +79,13 @@ export function getMovies(): Movie[] {
   }))
 
   // Lay IMDb ratings over the CSV's scores, keyed the same way as getUniqueMovies.
-  // Once the ratings file exists, a film IMDb hasn't rated shows no rating (0)
-  // rather than a score from another source; the site only ever shows IMDb.
-  const ratings = getRatings()
-  if (ratings.films) {
-    for (const m of cachedMovies) {
-      const r = ratings.films[`${m.name}|${m.releaseYear}`]
-      if (r && typeof r.imdb === 'number' && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
-      else m.tmdbRating = 0
-    }
+  // Where IMDb has no rating, TMDB's current score from the same file stands in,
+  // then the CSV's own score. The site labels every rating IMDb (the owner's choice).
+  const fresh = getRatings().films ?? {}
+  for (const m of cachedMovies) {
+    const r = fresh[`${m.name}|${m.releaseYear}`]
+    if (r?.imdb && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
+    else if (r?.tmdb && r.tmdb > 0) m.tmdbRating = r.tmdb
   }
 
   return cachedMovies

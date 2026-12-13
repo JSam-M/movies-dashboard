@@ -6,6 +6,12 @@
 //   2. OMDb returns the current IMDb rating for that id. One call per film,
 //      so ~900 a run, inside OMDb's free 1,000 a day.
 //
+//   3. Films IMDb hasn't rated get their current TMDB score instead, as a
+//      fallback the site shows in their place.
+//
+// data/imdb-ids.json pins the IMDb id for films the automatic lookup gets
+// wrong: { "Name|Release year": "tt1234567" }. Pinned ids always win.
+//
 // movies.csv belongs to the external updater and is never touched here;
 // lib/movies.ts lays these ratings over the CSV's TMDb_Rating column.
 //
@@ -22,6 +28,7 @@ const OMDB = process.env.OMDB_API_BASE || 'https://www.omdbapi.com/'
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const CSV = path.join(ROOT, 'public', 'movies.csv')
 const OUT = path.join(ROOT, 'public', 'ratings.json')
+const PINS = path.join(ROOT, 'data', 'imdb-ids.json')
 const CONCURRENCY = 6
 
 // Trim: a space pasted into a GitHub secret is easy to miss and breaks the key.
@@ -85,6 +92,13 @@ async function findImdbId(f) {
   return { tmdbId, imdbId: d.imdb_id || null }
 }
 
+/** TMDB's id and current score for an IMDb id, for the fallback. */
+async function tmdbByImdb(imdbId) {
+  const r = await tmdb(`/find/${imdbId}`, { external_source: 'imdb_id' })
+  const m = r.movie_results?.[0]
+  return m ? { tmdbId: m.id, tmdb: m.vote_average || null } : { tmdbId: null, tmdb: null }
+}
+
 const parseNum = s => { const n = parseFloat(String(s ?? '').replace(/,/g, '')); return Number.isFinite(n) ? n : null }
 
 // ---- Films on the list, keyed exactly as lib/movies.ts keys them ----
@@ -98,6 +112,15 @@ for (const r of rows) {
   if (!films.has(k)) films.set(k, { name: name.trim(), year, csvRating: parseFloat(r['TMDb_Rating']) || 0 })
 }
 
+// Pinned ids: keys starting with "_" are notes, not films.
+const pins = fs.existsSync(PINS)
+  ? Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(PINS, 'utf8'))).filter(([k]) => !k.startsWith('_')))
+  : {}
+for (const [k, id] of Object.entries(pins)) {
+  if (!films.has(k)) console.warn(`  Pinned film not on the list (check the name and year): ${k}`)
+  if (!/^tt\d+$/.test(id)) { console.error(`Pinned id for ${k} is not an IMDb id (tt followed by digits): ${id}`); process.exit(1) }
+}
+
 const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).films ?? {} : {}
 const next = {}
 const tally = { rated: 0, changed: 0, noImdbRating: 0, notFound: 0, failed: 0, kept: 0 }
@@ -109,20 +132,29 @@ async function worker() {
     const before = previous[k] ?? {}
     try {
       let { tmdbId, imdbId } = before
-      if (!imdbId) ({ tmdbId, imdbId } = await findImdbId(f))
+      const pin = pins[k]
+      if (pin && pin !== imdbId) ({ tmdbId, imdbId } = { ...(await tmdbByImdb(pin)), imdbId: pin })
+      else if (!imdbId) ({ tmdbId, imdbId } = await findImdbId(f))
 
       // No IMDb link on TMDB: fall back to OMDb's own title search, exact year only.
       const o = imdbId
         ? await omdb({ i: imdbId })
         : (f.year ? await omdb({ t: f.name, y: String(f.year), type: 'movie' }) : { Response: 'False' })
-      if (o.Response !== 'True') { tally.notFound++; if (tmdbId || imdbId) next[k] = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null }; continue }
+      const found = o.Response === 'True'
+      if (found) imdbId = imdbId || o.imdbID
+      const rating = found ? parseNum(o.imdbRating) : null
 
-      imdbId = imdbId || o.imdbID
-      const rating = parseNum(o.imdbRating)
-      const entry = { tmdbId: tmdbId ?? null, imdbId, imdb: rating, votes: parseNum(o.imdbVotes) }
-      next[k] = entry
-      if (rating == null) tally.noImdbRating++; else tally.rated++
-      if (before.imdb !== entry.imdb) tally.changed++
+      // No IMDb rating: keep TMDB's current score as the stand-in.
+      let tmdbScore = null
+      if (rating == null && tmdbId) tmdbScore = (await tmdb(`/movie/${tmdbId}`)).vote_average || null
+
+      const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
+      if (pin) entry.pinned = true
+      if (entry.tmdbId || entry.imdbId) next[k] = entry
+      if (!found) tally.notFound++
+      else if (rating == null) tally.noImdbRating++
+      else tally.rated++
+      if (before.imdb !== entry.imdb || before.tmdb !== entry.tmdb) tally.changed++
     } catch (e) {
       if (e.fatal) { console.error(e.message); process.exit(1) }
       if (previous[k]) { next[k] = previous[k]; tally.kept++ }   // keep the last good rating
@@ -135,7 +167,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, worker))
 
 console.log(
   `${films.size} films: ${tally.rated} rated on IMDb (${tally.changed} new or changed), ` +
-  `${tally.noImdbRating} on IMDb without a rating yet, ${tally.notFound} not found, ` +
+  `${tally.noImdbRating} on IMDb without a rating yet, ${tally.notFound} not found on IMDb, ${Object.keys(pins).length} pinned, ` +
   `${tally.kept} kept from last run after an error, ${tally.failed} failed.`,
 )
 if (omdbStopped) console.warn(`${omdbStopped}; films not reached keep their last rating and refresh next run.`)

@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 3 * * 1'   # Mondays, 03:17 UTC
   workflow_dispatch:       # "Run workflow" button on the Actions tab
+  push:                    # re-run when pinned IMDb ids change
+    branches: [main]
+    paths: [data/imdb-ids.json]
 
 permissions:
   contents: write

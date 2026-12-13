@@ -1,0 +1,4 @@
+{
+ "_how": "Pin a film's IMDb id when the weekly lookup matches the wrong film. Key: the film's Name|Release year exactly as in movies.csv. Value: the tt… code from the film's IMDb address (imdb.com/title/tt0068646/ → tt0068646). Saving this file on main re-runs the ratings job.",
+ "_example: The Godfather|1972": "tt0068646"
+}

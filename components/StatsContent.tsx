@@ -240,7 +240,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
   const refreshed = ratingsUpdated ? new Date(ratingsUpdated).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : null
   const ratingsIntro = `IMDb ratings for the films on the list, not my own.` +
     (refreshed ? ` Refreshed weekly, last on ${refreshed}.` : '') +
-    (unrated > 0 ? ` ${unrated} ${unrated === 1 ? "film isn't" : "films aren't"} rated on IMDb yet.` : '')
+    (unrated > 0 ? ` ${unrated} ${unrated === 1 ? "film has" : "films have"} no rating yet.` : '')
   const lead = [
     { value: movies.length.toLocaleString(), label: 'films on the list', href: '#section-catalogue' },
     { value: entries.length.toLocaleString(), label: 'viewings, counting rewatches', href: '#section-trends' },
