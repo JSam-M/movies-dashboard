@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import ThemeToggle from '@/components/ThemeToggle'
 
 interface Props {
-  current?: 'home' | 'stats'
+  current?: 'home' | 'series' | 'stats'
   onAbout: () => void
   children?: React.ReactNode   // page-specific action, e.g. the Filters toggle
 }
@@ -26,6 +26,7 @@ export default function SiteNav({ current, onAbout, children }: Props) {
 
         <nav aria-label="Main" className="flex items-center relative z-[1]">
           <Link href="/" className="nav-link hidden sm:inline-flex" aria-current={current === 'home' ? 'page' : undefined}>Collection</Link>
+          <Link href="/series" className="nav-link" aria-current={current === 'series' ? 'page' : undefined}>Series</Link>
           <Link href="/stats" className="nav-link" aria-current={current === 'stats' ? 'page' : undefined}>Stats</Link>
           <button type="button" onClick={onAbout} className="nav-link">About</button>
           {children}
