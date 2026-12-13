@@ -119,41 +119,18 @@
   {
    "key": "David|2024",
    "name": "David",
-   "pinned": false,
+   "pinned": true,
    "logged": {
     "language": "Tamil",
     "year": null,
     "firstWatched": "2019-04-28"
    },
-   "current": {
-    "tmdbId": 1339755,
-    "imdbId": "tt31123164",
-    "title": "David (For Now)",
-    "year": 2024,
-    "language": "Spanish",
-    "runtime": 15,
-    "director": "Humberto Flores Jáuregui",
-    "score": 0
-   },
+   "current": null,
    "issues": [
-    "released 2024-10-18, after it was watched (2019-04-28)",
-    "only 15 min long",
-    "in Spanish, logged as Tamil"
+    "no match found"
    ],
    "strong": true,
-   "suggestion": {
-    "tmdbId": 2734,
-    "imdbId": "tt0118933",
-    "title": "David",
-    "year": 1997,
-    "language": "English",
-    "runtime": 173,
-    "director": "Robert Markowitz",
-    "score": 7.9,
-    "problems": [
-     "in English, logged as Tamil"
-    ]
-   },
+   "suggestion": null,
    "alternatives": [
     {
      "tmdbId": 11615,
@@ -221,121 +198,6 @@
      "runtime": 39,
      "director": "Elaine McMillion Sheldon",
      "score": 13.1
-    }
-   ]
-  },
-  {
-   "key": "Last Summer|2021",
-   "name": "Last Summer",
-   "pinned": false,
-   "logged": {
-    "language": "English",
-    "year": null,
-    "firstWatched": "2019-06-02"
-   },
-   "current": {
-    "tmdbId": 785537,
-    "imdbId": "tt13067004",
-    "title": "Last Summer",
-    "year": 2021,
-    "language": "Turkish",
-    "runtime": 101,
-    "director": "Ozan Açıktan",
-    "score": 3.9
-   },
-   "issues": [
-    "released 2021-07-09, after it was watched (2019-06-02)",
-    "in Turkish, logged as English"
-   ],
-   "strong": true,
-   "suggestion": {
-    "tmdbId": 38096,
-    "imdbId": "tt0064573",
-    "title": "Last Summer",
-    "year": 1969,
-    "language": "English",
-    "runtime": 95,
-    "director": "Frank Perry",
-    "score": 10.9,
-    "problems": []
-   },
-   "alternatives": [
-    {
-     "tmdbId": 3597,
-     "imdbId": "tt0119345",
-     "title": "I Know What You Did Last Summer",
-     "year": 1997,
-     "language": "English",
-     "runtime": 102,
-     "director": "Jim Gillespie",
-     "score": 10.8
-    },
-    {
-     "tmdbId": 502292,
-     "imdbId": "tt7957694",
-     "title": "The Last Summer",
-     "year": 2019,
-     "language": "English",
-     "runtime": 109,
-     "director": "William Bindley",
-     "score": 10.6
-    },
-    {
-     "tmdbId": 542559,
-     "imdbId": "tt7406704",
-     "title": "Last Summer",
-     "year": 2018,
-     "language": "English",
-     "runtime": 97,
-     "director": "Jon Jones",
-     "score": 10.6
-    }
-   ]
-  },
-  {
-   "key": "Navarasa|2016",
-   "name": "Navarasa",
-   "pinned": false,
-   "logged": {
-    "language": "Tamil",
-    "year": 2021,
-    "firstWatched": "2021-08-07"
-   },
-   "current": {
-    "tmdbId": 382730,
-    "imdbId": "tt5500928",
-    "title": "Navarasa Thilagam",
-    "year": 2016,
-    "language": "Tamil",
-    "runtime": 149,
-    "director": "Kamran",
-    "score": 9.2
-   },
-   "issues": [
-    "from 2016, logged as 2021"
-   ],
-   "strong": true,
-   "suggestion": null,
-   "alternatives": [
-    {
-     "tmdbId": 382730,
-     "imdbId": "tt5500928",
-     "title": "Navarasa Thilagam",
-     "year": 2016,
-     "language": "Tamil",
-     "runtime": 149,
-     "director": "Kamran",
-     "score": 9.2
-    },
-    {
-     "tmdbId": 549541,
-     "imdbId": "tt8737640",
-     "title": "Nartanasala",
-     "year": 2018,
-     "language": "Telugu",
-     "runtime": 115,
-     "director": "Srinivas Chakravarthi",
-     "score": 6.5
     }
    ]
   },
@@ -565,63 +427,6 @@
    ]
   },
   {
-   "key": "Black|2024",
-   "name": "Black",
-   "pinned": false,
-   "logged": {
-    "language": "Tamil",
-    "year": 2024,
-    "firstWatched": "2024-10-24"
-   },
-   "current": {
-    "tmdbId": 1249423,
-    "imdbId": "tt28131427",
-    "title": "Black Dog",
-    "year": 2024,
-    "language": "Chinese",
-    "runtime": 116,
-    "director": "Guan Hu",
-    "score": 11.2
-   },
-   "issues": [
-    "in Chinese, logged as Tamil"
-   ],
-   "strong": false,
-   "suggestion": null,
-   "alternatives": [
-    {
-     "tmdbId": 1139817,
-     "imdbId": "tt28494829",
-     "title": "Officer Black Belt",
-     "year": 2024,
-     "language": "Korean",
-     "runtime": 108,
-     "director": "Jason Kim",
-     "score": 11.3
-    },
-    {
-     "tmdbId": 996154,
-     "imdbId": "tt15895490",
-     "title": "Black Lotus",
-     "year": 2023,
-     "language": "English",
-     "runtime": 93,
-     "director": "Todor Chapkanov",
-     "score": 10.2
-    },
-    {
-     "tmdbId": 505642,
-     "imdbId": "tt9114286",
-     "title": "Black Panther: Wakanda Forever",
-     "year": 2022,
-     "language": "English",
-     "runtime": 162,
-     "director": "Ryan Coogler",
-     "score": 8
-    }
-   ]
-  },
-  {
    "key": "Fukushima: A Nuclear Nightmare|2026",
    "name": "Fukushima: A Nuclear Nightmare",
    "pinned": false,
@@ -786,63 +591,6 @@
      "runtime": 151,
      "director": "Dominic Arun",
      "score": 12
-    }
-   ]
-  },
-  {
-   "key": "Monster|2003",
-   "name": "Monster",
-   "pinned": false,
-   "logged": {
-    "language": "Tamil",
-    "year": null,
-    "firstWatched": "2019-06-23"
-   },
-   "current": {
-    "tmdbId": 504,
-    "imdbId": "tt0340855",
-    "title": "Monster",
-    "year": 2003,
-    "language": "English",
-    "runtime": 109,
-    "director": "Patty Jenkins",
-    "score": 8.7
-   },
-   "issues": [
-    "in English, logged as Tamil"
-   ],
-   "strong": false,
-   "suggestion": null,
-   "alternatives": [
-    {
-     "tmdbId": 504,
-     "imdbId": "tt0340855",
-     "title": "Monster",
-     "year": 2003,
-     "language": "English",
-     "runtime": 109,
-     "director": "Patty Jenkins",
-     "score": 8.7
-    },
-    {
-     "tmdbId": 9297,
-     "imdbId": "tt0385880",
-     "title": "Monster House",
-     "year": 2006,
-     "language": "English",
-     "runtime": 91,
-     "director": "Gil Kenan",
-     "score": 7.8
-    },
-    {
-     "tmdbId": 258230,
-     "imdbId": "tt3416532",
-     "title": "A Monster Calls",
-     "year": 2016,
-     "language": "English",
-     "runtime": 108,
-     "director": "J. A. Bayona",
-     "score": 7.8
     }
    ]
   },
