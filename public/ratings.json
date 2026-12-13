@@ -1,0 +1,5291 @@
+{
+ "updatedAt": "2026-12-13",
+ "films": {
+  "#Home|2021": {
+   "tmdbId": 859987,
+   "imdbId": "tt10534500",
+   "imdb": 8.8,
+   "votes": 15837
+  },
+  "#SkyKing|2026": {
+   "tmdbId": 1616400,
+   "imdbId": "tt39368489",
+   "imdb": 7.3,
+   "votes": 1463
+  },
+  "1 Mile to You|2017": {
+   "tmdbId": 342472,
+   "imdbId": "tt2184233",
+   "imdb": 6.3,
+   "votes": 2869
+  },
+  "1/1|2018": {
+   "tmdbId": 413576,
+   "imdbId": "tt3445702",
+   "imdb": 5.9,
+   "votes": 11476
+  },
+  "10 Things I Hate About You|1999": {
+   "tmdbId": 4951,
+   "imdbId": "tt0147800",
+   "imdb": 7.4,
+   "votes": 463499
+  },
+  "100|2021": {
+   "tmdbId": 690907,
+   "imdbId": "tt15767350",
+   "imdb": 5.5,
+   "votes": 113
+  },
+  "12 Angry Men|1957": {
+   "tmdbId": 389,
+   "imdbId": "tt0050083",
+   "imdb": 9,
+   "votes": 1006606
+  },
+  "120 Bahadur|2025": {
+   "tmdbId": 1351923,
+   "imdbId": "tt15911108",
+   "imdb": 7,
+   "votes": 5035
+  },
+  "12th Fail|2023": {
+   "tmdbId": 1163258,
+   "imdbId": "tt23849204",
+   "imdb": 8.7,
+   "votes": 178291
+  },
+  "13 Going on 30|2004": {
+   "tmdbId": 10096,
+   "imdbId": "tt0337563",
+   "imdb": 6.4,
+   "votes": 253961
+  },
+  "1917|2019": {
+   "tmdbId": 530915,
+   "imdbId": "tt8579674",
+   "imdb": 8.2,
+   "votes": 788389
+  },
+  "2001: A Space Odyssey|1968": {
+   "tmdbId": 62,
+   "imdbId": "tt0062622",
+   "imdb": 8.3,
+   "votes": 794375
+  },
+  "28 Days Later|2002": {
+   "tmdbId": 170,
+   "imdbId": "tt0289043",
+   "imdb": 7.5,
+   "votes": 557320
+  },
+  "28 Weeks Later|2007": {
+   "tmdbId": 1562,
+   "imdbId": "tt0463854",
+   "imdb": 6.8,
+   "votes": 369130
+  },
+  "28 Years Later|2025": {
+   "tmdbId": 1100988,
+   "imdbId": "tt10548174",
+   "imdb": 6.6,
+   "votes": 229211
+  },
+  "3 Idiots|2009": {
+   "tmdbId": 20453,
+   "imdbId": "tt1187043",
+   "imdb": 8.4,
+   "votes": 490786
+  },
+  "3-Iron|2004": {
+   "tmdbId": 1280,
+   "imdbId": "tt0423866",
+   "imdb": 7.9,
+   "votes": 61883
+  },
+  "50/50|2011": {
+   "tmdbId": 40807,
+   "imdbId": "tt1306980",
+   "imdb": 7.6,
+   "votes": 357011
+  },
+  "500 Days of Summer|2009": {
+   "tmdbId": 19913,
+   "imdbId": "tt1022603",
+   "imdb": 7.6,
+   "votes": 628762
+  },
+  "500 Miles|2026": {
+   "tmdbId": 1242876,
+   "imdbId": "tt31216533",
+   "imdb": null,
+   "votes": null
+  },
+  "6 Underground|2019": {
+   "tmdbId": 509967,
+   "imdbId": "tt8106534",
+   "imdb": 6.1,
+   "votes": 213997
+  },
+  "777 Charlie|2022": {
+   "tmdbId": 634120,
+   "imdbId": "tt7466810",
+   "imdb": 8.7,
+   "votes": 48792
+  },
+  "8 Mile|2002": {
+   "tmdbId": 65,
+   "imdbId": "tt0298203",
+   "imdb": 7.2,
+   "votes": 355939
+  },
+  "8 Thottakkal|2017": {
+   "tmdbId": 450496,
+   "imdbId": "tt6747242",
+   "imdb": 7.5,
+   "votes": 2335
+  },
+  "A Beautiful Mind|2001": {
+   "tmdbId": 453,
+   "imdbId": "tt0268978",
+   "imdb": 8.2,
+   "votes": 1065553
+  },
+  "A Deadly American Marriage|2025": {
+   "tmdbId": 1466938,
+   "imdbId": "tt36592065",
+   "imdb": 6.6,
+   "votes": 8266
+  },
+  "A Good Person|2023": {
+   "tmdbId": 800787,
+   "imdbId": "tt14153080",
+   "imdb": 7.1,
+   "votes": 29946
+  },
+  "A House of Dynamite|2025": {
+   "tmdbId": 1290159,
+   "imdbId": "tt32376165",
+   "imdb": 6.4,
+   "votes": 124052
+  },
+  "A Little Prayer|2025": {
+   "tmdbId": 1043766,
+   "imdbId": "tt22004186",
+   "imdb": 7,
+   "votes": 1824
+  },
+  "A Man Called Otto|2022": {
+   "tmdbId": 937278,
+   "imdbId": "tt7405458",
+   "imdb": 7.5,
+   "votes": 216770
+  },
+  "A Quiet Place Part II|2021": {
+   "tmdbId": 520763,
+   "imdbId": "tt8332922",
+   "imdb": 7.2,
+   "votes": 329817
+  },
+  "A Quiet Place: Day One|2024": {
+   "tmdbId": 762441,
+   "imdbId": "tt13433802",
+   "imdb": 6.2,
+   "votes": 185428
+  },
+  "A Silent Voice|2016": {
+   "tmdbId": 378064,
+   "imdbId": "tt5323662",
+   "imdb": 8.2,
+   "votes": 151252
+  },
+  "A Toxic Love Story|2026": {
+   "tmdbId": 1723460,
+   "imdbId": "tt43619305",
+   "imdb": 6.6,
+   "votes": 7481
+  },
+  "A Wednesday|2008": {
+   "tmdbId": 19703,
+   "imdbId": "tt1280558",
+   "imdb": 8.1,
+   "votes": 86761
+  },
+  "AI Rising|2018": {
+   "tmdbId": 505914,
+   "imdbId": "tt5215088",
+   "imdb": 4.9,
+   "votes": 10983
+  },
+  "AK vs AK|2020": {
+   "tmdbId": 735919,
+   "imdbId": "tt11651796",
+   "imdb": 6.9,
+   "votes": 15998
+  },
+  "Aanandam|2016": {
+   "tmdbId": 422603,
+   "imdbId": "tt5998104",
+   "imdb": 7.3,
+   "votes": 2391
+  },
+  "Aandavan Kattalai|2016": {
+   "tmdbId": 410432,
+   "imdbId": "tt6076366",
+   "imdb": 8,
+   "votes": 3188
+  },
+  "Aaranya Kaandam |2011": {
+   "tmdbId": 119123,
+   "imdbId": "tt1496729",
+   "imdb": 8.5,
+   "votes": 5524
+  },
+  "Aaromaley|2025": {
+   "tmdbId": 1489510,
+   "imdbId": "tt36587142",
+   "imdb": null,
+   "votes": null
+  },
+  "Aaryan|2025": {
+   "tmdbId": 1318308,
+   "imdbId": "tt28434143",
+   "imdb": 6.3,
+   "votes": 3422
+  },
+  "Aavesham|2024": {
+   "tmdbId": 1084812,
+   "imdbId": "tt26660021",
+   "imdb": 7.8,
+   "votes": 33938
+  },
+  "Aayirathil Oruvan|2010": {
+   "tmdbId": 69597,
+   "imdbId": "tt1512888",
+   "imdb": 8.1,
+   "votes": 8689
+  },
+  "Aaytha Ezhuthu|2004": {
+   "tmdbId": 63825,
+   "imdbId": "tt0375571",
+   "imdb": 7.9,
+   "votes": 5120
+  },
+  "Abominable|2019": {
+   "tmdbId": 431580,
+   "imdbId": "tt6324278",
+   "imdb": 7,
+   "votes": 47521
+  },
+  "About Time|2013": {
+   "tmdbId": 122906,
+   "imdbId": "tt2194499",
+   "imdb": 7.8,
+   "votes": 443834
+  },
+  "Ad Astra|2019": {
+   "tmdbId": 419704,
+   "imdbId": "tt2935510",
+   "imdb": 6.5,
+   "votes": 285197
+  },
+  "Air Force One: America's Flagship|2018": {
+   "tmdbId": 518787,
+   "imdbId": null
+  },
+  "Air|2023": {
+   "tmdbId": 964980,
+   "imdbId": "tt16419074",
+   "imdb": 7.4,
+   "votes": 199428
+  },
+  "Alaipayuthey|2000": {
+   "tmdbId": 49035,
+   "imdbId": "tt0242256",
+   "imdb": 8.3,
+   "votes": 9202
+  },
+  "Alien Vs. Predator|2004": {
+   "tmdbId": 395,
+   "imdbId": "tt0370263",
+   "imdb": 5.7,
+   "votes": 235573
+  },
+  "Alien3|1992": {
+   "tmdbId": 8077,
+   "imdbId": "tt0103644",
+   "imdb": 6.4,
+   "votes": 356289
+  },
+  "Alien: Covenant|2017": {
+   "tmdbId": 126889,
+   "imdbId": "tt2316204",
+   "imdb": 6.4,
+   "votes": 349854
+  },
+  "Alien: Resurrection|1997": {
+   "tmdbId": 8078,
+   "imdbId": "tt0118583",
+   "imdb": 6.2,
+   "votes": 295045
+  },
+  "Alien: Romulus|2024": {
+   "tmdbId": 945961,
+   "imdbId": "tt18412256",
+   "imdb": 7.1,
+   "votes": 296124
+  },
+  "Aliens|1986": {
+   "tmdbId": 679,
+   "imdbId": "tt0090605",
+   "imdb": 8.4,
+   "votes": 849899
+  },
+  "Alien|1979": {
+   "tmdbId": 348,
+   "imdbId": "tt0078748",
+   "imdb": 8.4,
+   "votes": 1079153
+  },
+  "Alita : Battle Angel|2019": {
+   "tmdbId": 399579,
+   "imdbId": "tt0437086",
+   "imdb": 7.3,
+   "votes": 327847
+  },
+  "Always be my maybe|2019": {
+   "tmdbId": 513576,
+   "imdbId": "tt7374948",
+   "imdb": 6.7,
+   "votes": 67552
+  },
+  "Amaran|2024": {
+   "tmdbId": 927342,
+   "imdbId": "tt27118357",
+   "imdb": 8.1,
+   "votes": 24501
+  },
+  "Amelie|2001": {
+   "tmdbId": 194,
+   "imdbId": "tt0211915",
+   "imdb": 8.2,
+   "votes": 848391
+  },
+  "American Animals|2018": {
+   "tmdbId": 489931,
+   "imdbId": "tt6212478",
+   "imdb": 7,
+   "votes": 53865
+  },
+  "American Beauty |1999": {
+   "tmdbId": 14,
+   "imdbId": "tt0169547",
+   "imdb": 8.3,
+   "votes": 1289884
+  },
+  "American Beauty|1999": {
+   "tmdbId": 14,
+   "imdbId": "tt0169547",
+   "imdb": 8.3,
+   "votes": 1289884
+  },
+  "American Pie 2|2001": {
+   "tmdbId": 2770,
+   "imdbId": "tt0252866",
+   "imdb": 6.5,
+   "votes": 289708
+  },
+  "American Pie|1999": {
+   "tmdbId": 2105,
+   "imdbId": "tt0163651",
+   "imdb": 7,
+   "votes": 473710
+  },
+  "American Psycho|2000": {
+   "tmdbId": 1359,
+   "imdbId": "tt0144084",
+   "imdb": 7.6,
+   "votes": 859346
+  },
+  "Anatomy of a Fall|2023": {
+   "tmdbId": 915935,
+   "imdbId": "tt17009710",
+   "imdb": 7.6,
+   "votes": 238729
+  },
+  "Andhadhun|2018": {
+   "tmdbId": 534780,
+   "imdbId": "tt8108198",
+   "imdb": 8.2,
+   "votes": 118535
+  },
+  "Andhaghaaram|2020": {
+   "tmdbId": 759216,
+   "imdbId": "tt9110340",
+   "imdb": 7.5,
+   "votes": 4387
+  },
+  "Angamaly Diaries|2017": {
+   "tmdbId": 442000,
+   "imdbId": "tt6167894",
+   "imdb": 7.9,
+   "votes": 6801
+  },
+  "Angel has fallen|2019": {
+   "tmdbId": 423204,
+   "imdbId": "tt6189022",
+   "imdb": 6.4,
+   "votes": 124673
+  },
+  "Annabelle Comes Home|2019": {
+   "tmdbId": 521029,
+   "imdbId": "tt8350360",
+   "imdb": 5.9,
+   "votes": 104681
+  },
+  "Annayum Rasoolum|2013": {
+   "tmdbId": 155518,
+   "imdbId": "tt2648034",
+   "imdb": 7.5,
+   "votes": 3024
+  },
+  "Ante Sundaraniki|2022": {
+   "tmdbId": 834654,
+   "imdbId": "tt13528564",
+   "imdb": 7.6,
+   "votes": 8710
+  },
+  "Anyone But You|2023": {
+   "tmdbId": 1072790,
+   "imdbId": "tt26047818",
+   "imdb": 6.1,
+   "votes": 180934
+  },
+  "Apollo 11|2019": {
+   "tmdbId": 549559,
+   "imdbId": "tt8760684",
+   "imdb": 8.1,
+   "votes": 29123
+  },
+  "Apollo 13|1995": {
+   "tmdbId": 568,
+   "imdbId": "tt0112384",
+   "imdb": 7.7,
+   "votes": 343625
+  },
+  "Aquaman|2018": {
+   "tmdbId": 297802,
+   "imdbId": "tt1477834",
+   "imdb": 6.8,
+   "votes": 560880
+  },
+  "Are You There God? It's Me, Margaret.|2023": {
+   "tmdbId": 555285,
+   "imdbId": "tt9185206",
+   "imdb": 7.3,
+   "votes": 39402
+  },
+  "Argo|2012": {
+   "tmdbId": 68734,
+   "imdbId": "tt1024648",
+   "imdb": 7.7,
+   "votes": 674065
+  },
+  "Army of the Dead|2021": {
+   "tmdbId": 503736,
+   "imdbId": "tt0993840",
+   "imdb": 5.8,
+   "votes": 203317
+  },
+  "Arthur Christmas|2011": {
+   "tmdbId": 51052,
+   "imdbId": "tt1430607",
+   "imdb": 7.1,
+   "votes": 74249
+  },
+  "Arthur The King|2024": {
+   "tmdbId": 618588,
+   "imdbId": "tt10720352",
+   "imdb": 7,
+   "votes": 41938
+  },
+  "Article 15|2019": {
+   "tmdbId": 597089,
+   "imdbId": "tt10324144",
+   "imdb": 8.1,
+   "votes": 42234
+  },
+  "Artic|2018": {
+   "tmdbId": 453755,
+   "imdbId": "tt6820256",
+   "imdb": 6.8,
+   "votes": 64221
+  },
+  "As Above, So Below|2014": {
+   "tmdbId": 256274,
+   "imdbId": "tt2870612",
+   "imdb": 6.3,
+   "votes": 134372
+  },
+  "Ask Me Anything|2014": {
+   "tmdbId": 271185,
+   "imdbId": "tt2505294",
+   "imdb": 6,
+   "votes": 13760
+  },
+  "Astro Boy|2009": {
+   "tmdbId": 16577,
+   "imdbId": "tt0375568",
+   "imdb": 6.3,
+   "votes": 43561
+  },
+  "Asuran|2019": {
+   "tmdbId": 576928,
+   "imdbId": "tt9477520",
+   "imdb": 8.4,
+   "votes": 37872
+  },
+  "Atonement|2007": {
+   "tmdbId": 4347,
+   "imdbId": "tt0783233",
+   "imdb": 7.8,
+   "votes": 334258
+  },
+  "Atrangi Re|2021": {
+   "tmdbId": 618911,
+   "imdbId": "tt9766332",
+   "imdb": 6.5,
+   "votes": 29658
+  },
+  "Avatar: Fire and Ash|2025": {
+   "tmdbId": 83533,
+   "imdbId": "tt1757678",
+   "imdb": 7.2,
+   "votes": 214330
+  },
+  "Avatar: The Way of Water|2022": {
+   "tmdbId": 76600,
+   "imdbId": "tt1630029",
+   "imdb": 7.5,
+   "votes": 649427
+  },
+  "Avengers Endgame|2019": {
+   "tmdbId": 299534,
+   "imdbId": "tt4154796",
+   "imdb": 8.4,
+   "votes": 1497908
+  },
+  "Ayogya|2018": {
+   "tmdbId": 543413,
+   "imdbId": "tt8842764",
+   "imdb": 5.7,
+   "votes": 181
+  },
+  "Ayyappanum Koshiyum|2020": {
+   "tmdbId": 657996,
+   "imdbId": "tt11322920",
+   "imdb": 8,
+   "votes": 11083
+  },
+  "Baahubali 2: The Conclusion|2017": {
+   "tmdbId": 350312,
+   "imdbId": "tt4849438",
+   "imdb": 8.2,
+   "votes": 137120
+  },
+  "Baahubali: The Beginning|2015": {
+   "tmdbId": 256040,
+   "imdbId": "tt2631186",
+   "imdb": 8,
+   "votes": 157053
+  },
+  "Back to the Future III|1990": {
+   "tmdbId": 196,
+   "imdbId": "tt0099088",
+   "imdb": 7.5,
+   "votes": 527474
+  },
+  "Back to the Future II|1989": {
+   "tmdbId": 165,
+   "imdbId": "tt0096874",
+   "imdb": 7.8,
+   "votes": 630786
+  },
+  "Back to the Future I|1985": {
+   "tmdbId": 105,
+   "imdbId": "tt0088763",
+   "imdb": 8.5,
+   "votes": 1480321
+  },
+  "Bad Apples|2026": {
+   "tmdbId": 1198654,
+   "imdbId": "tt29714073",
+   "imdb": 7.2,
+   "votes": 1165
+  },
+  "Bad Boys for Life|2020": {
+   "tmdbId": 38700,
+   "imdbId": "tt1502397",
+   "imdb": 6.5,
+   "votes": 199973
+  },
+  "Bad Girl|2025": {
+   "tmdbId": 1403839,
+   "imdbId": "tt35144943",
+   "imdb": 6.3,
+   "votes": 1564
+  },
+  "Badhaai Do|2022": {
+   "tmdbId": 754716,
+   "imdbId": "tt11934846",
+   "imdb": 7,
+   "votes": 23287
+  },
+  "Badhaai Ho|2018": {
+   "tmdbId": 547654,
+   "imdbId": "tt7725596",
+   "imdb": 7.9,
+   "votes": 38724
+  },
+  "Ballerina|2025": {
+   "tmdbId": 541671,
+   "imdbId": "tt7181546",
+   "imdb": 6.8,
+   "votes": 163959
+  },
+  "Bangalore Days|2014": {
+   "tmdbId": 268660,
+   "imdbId": "tt3668162",
+   "imdb": 8.3,
+   "votes": 23587
+  },
+  "Barbie|2023": {
+   "tmdbId": 346698,
+   "imdbId": "tt1517268",
+   "imdb": 6.8,
+   "votes": 707713
+  },
+  "Basic Instinct|1992": {
+   "tmdbId": 402,
+   "imdbId": "tt0103772",
+   "imdb": 7.1,
+   "votes": 247758
+  },
+  "Baththa|2026": {
+   "tmdbId": 1515692,
+   "imdbId": "tt44090278",
+   "imdb": 9.2,
+   "votes": 5566
+  },
+  "Before Midnight|2013": {
+   "tmdbId": 132344,
+   "imdbId": "tt2209418",
+   "imdb": 7.9,
+   "votes": 188678
+  },
+  "Before Sunrise|1995": {
+   "tmdbId": 76,
+   "imdbId": "tt0112471",
+   "imdb": 8.1,
+   "votes": 385189
+  },
+  "Before Sunset|2004": {
+   "tmdbId": 80,
+   "imdbId": "tt0381681",
+   "imdb": 8.1,
+   "votes": 320345
+  },
+  "Begin Again|2014": {
+   "tmdbId": 198277,
+   "imdbId": "tt1980929",
+   "imdb": 7.4,
+   "votes": 178509
+  },
+  "Behind the Curve|2018": {
+   "tmdbId": 520777,
+   "imdbId": "tt8132700",
+   "imdb": 6.5,
+   "votes": 11273
+  },
+  "Bethlehem Kudumba Unit|2026": {
+   "tmdbId": 1508168,
+   "imdbId": "tt37535100",
+   "imdb": null,
+   "votes": null
+  },
+  "Bhool Bhulaiyaa|2007": {
+   "tmdbId": 19025,
+   "imdbId": "tt0995031",
+   "imdb": 7.5,
+   "votes": 39621
+  },
+  "Big Fish|2003": {
+   "tmdbId": 587,
+   "imdbId": "tt0319061",
+   "imdb": 7.9,
+   "votes": 480604
+  },
+  "Big Hero 6|2014": {
+   "tmdbId": 177572,
+   "imdbId": "tt2245084",
+   "imdb": 7.8,
+   "votes": 562983
+  },
+  "Bird Box|2018": {
+   "tmdbId": 405774,
+   "imdbId": "tt2737304",
+   "imdb": 6.6,
+   "votes": 428283
+  },
+  "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)|2020": {
+   "tmdbId": 495764,
+   "imdbId": "tt7713068",
+   "imdb": 6,
+   "votes": 286209
+  },
+  "Black Friday|2004": {
+   "tmdbId": 28740,
+   "imdbId": "tt0400234",
+   "imdb": 8.4,
+   "votes": 26605
+  },
+  "Black Widow|2021": {
+   "tmdbId": 497698,
+   "imdbId": "tt3480822",
+   "imdb": 6.6,
+   "votes": 491343
+  },
+  "Blackkklansman|2018": {
+   "tmdbId": 487558,
+   "imdbId": "tt7349662",
+   "imdb": 7.5,
+   "votes": 317968
+  },
+  "Black|2024": {
+   "tmdbId": 1249423,
+   "imdbId": "tt28131427",
+   "imdb": 7.1,
+   "votes": 6080
+  },
+  "Bohemian Rhapsody|2018": {
+   "tmdbId": 424694,
+   "imdbId": "tt1727824",
+   "imdb": 7.9,
+   "votes": 655613
+  },
+  "Boogie Nights|1997": {
+   "tmdbId": 4995,
+   "imdbId": "tt0118749",
+   "imdb": 7.9,
+   "votes": 310334
+  },
+  "Booksmart|2019": {
+   "tmdbId": 505600,
+   "imdbId": "tt1489887",
+   "imdb": 7.1,
+   "votes": 142195
+  },
+  "Bottoms|2023": {
+   "tmdbId": 814776,
+   "imdbId": "tt17527468",
+   "imdb": 6.7,
+   "votes": 60017
+  },
+  "Breaking Boundaries: The Science of Our Planet|2021": {
+   "tmdbId": 828146,
+   "imdbId": "tt14539726",
+   "imdb": 7.7,
+   "votes": 3596
+  },
+  "Bridesmaids|2011": {
+   "tmdbId": 55721,
+   "imdbId": "tt1478338",
+   "imdb": 6.8,
+   "votes": 328843
+  },
+  "Bridge to Terabithia|2007": {
+   "tmdbId": 1265,
+   "imdbId": "tt0398808",
+   "imdb": 7.2,
+   "votes": 195071
+  },
+  "Bring Her Back|2025": {
+   "tmdbId": 1151031,
+   "imdbId": "tt32246771",
+   "imdb": 7.1,
+   "votes": 142887
+  },
+  "Brooklyn|2015": {
+   "tmdbId": 167073,
+   "imdbId": "tt2381111",
+   "imdb": 7.5,
+   "votes": 159768
+  },
+  "Bugonia|2025": {
+   "tmdbId": 701387,
+   "imdbId": "tt12300742",
+   "imdb": 7.4,
+   "votes": 225112
+  },
+  "Bulbbul|2020": {
+   "tmdbId": 714338,
+   "imdbId": "tt12393526",
+   "imdb": 6.6,
+   "votes": 16977
+  },
+  "Bullet Train Explosio|2025": {
+   "tmdbId": 1276073,
+   "imdbId": "tt33452974",
+   "imdb": 6.2,
+   "votes": 9675
+  },
+  "Bullet Train|2022": {
+   "tmdbId": 718930,
+   "imdbId": "tt12593682",
+   "imdb": 7.3,
+   "votes": 549323
+  },
+  "BumbleBee|2018": {
+   "tmdbId": 424783,
+   "imdbId": "tt4701182",
+   "imdb": 6.7,
+   "votes": 212051
+  },
+  "Burning|2021": {
+   "tmdbId": 858058,
+   "imdbId": "tt14671620",
+   "imdb": 7.1,
+   "votes": 669
+  },
+  "C/o Kancharapalem|2018": {
+   "tmdbId": 544795,
+   "imdbId": "tt7391996",
+   "imdb": 8.8,
+   "votes": 8397
+  },
+  "CODA|2021": {
+   "tmdbId": 776503,
+   "imdbId": "tt10366460",
+   "imdb": 8,
+   "votes": 233451
+  },
+  "Captain Marvel|2019": {
+   "tmdbId": 299537,
+   "imdbId": "tt4154664",
+   "imdb": 6.7,
+   "votes": 675018
+  },
+  "Captive State|2019": {
+   "tmdbId": 429471,
+   "imdbId": "tt5968394",
+   "imdb": 6,
+   "votes": 60912
+  },
+  "Care of Kancharapalem|2018": {
+   "tmdbId": 544795,
+   "imdbId": "tt7391996",
+   "imdb": 8.8,
+   "votes": 8397
+  },
+  "Career Opportunities|1991": {
+   "tmdbId": 16270,
+   "imdbId": "tt0101545",
+   "imdb": 5.8,
+   "votes": 21558
+  },
+  "Cars|2006": {
+   "tmdbId": 920,
+   "imdbId": "tt0317219",
+   "imdb": 7.3,
+   "votes": 551156
+  },
+  "Cashback|2007": {
+   "tmdbId": 12225,
+   "imdbId": "tt0460740",
+   "imdb": 7.1,
+   "votes": 95412
+  },
+  "Cast Away|2000": {
+   "tmdbId": 8358,
+   "imdbId": "tt0162222",
+   "imdb": 7.8,
+   "votes": 697768
+  },
+  "Catch Me If You Can|2002": {
+   "tmdbId": 640,
+   "imdbId": "tt0264464",
+   "imdb": 8.1,
+   "votes": 1268362
+  },
+  "Caught Stealing|2025": {
+   "tmdbId": 1245993,
+   "imdbId": "tt1493274",
+   "imdb": 6.8,
+   "votes": 91440
+  },
+  "Cha Cha Real Smooth|2022": {
+   "tmdbId": 814340,
+   "imdbId": "tt14376344",
+   "imdb": 7.3,
+   "votes": 32259
+  },
+  "Chase|2019": {
+   "tmdbId": 604975,
+   "imdbId": "tt8160864",
+   "imdb": 4.1,
+   "votes": 7951
+  },
+  "Chef|2014": {
+   "tmdbId": 212778,
+   "imdbId": "tt2883512",
+   "imdb": 7.3,
+   "votes": 254456
+  },
+  "Chemical Hearts|2020": {
+   "tmdbId": 621013,
+   "imdbId": "tt5843876",
+   "imdb": 6.3,
+   "votes": 18677
+  },
+  "Chennai 600028|2007": {
+   "tmdbId": 76839,
+   "imdbId": "tt1496380",
+   "imdb": 7.9,
+   "votes": 2598
+  },
+  "Chhichhore|2019": {
+   "tmdbId": 596650,
+   "imdbId": "tt9052870",
+   "imdb": 8.3,
+   "votes": 74678
+  },
+  "Chithha|2023": {
+   "tmdbId": 1115253,
+   "imdbId": "tt27540185",
+   "imdb": 8.2,
+   "votes": 9846
+  },
+  "Christopher Robin|2018": {
+   "tmdbId": 420814,
+   "imdbId": "tt4575576",
+   "imdb": 7.2,
+   "votes": 91906
+  },
+  "Cinema Bandi|2021": {
+   "tmdbId": 824387,
+   "imdbId": "tt14554338",
+   "imdb": 7.9,
+   "votes": 3210
+  },
+  "Civil War|2024": {
+   "tmdbId": 929590,
+   "imdbId": "tt17279496",
+   "imdb": 7,
+   "votes": 275036
+  },
+  "Class of '83|2020": {
+   "tmdbId": 730428,
+   "imdbId": "tt10230422",
+   "imdb": 5.8,
+   "votes": 6057
+  },
+  "Closer|2004": {
+   "tmdbId": 2288,
+   "imdbId": "tt0376541",
+   "imdb": 7.1,
+   "votes": 252880
+  },
+  "Clueless|1995": {
+   "tmdbId": 9603,
+   "imdbId": "tt0112697",
+   "imdb": 6.9,
+   "votes": 283090
+  },
+  "Cold Storage|2026": {
+   "tmdbId": 696393,
+   "imdbId": "tt8879928",
+   "imdb": 6,
+   "votes": 30479
+  },
+  "Columbus|2017": {
+   "tmdbId": 414453,
+   "imdbId": "tt5990474",
+   "imdb": 7.2,
+   "votes": 24888
+  },
+  "Conclave|2024": {
+   "tmdbId": 974576,
+   "imdbId": "tt20215234",
+   "imdb": 7.4,
+   "votes": 289158
+  },
+  "Contagion|2011": {
+   "tmdbId": 39538,
+   "imdbId": "tt1598778",
+   "imdb": 6.8,
+   "votes": 334679
+  },
+  "Coolie|2025": {
+   "tmdbId": 1153399,
+   "imdbId": "tt27441481",
+   "imdb": 6,
+   "votes": 24990
+  },
+  "Cours privé|1986": {
+   "tmdbId": 296435,
+   "imdbId": "tt0090879",
+   "imdb": 5.4,
+   "votes": 576
+  },
+  "Court - State Vs. A Nobody|2025": {
+   "tmdbId": 1424217,
+   "imdbId": "tt33307144",
+   "imdb": 7.9,
+   "votes": 12570
+  },
+  "Crawl|2019": {
+   "tmdbId": 511987,
+   "imdbId": "tt8364368",
+   "imdb": 6.1,
+   "votes": 104653
+  },
+  "Crazy Rich Asians|2018": {
+   "tmdbId": 455207,
+   "imdbId": "tt3104988",
+   "imdb": 6.9,
+   "votes": 212206
+  },
+  "Crazy, Stupid, Love|2011": {
+   "tmdbId": 50646,
+   "imdbId": "tt1570728",
+   "imdb": 7.4,
+   "votes": 630750
+  },
+  "Creed II|2018": {
+   "tmdbId": 480530,
+   "imdbId": "tt6343314",
+   "imdb": 7.1,
+   "votes": 174706
+  },
+  "Cruella|2021": {
+   "tmdbId": 337404,
+   "imdbId": "tt3228774",
+   "imdb": 7.3,
+   "votes": 302270
+  },
+  "DC|2026": {
+   "tmdbId": 1408207,
+   "imdbId": "tt34491649",
+   "imdb": null,
+   "votes": null
+  },
+  "Dada|2023": {
+   "tmdbId": 965979,
+   "imdbId": "tt25405130",
+   "imdb": 8.1,
+   "votes": 8182
+  },
+  "Dangerous Animals|2025": {
+   "tmdbId": 1285965,
+   "imdbId": "tt32299316",
+   "imdb": 6.4,
+   "votes": 40568
+  },
+  "Dangerous Beauty|1998": {
+   "tmdbId": 8583,
+   "imdbId": "tt0118892",
+   "imdb": 7.1,
+   "votes": 20940
+  },
+  "Dark Phoenix|2019": {
+   "tmdbId": 320288,
+   "imdbId": "tt6565702",
+   "imdb": 5.7,
+   "votes": 234520
+  },
+  "Dark Waters|2019": {
+   "tmdbId": 552178,
+   "imdbId": "tt9071322",
+   "imdb": 7.6,
+   "votes": 123738
+  },
+  "Dating Amber|2020": {
+   "tmdbId": 635918,
+   "imdbId": "tt7886936",
+   "imdb": 7,
+   "votes": 8095
+  },
+  "David|2024": {
+   "tmdbId": 1339755,
+   "imdbId": "tt31123164",
+   "imdb": null,
+   "votes": null
+  },
+  "Dead Poets Society|1989": {
+   "tmdbId": 207,
+   "imdbId": "tt0097165",
+   "imdb": 8.1,
+   "votes": 671769
+  },
+  "Dead don't die|2019": {
+   "tmdbId": 535581,
+   "imdbId": "tt8695030",
+   "imdb": 5.4,
+   "votes": 103988
+  },
+  "Deadpool & Wolverine|2024": {
+   "tmdbId": 533535,
+   "imdbId": "tt6263850",
+   "imdb": 7.5,
+   "votes": 597003
+  },
+  "Death on the Nile|2022": {
+   "tmdbId": 505026,
+   "imdbId": "tt7657566",
+   "imdb": 6.3,
+   "votes": 215481
+  },
+  "Definitely, Maybe|2008": {
+   "tmdbId": 8390,
+   "imdbId": "tt0832266",
+   "imdb": 7.1,
+   "votes": 182933
+  },
+  "Delhi Belly|2011": {
+   "tmdbId": 67109,
+   "imdbId": "tt1934231",
+   "imdb": 7.6,
+   "votes": 33003
+  },
+  "Demonte Colony 2|2024": {
+   "tmdbId": 979250,
+   "imdbId": "tt25151410",
+   "imdb": 6.5,
+   "votes": 4888
+  },
+  "Demonte Colony|2015": {
+   "tmdbId": 341420,
+   "imdbId": "tt4701688",
+   "imdb": 7,
+   "votes": 3071
+  },
+  "Den of Thieves|2018": {
+   "tmdbId": 449443,
+   "imdbId": "tt1259528",
+   "imdb": 7,
+   "votes": 156056
+  },
+  "Dhurandhar: The Revenge|2026": {
+   "tmdbId": 1582770,
+   "imdbId": "tt39139925",
+   "imdb": 8.2,
+   "votes": 73328
+  },
+  "Dhurandhar|2025": {
+   "tmdbId": 1291608,
+   "imdbId": "tt33014583",
+   "imdb": 8.2,
+   "votes": 151876
+  },
+  "Dhuruvangal Pathinaaru|2016": {
+   "tmdbId": 414523,
+   "imdbId": "tt6380520",
+   "imdb": 8.1,
+   "votes": 19421
+  },
+  "Dia|2020": {
+   "tmdbId": 675586,
+   "imdbId": "tt11774496",
+   "imdb": 7,
+   "votes": 214
+  },
+  "Dil Bechara|2020": {
+   "tmdbId": 645484,
+   "imdbId": "tt8110330",
+   "imdb": 8.3,
+   "votes": 138812
+  },
+  "Dil Chahta Hai|2001": {
+   "tmdbId": 14752,
+   "imdbId": "tt0292490",
+   "imdb": 8.1,
+   "votes": 76921
+  },
+  "Dil Dhadakne Do|2015": {
+   "tmdbId": 338065,
+   "imdbId": "tt4110568",
+   "imdb": 7,
+   "votes": 20475
+  },
+  "Disclosure Day|2026": {
+   "tmdbId": 1275779,
+   "imdbId": "tt15047880",
+   "imdb": 6.4,
+   "votes": 164418
+  },
+  "District 9|2009": {
+   "tmdbId": 17654,
+   "imdbId": "tt1136608",
+   "imdb": 7.9,
+   "votes": 758529
+  },
+  "Do Deewane Seher Mein|2026": {
+   "tmdbId": 1241693,
+   "imdbId": "tt31226272",
+   "imdb": null,
+   "votes": null
+  },
+  "Doctor|2021": {
+   "tmdbId": 673692,
+   "imdbId": "tt11374902",
+   "imdb": 7.4,
+   "votes": 22126
+  },
+  "Don't Look Up|2021": {
+   "tmdbId": 646380,
+   "imdbId": "tt11286314",
+   "imdb": 7.1,
+   "votes": 682844
+  },
+  "Don't Say Good Luck|2026": {
+   "tmdbId": 1504358,
+   "imdbId": "tt36590417",
+   "imdb": null,
+   "votes": null
+  },
+  "Don|2022": {
+   "tmdbId": 895033,
+   "imdbId": "tt10709484",
+   "imdb": 6.8,
+   "votes": 11328
+  },
+  "Dorothy|2026": {
+   "tmdbId": 1578079,
+   "imdbId": "tt38915678",
+   "imdb": null,
+   "votes": null
+  },
+  "Dragon|2025": {
+   "tmdbId": 1087192,
+   "imdbId": "tt26743210",
+   "imdb": 7.7,
+   "votes": 142540
+  },
+  "Dream Girl|2019": {
+   "tmdbId": 579224,
+   "imdbId": "tt9248940",
+   "imdb": 7,
+   "votes": 18877
+  },
+  "Drishyam 2|2021": {
+   "tmdbId": 706872,
+   "imdbId": "tt12361178",
+   "imdb": 8.4,
+   "votes": 45985
+  },
+  "Drishyam 3|2026": {
+   "tmdbId": 1269325,
+   "imdbId": "tt27050858",
+   "imdb": null,
+   "votes": null
+  },
+  "Drishyam: The Conclusion|2026": {
+   "tmdbId": 1269325,
+   "imdbId": "tt27050858",
+   "imdb": null,
+   "votes": null
+  },
+  "Drive|2011": {
+   "tmdbId": 64690,
+   "imdbId": "tt0780504",
+   "imdb": 7.8,
+   "votes": 775952
+  },
+  "Dune 2|2024": {
+   "tmdbId": 693134,
+   "imdbId": "tt15239678",
+   "imdb": 8.4,
+   "votes": 797737
+  },
+  "Dune|2021": {
+   "tmdbId": 438631,
+   "imdbId": "tt1160419",
+   "imdb": 8,
+   "votes": 1094313
+  },
+  "Easy A|2010": {
+   "tmdbId": 37735,
+   "imdbId": "tt1282140",
+   "imdb": 7,
+   "votes": 448642
+  },
+  "Edge Of Tomorrow|2014": {
+   "tmdbId": 137113,
+   "imdbId": "tt1631867",
+   "imdb": 7.9,
+   "votes": 817848
+  },
+  "El Camino: A Breaking Bad Movie|2019": {
+   "tmdbId": 559969,
+   "imdbId": "tt9243946",
+   "imdb": 7.3,
+   "votes": 353658
+  },
+  "Emma|2020": {
+   "tmdbId": 556678,
+   "imdbId": "tt9214832",
+   "imdb": 6.7,
+   "votes": 73462
+  },
+  "English Vinglish|2012": {
+   "tmdbId": 118628,
+   "imdbId": "tt2181931",
+   "imdb": 7.8,
+   "votes": 45538
+  },
+  "Enola Holmes 2|2022": {
+   "tmdbId": 829280,
+   "imdbId": "tt14641788",
+   "imdb": 6.8,
+   "votes": 127271
+  },
+  "Enola Holmes 3|2026": {
+   "tmdbId": 1202033,
+   "imdbId": "tt32278481",
+   "imdb": 5.7,
+   "votes": 32605
+  },
+  "Enola Holmes|2020": {
+   "tmdbId": 497582,
+   "imdbId": "tt7846844",
+   "imdb": 6.7,
+   "votes": 256059
+  },
+  "Escape Room|2019": {
+   "tmdbId": 522681,
+   "imdbId": "tt5886046",
+   "imdb": 6.4,
+   "votes": 162542
+  },
+  "Eternal Sunshine of the Spotless Mind|2004": {
+   "tmdbId": 38,
+   "imdbId": "tt0338013",
+   "imdb": 8.3,
+   "votes": 1198489
+  },
+  "Eternals|2021": {
+   "tmdbId": 524434,
+   "imdbId": "tt9032400",
+   "imdb": 6.2,
+   "votes": 438208
+  },
+  "Eternity|2025": {
+   "tmdbId": 1259102,
+   "imdbId": "tt24950660",
+   "imdb": 6.9,
+   "votes": 69185
+  },
+  "Everything Everywhere All at Once|2022": {
+   "tmdbId": 545611,
+   "imdbId": "tt6710474",
+   "imdb": 7.7,
+   "votes": 663149
+  },
+  "Extinction: The Facts|2020": {
+   "tmdbId": 742637,
+   "imdbId": "tt13099124",
+   "imdb": 8.5,
+   "votes": 1038
+  },
+  "F1 The Movie|2025": {
+   "tmdbId": 911430,
+   "imdbId": "tt16311594",
+   "imdb": 7.6,
+   "votes": 396057
+  },
+  "F9|2021": {
+   "tmdbId": 385128,
+   "imdbId": "tt5433138",
+   "imdb": 5.2,
+   "votes": 184654
+  },
+  "Fantastic Beasts: The Crimes of Grindelwald|2018": {
+   "tmdbId": 338952,
+   "imdbId": "tt4123430",
+   "imdb": 6.5,
+   "votes": 335713
+  },
+  "Fargo|1996": {
+   "tmdbId": 275,
+   "imdbId": "tt0116282",
+   "imdb": 8.1,
+   "votes": 799298
+  },
+  "Ferris Bueller's Day Off|1986": {
+   "tmdbId": 9377,
+   "imdbId": "tt0091042",
+   "imdb": 7.8,
+   "votes": 421376
+  },
+  "Fighting with My Family|2019": {
+   "tmdbId": 445629,
+   "imdbId": "tt6513120",
+   "imdb": 7,
+   "votes": 94406
+  },
+  "Final Destination: Bloodlines|2025": {
+   "tmdbId": 574475,
+   "imdbId": "tt9619824",
+   "imdb": 6.7,
+   "votes": 172906
+  },
+  "Finch|2021": {
+   "tmdbId": 522402,
+   "imdbId": "tt3420504",
+   "imdb": 6.9,
+   "votes": 114173
+  },
+  "Finding Emily|2026": {
+   "tmdbId": 1339588,
+   "imdbId": "tt32499466",
+   "imdb": 6.9,
+   "votes": 5364
+  },
+  "First Reformed|2018": {
+   "tmdbId": 458737,
+   "imdbId": "tt6053438",
+   "imdb": 7.1,
+   "votes": 68597
+  },
+  "Five Feet Apart|2019": {
+   "tmdbId": 527641,
+   "imdbId": "tt6472976",
+   "imdb": 7.2,
+   "votes": 99364
+  },
+  "Flower|2017": {
+   "tmdbId": 421471,
+   "imdbId": "tt2582784",
+   "imdb": 6,
+   "votes": 10706
+  },
+  "Ford v Ferrari|2019": {
+   "tmdbId": 359724,
+   "imdbId": "tt1950186",
+   "imdb": 8.1,
+   "votes": 588704
+  },
+  "Forgetting Sarah Marshall|2008": {
+   "tmdbId": 9870,
+   "imdbId": "tt0800039",
+   "imdb": 7.1,
+   "votes": 322839
+  },
+  "Forrest Gump|1994": {
+   "tmdbId": 13,
+   "imdbId": "tt0109830",
+   "imdb": 8.8,
+   "votes": 2542224
+  },
+  "Free Guy|2021": {
+   "tmdbId": 550988,
+   "imdbId": "tt6264654",
+   "imdb": 7.1,
+   "votes": 499023
+  },
+  "Friends with Benefits|2011": {
+   "tmdbId": 50544,
+   "imdbId": "tt1632708",
+   "imdb": 6.5,
+   "votes": 424299
+  },
+  "Fukushima: A Nuclear Nightmare|2026": {
+   "tmdbId": 1439660,
+   "imdbId": "tt35919514",
+   "imdb": null,
+   "votes": null
+  },
+  "Fundamentals of Caring|2016": {
+   "tmdbId": 318121,
+   "imdbId": "tt2452386",
+   "imdb": 7.3,
+   "votes": 81560
+  },
+  "Furiosa: A Mad Max Saga|2024": {
+   "tmdbId": 786892,
+   "imdbId": "tt12037194",
+   "imdb": 7.4,
+   "votes": 328513
+  },
+  "Fury|2014": {
+   "tmdbId": 228150,
+   "imdbId": "tt2713180",
+   "imdb": 7.6,
+   "votes": 620483
+  },
+  "Gail Daughtry and the Celebrity Sex Pass|2026": {
+   "tmdbId": 1476682,
+   "imdbId": "tt36834010",
+   "imdb": 5.9,
+   "votes": 6740
+  },
+  "Game Over|2019": {
+   "tmdbId": 553456,
+   "imdbId": "tt8914492",
+   "imdb": 6.9,
+   "votes": 8486
+  },
+  "Gangs of Wasseypur - Part 1|2012": {
+   "tmdbId": 117691,
+   "imdbId": "tt1954470",
+   "imdb": 8.2,
+   "votes": 115832
+  },
+  "Gangs of Wasseypur - Part 2|2012": {
+   "tmdbId": 126400,
+   "imdbId": null
+  },
+  "Garuda Gamana Vrishabha Vahana|2021": {
+   "tmdbId": 678466,
+   "imdbId": "tt11953248",
+   "imdb": 8.2,
+   "votes": 8552
+  },
+  "Gatta Kusthi|2022": {
+   "tmdbId": 959163,
+   "imdbId": "tt21617996",
+   "imdb": 6.5,
+   "votes": 3621
+  },
+  "Get Out|2017": {
+   "tmdbId": 419430,
+   "imdbId": "tt5052448",
+   "imdb": 7.8,
+   "votes": 840575
+  },
+  "Ghostbusters: Afterlife|2021": {
+   "tmdbId": 425909,
+   "imdbId": "tt4513678",
+   "imdb": 7,
+   "votes": 243904
+  },
+  "Giant Little Ones|2019": {
+   "tmdbId": 537681,
+   "imdbId": "tt4481066",
+   "imdb": 7.2,
+   "votes": 11195
+  },
+  "Girls Like Girls|2026": {
+   "tmdbId": 1397485,
+   "imdbId": "tt32432654",
+   "imdb": 6.3,
+   "votes": 3488
+  },
+  "Gladiator|2000": {
+   "tmdbId": 98,
+   "imdbId": "tt0172495",
+   "imdb": 8.5,
+   "votes": 1886962
+  },
+  "Glass Onion: A Knives Out Mystery|2022": {
+   "tmdbId": 661374,
+   "imdbId": "tt11564570",
+   "imdb": 7.1,
+   "votes": 534898
+  },
+  "Godzilla Minus One|2023": {
+   "tmdbId": 940721,
+   "imdbId": "tt23289160",
+   "imdb": 7.6,
+   "votes": 232174
+  },
+  "Godzilla Vs. Kong|2021": {
+   "tmdbId": 399566,
+   "imdbId": "tt5034838",
+   "imdb": 6.3,
+   "votes": 271588
+  },
+  "Godzilla x Kong: The New Empire|2024": {
+   "tmdbId": 823464,
+   "imdbId": "tt14539740",
+   "imdb": 6,
+   "votes": 140945
+  },
+  "Godzilla: King of Monsters|2019": {
+   "tmdbId": 373571,
+   "imdbId": "tt3741700",
+   "imdb": 6,
+   "votes": 232910
+  },
+  "Gold|2016": {
+   "tmdbId": 334524,
+   "imdbId": "tt1800302",
+   "imdb": 6.7,
+   "votes": 75115
+  },
+  "Gone Girl |2014": {
+   "tmdbId": 210577,
+   "imdbId": "tt2267998",
+   "imdb": 8.1,
+   "votes": 1190848
+  },
+  "Good Luck, Have Fun, Don't Die|2026": {
+   "tmdbId": 1119449,
+   "imdbId": "tt1341338",
+   "imdb": 7,
+   "votes": 82197
+  },
+  "Good Night|2023": {
+   "tmdbId": 1090969,
+   "imdbId": "tt26691319",
+   "imdb": 7.7,
+   "votes": 5007
+  },
+  "Goodfellas|1990": {
+   "tmdbId": 769,
+   "imdbId": "tt0099685",
+   "imdb": 8.7,
+   "votes": 1417364
+  },
+  "Gravity|2013": {
+   "tmdbId": 49047,
+   "imdbId": "tt1454468",
+   "imdb": 7.7,
+   "votes": 907621
+  },
+  "Green Book|2018": {
+   "tmdbId": 490132,
+   "imdbId": "tt6966692",
+   "imdb": 8.2,
+   "votes": 706770
+  },
+  "Greyhound|2020": {
+   "tmdbId": 516486,
+   "imdbId": "tt6048922",
+   "imdb": 7,
+   "votes": 137232
+  },
+  "Groundhog Day|1993": {
+   "tmdbId": 137,
+   "imdbId": "tt0107048",
+   "imdb": 8,
+   "votes": 741786
+  },
+  "Guardians of the Galaxy Vol. 3|2023": {
+   "tmdbId": 447365,
+   "imdbId": "tt6791350",
+   "imdb": 7.9,
+   "votes": 489901
+  },
+  "Guernsey literary and Potato peel Society|2018": {
+   "tmdbId": 451480,
+   "imdbId": "tt1289403",
+   "imdb": 7.3,
+   "votes": 58691
+  },
+  "Guy Ritchie's The Covenant|2023": {
+   "tmdbId": 882569,
+   "imdbId": "tt4873118",
+   "imdb": 7.5,
+   "votes": 217755
+  },
+  "HIT: The 3rd Case|2025": {
+   "tmdbId": 1060046,
+   "imdbId": "tt23804696",
+   "imdb": 6.9,
+   "votes": 14570
+  },
+  "Haider|2014": {
+   "tmdbId": 280795,
+   "imdbId": "tt3390572",
+   "imdb": 8,
+   "votes": 58694
+  },
+  "Halloween|2018": {
+   "tmdbId": 424139,
+   "imdbId": "tt1502407",
+   "imdb": 6.5,
+   "votes": 189309
+  },
+  "Hamnet|2025": {
+   "tmdbId": 858024,
+   "imdbId": "tt14905854",
+   "imdb": 7.8,
+   "votes": 138057
+  },
+  "Happy Death Day 2U|2019": {
+   "tmdbId": 512196,
+   "imdbId": "tt8155288",
+   "imdb": 6.2,
+   "votes": 97708
+  },
+  "Harry Potter and the Chamber of Secrets|2002": {
+   "tmdbId": 672,
+   "imdbId": "tt0295297",
+   "imdb": 7.5,
+   "votes": 779666
+  },
+  "Harry Potter and the Deathly Hallows – Part 1|2010": {
+   "tmdbId": 12444,
+   "imdbId": "tt0926084",
+   "imdb": 7.7,
+   "votes": 676561
+  },
+  "Harry Potter and the Deathly Hallows – Part 2|2011": {
+   "tmdbId": 12445,
+   "imdbId": "tt1201607",
+   "imdb": 8.1,
+   "votes": 1065238
+  },
+  "Harry Potter and the Goblet of Fire|2005": {
+   "tmdbId": 674,
+   "imdbId": "tt0330373",
+   "imdb": 7.7,
+   "votes": 766717
+  },
+  "Harry Potter and the Half-Blood Prince|2009": {
+   "tmdbId": 767,
+   "imdbId": "tt0417741",
+   "imdb": 7.6,
+   "votes": 672287
+  },
+  "Harry Potter and the Order of the Phoenix|2007": {
+   "tmdbId": 675,
+   "imdbId": "tt0373889",
+   "imdb": 7.5,
+   "votes": 713110
+  },
+  "Harry Potter and the Prisoner of Azkaban|2004": {
+   "tmdbId": 673,
+   "imdbId": "tt0304141",
+   "imdb": 7.9,
+   "votes": 780820
+  },
+  "Harry Potter and the Sorcerer's Stone|2001": {
+   "tmdbId": 671,
+   "imdbId": "tt0241527",
+   "imdb": 7.7,
+   "votes": 969476
+  },
+  "Hearts Beat Loud|2018": {
+   "tmdbId": 470333,
+   "imdbId": "tt7158430",
+   "imdb": 6.9,
+   "votes": 12563
+  },
+  "Heat|1995": {
+   "tmdbId": 949,
+   "imdbId": "tt0113277",
+   "imdb": 8.3,
+   "votes": 820606
+  },
+  "Heidi|2015": {
+   "tmdbId": 365045,
+   "imdbId": "tt3700392",
+   "imdb": 7.5,
+   "votes": 8590
+  },
+  "Helen|2019": {
+   "tmdbId": 640052,
+   "imdbId": "tt10735202",
+   "imdb": 7.7,
+   "votes": 3842
+  },
+  "Hello, Love, Goodbye|2019": {
+   "tmdbId": 593961,
+   "imdbId": "tt10156112",
+   "imdb": 7.3,
+   "votes": 1537
+  },
+  "Hereditary|2018": {
+   "tmdbId": 493922,
+   "imdbId": "tt7784604",
+   "imdb": 7.3,
+   "votes": 471936
+  },
+  "Heroin(e)|2017": {
+   "tmdbId": 475345,
+   "imdbId": "tt7389366",
+   "imdb": 6.8,
+   "votes": 3627
+  },
+  "Her|2013": {
+   "tmdbId": 152601,
+   "imdbId": "tt1798709",
+   "imdb": 7.9,
+   "votes": 735364
+  },
+  "Hi Nanna|2023": {
+   "tmdbId": 1068452,
+   "imdbId": "tt25433734",
+   "imdb": 8.3,
+   "votes": 27393
+  },
+  "Hit Man|2024": {
+   "tmdbId": 974635,
+   "imdbId": "tt20215968",
+   "imdb": 6.8,
+   "votes": 134856
+  },
+  "Hobbs & Shaw|2019": {
+   "tmdbId": 384018,
+   "imdbId": "tt6806448",
+   "imdb": 6.4,
+   "votes": 261861
+  },
+  "Honor Society|2022": {
+   "tmdbId": 929170,
+   "imdbId": "tt16491324",
+   "imdb": 6.5,
+   "votes": 10419
+  },
+  "Hopeu|2026": {
+   "tmdbId": 1058424,
+   "imdbId": "tt27369017",
+   "imdb": 6.9,
+   "votes": 4367
+  },
+  "Hoppers|2026": {
+   "tmdbId": 1327819,
+   "imdbId": "tt26443616",
+   "imdb": 7.2,
+   "votes": 87615
+  },
+  "How to Lose a Guy in 10 Days|2003": {
+   "tmdbId": 9919,
+   "imdbId": "tt0251127",
+   "imdb": 6.6,
+   "votes": 332271
+  },
+  "How to Make a Killing|2026": {
+   "tmdbId": 467905,
+   "imdbId": "tt4357198",
+   "imdb": 6.5,
+   "votes": 45383
+  },
+  "How to train your dragon : Hidden world|2019": {
+   "tmdbId": 166428,
+   "imdbId": "tt2386490",
+   "imdb": 7.4,
+   "votes": 183771
+  },
+  "Hridayam|2022": {
+   "tmdbId": 653221,
+   "imdbId": "tt11375428",
+   "imdb": 8,
+   "votes": 21668
+  },
+  "Hustlers|2019": {
+   "tmdbId": 540901,
+   "imdbId": "tt5503686",
+   "imdb": 6.3,
+   "votes": 114023
+  },
+  "IT Chapter Two|2019": {
+   "tmdbId": 474350,
+   "imdbId": "tt7349950",
+   "imdb": 6.5,
+   "votes": 364040
+  },
+  "Ike: Countdown to D-Day|2004": {
+   "tmdbId": 31065,
+   "imdbId": "tt0401504",
+   "imdb": 7.1,
+   "votes": 4213
+  },
+  "In The Grey|2026": {
+   "tmdbId": 1122573,
+   "imdbId": "tt27681354",
+   "imdb": 6.3,
+   "votes": 52226
+  },
+  "Incendies|2010": {
+   "tmdbId": 46738,
+   "imdbId": "tt1255953",
+   "imdb": 8.3,
+   "votes": 260693
+  },
+  "Indiana Jones And The Dial Of Destiny|2023": {
+   "tmdbId": 335977,
+   "imdbId": "tt1462764",
+   "imdb": 6.5,
+   "votes": 237465
+  },
+  "Inglourious Bastards|2009": {
+   "tmdbId": 16869,
+   "imdbId": "tt0361748",
+   "imdb": 8.4,
+   "votes": 1822696
+  },
+  "Inside Job|2010": {
+   "tmdbId": 44639,
+   "imdbId": "tt1645089",
+   "imdb": 8.2,
+   "votes": 82971
+  },
+  "Instant Family|2018": {
+   "tmdbId": 491418,
+   "imdbId": "tt7401588",
+   "imdb": 7.3,
+   "votes": 137886
+  },
+  "Interstellar|2014": {
+   "tmdbId": 157336,
+   "imdbId": "tt0816692",
+   "imdb": 8.7,
+   "votes": 2617722
+  },
+  "Into the Wild|2007": {
+   "tmdbId": 5915,
+   "imdbId": "tt0758758",
+   "imdb": 8,
+   "votes": 700422
+  },
+  "Iraivi|2016": {
+   "tmdbId": 369094,
+   "imdbId": "tt5477194",
+   "imdb": 8,
+   "votes": 3794
+  },
+  "Irudhi Suttru|2016": {
+   "tmdbId": 357706,
+   "imdbId": "tt5310090",
+   "imdb": 7.6,
+   "votes": 12652
+  },
+  "Is Love Enough? - Sir|2018": {
+   "tmdbId": 518497,
+   "imdbId": "tt7142506",
+   "imdb": 7.7,
+   "votes": 9843
+  },
+  "Ishq|2019": {
+   "tmdbId": 603340,
+   "imdbId": "tt9448332",
+   "imdb": 7.5,
+   "votes": 3079
+  },
+  "Isle of Dogs|2018": {
+   "tmdbId": 399174,
+   "imdbId": "tt5104604",
+   "imdb": 7.8,
+   "votes": 215115
+  },
+  "It ends with us|2024": {
+   "tmdbId": 1079091,
+   "imdbId": "tt10655524",
+   "imdb": 6.3,
+   "votes": 105855
+  },
+  "Jab We Met|2007": {
+   "tmdbId": 11807,
+   "imdbId": "tt1093370",
+   "imdb": 7.9,
+   "votes": 66559
+  },
+  "Jack Reacher|2012": {
+   "tmdbId": 75780,
+   "imdbId": "tt0790724",
+   "imdb": 7,
+   "votes": 396212
+  },
+  "Jack Ryan: Ghost War|2026": {
+   "tmdbId": 1380291,
+   "imdbId": "tt34378301",
+   "imdb": null,
+   "votes": null
+  },
+  "Jagame Thandhiram|2021": {
+   "tmdbId": 656113,
+   "imdbId": "tt10661848",
+   "imdb": 5.8,
+   "votes": 13222
+  },
+  "Jai Bhim|2021": {
+   "tmdbId": 855400,
+   "imdbId": "tt15097216",
+   "imdb": 8.6,
+   "votes": 236798
+  },
+  "Jailer 2|2026": {
+   "tmdbId": 1234139,
+   "imdbId": "tt33318732",
+   "imdb": null,
+   "votes": null
+  },
+  "Jailer|2023": {
+   "tmdbId": 937020,
+   "imdbId": "tt11663228",
+   "imdb": 7.2,
+   "votes": 47007
+  },
+  "Jallikattu|2019": {
+   "tmdbId": 564704,
+   "imdbId": "tt8721556",
+   "imdb": 7.3,
+   "votes": 9181
+  },
+  "Jana Gana Mana|2022": {
+   "tmdbId": 792358,
+   "imdbId": "tt13391710",
+   "imdb": 8.3,
+   "votes": 22458
+  },
+  "Jathi Ratnalu|2021": {
+   "tmdbId": 796368,
+   "imdbId": "tt11306376",
+   "imdb": 7.4,
+   "votes": 8960
+  },
+  "Jersey|2019": {
+   "tmdbId": 592898,
+   "imdbId": "tt8948790",
+   "imdb": 8.5,
+   "votes": 30953
+  },
+  "Jigarthanda|2014": {
+   "tmdbId": 270766,
+   "imdbId": "tt3569782",
+   "imdb": 8.2,
+   "votes": 13734
+  },
+  "Jiivi|2019": {
+   "tmdbId": 610296,
+   "imdbId": "tt10556036",
+   "imdb": 7.7,
+   "votes": 1993
+  },
+  "John Wick Chapter 3 - Parabellum|2019": {
+   "tmdbId": 458156,
+   "imdbId": "tt6146586",
+   "imdb": 7.4,
+   "votes": 489399
+  },
+  "John Wick: Chapter 4|2023": {
+   "tmdbId": 603692,
+   "imdbId": "tt10366206",
+   "imdb": 7.6,
+   "votes": 420768
+  },
+  "Joji|2021": {
+   "tmdbId": 791779,
+   "imdbId": "tt13206926",
+   "imdb": 7.7,
+   "votes": 13038
+  },
+  "Jojo Rabbit|2019": {
+   "tmdbId": 515001,
+   "imdbId": "tt2584384",
+   "imdb": 7.9,
+   "votes": 495584
+  },
+  "Joker|2019": {
+   "tmdbId": 475557,
+   "imdbId": "tt7286456",
+   "imdb": 8.3,
+   "votes": 1729763
+  },
+  "Joy|2024": {
+   "tmdbId": 1184495,
+   "imdbId": "tt10243672",
+   "imdb": 7.1,
+   "votes": 12207
+  },
+  "June|2019": {
+   "tmdbId": 637613,
+   "imdbId": "tt11689428",
+   "imdb": 5.7,
+   "votes": 53
+  },
+  "Juno|2007": {
+   "tmdbId": 7326,
+   "imdbId": "tt0467406",
+   "imdb": 7.4,
+   "votes": 575858
+  },
+  "Jurassic World Rebirth|2025": {
+   "tmdbId": 1234821,
+   "imdbId": "tt31036941",
+   "imdb": 5.8,
+   "votes": 206889
+  },
+  "Justice League Dark: Apokolips War|2020": {
+   "tmdbId": 618344,
+   "imdbId": "tt11079148",
+   "imdb": 7.8,
+   "votes": 17596
+  },
+  "Justice League Dark|2017": {
+   "tmdbId": 408220,
+   "imdbId": "tt2494376",
+   "imdb": 7.1,
+   "votes": 22749
+  },
+  "Justice League: The Flashpoint Paradox|2013": {
+   "tmdbId": 183011,
+   "imdbId": "tt2820466",
+   "imdb": 8.1,
+   "votes": 46318
+  },
+  "Justice League: War|2014": {
+   "tmdbId": 217993,
+   "imdbId": "tt3060952",
+   "imdb": 7.3,
+   "votes": 31379
+  },
+  "K.G.F: Chapter 2|2022": {
+   "tmdbId": 587412,
+   "imdbId": "tt10698680",
+   "imdb": 8.2,
+   "votes": 173287
+  },
+  "KD|2018": {
+   "tmdbId": 551859,
+   "imdbId": "tt8103460",
+   "imdb": 3.4,
+   "votes": 98
+  },
+  "KGF : Chapter 1|2018": {
+   "tmdbId": 564147,
+   "imdbId": "tt7838252",
+   "imdb": 8.1,
+   "votes": 114326
+  },
+  "Kaala|2018": {
+   "tmdbId": 410611,
+   "imdbId": "tt7235930",
+   "imdb": 5.9,
+   "votes": 94
+  },
+  "Kadaisi Vivasayi|2022": {
+   "tmdbId": 613703,
+   "imdbId": "tt10300570",
+   "imdb": 8.7,
+   "votes": 11483
+  },
+  "Kadal|2013": {
+   "tmdbId": 215968,
+   "imdbId": "tt3134214",
+   "imdb": 5.2,
+   "votes": 395
+  },
+  "Kadaseela Biriyani|2021": {
+   "tmdbId": 877587,
+   "imdbId": "tt11441458",
+   "imdb": 7.4,
+   "votes": 1564
+  },
+  "Kadhalum Kadandhu Pogum|2016": {
+   "tmdbId": 387252,
+   "imdbId": "tt5200962",
+   "imdb": 7.5,
+   "votes": 4445
+  },
+  "Kaithi|2019": {
+   "tmdbId": 587030,
+   "imdbId": "tt9900782",
+   "imdb": 8.4,
+   "votes": 44828
+  },
+  "Kannum Kannum Kollaiyadithaal|2020": {
+   "tmdbId": 505951,
+   "imdbId": "tt8042292",
+   "imdb": 7.6,
+   "votes": 8163
+  },
+  "Kantara: A Legend - Chapter 1|2025": {
+   "tmdbId": 1083637,
+   "imdbId": "tt26439764",
+   "imdb": 8.1,
+   "votes": 59616
+  },
+  "Kantara|2022": {
+   "tmdbId": 858485,
+   "imdbId": "tt15327088",
+   "imdb": 8.1,
+   "votes": 118799
+  },
+  "Kapoor & Sons|2016": {
+   "tmdbId": 374173,
+   "imdbId": "tt4900716",
+   "imdb": 7.7,
+   "votes": 28920
+  },
+  "Kappela|2020": {
+   "tmdbId": 713854,
+   "imdbId": "tt11230868",
+   "imdb": 7.5,
+   "votes": 3756
+  },
+  "Karnan|2021": {
+   "tmdbId": 680652,
+   "imdbId": "tt11581174",
+   "imdb": 8,
+   "votes": 25391
+  },
+  "Karwaan|2018": {
+   "tmdbId": 533237,
+   "imdbId": "tt7919680",
+   "imdb": 7.6,
+   "votes": 20971
+  },
+  "Kathal - A Jackfruit Mystery|2023": {
+   "tmdbId": 946025,
+   "imdbId": "tt18413766",
+   "imdb": 6.7,
+   "votes": 9302
+  },
+  "Katheyondu Shuruvagide|2018": {
+   "tmdbId": 539877,
+   "imdbId": "tt7997932",
+   "imdb": 7.1,
+   "votes": 552
+  },
+  "Kaththi|2014": {
+   "tmdbId": 263475,
+   "imdbId": "tt3801314",
+   "imdb": 8.1,
+   "votes": 31200
+  },
+  "Kesari|2023": {
+   "tmdbId": 1298061,
+   "imdbId": "tt28510734",
+   "imdb": null,
+   "votes": 114
+  },
+  "Kill Bill: Vol. 1|2003": {
+   "tmdbId": 24,
+   "imdbId": "tt0266697",
+   "imdb": 8.2,
+   "votes": 1327734
+  },
+  "Kill Bill: Vol. 2|2004": {
+   "tmdbId": 393,
+   "imdbId": "tt0378194",
+   "imdb": 8,
+   "votes": 881975
+  },
+  "Kill|2024": {
+   "tmdbId": 1160018,
+   "imdbId": "tt28259207",
+   "imdb": 7.4,
+   "votes": 48056
+  },
+  "Kingdom of the Planet of the Apes|2024": {
+   "tmdbId": 653346,
+   "imdbId": "tt11389872",
+   "imdb": 6.8,
+   "votes": 172887
+  },
+  "Klaus|2019": {
+   "tmdbId": 508965,
+   "imdbId": "tt4729430",
+   "imdb": 8.2,
+   "votes": 243321
+  },
+  "Knives out|2019": {
+   "tmdbId": 546554,
+   "imdbId": "tt8946378",
+   "imdb": 7.9,
+   "votes": 893101
+  },
+  "Kodachrome|2017": {
+   "tmdbId": 419635,
+   "imdbId": "tt1880399",
+   "imdb": 6.9,
+   "votes": 21960
+  },
+  "Koode|2018": {
+   "tmdbId": 531723,
+   "imdbId": "tt7523010",
+   "imdb": 7.6,
+   "votes": 2872
+  },
+  "Koozhangal|2021": {
+   "tmdbId": 778660,
+   "imdbId": "tt13710226",
+   "imdb": 6.9,
+   "votes": 871
+  },
+  "Kottukkaali|2024": {
+   "tmdbId": 1098332,
+   "imdbId": "tt27080561",
+   "imdb": 6.5,
+   "votes": 1189
+  },
+  "Ko|2011": {
+   "tmdbId": 63654,
+   "imdbId": "tt1851988",
+   "imdb": 7.9,
+   "votes": 7102
+  },
+  "Kudumbasthan|2025": {
+   "tmdbId": 1357713,
+   "imdbId": "tt31958285",
+   "imdb": 7.3,
+   "votes": 3502
+  },
+  "Kumbalangi Nights|2019": {
+   "tmdbId": 575351,
+   "imdbId": "tt8413338",
+   "imdb": 8.5,
+   "votes": 22666
+  },
+  "Kung Fu Panda 4|2024": {
+   "tmdbId": 1011985,
+   "imdbId": "tt21692408",
+   "imdb": 6.3,
+   "votes": 86285
+  },
+  "Kurup|2021": {
+   "tmdbId": 785585,
+   "imdbId": "tt7026666",
+   "imdb": 7,
+   "votes": 18590
+  },
+  "Kuruthi|2021": {
+   "tmdbId": 813808,
+   "imdbId": "tt13551614",
+   "imdb": 7.5,
+   "votes": 6322
+  },
+  "L.A. Confidential|1997": {
+   "tmdbId": 2118,
+   "imdbId": "tt0119488",
+   "imdb": 8.2,
+   "votes": 664820
+  },
+  "L2 Empuraan|2025": {
+   "tmdbId": 627336,
+   "imdbId": "tt10505918",
+   "imdb": 6.1,
+   "votes": 14432
+  },
+  "LKG|2019": {
+   "tmdbId": 526191,
+   "imdbId": "tt9049540",
+   "imdb": 6.9,
+   "votes": 1780
+  },
+  "La La Land|2016": {
+   "tmdbId": 313369,
+   "imdbId": "tt3783958",
+   "imdb": 8,
+   "votes": 780882
+  },
+  "Last Christmas|2019": {
+   "tmdbId": 549053,
+   "imdbId": "tt8623904",
+   "imdb": 6.5,
+   "votes": 107319
+  },
+  "Last Summer|2021": {
+   "tmdbId": 785537,
+   "imdbId": "tt13067004",
+   "imdb": 6.2,
+   "votes": 4377
+  },
+  "Leap Year|2010": {
+   "tmdbId": 25195,
+   "imdbId": "tt1216492",
+   "imdb": 6.5,
+   "votes": 117570
+  },
+  "Leo: Bloody Sweet|2023": {
+   "tmdbId": 949229,
+   "imdbId": "tt15654328",
+   "imdb": 7.2,
+   "votes": 75185
+  },
+  "Leon: The Professional|1994": {
+   "tmdbId": 101,
+   "imdbId": "tt0110413",
+   "imdb": 8.5,
+   "votes": 1368735
+  },
+  "Liberal Art|2012": {
+   "tmdbId": 84306,
+   "imdbId": "tt1872818",
+   "imdb": 6.7,
+   "votes": 42389
+  },
+  "Life in a... Metro|2007": {
+   "tmdbId": 20492,
+   "imdbId": "tt0800956",
+   "imdb": 7.4,
+   "votes": 13242
+  },
+  "Lift|2021": {
+   "tmdbId": 879803,
+   "imdbId": "tt11948256",
+   "imdb": 6.5,
+   "votes": 3979
+  },
+  "Lion King|2019": {
+   "tmdbId": 420818,
+   "imdbId": "tt6105098",
+   "imdb": 6.8,
+   "votes": 296221
+  },
+  "Little Miss Sunshine|2006": {
+   "tmdbId": 773,
+   "imdbId": "tt0449059",
+   "imdb": 7.8,
+   "votes": 566957
+  },
+  "Little Women|2019": {
+   "tmdbId": 331482,
+   "imdbId": "tt3281548",
+   "imdb": 7.7,
+   "votes": 289485
+  },
+  "Lock up|2020": {
+   "tmdbId": 732927,
+   "imdbId": "tt11216782",
+   "imdb": 6.4,
+   "votes": 417
+  },
+  "Lokah: Chapter 1 - Chandra|2025": {
+   "tmdbId": 1290190,
+   "imdbId": "tt33372494",
+   "imdb": 7.6,
+   "votes": 22906
+  },
+  "Lolita|1997": {
+   "tmdbId": 9769,
+   "imdbId": "tt0119558",
+   "imdb": 6.8,
+   "votes": 75910
+  },
+  "London Fields|2018": {
+   "tmdbId": 220882,
+   "imdbId": "tt1273221",
+   "imdb": 3.9,
+   "votes": 12524
+  },
+  "Long Shot|2019": {
+   "tmdbId": 459992,
+   "imdbId": "tt2139881",
+   "imdb": 6.8,
+   "votes": 129925
+  },
+  "Longlegs|2024": {
+   "tmdbId": 1226578,
+   "imdbId": "tt23468450",
+   "imdb": 6.5,
+   "votes": 233936
+  },
+  "Love & Other Drugs|2010": {
+   "tmdbId": 43347,
+   "imdbId": "tt0758752",
+   "imdb": 6.7,
+   "votes": 255772
+  },
+  "Love Actually|2003": {
+   "tmdbId": 508,
+   "imdbId": "tt0314331",
+   "imdb": 7.5,
+   "votes": 585084
+  },
+  "Love Today|2022": {
+   "tmdbId": 1032627,
+   "imdbId": "tt22488728",
+   "imdb": 8,
+   "votes": 18781
+  },
+  "Love and Monsters|2020": {
+   "tmdbId": 590223,
+   "imdbId": "tt2222042",
+   "imdb": 6.9,
+   "votes": 162531
+  },
+  "Love in the Big City|2024": {
+   "tmdbId": 1154154,
+   "imdbId": "tt33022813",
+   "imdb": 7.8,
+   "votes": 378
+  },
+  "Love, Rosie|2014": {
+   "tmdbId": 200727,
+   "imdbId": "tt1638002",
+   "imdb": 7.1,
+   "votes": 170918
+  },
+  "Lover|2024": {
+   "tmdbId": 972355,
+   "imdbId": "tt19367094",
+   "imdb": null,
+   "votes": 42
+  },
+  "Lubber Pandhu|2024": {
+   "tmdbId": 1097000,
+   "imdbId": "tt27007466",
+   "imdb": 8.1,
+   "votes": 8925
+  },
+  "Luca|2021": {
+   "tmdbId": 508943,
+   "imdbId": "tt12801262",
+   "imdb": 7.4,
+   "votes": 228726
+  },
+  "Lucifer|2019": {
+   "tmdbId": 564701,
+   "imdbId": "tt6067752",
+   "imdb": 7.5,
+   "votes": 12933
+  },
+  "Ludo|2019": {
+   "tmdbId": 718697,
+   "imdbId": "tt10112128",
+   "imdb": 7.6,
+   "votes": 20
+  },
+  "Maanaadu|2021": {
+   "tmdbId": 535156,
+   "imdbId": "tt4983780",
+   "imdb": 8.2,
+   "votes": 25840
+  },
+  "Maara|2021": {
+   "tmdbId": 751858,
+   "imdbId": "tt9319874",
+   "imdb": 7.5,
+   "votes": 4250
+  },
+  "Maareesan|2025": {
+   "tmdbId": 1022074,
+   "imdbId": "tt29383191",
+   "imdb": 7.4,
+   "votes": 10070
+  },
+  "Maayavan|2017": {
+   "tmdbId": 408927,
+   "imdbId": "tt7221634",
+   "imdb": 7.2,
+   "votes": 4311
+  },
+  "Magamuni|2019": {
+   "tmdbId": 603110,
+   "imdbId": "tt10370932",
+   "imdb": 7.6,
+   "votes": 2638
+  },
+  "Mahaan|2022": {
+   "tmdbId": 804337,
+   "imdbId": "tt12472554",
+   "imdb": 7.6,
+   "votes": 18076
+  },
+  "Maharaja|2024": {
+   "tmdbId": 1118224,
+   "imdbId": "tt26548265",
+   "imdb": 8.3,
+   "votes": 86179
+  },
+  "Maheshinte Prathikaaram|2016": {
+   "tmdbId": 381691,
+   "imdbId": "tt4851630",
+   "imdb": 8.3,
+   "votes": 12113
+  },
+  "Main Hoon Na|2004": {
+   "tmdbId": 14134,
+   "imdbId": "tt0347473",
+   "imdb": 7.1,
+   "votes": 41437
+  },
+  "Makkal Kaavalan|2026": {
+   "tmdbId": 1503283,
+   "imdbId": "tt43748976",
+   "imdb": null,
+   "votes": null
+  },
+  "Malaysia to Amnesia|2021": {
+   "tmdbId": 833401,
+   "imdbId": "tt14591278",
+   "imdb": 6.4,
+   "votes": 634
+  },
+  "Malik|2021": {
+   "tmdbId": 665133,
+   "imdbId": "tt10919240",
+   "imdb": 8,
+   "votes": 14286
+  },
+  "Malèna|2000": {
+   "tmdbId": 10867,
+   "imdbId": "tt0213847",
+   "imdb": 7.4,
+   "votes": 126543
+  },
+  "Mandela|2021": {
+   "tmdbId": 806067,
+   "imdbId": "tt10687070",
+   "imdb": 8.4,
+   "votes": 8681
+  },
+  "Manjummel Boys|2024": {
+   "tmdbId": 1069945,
+   "imdbId": "tt26458038",
+   "imdb": 8.2,
+   "votes": 35320
+  },
+  "Mankatha|2011": {
+   "tmdbId": 76788,
+   "imdbId": "tt1705772",
+   "imdb": 7.7,
+   "votes": 16693
+  },
+  "Maranamass|2025": {
+   "tmdbId": 1272121,
+   "imdbId": "tt32065993",
+   "imdb": 6.5,
+   "votes": 4146
+  },
+  "Marriage Story|2019": {
+   "tmdbId": 492188,
+   "imdbId": "tt7653254",
+   "imdb": 7.9,
+   "votes": 376077
+  },
+  "Mars: One Day on the Red Planet |2020": {
+   "tmdbId": 664027,
+   "imdbId": "tt12611334",
+   "imdb": 6.9,
+   "votes": 517
+  },
+  "Mary Poppins|1964": {
+   "tmdbId": 433,
+   "imdbId": "tt0058331",
+   "imdb": 7.8,
+   "votes": 200735
+  },
+  "Masaan|2015": {
+   "tmdbId": 336203,
+   "imdbId": "tt4635372",
+   "imdb": 8.1,
+   "votes": 36128
+  },
+  "Master|2021": {
+   "tmdbId": 758902,
+   "imdbId": "tt12151820",
+   "imdb": 6.4,
+   "votes": 3608
+  },
+  "Materialists|2025": {
+   "tmdbId": 1136867,
+   "imdbId": "tt30253473",
+   "imdb": 6.2,
+   "votes": 107757
+  },
+  "Maternal Instinct|2026": {
+   "tmdbId": 1699155,
+   "imdbId": "tt42863533",
+   "imdb": null,
+   "votes": null
+  },
+  "Mayanadi|2017": {
+   "tmdbId": 458741,
+   "imdbId": "tt6915596",
+   "imdb": 7.6,
+   "votes": 3409
+  },
+  "Mayday|2026": {
+   "tmdbId": 1137844,
+   "imdbId": "tt28014327",
+   "imdb": 6.8,
+   "votes": 56070
+  },
+  "Me and Earl and the Dying Girl|2015": {
+   "tmdbId": 308369,
+   "imdbId": "tt2582496",
+   "imdb": 7.7,
+   "votes": 145493
+  },
+  "Mehandi Circus|2019": {
+   "tmdbId": 595490,
+   "imdbId": "tt9665400",
+   "imdb": 7.3,
+   "votes": 623
+  },
+  "Meiyazhagan|2024": {
+   "tmdbId": 1136423,
+   "imdbId": "tt26758372",
+   "imdb": 8.5,
+   "votes": 24337
+  },
+  "Memories of Murder|2003": {
+   "tmdbId": 11423,
+   "imdbId": "tt0353969",
+   "imdb": 8.1,
+   "votes": 276526
+  },
+  "Meri Pyaari Bindu|2017": {
+   "tmdbId": 455470,
+   "imdbId": "tt5472374",
+   "imdb": 6.1,
+   "votes": 6844
+  },
+  "Meyaadha Maan|2017": {
+   "tmdbId": 463293,
+   "imdbId": "tt7531040",
+   "imdb": 7.2,
+   "votes": 1239
+  },
+  "Midnight Diner|2014": {
+   "tmdbId": 309028,
+   "imdbId": "tt3958276",
+   "imdb": 7.5,
+   "votes": 2914
+  },
+  "Midnight Sun|2018": {
+   "tmdbId": 419478,
+   "imdbId": "tt4799066",
+   "imdb": 6.6,
+   "votes": 40390
+  },
+  "Midnight in Paris|2011": {
+   "tmdbId": 59436,
+   "imdbId": "tt1605783",
+   "imdb": 7.6,
+   "votes": 474663
+  },
+  "Midsommar|2019": {
+   "tmdbId": 530385,
+   "imdbId": "tt8772262",
+   "imdb": 7.1,
+   "votes": 499982
+  },
+  "Mimi|2021": {
+   "tmdbId": 653457,
+   "imdbId": "tt10895576",
+   "imdb": 7.8,
+   "votes": 46867
+  },
+  "Minions & Monsters|2026": {
+   "tmdbId": 1315772,
+   "imdbId": "tt32890033",
+   "imdb": 6.3,
+   "votes": 38174
+  },
+  "Minnal Murali|2021": {
+   "tmdbId": 657644,
+   "imdbId": "tt7268738",
+   "imdb": 7.8,
+   "votes": 33252
+  },
+  "Minority Report|2002": {
+   "tmdbId": 180,
+   "imdbId": "tt0181689",
+   "imdb": 7.6,
+   "votes": 628233
+  },
+  "Mirai|2025": {
+   "tmdbId": 1222479,
+   "imdbId": "tt30858568",
+   "imdb": null,
+   "votes": null
+  },
+  "Mission Impossible - Dead Reckoning Part One|2023": {
+   "tmdbId": 575264,
+   "imdbId": "tt9603212",
+   "imdb": 7.6,
+   "votes": 333772
+  },
+  "Mission Impossible - The Final Reckoning|2025": {
+   "tmdbId": 575265,
+   "imdbId": "tt9603208",
+   "imdb": 7.1,
+   "votes": 242218
+  },
+  "Moana 2|2024": {
+   "tmdbId": 1241982,
+   "imdbId": "tt13622970",
+   "imdb": 6.3,
+   "votes": 131716
+  },
+  "Modha Rathri|2026": {
+   "tmdbId": 1685882,
+   "imdbId": "tt42262473",
+   "imdb": 8.9,
+   "votes": 1175
+  },
+  "Moneyball|2011": {
+   "tmdbId": 60308,
+   "imdbId": "tt1210166",
+   "imdb": 7.6,
+   "votes": 518282
+  },
+  "Monkey Man|2024": {
+   "tmdbId": 560016,
+   "imdbId": "tt9214772",
+   "imdb": 6.8,
+   "votes": 101729
+  },
+  "Monster|2003": {
+   "tmdbId": 504,
+   "imdbId": "tt0340855",
+   "imdb": 7.3,
+   "votes": 174102
+  },
+  "Moon|2009": {
+   "tmdbId": 17431,
+   "imdbId": "tt1182345",
+   "imdb": 7.8,
+   "votes": 398994
+  },
+  "Mudhal Nee Mudivum Nee|2022": {
+   "tmdbId": 861996,
+   "imdbId": "tt11396226",
+   "imdb": 7.9,
+   "votes": 3929
+  },
+  "Mukundan Unni Associates|2022": {
+   "tmdbId": 880018,
+   "imdbId": "tt15546822",
+   "imdb": 7.9,
+   "votes": 5636
+  },
+  "Mulholland Drive|2001": {
+   "tmdbId": 1018,
+   "imdbId": "tt0166924",
+   "imdb": 7.9,
+   "votes": 435237
+  },
+  "My Girl|1991": {
+   "tmdbId": 4032,
+   "imdbId": "tt0102492",
+   "imdb": 6.9,
+   "votes": 99516
+  },
+  "My Old Ass|2024": {
+   "tmdbId": 947891,
+   "imdbId": "tt18559464",
+   "imdb": 6.9,
+   "votes": 49019
+  },
+  "Mystic River|2003": {
+   "tmdbId": 322,
+   "imdbId": "tt0327056",
+   "imdb": 7.9,
+   "votes": 533130
+  },
+  "NGK|2019": {
+   "tmdbId": 532869,
+   "imdbId": "tt8094252",
+   "imdb": 5.7,
+   "votes": 5931
+  },
+  "National Bird|2016": {
+   "tmdbId": 384673,
+   "imdbId": "tt5525310",
+   "imdb": 7,
+   "votes": 752
+  },
+  "National Treasure|2004": {
+   "tmdbId": 2059,
+   "imdbId": "tt0368891",
+   "imdb": 6.9,
+   "votes": 382078
+  },
+  "Navarasa|2016": {
+   "tmdbId": 382730,
+   "imdbId": "tt5500928",
+   "imdb": 4.4,
+   "votes": 28
+  },
+  "Nayakan|1987": {
+   "tmdbId": 29971,
+   "imdbId": "tt0093603",
+   "imdb": 8.6,
+   "votes": 28289
+  },
+  "Nayattu|2021": {
+   "tmdbId": 753946,
+   "imdbId": "tt11604676",
+   "imdb": 8.1,
+   "votes": 9207
+  },
+  "Neram|2013": {
+   "tmdbId": 190742,
+   "imdbId": "tt2922382",
+   "imdb": 7.5,
+   "votes": 5464
+  },
+  "Never Rarely Sometimes Always|2020": {
+   "tmdbId": 595671,
+   "imdbId": "tt7772582",
+   "imdb": 7.3,
+   "votes": 29983
+  },
+  "Nice Guys|2016": {
+   "tmdbId": 290250,
+   "imdbId": "tt3799694",
+   "imdb": 7.4,
+   "votes": 426037
+  },
+  "Nimona|2023": {
+   "tmdbId": 961323,
+   "imdbId": "tt19500164",
+   "imdb": 7.5,
+   "votes": 63688
+  },
+  "Ninnila Ninnila|2021": {
+   "tmdbId": 755166,
+   "imdbId": "tt11718526",
+   "imdb": 7.5,
+   "votes": 1673
+  },
+  "Nna Thaan Case Kodu|2022": {
+   "tmdbId": 864761,
+   "imdbId": "tt14188930",
+   "imdb": 8,
+   "votes": 5941
+  },
+  "No Country for Old Men|2007": {
+   "tmdbId": 6977,
+   "imdbId": "tt0477348",
+   "imdb": 8.2,
+   "votes": 1216902
+  },
+  "No Doubt|2019": {
+   "tmdbId": 592966,
+   "imdbId": "tt7368186",
+   "imdb": 5.3,
+   "votes": 672
+  },
+  "No Strings Attached|2011": {
+   "tmdbId": 41630,
+   "imdbId": "tt1411238",
+   "imdb": 6.2,
+   "votes": 257153
+  },
+  "No Time To Die|2021": {
+   "tmdbId": 370172,
+   "imdbId": "tt2382320",
+   "imdb": 7.3,
+   "votes": 495497
+  },
+  "Nobody 2|2025": {
+   "tmdbId": 1007734,
+   "imdbId": "tt28996126",
+   "imdb": 6.3,
+   "votes": 105620
+  },
+  "Nobody|2021": {
+   "tmdbId": 615457,
+   "imdbId": "tt7888964",
+   "imdb": 7.4,
+   "votes": 406412
+  },
+  "Normal|2026": {
+   "tmdbId": 1242332,
+   "imdbId": "tt31195136",
+   "imdb": 6.3,
+   "votes": 36065
+  },
+  "Nosferatu|2024": {
+   "tmdbId": 426063,
+   "imdbId": "tt5040012",
+   "imdb": 7.1,
+   "votes": 278787
+  },
+  "Notting Hill|1999": {
+   "tmdbId": 509,
+   "imdbId": "tt0125439",
+   "imdb": 7.2,
+   "votes": 391257
+  },
+  "Now You See Me: Now You Don't|2025": {
+   "tmdbId": 425274,
+   "imdbId": "tt4712810",
+   "imdb": 5.9,
+   "votes": 79829
+  },
+  "Obsession|2026": {
+   "tmdbId": 1339713,
+   "imdbId": "tt37287335",
+   "imdb": 7.8,
+   "votes": 392842
+  },
+  "October|2018": {
+   "tmdbId": 496527,
+   "imdbId": "tt7700730",
+   "imdb": 7.6,
+   "votes": 21775
+  },
+  "Odum Kuthira Chadum Kuthira|2025": {
+   "tmdbId": 945836,
+   "imdbId": "tt22001978",
+   "imdb": 5.2,
+   "votes": 4199
+  },
+  "Official Secrets|2019": {
+   "tmdbId": 393624,
+   "imdbId": "tt5431890",
+   "imdb": 7.3,
+   "votes": 61710
+  },
+  "Oh Hi|2025": {
+   "tmdbId": 1339658,
+   "imdbId": "tt33292655",
+   "imdb": 6.1,
+   "votes": 11185
+  },
+  "Oh Manapenne!|2021": {
+   "tmdbId": 884000,
+   "imdbId": "tt11947256",
+   "imdb": 7.1,
+   "votes": 2024
+  },
+  "Oh My Kadavule|2020": {
+   "tmdbId": 631637,
+   "imdbId": "tt11143108",
+   "imdb": 8,
+   "votes": 5076
+  },
+  "Ok Kanmani|2015": {
+   "tmdbId": 329135,
+   "imdbId": "tt4271820",
+   "imdb": 7.4,
+   "votes": 8200
+  },
+  "Old Guard 2|2025": {
+   "tmdbId": 846422,
+   "imdbId": "tt14961624",
+   "imdb": 5.1,
+   "votes": 48687
+  },
+  "Oldboy|2003": {
+   "tmdbId": 670,
+   "imdbId": "tt0364569",
+   "imdb": 8.3,
+   "votes": 734705
+  },
+  "Older|2020": {
+   "tmdbId": 730972,
+   "imdbId": "tt3391908",
+   "imdb": 5.6,
+   "votes": 540
+  },
+  "Om Shanti Om |2007": {
+   "tmdbId": 8079,
+   "imdbId": "tt1024943",
+   "imdb": 6.8,
+   "votes": 57337
+  },
+  "On the Basis of Sex|2018": {
+   "tmdbId": 339380,
+   "imdbId": "tt4669788",
+   "imdb": 7.1,
+   "votes": 42807
+  },
+  "Once upon a time in Hollywood|2019": {
+   "tmdbId": 466272,
+   "imdbId": "tt7131622",
+   "imdb": 7.6,
+   "votes": 978676
+  },
+  "One Battle After Another|2025": {
+   "tmdbId": 1054867,
+   "imdbId": "tt30144839",
+   "imdb": 7.6,
+   "votes": 450889
+  },
+  "One Cut of the Dead|2017": {
+   "tmdbId": 513434,
+   "imdbId": "tt7914416",
+   "imdb": 7.6,
+   "votes": 36436
+  },
+  "One Night Only|2026": {
+   "tmdbId": 1433367,
+   "imdbId": "tt37853455",
+   "imdb": 6,
+   "votes": 18436
+  },
+  "One Night in Miami|2020": {
+   "tmdbId": 661914,
+   "imdbId": "tt10612922",
+   "imdb": 7.1,
+   "votes": 36426
+  },
+  "Onward|2020": {
+   "tmdbId": 508439,
+   "imdbId": "tt7146812",
+   "imdb": 7.3,
+   "votes": 189751
+  },
+  "Operation Mincemeat|2022": {
+   "tmdbId": 661231,
+   "imdbId": "tt1879016",
+   "imdb": 6.6,
+   "votes": 44933
+  },
+  "Oppenheimer|2023": {
+   "tmdbId": 872585,
+   "imdbId": "tt15398776",
+   "imdb": 8.2,
+   "votes": 1103487
+  },
+  "Over Your Dead Body|2026": {
+   "tmdbId": 1390300,
+   "imdbId": "tt34685692",
+   "imdb": 6.3,
+   "votes": 36249
+  },
+  "Overlord|2018": {
+   "tmdbId": 438799,
+   "imdbId": "tt4530422",
+   "imdb": 6.6,
+   "votes": 118185
+  },
+  "PK|2014": {
+   "tmdbId": 297222,
+   "imdbId": "tt2338151",
+   "imdb": 8.1,
+   "votes": 226614
+  },
+  "Pachuvum Athbutha Vilakkum|2023": {
+   "tmdbId": 816590,
+   "imdbId": "tt13781128",
+   "imdb": 7.3,
+   "votes": 4944
+  },
+  "Palm Springs|2020": {
+   "tmdbId": 587792,
+   "imdbId": "tt9484998",
+   "imdb": 7.4,
+   "votes": 219816
+  },
+  "Pannaiyarum Padminiyum|2014": {
+   "tmdbId": 251636,
+   "imdbId": "tt3426262",
+   "imdb": 7.9,
+   "votes": 2471
+  },
+  "Papanasam|2015": {
+   "tmdbId": 330421,
+   "imdbId": "tt4429128",
+   "imdb": 8.4,
+   "votes": 8752
+  },
+  "Parasite|2019": {
+   "tmdbId": 496243,
+   "imdbId": "tt6751668",
+   "imdb": 8.5,
+   "votes": 1200817
+  },
+  "Past Lives|2023": {
+   "tmdbId": 666277,
+   "imdbId": "tt13238346",
+   "imdb": 7.8,
+   "votes": 178799
+  },
+  "Peaky Blinders: The Immortal Man|2026": {
+   "tmdbId": 875828,
+   "imdbId": "tt15574124",
+   "imdb": 6.5,
+   "votes": 91192
+  },
+  "Pelli Choopulu|2016": {
+   "tmdbId": 393841,
+   "imdbId": "tt5824826",
+   "imdb": 8.2,
+   "votes": 8635
+  },
+  "People We Meet on Vacation|2026": {
+   "tmdbId": 1034716,
+   "imdbId": "tt22740896",
+   "imdb": null,
+   "votes": null
+  },
+  "Perfect Days|2023": {
+   "tmdbId": 976893,
+   "imdbId": "tt27503384",
+   "imdb": 7.9,
+   "votes": 112995
+  },
+  "Pet Sematary|2019": {
+   "tmdbId": 157433,
+   "imdbId": "tt0837563",
+   "imdb": 5.7,
+   "votes": 106884
+  },
+  "Petta|2024": {
+   "tmdbId": 1317591,
+   "imdbId": "tt26887171",
+   "imdb": 3.4,
+   "votes": 1729
+  },
+  "Photograph|2018": {
+   "tmdbId": 596610,
+   "imdbId": "tt8901498",
+   "imdb": null,
+   "votes": null
+  },
+  "Piku|2015": {
+   "tmdbId": 332835,
+   "imdbId": "tt3767372",
+   "imdb": 7.6,
+   "votes": 34859
+  },
+  "Pirates of the Caribbean: At World's End|2007": {
+   "tmdbId": 285,
+   "imdbId": "tt0449088",
+   "imdb": 7.2,
+   "votes": 754333
+  },
+  "Pirates of the Caribbean: Dead Man's Chest|2006": {
+   "tmdbId": 58,
+   "imdbId": "tt0383574",
+   "imdb": 7.4,
+   "votes": 838410
+  },
+  "Pirates of the Caribbean: The Curse of the Black Pearl|2003": {
+   "tmdbId": 22,
+   "imdbId": "tt0325980",
+   "imdb": 8.1,
+   "votes": 1348554
+  },
+  "Pizza|2012": {
+   "tmdbId": 139357,
+   "imdbId": "tt2585562",
+   "imdb": 7.9,
+   "votes": 9894
+  },
+  "Pokémon Detective Pikachu|2019": {
+   "tmdbId": 447404,
+   "imdbId": "tt5884052",
+   "imdb": 6.5,
+   "votes": 200161
+  },
+  "Police Destination Oasis|1981": {
+   "tmdbId": 167066,
+   "imdbId": "tt0082833",
+   "imdb": 3.1,
+   "votes": 193
+  },
+  "Polladhavan|2007": {
+   "tmdbId": 69516,
+   "imdbId": "tt2355791",
+   "imdb": 7.7,
+   "votes": 3117
+  },
+  "Ponniyin Selvan: II|2023": {
+   "tmdbId": 858082,
+   "imdbId": "tt22444570",
+   "imdb": 7.2,
+   "votes": 20099
+  },
+  "Ponniyin Selvan: I|2022": {
+   "tmdbId": 660046,
+   "imdbId": "tt10701074",
+   "imdb": 7.6,
+   "votes": 37168
+  },
+  "Predator: Badlands|2025": {
+   "tmdbId": 1242898,
+   "imdbId": "tt31227572",
+   "imdb": 7.2,
+   "votes": 171226
+  },
+  "Predator: Killer of Killers|2025": {
+   "tmdbId": 1376434,
+   "imdbId": "tt36463894",
+   "imdb": 7.4,
+   "votes": 63568
+  },
+  "Predestination|2014": {
+   "tmdbId": 206487,
+   "imdbId": "tt2397535",
+   "imdb": 7.4,
+   "votes": 341602
+  },
+  "Premalu|2024": {
+   "tmdbId": 1149791,
+   "imdbId": "tt28288786",
+   "imdb": 7.8,
+   "votes": 25646
+  },
+  "Premam|2015": {
+   "tmdbId": 341895,
+   "imdbId": "tt4679210",
+   "imdb": 8.3,
+   "votes": 24675
+  },
+  "Pressure|2026": {
+   "tmdbId": 1318413,
+   "imdbId": "tt32547691",
+   "imdb": 7.3,
+   "votes": 37390
+  },
+  "Project Hail Mary|2026": {
+   "tmdbId": 687163,
+   "imdbId": "tt12042730",
+   "imdb": 8.2,
+   "votes": 600141
+  },
+  "Prometheus|2012": {
+   "tmdbId": 70981,
+   "imdbId": "tt1446714",
+   "imdb": 7,
+   "votes": 708235
+  },
+  "Psycho Therapy: The Shallow Tale of a Writer Who Decided to Write About a Serial Killer|2025": {
+   "tmdbId": 681434,
+   "imdbId": "tt17492148",
+   "imdb": null,
+   "votes": 35
+  },
+  "Psycho|2020": {
+   "tmdbId": 642889,
+   "imdbId": "tt9109976",
+   "imdb": 6.1,
+   "votes": 4580
+  },
+  "Puss in Boots: The Last Wish|2022": {
+   "tmdbId": 315162,
+   "imdbId": "tt3915174",
+   "imdb": 7.9,
+   "votes": 232385
+  },
+  "Putham Pudhu Kaalai|2020": {
+   "tmdbId": 749032,
+   "imdbId": "tt13087958",
+   "imdb": 6.8,
+   "votes": 1847
+  },
+  "Raanjhanaa|2013": {
+   "tmdbId": 191121,
+   "imdbId": "tt2359810",
+   "imdb": 7.6,
+   "votes": 38583
+  },
+  "Raatchasan|2018": {
+   "tmdbId": 412862,
+   "imdbId": "tt7060344",
+   "imdb": 8.3,
+   "votes": 61109
+  },
+  "Raavanan|2010": {
+   "tmdbId": 54456,
+   "imdbId": "tt1664806",
+   "imdb": 6.9,
+   "votes": 4730
+  },
+  "Raayan|2024": {
+   "tmdbId": 1136418,
+   "imdbId": "tt26233598",
+   "imdb": 6.5,
+   "votes": 14124
+  },
+  "Rafale: Top Secret Plane|2016": {
+   "tmdbId": 741923,
+   "imdbId": null
+  },
+  "Ralph breaks the internet|2018": {
+   "tmdbId": 404368,
+   "imdbId": "tt5848272",
+   "imdb": 7,
+   "votes": 209737
+  },
+  "Raman Raghav 2.0|2016": {
+   "tmdbId": 393562,
+   "imdbId": "tt5662932",
+   "imdb": 7.3,
+   "votes": 17601
+  },
+  "Raya and the Last Dragon|2021": {
+   "tmdbId": 527774,
+   "imdbId": "tt5109280",
+   "imdb": 7.3,
+   "votes": 190461
+  },
+  "Ready or Not 2: Here I Come|2026": {
+   "tmdbId": 1266127,
+   "imdbId": "tt33978029",
+   "imdb": 6.5,
+   "votes": 77870
+  },
+  "Ready or not|2019": {
+   "tmdbId": 567609,
+   "imdbId": "tt7798634",
+   "imdb": 6.9,
+   "votes": 267798
+  },
+  "Red Joan|2018": {
+   "tmdbId": 494974,
+   "imdbId": "tt7615302",
+   "imdb": 6.4,
+   "votes": 15987
+  },
+  "Red Notice|2021": {
+   "tmdbId": 512195,
+   "imdbId": "tt7991608",
+   "imdb": 6.3,
+   "votes": 361059
+  },
+  "Regretting You|2025": {
+   "tmdbId": 1327862,
+   "imdbId": "tt33088452",
+   "imdb": 6,
+   "votes": 26242
+  },
+  "Remarkably Bright Creatures|2026": {
+   "tmdbId": 1330021,
+   "imdbId": "tt33100314",
+   "imdb": 7.6,
+   "votes": 53595
+  },
+  "Rental Family|2025": {
+   "tmdbId": 1208348,
+   "imdbId": "tt14142060",
+   "imdb": 7.5,
+   "votes": 67743
+  },
+  "Reservoir Dogs|1992": {
+   "tmdbId": 500,
+   "imdbId": "tt0105236",
+   "imdb": 8.2,
+   "votes": 1183846
+  },
+  "Resident Evil|2026": {
+   "tmdbId": 1423191,
+   "imdbId": "tt35538033",
+   "imdb": null,
+   "votes": null
+  },
+  "Retro|2025": {
+   "tmdbId": 1265827,
+   "imdbId": "tt31945132",
+   "imdb": 6.3,
+   "votes": 17360
+  },
+  "Revenge|2018": {
+   "tmdbId": 533274,
+   "imdbId": "tt8499212",
+   "imdb": 5.5,
+   "votes": 745
+  },
+  "Revolutionary Road|2008": {
+   "tmdbId": 4148,
+   "imdbId": "tt0959337",
+   "imdb": 7.3,
+   "votes": 238911
+  },
+  "Rocketman|2019": {
+   "tmdbId": 504608,
+   "imdbId": "tt2066051",
+   "imdb": 7.3,
+   "votes": 212436
+  },
+  "Rockstar|2011": {
+   "tmdbId": 79464,
+   "imdbId": "tt1839596",
+   "imdb": 7.8,
+   "votes": 56430
+  },
+  "Rocky Aur Rani Kii Prem Kahaani|2023": {
+   "tmdbId": 848116,
+   "imdbId": "tt14993250",
+   "imdb": 6.5,
+   "votes": 51468
+  },
+  "Rocky|2021": {
+   "tmdbId": 636901,
+   "imdbId": "tt11772600",
+   "imdb": 7.8,
+   "votes": 1670
+  },
+  "Ron's Gone Wrong|2021": {
+   "tmdbId": 482321,
+   "imdbId": "tt7504818",
+   "imdb": 7.1,
+   "votes": 46678
+  },
+  "Rush|2013": {
+   "tmdbId": 96721,
+   "imdbId": "tt1979320",
+   "imdb": 8.1,
+   "votes": 567924
+  },
+  "Sardar Udham|2021": {
+   "tmdbId": 598826,
+   "imdbId": "tt10280296",
+   "imdb": 8.3,
+   "votes": 51434
+  },
+  "Saripodhaa Sanivaaram|2024": {
+   "tmdbId": 1194915,
+   "imdbId": "tt26903104",
+   "imdb": 7.1,
+   "votes": 13992
+  },
+  "Sarpatta Parambarai|2021": {
+   "tmdbId": 796011,
+   "imdbId": "tt11580854",
+   "imdb": 8.4,
+   "votes": 29268
+  },
+  "Sathuranga Vettai|2014": {
+   "tmdbId": 281992,
+   "imdbId": "tt3711164",
+   "imdb": 8.1,
+   "votes": 3732
+  },
+  "Saving Private Ryan|1998": {
+   "tmdbId": 857,
+   "imdbId": "tt0120815",
+   "imdb": 8.6,
+   "votes": 1666389
+  },
+  "Saw X|2023": {
+   "tmdbId": 951491,
+   "imdbId": "tt21807222",
+   "imdb": 6.6,
+   "votes": 101674
+  },
+  "Scarface|1983": {
+   "tmdbId": 111,
+   "imdbId": "tt0086250",
+   "imdb": 8.3,
+   "votes": 1037471
+  },
+  "Scene|2026": {
+   "tmdbId": 1402181,
+   "imdbId": "tt38192494",
+   "imdb": null,
+   "votes": null
+  },
+  "Scream|2022": {
+   "tmdbId": 646385,
+   "imdbId": "tt11245972",
+   "imdb": 6.3,
+   "votes": 191821
+  },
+  "Searching|2018": {
+   "tmdbId": 489999,
+   "imdbId": "tt7668870",
+   "imdb": 7.6,
+   "votes": 195324
+  },
+  "Seaspiracy|2021": {
+   "tmdbId": 801058,
+   "imdbId": "tt14152756",
+   "imdb": 8.1,
+   "votes": 35909
+  },
+  "Secretary|2002": {
+   "tmdbId": 11013,
+   "imdbId": "tt0274812",
+   "imdb": 6.8,
+   "votes": 110351
+  },
+  "Sector 36|2024": {
+   "tmdbId": 1245700,
+   "imdbId": "tt21626774",
+   "imdb": 7.1,
+   "votes": 27528
+  },
+  "Send Help|2026": {
+   "tmdbId": 1198994,
+   "imdbId": "tt8036976",
+   "imdb": 6.7,
+   "votes": 158427
+  },
+  "Senna|2010": {
+   "tmdbId": 58496,
+   "imdbId": "tt1424432",
+   "imdb": 8.4,
+   "votes": 84431
+  },
+  "Serenity|2005": {
+   "tmdbId": 16320,
+   "imdbId": "tt0379786",
+   "imdb": 7.8,
+   "votes": 317494
+  },
+  "Sex Appeal|2022": {
+   "tmdbId": 803104,
+   "imdbId": "tt11203022",
+   "imdb": 5.4,
+   "votes": 4316
+  },
+  "Sharmajee Ki Beti|2023": {
+   "tmdbId": 1196095,
+   "imdbId": "tt9691290",
+   "imdb": 6.4,
+   "votes": 5092
+  },
+  "Shazam|2019": {
+   "tmdbId": 287947,
+   "imdbId": "tt0448115",
+   "imdb": 7,
+   "votes": 419319
+  },
+  "She's Out of My League|2010": {
+   "tmdbId": 34016,
+   "imdbId": "tt0815236",
+   "imdb": 6.4,
+   "votes": 154820
+  },
+  "She's the Man|2006": {
+   "tmdbId": 9655,
+   "imdbId": "tt0454945",
+   "imdb": 6.4,
+   "votes": 196994
+  },
+  "Shithouse|2020": {
+   "tmdbId": 637053,
+   "imdbId": "tt11618536",
+   "imdb": 6.9,
+   "votes": 8108
+  },
+  "Shoplifters|2018": {
+   "tmdbId": 505192,
+   "imdbId": "tt8075192",
+   "imdb": 7.9,
+   "votes": 96891
+  },
+  "Short Term 12|2013": {
+   "tmdbId": 169813,
+   "imdbId": "tt2370248",
+   "imdb": 7.9,
+   "votes": 96243
+  },
+  "Shutter Island|2010": {
+   "tmdbId": 11324,
+   "imdbId": "tt1130884",
+   "imdb": 8.2,
+   "votes": 1689261
+  },
+  "Sillu Karuppatti |2019": {
+   "tmdbId": 659086,
+   "imdbId": "tt9614988",
+   "imdb": 8,
+   "votes": 1922
+  },
+  "Sinners|2025": {
+   "tmdbId": 1233413,
+   "imdbId": "tt31193180",
+   "imdb": 7.5,
+   "votes": 530959
+  },
+  "Sirai|2025": {
+   "tmdbId": 1487142,
+   "imdbId": "tt35684868",
+   "imdb": null,
+   "votes": null
+  },
+  "Sisu: Road to Revenge|2025": {
+   "tmdbId": 1223601,
+   "imdbId": "tt31844586",
+   "imdb": 6.7,
+   "votes": 40142
+  },
+  "Sita Ramam|2022": {
+   "tmdbId": 894803,
+   "imdbId": "tt20850406",
+   "imdb": 8.5,
+   "votes": 86066
+  },
+  "Sivappu Manjal Pachai|2019": {
+   "tmdbId": 596652,
+   "imdbId": "tt10334602",
+   "imdb": 7.1,
+   "votes": 2126
+  },
+  "Slaughterhouse rulez|2018": {
+   "tmdbId": 457943,
+   "imdbId": "tt6905696",
+   "imdb": 5.3,
+   "votes": 17403
+  },
+  "Sleepless in Seattle|1993": {
+   "tmdbId": 858,
+   "imdbId": "tt0108160",
+   "imdb": 6.8,
+   "votes": 210511
+  },
+  "Snack Shack|2024": {
+   "tmdbId": 1037113,
+   "imdbId": "tt22004344",
+   "imdb": 7,
+   "votes": 18886
+  },
+  "Snatch|2000": {
+   "tmdbId": 107,
+   "imdbId": "tt0208092",
+   "imdb": 8.2,
+   "votes": 987575
+  },
+  "Snowpiercer|2013": {
+   "tmdbId": 110415,
+   "imdbId": "tt1706620",
+   "imdb": 7.1,
+   "votes": 426332
+  },
+  "Soodhu Kavvum|2013": {
+   "tmdbId": 189227,
+   "imdbId": "tt2877108",
+   "imdb": 8.2,
+   "votes": 13762
+  },
+  "Soorarai Pottru|2020": {
+   "tmdbId": 595228,
+   "imdbId": "tt10189514",
+   "imdb": 8.6,
+   "votes": 133679
+  },
+  "Sore: A Wife from the Future|2025": {
+   "tmdbId": 1385536,
+   "imdbId": "tt34548722",
+   "imdb": 7.5,
+   "votes": 5783
+  },
+  "Sorry to Bother You|2018": {
+   "tmdbId": 424781,
+   "imdbId": "tt5688932",
+   "imdb": 6.9,
+   "votes": 95881
+  },
+  "Sorry, Baby|2025": {
+   "tmdbId": 1205515,
+   "imdbId": "tt32843349",
+   "imdb": 7.1,
+   "votes": 26652
+  },
+  "Soul|2020": {
+   "tmdbId": 508442,
+   "imdbId": "tt2948372",
+   "imdb": 8,
+   "votes": 459179
+  },
+  "Spider-Man: Brand New Day|2026": {
+   "tmdbId": 969681,
+   "imdbId": "tt22084616",
+   "imdb": 8,
+   "votes": 327986
+  },
+  "Spider-Man: No Way Home|2021": {
+   "tmdbId": 634649,
+   "imdbId": "tt10872600",
+   "imdb": 8.1,
+   "votes": 1079733
+  },
+  "Spiderman : Far from home|2019": {
+   "tmdbId": 429617,
+   "imdbId": "tt6320628",
+   "imdb": 7.3,
+   "votes": 679031
+  },
+  "Spirited Away|2001": {
+   "tmdbId": 129,
+   "imdbId": "tt0245429",
+   "imdb": 8.6,
+   "votes": 988028
+  },
+  "Star Trek Into Darkness|2013": {
+   "tmdbId": 54138,
+   "imdbId": "tt1408101",
+   "imdb": 7.7,
+   "votes": 512986
+  },
+  "Star Wars I - The Phantom Menace|1999": {
+   "tmdbId": 1893,
+   "imdbId": "tt0120915",
+   "imdb": 6.5,
+   "votes": 940514
+  },
+  "Star Wars II - Attack of the Clones|2002": {
+   "tmdbId": 1894,
+   "imdbId": "tt0121765",
+   "imdb": 6.6,
+   "votes": 832955
+  },
+  "Star Wars IV - A New Hope|1977": {
+   "tmdbId": 11,
+   "imdbId": "tt0076759",
+   "imdb": 8.6,
+   "votes": 1592146
+  },
+  "Star Wars The Rise of Skywalker|2019": {
+   "tmdbId": 181812,
+   "imdbId": "tt2527338",
+   "imdb": 6.3,
+   "votes": 552157
+  },
+  "Star Wars V - The Empire strikes back|1980": {
+   "tmdbId": 1891,
+   "imdbId": "tt0080684",
+   "imdb": 8.7,
+   "votes": 1527433
+  },
+  "Star Wars VI - The Return of the Jedi|1983": {
+   "tmdbId": 1892,
+   "imdbId": "tt0086190",
+   "imdb": 8.3,
+   "votes": 1226108
+  },
+  "Stolen|2023": {
+   "tmdbId": 1156202,
+   "imdbId": "tt28494851",
+   "imdb": 7.5,
+   "votes": 10006
+  },
+  "Stree 2|2024": {
+   "tmdbId": 1112426,
+   "imdbId": "tt27510174",
+   "imdb": 6.9,
+   "votes": 47681
+  },
+  "Stuck in Love|2013": {
+   "tmdbId": 111969,
+   "imdbId": "tt2205697",
+   "imdb": 7.2,
+   "votes": 96209
+  },
+  "Su from So|2025": {
+   "tmdbId": 1513656,
+   "imdbId": "tt37629310",
+   "imdb": 7.6,
+   "votes": 8073
+  },
+  "Subramaniapuram|2008": {
+   "tmdbId": 76850,
+   "imdbId": "tt2152896",
+   "imdb": 8.2,
+   "votes": 2231
+  },
+  "Summer '03|2018": {
+   "tmdbId": 501630,
+   "imdbId": "tt7284204",
+   "imdb": 5.5,
+   "votes": 4355
+  },
+  "Sunny Dancer|2026": {
+   "tmdbId": 1280015,
+   "imdbId": "tt32212403",
+   "imdb": null,
+   "votes": 46
+  },
+  "Super 30|2019": {
+   "tmdbId": 534075,
+   "imdbId": "tt7485048",
+   "imdb": 7.9,
+   "votes": 38301
+  },
+  "Super Deluxe|2019": {
+   "tmdbId": 432011,
+   "imdbId": "tt7019942",
+   "imdb": 8.2,
+   "votes": 20398
+  },
+  "SuperGirl|2026": {
+   "tmdbId": 1081003,
+   "imdbId": "tt8814476",
+   "imdb": 5.8,
+   "votes": 89480
+  },
+  "Superbad|2007": {
+   "tmdbId": 8363,
+   "imdbId": "tt0829482",
+   "imdb": 7.6,
+   "votes": 705332
+  },
+  "Superboys of Malegaon|2025": {
+   "tmdbId": 1226572,
+   "imdbId": "tt28007064",
+   "imdb": 7.7,
+   "votes": 9054
+  },
+  "Superman|2025": {
+   "tmdbId": 1061474,
+   "imdbId": "tt5950044",
+   "imdb": 7,
+   "votes": 443733
+  },
+  "Swapped|2026": {
+   "tmdbId": 1007757,
+   "imdbId": "tt29552248",
+   "imdb": 7.2,
+   "votes": 25237
+  },
+  "Taare Zameen Par|2007": {
+   "tmdbId": 7508,
+   "imdbId": "tt0986264",
+   "imdb": 8.3,
+   "votes": 236777
+  },
+  "Tag|2018": {
+   "tmdbId": 455980,
+   "imdbId": "tt2854926",
+   "imdb": 6.5,
+   "votes": 164280
+  },
+  "Talk to Me|2023": {
+   "tmdbId": 1008042,
+   "imdbId": "tt10638522",
+   "imdb": 7.1,
+   "votes": 226260
+  },
+  "Talvar|2015": {
+   "tmdbId": 353464,
+   "imdbId": "tt4934950",
+   "imdb": 8.1,
+   "votes": 38990
+  },
+  "Tamasha|2015": {
+   "tmdbId": 339274,
+   "imdbId": "tt3148502",
+   "imdb": 7.4,
+   "votes": 33263
+  },
+  "Taramani|2017": {
+   "tmdbId": 280167,
+   "imdbId": "tt4328934",
+   "imdb": 7.4,
+   "votes": 1770
+  },
+  "Taxi Driver|1976": {
+   "tmdbId": 103,
+   "imdbId": "tt0075314",
+   "imdb": 8.2,
+   "votes": 1044669
+  },
+  "Tenet|2020": {
+   "tmdbId": 577922,
+   "imdbId": "tt6723592",
+   "imdb": 7.3,
+   "votes": 716637
+  },
+  "Terminator Dark Fate|2019": {
+   "tmdbId": 290859,
+   "imdbId": "tt6450804",
+   "imdb": 6.2,
+   "votes": 215444
+  },
+  "Thaai Kizhavi|2026": {
+   "tmdbId": 1602783,
+   "imdbId": "tt39255646",
+   "imdb": null,
+   "votes": null
+  },
+  "Thadam|2019": {
+   "tmdbId": 505971,
+   "imdbId": "tt7822438",
+   "imdb": 8.1,
+   "votes": 10211
+  },
+  "Thaen|2021": {
+   "tmdbId": 777614,
+   "imdbId": "tt14095634",
+   "imdb": 8,
+   "votes": 649
+  },
+  "That Awkward Moment|2014": {
+   "tmdbId": 225565,
+   "imdbId": "tt1800246",
+   "imdb": 6.1,
+   "votes": 108291
+  },
+  "The AI Doc: Or How I Became an Apocaloptimist|2026": {
+   "tmdbId": 1596335,
+   "imdbId": "tt39150120",
+   "imdb": 6.8,
+   "votes": 3380
+  },
+  "The Abyss|1989": {
+   "tmdbId": 2756,
+   "imdbId": "tt0096754",
+   "imdb": 7.5,
+   "votes": 211055
+  },
+  "The Accountant 2|2025": {
+   "tmdbId": 870028,
+   "imdbId": "tt7068946",
+   "imdb": 6.6,
+   "votes": 137186
+  },
+  "The Accountant|2016": {
+   "tmdbId": 302946,
+   "imdbId": "tt2140479",
+   "imdb": 7.3,
+   "votes": 404014
+  },
+  "The Accused|1988": {
+   "tmdbId": 10868,
+   "imdbId": "tt0094608",
+   "imdb": 7.1,
+   "votes": 43657
+  },
+  "The Adam Project|2022": {
+   "tmdbId": 696806,
+   "imdbId": "tt2463208",
+   "imdb": 6.7,
+   "votes": 263145
+  },
+  "The Age of Adaline|2015": {
+   "tmdbId": 293863,
+   "imdbId": "tt1655441",
+   "imdb": 7.2,
+   "votes": 232623
+  },
+  "The Age of Disclosure|2025": {
+   "tmdbId": 1422166,
+   "imdbId": "tt35520315",
+   "imdb": 6.9,
+   "votes": 5197
+  },
+  "The Artifice Girl|2023": {
+   "tmdbId": 983282,
+   "imdbId": "tt20859464",
+   "imdb": 6.6,
+   "votes": 13681
+  },
+  "The Astronaut|2025": {
+   "tmdbId": 1086260,
+   "imdbId": "tt13964560",
+   "imdb": 4.8,
+   "votes": 12249
+  },
+  "The Baltimorons|2025": {
+   "tmdbId": 1421990,
+   "imdbId": "tt35520290",
+   "imdb": 6.9,
+   "votes": 4449
+  },
+  "The Banshees of Inisherin|2022": {
+   "tmdbId": 674324,
+   "imdbId": "tt11813216",
+   "imdb": 7.6,
+   "votes": 303205
+  },
+  "The Batman|2022": {
+   "tmdbId": 886396,
+   "imdbId": "tt21197740",
+   "imdb": 6.8,
+   "votes": 6785
+  },
+  "The Best You Can|2025": {
+   "tmdbId": 1238379,
+   "imdbId": "tt30150769",
+   "imdb": 6.3,
+   "votes": 3059
+  },
+  "The Big Lebowski|1998": {
+   "tmdbId": 115,
+   "imdbId": "tt0118715",
+   "imdb": 8.1,
+   "votes": 925805
+  },
+  "The Big Short|2015": {
+   "tmdbId": 318846,
+   "imdbId": "tt1596363",
+   "imdb": 7.8,
+   "votes": 549120
+  },
+  "The Birds|1963": {
+   "tmdbId": 571,
+   "imdbId": "tt0056869",
+   "imdb": 7.6,
+   "votes": 222591
+  },
+  "The Blind Side|2009": {
+   "tmdbId": 22881,
+   "imdbId": "tt0878804",
+   "imdb": 7.6,
+   "votes": 393051
+  },
+  "The Bourne Identity|2002": {
+   "tmdbId": 2501,
+   "imdbId": "tt0258463",
+   "imdb": 7.8,
+   "votes": 621960
+  },
+  "The Boy Who Harnessed the Wind|2019": {
+   "tmdbId": 491480,
+   "imdbId": "tt7533152",
+   "imdb": 7.6,
+   "votes": 53736
+  },
+  "The Breakfast Club|1985": {
+   "tmdbId": 2108,
+   "imdbId": "tt0088847",
+   "imdb": 7.8,
+   "votes": 478093
+  },
+  "The Chronicles of Narnia: Prince Caspian|2008": {
+   "tmdbId": 2454,
+   "imdbId": "tt0499448",
+   "imdb": 6.5,
+   "votes": 242020
+  },
+  "The Conjuring: The Devil Made Me Do It|2021": {
+   "tmdbId": 423108,
+   "imdbId": "tt7069210",
+   "imdb": 6.2,
+   "votes": 174154
+  },
+  "The Crash|2026": {
+   "tmdbId": 1662317,
+   "imdbId": "tt40792117",
+   "imdb": 6.5,
+   "votes": 14188
+  },
+  "The Croods: A New Age|2020": {
+   "tmdbId": 529203,
+   "imdbId": "tt2850386",
+   "imdb": 6.9,
+   "votes": 63179
+  },
+  "The Curious Case of Benjamin Button |2008": {
+   "tmdbId": 4922,
+   "imdbId": "tt0421715",
+   "imdb": 7.8,
+   "votes": 755728
+  },
+  "The Death of Superman|2018": {
+   "tmdbId": 487670,
+   "imdbId": "tt7167658",
+   "imdb": 7.4,
+   "votes": 14524
+  },
+  "The Departed|2006": {
+   "tmdbId": 1422,
+   "imdbId": "tt0407887",
+   "imdb": 8.5,
+   "votes": 1583117
+  },
+  "The Dig|2021": {
+   "tmdbId": 532865,
+   "imdbId": "tt3661210",
+   "imdb": 7.1,
+   "votes": 90757
+  },
+  "The Dreamers|2003": {
+   "tmdbId": 1278,
+   "imdbId": "tt0309987",
+   "imdb": 7.1,
+   "votes": 142517
+  },
+  "The Edge of Seventeen|2016": {
+   "tmdbId": 376660,
+   "imdbId": "tt1878870",
+   "imdb": 7.3,
+   "votes": 153497
+  },
+  "The Elephant Whisperers|2022": {
+   "tmdbId": 1041580,
+   "imdbId": "tt23628262",
+   "imdb": 7.5,
+   "votes": 10090
+  },
+  "The Equalizer 3|2023": {
+   "tmdbId": 926393,
+   "imdbId": "tt17024450",
+   "imdb": 6.8,
+   "votes": 166528
+  },
+  "The Fall Guy|2024": {
+   "tmdbId": 746036,
+   "imdbId": "tt1684562",
+   "imdb": 6.8,
+   "votes": 278687
+  },
+  "The Fallout|2021": {
+   "tmdbId": 795514,
+   "imdbId": "tt11847410",
+   "imdb": 7,
+   "votes": 44225
+  },
+  "The Father|2020": {
+   "tmdbId": 600354,
+   "imdbId": "tt10272386",
+   "imdb": 8.2,
+   "votes": 250587
+  },
+  "The Fault in Our Stars|2014": {
+   "tmdbId": 222935,
+   "imdbId": "tt2582846",
+   "imdb": 7.6,
+   "votes": 428671
+  },
+  "The Favourite|2018": {
+   "tmdbId": 375262,
+   "imdbId": "tt5083738",
+   "imdb": 7.5,
+   "votes": 261782
+  },
+  "The Founder|2016": {
+   "tmdbId": 310307,
+   "imdbId": "tt4276820",
+   "imdb": 7.2,
+   "votes": 209903
+  },
+  "The Fugitive|1993": {
+   "tmdbId": 5503,
+   "imdbId": "tt0106977",
+   "imdb": 7.8,
+   "votes": 351075
+  },
+  "The Fundamentals of Caring|2016": {
+   "tmdbId": 318121,
+   "imdbId": "tt2452386",
+   "imdb": 7.3,
+   "votes": 81560
+  },
+  "The Gentlemen|2020": {
+   "tmdbId": 522627,
+   "imdbId": "tt8367814",
+   "imdb": 7.8,
+   "votes": 469676
+  },
+  "The Girl Next Door|2004": {
+   "tmdbId": 10591,
+   "imdbId": "tt0265208",
+   "imdb": 6.7,
+   "votes": 267471
+  },
+  "The Godfather Part III|1990": {
+   "tmdbId": 242,
+   "imdbId": "tt0099674",
+   "imdb": 7.5,
+   "votes": 461632
+  },
+  "The Godfather Part II|1974": {
+   "tmdbId": 240,
+   "imdbId": "tt0071562",
+   "imdb": 9,
+   "votes": 1517519
+  },
+  "The Godfather|1972": {
+   "tmdbId": 238,
+   "imdbId": "tt0068646",
+   "imdb": 9.2,
+   "votes": 2262742
+  },
+  "The Grand Budapest Hotel|2014": {
+   "tmdbId": 120467,
+   "imdbId": "tt2278388",
+   "imdb": 8.1,
+   "votes": 988783
+  },
+  "The Great Hack|2019": {
+   "tmdbId": 566222,
+   "imdbId": "tt4736550",
+   "imdb": 7,
+   "votes": 25971
+  },
+  "The Great Indian Kitchen|2021": {
+   "tmdbId": 786064,
+   "imdbId": "tt13299890",
+   "imdb": 8.1,
+   "votes": 10146
+  },
+  "The Green Mile|1999": {
+   "tmdbId": 497,
+   "imdbId": "tt0120689",
+   "imdb": 8.6,
+   "votes": 1590001
+  },
+  "The Guardians of the Galaxy Holiday Special|2022": {
+   "tmdbId": 774752,
+   "imdbId": "tt13623136",
+   "imdb": 6.9,
+   "votes": 111863
+  },
+  "The Half of It|2020": {
+   "tmdbId": 597219,
+   "imdbId": "tt9683478",
+   "imdb": 6.9,
+   "votes": 48144
+  },
+  "The Handmaiden|2016": {
+   "tmdbId": 290098,
+   "imdbId": "tt4016934",
+   "imdb": 8.1,
+   "votes": 209087
+  },
+  "The Hangover Part III|2013": {
+   "tmdbId": 109439,
+   "imdbId": "tt1951261",
+   "imdb": 5.9,
+   "votes": 369849
+  },
+  "The Hangover|2009": {
+   "tmdbId": 18785,
+   "imdbId": "tt1119646",
+   "imdb": 7.7,
+   "votes": 946725
+  },
+  "The Hitchhiker's Guide to the Galaxy|2005": {
+   "tmdbId": 7453,
+   "imdbId": "tt0371724",
+   "imdb": 6.7,
+   "votes": 218714
+  },
+  "The Hobbit: An Unexpected Journey|2012": {
+   "tmdbId": 49051,
+   "imdbId": "tt0903624",
+   "imdb": 7.8,
+   "votes": 938759
+  },
+  "The Hobbit: The Battle of the Five Armies|2014": {
+   "tmdbId": 122917,
+   "imdbId": "tt2310332",
+   "imdb": 7.4,
+   "votes": 626687
+  },
+  "The Hobbit: The Desolation of Smaug|2013": {
+   "tmdbId": 57158,
+   "imdbId": "tt1170358",
+   "imdb": 7.8,
+   "votes": 762803
+  },
+  "The Holdovers|2023": {
+   "tmdbId": 840430,
+   "imdbId": "tt14849194",
+   "imdb": 7.9,
+   "votes": 274784
+  },
+  "The Holiday|2006": {
+   "tmdbId": 1581,
+   "imdbId": "tt0457939",
+   "imdb": 7,
+   "votes": 371728
+  },
+  "The House That Jack Built|2018": {
+   "tmdbId": 398173,
+   "imdbId": "tt4003440",
+   "imdb": 6.8,
+   "votes": 108264
+  },
+  "The Hows of Us|2018": {
+   "tmdbId": 543688,
+   "imdbId": "tt8769032",
+   "imdb": 6.8,
+   "votes": 3028
+  },
+  "The Hurt Locker|2008": {
+   "tmdbId": 12162,
+   "imdbId": "tt0887912",
+   "imdb": 7.5,
+   "votes": 500461
+  },
+  "The Imitation Game|2014": {
+   "tmdbId": 205596,
+   "imdbId": "tt2084970",
+   "imdb": 8,
+   "votes": 886633
+  },
+  "The Insider|1999": {
+   "tmdbId": 9008,
+   "imdbId": "tt0140352",
+   "imdb": 7.8,
+   "votes": 193704
+  },
+  "The Intern|2015": {
+   "tmdbId": 257211,
+   "imdbId": "tt2361509",
+   "imdb": 7.1,
+   "votes": 315638
+  },
+  "The Invisible Man|2020": {
+   "tmdbId": 570670,
+   "imdbId": "tt1051906",
+   "imdb": 7.1,
+   "votes": 291628
+  },
+  "The Irishman|2019": {
+   "tmdbId": 398978,
+   "imdbId": "tt1302006",
+   "imdb": 7.8,
+   "votes": 480837
+  },
+  "The Iron Giant|1999": {
+   "tmdbId": 10386,
+   "imdbId": "tt0129167",
+   "imdb": 8.1,
+   "votes": 266343
+  },
+  "The King of Staten Island|2020": {
+   "tmdbId": 579583,
+   "imdbId": "tt9686708",
+   "imdb": 7.1,
+   "votes": 83195
+  },
+  "The King's Man|2021": {
+   "tmdbId": 476669,
+   "imdbId": "tt6856242",
+   "imdb": 6.3,
+   "votes": 199165
+  },
+  "The Kings of Summer|2013": {
+   "tmdbId": 156700,
+   "imdbId": "tt2179116",
+   "imdb": 7.1,
+   "votes": 85326
+  },
+  "The Kissing Booth 2|2020": {
+   "tmdbId": 583083,
+   "imdbId": "tt9784456",
+   "imdb": 5.7,
+   "votes": 45231
+  },
+  "The Kissing Booth 3|2021": {
+   "tmdbId": 727745,
+   "imdbId": "tt12783454",
+   "imdb": 4.8,
+   "votes": 28058
+  },
+  "The Legend of Aang: The Last Airbender|2026": {
+   "tmdbId": 980431,
+   "imdbId": "tt18259538",
+   "imdb": null,
+   "votes": null
+  },
+  "The Lord of the Rings: The Fellowship of the Ring|2001": {
+   "tmdbId": 120,
+   "imdbId": "tt0120737",
+   "imdb": 8.9,
+   "votes": 2242919
+  },
+  "The Lord of the Rings: The Two Towers|2002": {
+   "tmdbId": 121,
+   "imdbId": "tt0167261",
+   "imdb": 8.8,
+   "votes": 1988975
+  },
+  "The Lord of the Rings: The return of the King|2003": {
+   "tmdbId": 122,
+   "imdbId": "tt0167260",
+   "imdb": 9,
+   "votes": 2198979
+  },
+  "The Lost Bus|2025": {
+   "tmdbId": 1236470,
+   "imdbId": "tt21103218",
+   "imdb": 6.8,
+   "votes": 57967
+  },
+  "The Man in the Moon|1991": {
+   "tmdbId": 17474,
+   "imdbId": "tt0102388",
+   "imdb": 7.3,
+   "votes": 19535
+  },
+  "The Map of Tiny Perfect Things|2021": {
+   "tmdbId": 672647,
+   "imdbId": "tt11080108",
+   "imdb": 6.8,
+   "votes": 34364
+  },
+  "The Martian|2015": {
+   "tmdbId": 286217,
+   "imdbId": "tt3659388",
+   "imdb": 8,
+   "votes": 1032684
+  },
+  "The Matrix Reloaded|2003": {
+   "tmdbId": 604,
+   "imdbId": "tt0234215",
+   "imdb": 7.2,
+   "votes": 677713
+  },
+  "The Matrix Resurrections|2021": {
+   "tmdbId": 624860,
+   "imdbId": "tt10838180",
+   "imdb": 5.6,
+   "votes": 307412
+  },
+  "The Matrix Revolutions|2003": {
+   "tmdbId": 605,
+   "imdbId": "tt0242653",
+   "imdb": 6.8,
+   "votes": 581036
+  },
+  "The Matrix|1999": {
+   "tmdbId": 603,
+   "imdbId": "tt0133093",
+   "imdb": 8.7,
+   "votes": 2284373
+  },
+  "The Meg|2018": {
+   "tmdbId": 345940,
+   "imdbId": "tt4779682",
+   "imdb": 5.7,
+   "votes": 232767
+  },
+  "The Menu|2022": {
+   "tmdbId": 593643,
+   "imdbId": "tt9764362",
+   "imdb": 7.1,
+   "votes": 517865
+  },
+  "The Ministry of Ungentlemanly Warfare|2024": {
+   "tmdbId": 799583,
+   "imdbId": "tt5177120",
+   "imdb": 6.8,
+   "votes": 173078
+  },
+  "The Notebook|2004": {
+   "tmdbId": 11036,
+   "imdbId": "tt0332280",
+   "imdb": 7.8,
+   "votes": 703953
+  },
+  "The Nun II|2023": {
+   "tmdbId": 968051,
+   "imdbId": "tt10160976",
+   "imdb": 5.6,
+   "votes": 84684
+  },
+  "The Nun|2018": {
+   "tmdbId": 439079,
+   "imdbId": "tt5814060",
+   "imdb": 5.4,
+   "votes": 200424
+  },
+  "The Odyssey: The Making of an Epic|2026": {
+   "tmdbId": 1731494,
+   "imdbId": "tt43677301",
+   "imdb": 6.6,
+   "votes": 438
+  },
+  "The Odyssey|2026": {
+   "tmdbId": 1368337,
+   "imdbId": "tt33764258",
+   "imdb": 8.4,
+   "votes": 544815
+  },
+  "The Old Guard|2020": {
+   "tmdbId": 547016,
+   "imdbId": "tt7556122",
+   "imdb": 6.7,
+   "votes": 213164
+  },
+  "The Peanut Butter Falcon|2019": {
+   "tmdbId": 463257,
+   "imdbId": "tt4364194",
+   "imdb": 7.6,
+   "votes": 121758
+  },
+  "The Perks of Being a Wallflower|2012": {
+   "tmdbId": 84892,
+   "imdbId": "tt1659337",
+   "imdb": 7.9,
+   "votes": 607665
+  },
+  "The Platform|2019": {
+   "tmdbId": 619264,
+   "imdbId": "tt8228288",
+   "imdb": 7,
+   "votes": 331012
+  },
+  "The Professor|2018": {
+   "tmdbId": 525021,
+   "imdbId": "tt8415152",
+   "imdb": 7.1,
+   "votes": 137
+  },
+  "The Red Sea Diving Resort|2019": {
+   "tmdbId": 465003,
+   "imdbId": "tt4995776",
+   "imdb": 6.6,
+   "votes": 35595
+  },
+  "The Report|2019": {
+   "tmdbId": 524348,
+   "imdbId": "tt8236336",
+   "imdb": 7.2,
+   "votes": 57880
+  },
+  "The Road|2009": {
+   "tmdbId": 20766,
+   "imdbId": "tt0898367",
+   "imdb": 7.2,
+   "votes": 274033
+  },
+  "The Roses|2025": {
+   "tmdbId": 1267905,
+   "imdbId": "tt31973693",
+   "imdb": 6.6,
+   "votes": 62888
+  },
+  "The Secret Life of Walter Mitty|2013": {
+   "tmdbId": 116745,
+   "imdbId": "tt0359950",
+   "imdb": 7.3,
+   "votes": 378518
+  },
+  "The Sheep Detectives|2026": {
+   "tmdbId": 1301421,
+   "imdbId": "tt32565993",
+   "imdb": 7.4,
+   "votes": 124164
+  },
+  "The Shining|1980": {
+   "tmdbId": 694,
+   "imdbId": "tt0081505",
+   "imdb": 8.4,
+   "votes": 1246582
+  },
+  "The Silence of the Lambs|1991": {
+   "tmdbId": 274,
+   "imdbId": "tt0102926",
+   "imdb": 8.6,
+   "votes": 1755718
+  },
+  "The Social Dilemma|2020": {
+   "tmdbId": 656690,
+   "imdbId": "tt11464826",
+   "imdb": 7.6,
+   "votes": 95274
+  },
+  "The Social Network|2010": {
+   "tmdbId": 37799,
+   "imdbId": "tt1285016",
+   "imdb": 7.8,
+   "votes": 831142
+  },
+  "The Spectacular Now|2013": {
+   "tmdbId": 157386,
+   "imdbId": "tt1714206",
+   "imdb": 7,
+   "votes": 169772
+  },
+  "The Substance|2024": {
+   "tmdbId": 933260,
+   "imdbId": "tt17526714",
+   "imdb": 7.2,
+   "votes": 467188
+  },
+  "The Suicide Squad|2021": {
+   "tmdbId": 436969,
+   "imdbId": "tt6334354",
+   "imdb": 7.2,
+   "votes": 467282
+  },
+  "The Super Mario Bros. Movie|2023": {
+   "tmdbId": 502356,
+   "imdbId": "tt6718170",
+   "imdb": 7,
+   "votes": 304800
+  },
+  "The Tale|2018": {
+   "tmdbId": 369523,
+   "imdbId": "tt4015500",
+   "imdb": 7.2,
+   "votes": 21857
+  },
+  "The Tender Bar|2021": {
+   "tmdbId": 727293,
+   "imdbId": "tt3108894",
+   "imdb": 6.7,
+   "votes": 37841
+  },
+  "The Terminal|2004": {
+   "tmdbId": 594,
+   "imdbId": "tt0362227",
+   "imdb": 7.4,
+   "votes": 543111
+  },
+  "The Theory of Everything|2014": {
+   "tmdbId": 266856,
+   "imdbId": "tt2980516",
+   "imdb": 7.7,
+   "votes": 511259
+  },
+  "The Thing|1982": {
+   "tmdbId": 1091,
+   "imdbId": "tt0084787",
+   "imdb": 8.2,
+   "votes": 537503
+  },
+  "The Threesome|2025": {
+   "tmdbId": 993708,
+   "imdbId": "tt21187592",
+   "imdb": 6.2,
+   "votes": 6749
+  },
+  "The Thursday Murder Club|2025": {
+   "tmdbId": 744653,
+   "imdbId": "tt12001534",
+   "imdb": 6.5,
+   "votes": 93270
+  },
+  "The Tomorrow War|2021": {
+   "tmdbId": 588228,
+   "imdbId": "tt9777666",
+   "imdb": 6.6,
+   "votes": 260027
+  },
+  "The Trial of the Chicago 7|2020": {
+   "tmdbId": 556984,
+   "imdbId": "tt1070874",
+   "imdb": 7.7,
+   "votes": 207540
+  },
+  "The Truman Show|1998": {
+   "tmdbId": 37165,
+   "imdbId": "tt0120382",
+   "imdb": 8.2,
+   "votes": 1411025
+  },
+  "The White Tiger|2021": {
+   "tmdbId": 628534,
+   "imdbId": "tt6571548",
+   "imdb": 7.1,
+   "votes": 70878
+  },
+  "The Wild Robot|2024": {
+   "tmdbId": 1184918,
+   "imdbId": "tt29623480",
+   "imdb": 8.1,
+   "votes": 239563
+  },
+  "The Woman in Cabin 10|2025": {
+   "tmdbId": 1290879,
+   "imdbId": "tt7130300",
+   "imdb": 5.8,
+   "votes": 76501
+  },
+  "The Worst Person in the World|2021": {
+   "tmdbId": 660120,
+   "imdbId": "tt10370710",
+   "imdb": 7.7,
+   "votes": 133073
+  },
+  "Then came you|2018": {
+   "tmdbId": 375785,
+   "imdbId": "tt4859168",
+   "imdb": 6.9,
+   "votes": 15026
+  },
+  "Theri|2016": {
+   "tmdbId": 370076,
+   "imdbId": "tt5440700",
+   "imdb": 7.3,
+   "votes": 23946
+  },
+  "The Bourne Supremacy|2004": {
+   "tmdbId": 2502,
+   "imdbId": "tt0372183",
+   "imdb": 7.7,
+   "votes": 518988
+  },
+  "Thiruchitrambalam|2022": {
+   "tmdbId": 858067,
+   "imdbId": "tt11772746",
+   "imdb": 7.9,
+   "votes": 16353
+  },
+  "Thrishanku|2023": {
+   "tmdbId": 945825,
+   "imdbId": "tt27224074",
+   "imdb": 6.3,
+   "votes": 628
+  },
+  "Thunderbolts|2025": {
+   "tmdbId": 986056,
+   "imdbId": "tt20969586",
+   "imdb": 7.1,
+   "votes": 307819
+  },
+  "Time freak|2018": {
+   "tmdbId": 451925,
+   "imdbId": "tt6769280",
+   "imdb": 5.8,
+   "votes": 10641
+  },
+  "To All the Boys: Always and Forever|2021": {
+   "tmdbId": 614409,
+   "imdbId": "tt10676012",
+   "imdb": 6.3,
+   "votes": 40996
+  },
+  "To all the boys P.S. I still love you|2020": {
+   "tmdbId": 565426,
+   "imdbId": "tt9354842",
+   "imdb": 6.1,
+   "votes": 55305
+  },
+  "Tony|2026": {
+   "tmdbId": 1329016,
+   "imdbId": "tt33095251",
+   "imdb": 7.6,
+   "votes": 8219
+  },
+  "Top Gun: Maverick|2022": {
+   "tmdbId": 361743,
+   "imdbId": "tt1745960",
+   "imdb": 8.2,
+   "votes": 908768
+  },
+  "Tourist Family|2025": {
+   "tmdbId": 1398359,
+   "imdbId": "tt34915705",
+   "imdb": 8.2,
+   "votes": 16526
+  },
+  "Toy Story 4|2019": {
+   "tmdbId": 301528,
+   "imdbId": "tt1979376",
+   "imdb": 7.6,
+   "votes": 331377
+  },
+  "Toy Story 5|2026": {
+   "tmdbId": 1084244,
+   "imdbId": "tt29355505",
+   "imdb": 7.4,
+   "votes": 81658
+  },
+  "Train Dreams|2025": {
+   "tmdbId": 1241983,
+   "imdbId": "tt29768334",
+   "imdb": 7.5,
+   "votes": 117044
+  },
+  "Train to Busan|2016": {
+   "tmdbId": 396535,
+   "imdbId": "tt5700672",
+   "imdb": 7.6,
+   "votes": 316305
+  },
+  "Trance|2020": {
+   "tmdbId": 590077,
+   "imdbId": "tt6720802",
+   "imdb": 7.3,
+   "votes": 8822
+  },
+  "Transformers One|2024": {
+   "tmdbId": 698687,
+   "imdbId": "tt8864596",
+   "imdb": 7.6,
+   "votes": 70745
+  },
+  "Transformers: Rise of the Beasts|2023": {
+   "tmdbId": 667538,
+   "imdbId": "tt5090568",
+   "imdb": 6,
+   "votes": 134428
+  },
+  "Triple Frontier|2019": {
+   "tmdbId": 399361,
+   "imdbId": "tt1488606",
+   "imdb": 6.5,
+   "votes": 163933
+  },
+  "Tron: Ares|2025": {
+   "tmdbId": 533533,
+   "imdbId": "tt6604188",
+   "imdb": 6.1,
+   "votes": 87582
+  },
+  "Troop Zero|2019": {
+   "tmdbId": 525946,
+   "imdbId": "tt2404465",
+   "imdb": 6.9,
+   "votes": 13217
+  },
+  "Tu Hai Mera Sunday|2017": {
+   "tmdbId": 413771,
+   "imdbId": "tt4990516",
+   "imdb": 7.7,
+   "votes": 1924
+  },
+  "Tumbbad|2018": {
+   "tmdbId": 538858,
+   "imdbId": "tt8239946",
+   "imdb": 8.2,
+   "votes": 77810
+  },
+  "Turning Red|2022": {
+   "tmdbId": 508947,
+   "imdbId": "tt8097030",
+   "imdb": 6.9,
+   "votes": 177293
+  },
+  "Turtles All the Way Down|2024": {
+   "tmdbId": 574451,
+   "imdbId": "tt7737224",
+   "imdb": 6.6,
+   "votes": 9360
+  },
+  "Twisters|2024": {
+   "tmdbId": 718821,
+   "imdbId": "tt12584954",
+   "imdb": 6.5,
+   "votes": 201137
+  },
+  "Udta Punjab|2016": {
+   "tmdbId": 398535,
+   "imdbId": "tt4434004",
+   "imdb": 7.7,
+   "votes": 32640
+  },
+  "Uncut Gems|2019": {
+   "tmdbId": 473033,
+   "imdbId": "tt5727208",
+   "imdb": 7.4,
+   "votes": 363003
+  },
+  "Unknown Number The High School Catfish|2025": {
+   "tmdbId": 1517772,
+   "imdbId": "tt37674426",
+   "imdb": 6.7,
+   "votes": 23102
+  },
+  "Unknown: Cosmic Time Machine|2023": {
+   "tmdbId": 1128719,
+   "imdbId": "tt27837488",
+   "imdb": 7.2,
+   "votes": 2929
+  },
+  "Up in the Air|2009": {
+   "tmdbId": 22947,
+   "imdbId": "tt1193138",
+   "imdb": 7.4,
+   "votes": 363159
+  },
+  "Uri: The Surgical Strike|2019": {
+   "tmdbId": 554600,
+   "imdbId": "tt8291224",
+   "imdb": 8.2,
+   "votes": 85733
+  },
+  "Uriyadi 2|2019": {
+   "tmdbId": 592875,
+   "imdbId": "tt10121762",
+   "imdb": 7.1,
+   "votes": 992
+  },
+  "Uriyadi|2016": {
+   "tmdbId": 400391,
+   "imdbId": "tt4741412",
+   "imdb": 7.9,
+   "votes": 2810
+  },
+  "Ustad Hotel|2012": {
+   "tmdbId": 117751,
+   "imdbId": "tt2218988",
+   "imdb": 8.2,
+   "votes": 17161
+  },
+  "Us|2019": {
+   "tmdbId": 458723,
+   "imdbId": "tt6857112",
+   "imdb": 6.8,
+   "votes": 401163
+  },
+  "Uttama Villain|2015": {
+   "tmdbId": 273870,
+   "imdbId": "tt3681422",
+   "imdb": 7.3,
+   "votes": 3835
+  },
+  "V1 Murder Case|2019": {
+   "tmdbId": 663174,
+   "imdbId": "tt11497402",
+   "imdb": 6.7,
+   "votes": 1502
+  },
+  "Vaaranam Aayiram|2008": {
+   "tmdbId": 38637,
+   "imdbId": "tt1180583",
+   "imdb": 8.2,
+   "votes": 14304
+  },
+  "Vaazha II: Biopic of a Billion Bros|2026": {
+   "tmdbId": 1336770,
+   "imdbId": "tt33245761",
+   "imdb": null,
+   "votes": null
+  },
+  "Vaazha: Biopic of a Billion Boys|2024": {
+   "tmdbId": 1189518,
+   "imdbId": "tt29470244",
+   "imdb": 7.4,
+   "votes": 7955
+  },
+  "Vaazhl|2021": {
+   "tmdbId": 616448,
+   "imdbId": "tt11444602",
+   "imdb": 6.8,
+   "votes": 1342
+  },
+  "Vadakkan|2025": {
+   "tmdbId": 1225475,
+   "imdbId": "tt27868101",
+   "imdb": 6,
+   "votes": 6143
+  },
+  "Varane Avashyamund|2020": {
+   "tmdbId": 659731,
+   "imdbId": "tt11531530",
+   "imdb": 6.9,
+   "votes": 3425
+  },
+  "Veer-Zaara|2004": {
+   "tmdbId": 4251,
+   "imdbId": "tt0420332",
+   "imdb": 7.8,
+   "votes": 67463
+  },
+  "Veera Dheera Sooran: Part 2|2025": {
+   "tmdbId": 1198208,
+   "imdbId": "tt29606499",
+   "imdb": null,
+   "votes": null
+  },
+  "Vettaiyan|2024": {
+   "tmdbId": 1093966,
+   "imdbId": "tt26936666",
+   "imdb": 6.8,
+   "votes": 41458
+  },
+  "Vice|2015": {
+   "tmdbId": 307663,
+   "imdbId": "tt3480796",
+   "imdb": 4.2,
+   "votes": 17579
+  },
+  "Viduthalai Part 1|2023": {
+   "tmdbId": 786345,
+   "imdbId": "tt11396310",
+   "imdb": 8.3,
+   "votes": 9435
+  },
+  "Viduthalai Part 2|2024": {
+   "tmdbId": 1020354,
+   "imdbId": "tt25434834",
+   "imdb": 7.5,
+   "votes": 18428
+  },
+  "Vikram|2022": {
+   "tmdbId": 743563,
+   "imdbId": "tt9179430",
+   "imdb": 8.3,
+   "votes": 91323
+  },
+  "Virumaandi|2004": {
+   "tmdbId": 66340,
+   "imdbId": "tt0364647",
+   "imdb": 8.4,
+   "votes": 8059
+  },
+  "Vishwanath and Sons|2026": {
+   "tmdbId": 1408162,
+   "imdbId": "tt35836025",
+   "imdb": 7.2,
+   "votes": 6970
+  },
+  "Vishwaroopam|2013": {
+   "tmdbId": 117319,
+   "imdbId": "tt2199711",
+   "imdb": 7.9,
+   "votes": 43753
+  },
+  "Voicemails for Isabelle|2026": {
+   "tmdbId": 614945,
+   "imdbId": "tt10375624",
+   "imdb": 7.3,
+   "votes": 56194
+  },
+  "Wake Up Dead Man: A Knives Out Mystery|2025": {
+   "tmdbId": 812583,
+   "imdbId": "tt14364480",
+   "imdb": 7.3,
+   "votes": 262252
+  },
+  "Wall-E|2008": {
+   "tmdbId": 10681,
+   "imdbId": "tt0910970",
+   "imdb": 8.4,
+   "votes": 1344711
+  },
+  "Watchmen|2009": {
+   "tmdbId": 13183,
+   "imdbId": "tt0409459",
+   "imdb": 7.6,
+   "votes": 617261
+  },
+  "Weapons|2025": {
+   "tmdbId": 1078605,
+   "imdbId": "tt26581740",
+   "imdb": 7.4,
+   "votes": 408761
+  },
+  "Wedding Crashers|2005": {
+   "tmdbId": 9522,
+   "imdbId": "tt0396269",
+   "imdb": 7,
+   "votes": 403049
+  },
+  "Welcome Home|2020": {
+   "tmdbId": 761226,
+   "imdbId": "tt13381376",
+   "imdb": 7.4,
+   "votes": 4877
+  },
+  "Welcome to Marwen|2018": {
+   "tmdbId": 351044,
+   "imdbId": "tt3289724",
+   "imdb": 6.2,
+   "votes": 27937
+  },
+  "When Harry Met Sally...|1989": {
+   "tmdbId": 639,
+   "imdbId": "tt0098635",
+   "imdb": 7.7,
+   "votes": 276067
+  },
+  "When Harry Met Sally…|1989": {
+   "tmdbId": 639,
+   "imdbId": "tt0098635",
+   "imdb": 7.7,
+   "votes": 276067
+  },
+  "While You Were Sleeping|1995": {
+   "tmdbId": 2064,
+   "imdbId": "tt0114924",
+   "imdb": 6.8,
+   "votes": 128847
+  },
+  "Whiplash|2014": {
+   "tmdbId": 244786,
+   "imdbId": "tt2582802",
+   "imdb": 8.5,
+   "votes": 1185509
+  },
+  "Wicked Little Letters|2024": {
+   "tmdbId": 975773,
+   "imdbId": "tt20234774",
+   "imdb": 7,
+   "votes": 46388
+  },
+  "Wildlife|2018": {
+   "tmdbId": 417812,
+   "imdbId": "tt5929754",
+   "imdb": 6.8,
+   "votes": 34151
+  },
+  "With Love|2026": {
+   "tmdbId": 1508564,
+   "imdbId": "tt38123566",
+   "imdb": 7.6,
+   "votes": 7080
+  },
+  "Wrath of Man|2021": {
+   "tmdbId": 637649,
+   "imdbId": "tt11083552",
+   "imdb": 7.1,
+   "votes": 243857
+  },
+  "Writer|2021": {
+   "tmdbId": 611698,
+   "imdbId": "tt9685342",
+   "imdb": 6.2,
+   "votes": 5192
+  },
+  "X|2022": {
+   "tmdbId": 760104,
+   "imdbId": "tt13560574",
+   "imdb": 6.5,
+   "votes": 229968
+  },
+  "Yennai Arindhaal|2015": {
+   "tmdbId": 300983,
+   "imdbId": "tt4258292",
+   "imdb": 7.3,
+   "votes": 10508
+  },
+  "Yes Day|2021": {
+   "tmdbId": 638597,
+   "imdbId": "tt8521876",
+   "imdb": 5.7,
+   "votes": 35840
+  },
+  "Yesterday|2019": {
+   "tmdbId": 515195,
+   "imdbId": "tt8079248",
+   "imdb": 6.8,
+   "votes": 187578
+  },
+  "You Can See Everything|2026": {
+   "tmdbId": 1765072,
+   "imdbId": "tt45368240",
+   "imdb": 7.9,
+   "votes": 165
+  },
+  "You are the apple of my eye|2011": {
+   "tmdbId": 84111,
+   "imdbId": "tt2036416",
+   "imdb": 7.5,
+   "votes": 12535
+  },
+  "Yutham Sei|2011": {
+   "tmdbId": 70988,
+   "imdbId": "tt1843335",
+   "imdb": 7.9,
+   "votes": 2286
+  },
+  "Zack Snyder's Justice League|2021": {
+   "tmdbId": 791373,
+   "imdbId": "tt12361974",
+   "imdb": 7.9,
+   "votes": 481293
+  },
+  "Zebra Girl|2021": {
+   "tmdbId": 802884,
+   "imdbId": "tt9253618",
+   "imdb": 4.8,
+   "votes": 3240
+  },
+  "Zindagi Na Milegi Dobara|2011": {
+   "tmdbId": 61202,
+   "imdbId": "tt1562872",
+   "imdb": 8.2,
+   "votes": 97758
+  },
+  "Zodiac|2007": {
+   "tmdbId": 1949,
+   "imdbId": "tt0443706",
+   "imdb": 7.7,
+   "votes": 692746
+  },
+  "Zombieland Double Tap|2019": {
+   "tmdbId": 338967,
+   "imdbId": "tt1560220",
+   "imdb": 6.6,
+   "votes": 230239
+  },
+  "Zombieland: Double Tap|2019": {
+   "tmdbId": 338967,
+   "imdbId": "tt1560220",
+   "imdb": 6.6,
+   "votes": 230239
+  },
+  "Zombieland|2009": {
+   "tmdbId": 19908,
+   "imdbId": "tt1156398",
+   "imdb": 7.5,
+   "votes": 675395
+  },
+  "Zootopia 2|2025": {
+   "tmdbId": 1084242,
+   "imdbId": "tt26443597",
+   "imdb": 7.3,
+   "votes": 156969
+  },
+  "`96|2018": {
+   "tmdbId": 441717,
+   "imdbId": "tt7019842",
+   "imdb": 8.4,
+   "votes": 46668
+  }
+ }
+}
