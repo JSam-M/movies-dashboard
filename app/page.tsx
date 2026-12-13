@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useRef, useCallback } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { track } from '@/lib/track'
 import type { Movie } from '@/lib/movies'
 import ChatPanel from '@/components/ChatPanel'
@@ -11,6 +11,8 @@ import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
+import RecentStrip from '@/components/RecentStrip'
+import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 import Link from 'next/link'
 
 type SortKey = 'rating' | 'rewatched' | 'date'
@@ -93,7 +95,6 @@ function getDailyPicks(movies: Movie[]): Movie[] {
   return shuffled.slice(0, 6)
 }
 
-const posterKey = (m: Movie) => `${m.name}|${m.releaseYear}`
 
 const SORT_LABELS: Record<SortKey, string> = { rating: 'Rating', rewatched: 'Times watched', date: 'Release year' }
 
@@ -117,7 +118,6 @@ export default function DiscoverPage() {
   const [dailyPicks,   setDailyPicks]   = useState<Movie[]>([])
   const [quickPrompts, setQuickPrompts] = useState<string[]>([])
   const [postersOn,    setPostersOn]    = useState(false)
-  const [posters,      setPosters]      = useState<Record<string, string | null>>({})
   const aiInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => { track('page_view', '/') }, [])
@@ -134,46 +134,14 @@ export default function DiscoverPage() {
       .catch(() => { setLoadError(true); setLoading(false) })
   }, [])
 
-  // One poster store for picks, list rows and the dialog. Keys already fetched
-  // (or in flight) are never requested again; requests go out in batches.
-  const requested = useRef<Set<string>>(new Set())
-  const requestPosters = useCallback((keys: string[]) => {
-    if (!postersOn) return
-    const fresh = keys.filter(k => !requested.current.has(k))
-    if (fresh.length === 0) return
-    fresh.forEach(k => requested.current.add(k))
-    for (let i = 0; i < fresh.length; i += 20) {
-      const batch = fresh.slice(i, i + 20)
-      fetch(`/api/posters?${batch.map(k => `f=${encodeURIComponent(k)}`).join('&')}`)
-        .then(r => r.ok ? r.json() : { posters: {} })
-        .catch(() => ({ posters: {} }))
-        // Anything TMDb didn't answer for becomes null, so its slot settles instead of waiting forever.
-        .then(({ posters: found }) => setPosters(prev => ({ ...prev, ...Object.fromEntries(batch.map(k => [k, found?.[k] ?? null])) })))
-    }
-  }, [postersOn])
+  // One poster store for the hero strip, picks, list rows and the dialog.
+  const { posters, requestPosters } = usePosters(postersOn)
+  const recent = allMovies.slice(0, 5)
+  useEffect(() => { requestPosters([...recent, ...dailyPicks].map(posterKey)) }, [requestPosters, dailyPicks, allMovies]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  useEffect(() => { requestPosters(dailyPicks.map(posterKey)) }, [requestPosters, dailyPicks])
-
-  // List rows ask for their posters as they come within ~one screen of view.
+  // List rows ask for their posters as they come within about a screen of view.
   const listRef = useRef<HTMLUListElement>(null)
-  useEffect(() => {
-    const list = listRef.current
-    if (!postersOn || !list) return
-    let pending: string[] = []
-    let timer: ReturnType<typeof setTimeout> | undefined
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (!e.isIntersecting) return
-        const key = (e.target as HTMLElement).dataset.posterKey
-        if (key) pending.push(key)
-        io.unobserve(e.target)
-      })
-      clearTimeout(timer)
-      timer = setTimeout(() => { requestPosters(pending); pending = [] }, 120)
-    }, { rootMargin: '600px 0px' })
-    list.querySelectorAll('[data-poster-key]').forEach(el => io.observe(el))
-    return () => { io.disconnect(); clearTimeout(timer) }
-  }, [postersOn, filtered, requestPosters])
+  useLazyPosters(listRef, postersOn, requestPosters, [filtered])
 
   useEffect(() => {
     let f = [...allMovies]
@@ -242,7 +210,7 @@ export default function DiscoverPage() {
               {total} films watched since 2019, each one logged. Ask for tonight&apos;s film and the answer comes only from this list.
             </p>
 
-            <form onSubmit={handleAiSearch} className="lg:col-span-7" style={{ marginTop: 'var(--s-5)' }} role="search" aria-label="Ask for a recommendation">
+            <form onSubmit={handleAiSearch} className="lg:col-span-7 lg:row-span-2" style={{ marginTop: 'var(--s-5)' }} role="search" aria-label="Ask for a recommendation">
               <label htmlFor="ask" className="label">What are you in the mood for?</label>
               <div className="flex gap-2">
                 <input id="ask" ref={aiInputRef} value={aiQuery} onChange={e => setAiQuery(e.target.value)}
@@ -263,6 +231,10 @@ export default function DiscoverPage() {
                 </div>
               )}
             </form>
+
+            <RecentStrip movies={recent} postersOn={postersOn} posters={posters} onSelect={setSelectedMovie}
+              className="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end"
+              style={{ marginTop: 'var(--s-7)' }} />
           </div>
         </section>
 

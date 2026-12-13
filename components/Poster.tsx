@@ -12,14 +12,16 @@ interface Props {
   /** Rendered width in CSS px; height follows the 2:3 poster ratio. */
   width: number
   eager?: boolean
+  /** Fill the parent's width (keeping 2:3); `width` then only guides image size. */
+  fluid?: boolean
 }
 
 /** One treatment for every poster: 2:3, small radius, hairline edge, no shadow. */
-export default function Poster({ path, title, width, eager }: Props) {
+export default function Poster({ path, title, width, eager, fluid }: Props) {
   const [broken, setBroken] = useState(false)
   const height = Math.round(width * 1.5)
   const frame: React.CSSProperties = {
-    width, height, flexShrink: 0, borderRadius: 'var(--r-s)', overflow: 'hidden',
+    width: fluid ? '100%' : width, height: fluid ? 'auto' : height, aspectRatio: '2 / 3', flexShrink: 0, borderRadius: 'var(--r-s)', overflow: 'hidden',
     background: 'var(--sunk)', boxShadow: 'inset 0 0 0 1px var(--line)',
   }
 

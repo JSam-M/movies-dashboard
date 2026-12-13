@@ -224,6 +224,7 @@ button:disabled { cursor: not-allowed; }
 .row-btn:hover { background: var(--sunk); }
 .feature-btn { display: block; width: 100%; text-align: left; background: none; border: 0; color: inherit; font: inherit; padding: 0; }
 .feature-btn:hover .link { text-decoration-color: currentColor; }
+.feature-btn:hover .recent-title { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Dialogs */
 .dialog-scrim { background: var(--scrim); }

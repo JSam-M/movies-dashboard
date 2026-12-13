@@ -7,6 +7,9 @@ import {
   LineChart, Line, CartesianGrid
 } from 'recharts'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
+import Poster from '@/components/Poster'
+import RecentStrip from '@/components/RecentStrip'
+import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 
 interface Props {
   movies: Movie[]
@@ -45,7 +48,7 @@ function Section({ title, intro, children, id }: { title: string; intro?: string
 
 function Panel({ title, children, className = '' }: { title: string; children: React.ReactNode; className?: string }) {
   return (
-    <div className={`panel ${className}`} style={{ padding: 'var(--s-5)' }}>
+    <div className={`panel flex flex-col ${className}`} style={{ padding: 'var(--s-5)' }}>
       <h3 style={{ fontSize: 'var(--step-0)', fontWeight: 600, marginBottom: 'var(--s-4)' }}>{title}</h3>
       {children}
     </div>
@@ -82,7 +85,9 @@ const COLS: { key: SortCol; label: string; num?: boolean }[] = [
   { key: 'runtime', label: 'Runtime', num: true }, { key: 'language', label: 'Language' },
 ]
 
-function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: boolean }) {
+type PosterStore = { posters: Record<string, string | null>; requestPosters: (keys: string[]) => void }
+
+function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; postersOn: boolean; store: PosterStore }) {
   const [sortCol, setSortCol] = React.useState<SortCol>('tmdbRating')
   const [sortDir, setSortDir] = React.useState<'asc'|'desc'>('desc')
   const [selectedMovie, setSelectedMovie] = React.useState<Movie|null>(null)
@@ -98,13 +103,18 @@ function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: b
     return sortDir === 'asc' ? cmp : -cmp
   })
 
-  const cell: React.CSSProperties = { padding: 'var(--s-3)', color: 'var(--text-muted)', verticalAlign: 'baseline' }
+  const cell: React.CSSProperties = { padding: 'var(--s-3)', color: 'var(--text-muted)', verticalAlign: postersOn ? 'middle' : 'baseline' }
+  const { posters, requestPosters } = store
+  const sectionRef = React.useRef<HTMLDivElement>(null)
+  useLazyPosters(sectionRef, postersOn, requestPosters, [sortCol, sortDir, movies])
 
   return (
     <Section title="The full catalogue" id="section-catalogue"
       intro="Every film on the list. Sort by any column; choose a title for its synopsis.">
-      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} postersOn={postersOn} />}
+      {selectedMovie && <FilmDialog movie={selectedMovie} onClose={() => setSelectedMovie(null)} postersOn={postersOn}
+        posterPath={posters[posterKey(selectedMovie)]} />}
 
+      <div ref={sectionRef}>
       {sorted.length === 0 && <p style={{ color: 'var(--text-muted)' }}>No films match the current filters.</p>}
 
       {sorted.length > 0 && (
@@ -113,6 +123,7 @@ function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: b
             <caption className="sr-only">Catalogue of {sorted.length} films, sorted by {COLS.find(c => c.key === sortCol)?.label.toLowerCase()}</caption>
             <thead>
               <tr style={{ borderBottom: '1px solid var(--text)' }}>
+                {postersOn && <th scope="col" style={{ width: 'calc(40px + var(--s-3) * 2)', padding: 0 }}><span className="sr-only">Poster</span></th>}
                 {COLS.map(c => (
                   <th key={c.key} scope="col" aria-sort={sortCol === c.key ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}
                     style={{ textAlign: 'left', padding: 0, fontWeight: 600, fontSize: 'var(--step--1)', whiteSpace: 'nowrap' }}>
@@ -127,7 +138,9 @@ function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: b
             </thead>
             <tbody>
               {sorted.map(m => (
-                <tr key={m.name} className="row-btn" style={{ borderTop: '1px solid var(--line)' }} onClick={() => setSelectedMovie(m)}>
+                <tr key={m.name} className="row-btn" style={{ borderTop: '1px solid var(--line)' }} onClick={() => setSelectedMovie(m)}
+                  data-poster-key={postersOn ? posterKey(m) : undefined}>
+                  {postersOn && <td style={{ ...cell, paddingRight: 0 }}><Poster path={posters[posterKey(m)]} title={m.name} width={40} /></td>}
                   <td style={{ ...cell, color: 'var(--text)' }}>
                     <button type="button" className="font-display" onClick={e => { e.stopPropagation(); setSelectedMovie(m) }}
                       style={{ background: 'none', border: 0, color: 'inherit', fontSize: 'var(--step-1)', textAlign: 'left', minHeight: '32px' }}>
@@ -150,9 +163,11 @@ function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: b
 
       <ul className="ledger md:hidden">
         {sorted.map(m => (
-          <li key={m.name}>
-            <button type="button" onClick={() => setSelectedMovie(m)} className="row-btn grid items-baseline grid-cols-[3rem_1fr] gap-x-3"
-              style={{ padding: 'var(--s-4) 0' }}>
+          <li key={m.name} data-poster-key={postersOn ? posterKey(m) : undefined}>
+            <button type="button" onClick={() => setSelectedMovie(m)}
+              className={`row-btn grid gap-x-3 ${postersOn ? 'items-center grid-cols-[40px_3rem_1fr]' : 'items-baseline grid-cols-[3rem_1fr]'}`}
+              style={{ padding: postersOn ? 'var(--s-3) 0' : 'var(--s-4) 0' }}>
+              {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={40} />}
               <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
                 <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
               </span>
@@ -166,11 +181,18 @@ function CatalogueSection({ movies, postersOn }: { movies: Movie[]; postersOn: b
           </li>
         ))}
       </ul>
+      </div>
     </Section>
   )
 }
 
 export default function StatsContent({ movies, allEntries, watchYears, postersOn = false }: Props) {
+  const store = usePosters(postersOn)
+  const recent = movies.slice(0, 6) // the list arrives newest first
+  const recentKeys = recent.map(posterKey).join('\n')
+  const { requestPosters } = store
+  React.useEffect(() => { if (recentKeys) requestPosters(recentKeys.split('\n')) }, [recentKeys, requestPosters])
+  const [recentPick, setRecentPick] = React.useState<Movie | null>(null)
   const names = new Set(movies.map(m => m.name))
   let entries = allEntries.filter(e => names.has(e.name))
   if (watchYears.length > 0) {
@@ -293,7 +315,8 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
       </header>
 
       <section id="section-overview" aria-label="At a glance" className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-8" style={{ marginTop: 'var(--s-7)' }}>
-        <ul className="lg:col-span-7 grid sm:grid-cols-3 gap-6">
+        <div className="lg:col-span-7">
+        <ul className="grid sm:grid-cols-3 gap-6">
           {lead.map(f => (
             <li key={f.label}>
               <a href={f.href} className="block no-underline" style={{ color: 'inherit' }}>
@@ -303,6 +326,9 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
             </li>
           ))}
         </ul>
+        <RecentStrip movies={recent} postersOn={postersOn} posters={store.posters} onSelect={setRecentPick}
+          style={{ marginTop: 'var(--s-7)' }} />
+        </div>
         <dl className="lg:col-span-5 ledger" style={{ borderTop: '1px solid var(--text)' }}>
           {ledger.map(r => (
             <div key={r.label} className="flex items-baseline justify-between gap-4" style={{ padding: 'var(--s-3) 0' }}>
@@ -312,6 +338,9 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
           ))}
         </dl>
       </section>
+
+      {recentPick && <FilmDialog movie={recentPick} onClose={() => setRecentPick(null)} postersOn={postersOn}
+        posterPath={store.posters[posterKey(recentPick)]} />}
 
       <Section title="Viewing over time" id="section-trends">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -347,9 +376,10 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
       </Section>
 
       <Section title="Ratings" id="section-quality" intro="IMDb scores for the films on the list, not my own ratings.">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <Panel title="Films by IMDb score">
-            <ResponsiveContainer width="100%" height={220}>
+            <div className="flex-1" style={{ minHeight: 220 }}>
+            <ResponsiveContainer width="100%" height="100%">
               <BarChart data={ratingData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>
                 <XAxis dataKey="name" {...AXIS} />
                 <YAxis {...AXIS} hide />
@@ -357,6 +387,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
                 <Bar dataKey="value" name="Films" radius={[4,4,0,0]} fill={MARK} label={{ position: 'top', fontSize: 13 }} />
               </BarChart>
             </ResponsiveContainer>
+            </div>
           </Panel>
           <Panel title="Highest rated">
             <ol className="ledger">
@@ -389,7 +420,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
         </Section>
       )}
 
-      <CatalogueSection movies={movies} postersOn={postersOn} />
+      <CatalogueSection movies={movies} postersOn={postersOn} store={store} />
     </div>
   )
 }
