@@ -1,0 +1,4171 @@
+{
+ "updatedAt": "2026-12-13",
+ "shows": {
+  "13 Reasons Why": {
+   "matchedBy": "title match",
+   "tmdbId": 66788,
+   "imdbId": "tt1837492",
+   "title": "13 Reasons Why",
+   "firstAired": "2017-03-31",
+   "lastAired": "2020-06-05",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 13,
+     "aired": "2017-03-31"
+    },
+    {
+     "n": 2,
+     "episodes": 13,
+     "aired": "2018-05-18"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2019-08-23"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2020-06-05"
+    }
+   ],
+   "episodeRuntime": 99,
+   "genre": "Drama, Mystery",
+   "creators": "Brian Yorkey, Jay Asher",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "High school student Clay Jensen lands in the center of a series of heartbreaking mysteries set in motion by a friend's tragic suicide.",
+   "posterPath": "/nel144y4dIOdFFid6twN5mAX9Yd.jpg",
+   "tmdb": 7.518,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "3 Body Problem": {
+   "matchedBy": "title match",
+   "tmdbId": 108545,
+   "imdbId": "tt13016388",
+   "title": "3 Body Problem",
+   "firstAired": "2024-03-21",
+   "lastAired": "2024-03-21",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2024-03-21"
+    },
+    {
+     "n": 2,
+     "episodes": 6,
+     "aired": "2027-01-13"
+    }
+   ],
+   "episodeRuntime": 57,
+   "genre": "Sci-Fi & Fantasy, Mystery, Drama",
+   "creators": "David Benioff, D.B. Weiss, Alexander Woo",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
+   "posterPath": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
+   "tmdb": 7.5,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "30 Rock": {
+   "matchedBy": "title match",
+   "tmdbId": 4608,
+   "imdbId": "tt0496424",
+   "title": "30 Rock",
+   "firstAired": "2006-10-11",
+   "lastAired": "2013-01-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 21,
+     "aired": "2006-10-11"
+    },
+    {
+     "n": 2,
+     "episodes": 15,
+     "aired": "2007-10-04"
+    },
+    {
+     "n": 3,
+     "episodes": 22,
+     "aired": "2008-10-30"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2009-10-15"
+    },
+    {
+     "n": 5,
+     "episodes": 23,
+     "aired": "2010-09-23"
+    },
+    {
+     "n": 6,
+     "episodes": 22,
+     "aired": "2012-01-12"
+    },
+    {
+     "n": 7,
+     "episodes": 13,
+     "aired": "2012-10-04"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Tina Fey",
+   "network": "NBC",
+   "language": "English",
+   "overview": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream.",
+   "posterPath": "/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
+   "tmdb": 7.5,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Adolescence": {
+   "matchedBy": "title match",
+   "tmdbId": 249042,
+   "imdbId": "tt31806037",
+   "title": "Adolescence",
+   "firstAired": "2025-03-13",
+   "lastAired": "2025-03-13",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 4,
+     "aired": "2025-03-13"
+    }
+   ],
+   "episodeRuntime": 61,
+   "genre": "Drama, Crime",
+   "creators": "Stephen Graham, Jack Thorne",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?",
+   "posterPath": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
+   "tmdb": 7.824,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Attack on Titan": {
+   "matchedBy": "title match",
+   "tmdbId": 1429,
+   "imdbId": "tt2560140",
+   "title": "Attack on Titan",
+   "firstAired": "2013-04-07",
+   "lastAired": "2022-04-04",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 25,
+     "aired": "2013-04-07"
+    },
+    {
+     "n": 2,
+     "episodes": 12,
+     "aired": "2017-04-01"
+    },
+    {
+     "n": 3,
+     "episodes": 22,
+     "aired": "2018-07-23"
+    },
+    {
+     "n": 4,
+     "episodes": 28,
+     "aired": "2020-12-07"
+    }
+   ],
+   "episodeRuntime": 23,
+   "genre": "Animation, Sci-Fi & Fantasy, Action & Adventure",
+   "creators": "",
+   "network": "MBS",
+   "language": "Japanese",
+   "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
+   "posterPath": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+   "tmdb": 8.689,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Avatar: The Last Airbender": {
+   "matchedBy": "title match",
+   "tmdbId": 246,
+   "imdbId": "tt0417299",
+   "title": "Avatar: The Last Airbender",
+   "firstAired": "2005-02-21",
+   "lastAired": "2008-07-19",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 20,
+     "aired": "2005-02-21"
+    },
+    {
+     "n": 2,
+     "episodes": 20,
+     "aired": "2006-03-17"
+    },
+    {
+     "n": 3,
+     "episodes": 21,
+     "aired": "2007-09-21"
+    }
+   ],
+   "episodeRuntime": 24,
+   "genre": "Animation, Action & Adventure, Sci-Fi & Fantasy",
+   "creators": "Michael Dante DiMartino, Bryan Konietzko",
+   "network": "Nickelodeon",
+   "language": "English",
+   "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+   "posterPath": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
+   "tmdb": 8.789,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Bad Boy Billionaires: India": {
+   "matchedBy": "title match",
+   "tmdbId": 111086,
+   "imdbId": "tt12923630",
+   "title": "Bad Boy Billionaires: India",
+   "firstAired": "2020-10-05",
+   "lastAired": "2025-12-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 4,
+     "aired": "2020-10-05"
+    }
+   ],
+   "episodeRuntime": 50,
+   "genre": "Crime, Documentary",
+   "creators": "",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "This investigative docuseries explores the greed, fraud, and corruption that built up - and ultimately brought down - India's most infamous tycoons.",
+   "posterPath": "/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg",
+   "tmdb": 7.9,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Band of Brothers": {
+   "matchedBy": "title match",
+   "tmdbId": 4613,
+   "imdbId": "tt0185906",
+   "title": "Band of Brothers",
+   "firstAired": "2001-09-09",
+   "lastAired": "2001-11-04",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2001-09-09"
+    }
+   ],
+   "episodeRuntime": 63,
+   "genre": "Drama, War & Politics",
+   "creators": "",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name.",
+   "posterPath": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+   "tmdb": 8.619,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Beckham": {
+   "matchedBy": "title match",
+   "tmdbId": 235345,
+   "imdbId": "tt14524712",
+   "title": "Beckham",
+   "firstAired": "2023-10-04",
+   "lastAired": "2023-10-04",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 4,
+     "aired": "2023-10-04"
+    }
+   ],
+   "episodeRuntime": 77,
+   "genre": "Documentary",
+   "creators": "",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "With never-before-seen footage, this docuseries follows David Beckham's meteoric rise from humble beginnings to global football stardom.",
+   "posterPath": "/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
+   "tmdb": 8.032,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Better Call Saul": {
+   "matchedBy": "title match",
+   "tmdbId": 60059,
+   "imdbId": "tt3032476",
+   "title": "Better Call Saul",
+   "firstAired": "2015-02-08",
+   "lastAired": "2022-08-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2015-02-08"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2016-02-15"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2017-04-10"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2018-08-06"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2020-02-23"
+    },
+    {
+     "n": 6,
+     "episodes": 13,
+     "aired": "2022-04-18"
+    }
+   ],
+   "episodeRuntime": 70,
+   "genre": "Crime, Drama",
+   "creators": "Vince Gilligan, Peter Gould",
+   "network": "AMC",
+   "language": "English",
+   "overview": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\".",
+   "posterPath": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+   "tmdb": 8.716,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Billions": {
+   "matchedBy": "title match",
+   "tmdbId": 62852,
+   "imdbId": "tt4270492",
+   "title": "Billions",
+   "firstAired": "2016-01-17",
+   "lastAired": "2023-10-29",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 12,
+     "aired": "2016-01-17"
+    },
+    {
+     "n": 2,
+     "episodes": 12,
+     "aired": "2017-02-19"
+    },
+    {
+     "n": 3,
+     "episodes": 12,
+     "aired": "2018-03-25"
+    },
+    {
+     "n": 4,
+     "episodes": 12,
+     "aired": "2019-03-17"
+    },
+    {
+     "n": 5,
+     "episodes": 12,
+     "aired": "2020-05-03"
+    },
+    {
+     "n": 6,
+     "episodes": 12,
+     "aired": "2022-01-23"
+    },
+    {
+     "n": 7,
+     "episodes": 12,
+     "aired": "2023-08-13"
+    }
+   ],
+   "episodeRuntime": 58,
+   "genre": "Drama",
+   "creators": "Andrew Ross Sorkin, Brian Koppelman, David Levien",
+   "network": "Showtime",
+   "language": "English",
+   "overview": "Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
+   "posterPath": "/edwYPQdZE998d748AdwWLsfy0rl.jpg",
+   "tmdb": 7.765,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Black Mirror": {
+   "matchedBy": "title match",
+   "tmdbId": 42009,
+   "imdbId": "tt2085059",
+   "title": "Black Mirror",
+   "firstAired": "2011-12-04",
+   "lastAired": "2025-04-10",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 3,
+     "aired": "2011-12-04"
+    },
+    {
+     "n": 2,
+     "episodes": 4,
+     "aired": "2013-02-11"
+    },
+    {
+     "n": 3,
+     "episodes": 6,
+     "aired": "2016-10-21"
+    },
+    {
+     "n": 4,
+     "episodes": 6,
+     "aired": "2017-12-29"
+    },
+    {
+     "n": 5,
+     "episodes": 3,
+     "aired": "2019-06-05"
+    },
+    {
+     "n": 6,
+     "episodes": 5,
+     "aired": "2023-06-15"
+    },
+    {
+     "n": 7,
+     "episodes": 6,
+     "aired": "2025-04-10"
+    }
+   ],
+   "episodeRuntime": 91,
+   "genre": "Sci-Fi & Fantasy, Drama, Mystery",
+   "creators": "Charlie Brooker",
+   "network": "Channel 4",
+   "language": "English",
+   "overview": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
+   "posterPath": "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
+   "tmdb": 8.295,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Black Warrant": {
+   "matchedBy": "title match",
+   "tmdbId": 279339,
+   "imdbId": "tt35064818",
+   "title": "Black Warrant",
+   "firstAired": "2025-01-10",
+   "lastAired": "2025-01-10",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 7,
+     "aired": "2025-01-10"
+    }
+   ],
+   "episodeRuntime": 50,
+   "genre": "Drama, Crime",
+   "creators": "Vikramaditya Motwane, Satyanshu Singh",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "When an upright officer accepts a job at Tihar Jail, he vows to make amends after witnessing cold-blooded corruption within its walls.",
+   "posterPath": "/u6Gs1IzzPJsmXKdc9alGaxtChQu.jpg",
+   "tmdb": 7.744,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Bodyguard": {
+   "matchedBy": "title match",
+   "tmdbId": 80307,
+   "imdbId": "tt7493974",
+   "title": "Bodyguard",
+   "firstAired": "2018-08-26",
+   "lastAired": "2018-09-23",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2018-08-26"
+    }
+   ],
+   "episodeRuntime": 60,
+   "genre": "Crime, Drama, War & Politics, Mystery",
+   "creators": "Jed Mercurio",
+   "network": "BBC One",
+   "language": "English",
+   "overview": "A troubled war veteran is assigned to protect a controversial politician who may be the target of a terror plot.",
+   "posterPath": "/5DUJTrHTRLHLCKWriPhdusQogAv.jpg",
+   "tmdb": 7.758,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Breaking Bad": {
+   "matchedBy": "title match",
+   "tmdbId": 1396,
+   "imdbId": "tt0903747",
+   "title": "Breaking Bad",
+   "firstAired": "2008-01-20",
+   "lastAired": "2013-09-29",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 7,
+     "aired": "2008-01-20"
+    },
+    {
+     "n": 2,
+     "episodes": 13,
+     "aired": "2009-03-08"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2010-03-21"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2011-07-17"
+    },
+    {
+     "n": 5,
+     "episodes": 16,
+     "aired": "2012-07-15"
+    }
+   ],
+   "episodeRuntime": 56,
+   "genre": "Drama, Crime",
+   "creators": "Vince Gilligan",
+   "network": "AMC",
+   "language": "English",
+   "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+   "posterPath": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+   "tmdb": 8.961,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Broadchurch": {
+   "matchedBy": "title match",
+   "tmdbId": 1427,
+   "imdbId": "tt2249364",
+   "title": "Broadchurch",
+   "firstAired": "2013-03-04",
+   "lastAired": "2017-04-17",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2013-03-04"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2015-01-05"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2017-02-27"
+    }
+   ],
+   "episodeRuntime": 47,
+   "genre": "Crime, Drama, Mystery",
+   "creators": "Chris Chibnall",
+   "network": "ITV1",
+   "language": "English",
+   "overview": "The murder of a young boy in a small coastal town brings a media frenzy, which threatens to tear the community apart.",
+   "posterPath": "/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg",
+   "tmdb": 7.899,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Brooklyn Nine-Nine": {
+   "matchedBy": "title match",
+   "tmdbId": 48891,
+   "imdbId": "tt2467372",
+   "title": "Brooklyn Nine-Nine",
+   "firstAired": "2013-09-17",
+   "lastAired": "2021-09-16",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 22,
+     "aired": "2013-09-17"
+    },
+    {
+     "n": 2,
+     "episodes": 23,
+     "aired": "2014-09-28"
+    },
+    {
+     "n": 3,
+     "episodes": 23,
+     "aired": "2015-09-27"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2016-09-20"
+    },
+    {
+     "n": 5,
+     "episodes": 22,
+     "aired": "2017-09-26"
+    },
+    {
+     "n": 6,
+     "episodes": 18,
+     "aired": "2019-01-10"
+    },
+    {
+     "n": 7,
+     "episodes": 13,
+     "aired": "2020-02-06"
+    },
+    {
+     "n": 8,
+     "episodes": 9,
+     "aired": "2021-08-12"
+    }
+   ],
+   "episodeRuntime": 46,
+   "genre": "Comedy, Crime",
+   "creators": "Daniel J. Goor, Michael Schur",
+   "network": "NBC",
+   "language": "English",
+   "overview": "A single-camera ensemble comedy following the lives of an eclectic group of detectives in a New York precinct, including one slacker who is forced to shape up when he gets a new boss.",
+   "posterPath": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
+   "tmdb": 8.205,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Chernobyl": {
+   "matchedBy": "title match",
+   "tmdbId": 87108,
+   "imdbId": "tt7366338",
+   "title": "Chernobyl",
+   "firstAired": "2019-05-06",
+   "lastAired": "2019-06-03",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 5,
+     "aired": "2019-05-06"
+    }
+   ],
+   "episodeRuntime": 72,
+   "genre": "Drama",
+   "creators": "Craig Mazin",
+   "network": "HBO",
+   "language": "English",
+   "overview": "The true story of one of the worst man-made catastrophes in history: the catastrophic nuclear accident at Chernobyl. A tale of the brave men and women who sacrificed to save Europe from unimaginable disaster.",
+   "posterPath": "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
+   "tmdb": 8.734,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Chilling Adventures of Sabrina": {
+   "matchedBy": "title match",
+   "tmdbId": 79242,
+   "imdbId": "tt7569592",
+   "title": "Chilling Adventures of Sabrina",
+   "firstAired": "2018-10-26",
+   "lastAired": "2020-12-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 20,
+     "aired": "2018-10-26"
+    },
+    {
+     "n": 2,
+     "episodes": 16,
+     "aired": "2020-01-24"
+    }
+   ],
+   "episodeRuntime": 64,
+   "genre": "Mystery, Sci-Fi & Fantasy, Drama",
+   "creators": "Roberto Aguirre-Sacasa",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Magic and mischief collide as half-human, half-witch Sabrina navigates between two worlds: mortal teen life and her family's legacy, the Church of Night.",
+   "posterPath": "/yxMpoHO0CXP5o9gB7IfsciilQS4.jpg",
+   "tmdb": 8.2,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Community": {
+   "matchedBy": "title match",
+   "tmdbId": 18347,
+   "imdbId": "tt1439629",
+   "title": "Community",
+   "firstAired": "2009-09-17",
+   "lastAired": "2015-06-02",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 25,
+     "aired": "2009-09-17"
+    },
+    {
+     "n": 2,
+     "episodes": 24,
+     "aired": "2010-09-23"
+    },
+    {
+     "n": 3,
+     "episodes": 22,
+     "aired": "2011-09-22"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2013-02-07"
+    },
+    {
+     "n": 5,
+     "episodes": 13,
+     "aired": "2014-01-02"
+    },
+    {
+     "n": 6,
+     "episodes": 13,
+     "aired": "2015-03-17"
+    }
+   ],
+   "episodeRuntime": 28,
+   "genre": "Comedy",
+   "creators": "Dan Harmon",
+   "network": "NBC",
+   "language": "English",
+   "overview": "Follow the lives of a group of students at what is possibly the world’s worst community college in the fictional locale of Greendale, Colorado.",
+   "posterPath": "/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
+   "tmdb": 7.991,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Dark": {
+   "matchedBy": "title match",
+   "tmdbId": 70523,
+   "imdbId": "tt5753856",
+   "title": "Dark",
+   "firstAired": "2017-12-01",
+   "lastAired": "2020-06-27",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2017-12-01"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2019-06-21"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2020-06-27"
+    }
+   ],
+   "episodeRuntime": 74,
+   "genre": "Crime, Drama, Sci-Fi & Fantasy, Mystery",
+   "creators": "Baran bo Odar, Jantje Friese",
+   "network": "Netflix",
+   "language": "German",
+   "overview": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations.",
+   "posterPath": "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
+   "tmdb": 8.4,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Death Note": {
+   "matchedBy": "title match",
+   "tmdbId": 13916,
+   "imdbId": "tt0877057",
+   "title": "Death Note",
+   "firstAired": "2006-10-04",
+   "lastAired": "2007-06-27",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 37,
+     "aired": "2006-10-04"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Animation, Mystery, Sci-Fi & Fantasy",
+   "creators": "",
+   "network": "Nippon TV",
+   "language": "Japanese",
+   "overview": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
+   "posterPath": "/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+   "tmdb": 8.6,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Derry Girls": {
+   "matchedBy": "title match",
+   "tmdbId": 76148,
+   "imdbId": "tt7120662",
+   "title": "Derry Girls",
+   "firstAired": "2018-01-04",
+   "lastAired": "2022-05-18",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2018-01-04"
+    },
+    {
+     "n": 2,
+     "episodes": 6,
+     "aired": "2019-03-05"
+    },
+    {
+     "n": 3,
+     "episodes": 7,
+     "aired": "2022-04-12"
+    }
+   ],
+   "episodeRuntime": 23,
+   "genre": "Comedy, Drama",
+   "creators": "Lisa McGee",
+   "network": "Channel 4",
+   "language": "English",
+   "overview": "Amidst the political conflict of 1990s Northern Ireland, five secondary school students square off with the universal challenges of being a teenager.",
+   "posterPath": "/ix9lphODnzRCAVG5F6w3jEyaGj1.jpg",
+   "tmdb": 8.143,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Don't F**k with Cats: Hunting an Internet Killer": {
+   "matchedBy": "title match",
+   "tmdbId": 96129,
+   "imdbId": "tt11318602",
+   "title": "Don't F**k with Cats: Hunting an Internet Killer",
+   "firstAired": "2019-12-18",
+   "lastAired": "2019-12-18",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 3,
+     "aired": "2019-12-18"
+    }
+   ],
+   "episodeRuntime": 62,
+   "genre": "Crime, Documentary",
+   "creators": "Mark Lewis",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "A twisted criminal's gruesome videos drive a group of amateur online sleuths to launch a risky manhunt that pulls them into a dark underworld.",
+   "posterPath": "/Crc4XkhLddMTNJfj1iLca0w1Bb.jpg",
+   "tmdb": 7.59,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Dopesick": {
+   "matchedBy": "title match",
+   "tmdbId": 110695,
+   "imdbId": "tt9174558",
+   "title": "Dopesick",
+   "firstAired": "2021-10-13",
+   "lastAired": "2021-11-17",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2021-10-13"
+    }
+   ],
+   "episodeRuntime": 65,
+   "genre": "Crime, Drama",
+   "creators": "Danny Strong",
+   "network": "Hulu",
+   "language": "English",
+   "overview": "The story of how one company triggered the worst drug epidemic in American history. Look into the epicenter of America's struggle with opioid addiction, from a distressed Virginia mining community, to the hallways of the DEA, and to the opulence of \"one percenter\" Big Pharma Manhattan.",
+   "posterPath": "/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
+   "tmdb": 8.025,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Euphoria": {
+   "matchedBy": "title match",
+   "tmdbId": 85552,
+   "imdbId": "tt8772296",
+   "title": "Euphoria",
+   "firstAired": "2019-06-16",
+   "lastAired": "2026-05-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2019-06-16"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2022-01-09"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2026-04-12"
+    }
+   ],
+   "episodeRuntime": 93,
+   "genre": "Drama",
+   "creators": "Sam Levinson",
+   "network": "HBO",
+   "language": "English",
+   "overview": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+   "posterPath": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
+   "tmdb": 8.3,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Farzi": {
+   "matchedBy": "title match",
+   "tmdbId": 132117,
+   "imdbId": "tt15477488",
+   "title": "Farzi",
+   "firstAired": "2023-02-10",
+   "lastAired": "2023-02-10",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2023-02-10"
+    }
+   ],
+   "episodeRuntime": 67,
+   "genre": "Drama, Crime",
+   "creators": "Raj Nidimoru, Krishna D.K.",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
+   "posterPath": "/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
+   "tmdb": 7.779,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Fear City: New York vs. the Mafia": {
+   "matchedBy": "title match",
+   "tmdbId": 105489,
+   "imdbId": "tt12588372",
+   "title": "Fear City: New York vs The Mafia",
+   "firstAired": "2020-07-22",
+   "lastAired": "2020-07-22",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 3,
+     "aired": "2020-07-22"
+    }
+   ],
+   "episodeRuntime": 60,
+   "genre": "Documentary, Crime",
+   "creators": "",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "New York City in the 1970s was ruled with a bloody fist by five mafia families, until a group of federal agents tried the unthinkable: taking them down.",
+   "posterPath": "/jQntaJvCakqbGJs8ihahXV8xk9f.jpg",
+   "tmdb": 6.7,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Firefly": {
+   "matchedBy": "title match",
+   "tmdbId": 1437,
+   "imdbId": "tt0303461",
+   "title": "Firefly",
+   "firstAired": "2002-09-20",
+   "lastAired": "2002-12-20",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 11,
+     "aired": "2002-09-20"
+    }
+   ],
+   "episodeRuntime": 88,
+   "genre": "Drama, Action & Adventure, Sci-Fi & Fantasy",
+   "creators": "Joss Whedon",
+   "network": "FOX",
+   "language": "English",
+   "overview": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters.",
+   "posterPath": "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
+   "tmdb": 8.356,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Formula 1: Drive to Survive": {
+   "matchedBy": "title match",
+   "tmdbId": 87083,
+   "imdbId": "tt8289930",
+   "title": "Formula 1: Drive to Survive",
+   "firstAired": "2019-03-08",
+   "lastAired": "2026-02-27",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2019-03-08"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2020-02-28"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2021-03-19"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2022-03-11"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2023-02-24"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2024-02-23"
+    },
+    {
+     "n": 7,
+     "episodes": 10,
+     "aired": "2025-03-07"
+    },
+    {
+     "n": 8,
+     "episodes": 8,
+     "aired": "2026-02-27"
+    }
+   ],
+   "episodeRuntime": 51,
+   "genre": "Documentary",
+   "creators": "James Gay-Rees",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Drivers, managers and team owners live life in the fast lane — both on and off the track — during each cutthroat season of Formula 1 racing.",
+   "posterPath": "/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
+   "tmdb": 8.2,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Four More Shots Please!": {
+   "matchedBy": "title match",
+   "tmdbId": 86165,
+   "imdbId": "tt8242548",
+   "title": "Four More Shots Please!",
+   "firstAired": "2019-01-24",
+   "lastAired": "2025-12-19",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2019-01-24"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2020-04-17"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2022-10-21"
+    },
+    {
+     "n": 4,
+     "episodes": 7,
+     "aired": "2025-12-19"
+    }
+   ],
+   "episodeRuntime": 30,
+   "genre": "Drama, Comedy",
+   "creators": "Rangita Pritish Nandy, Ishita Pritish Nandy",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "Four unapologetically flawed women live, love, blunder and discover what really makes them tick through friendship and tequila in millennial Mumbai.",
+   "posterPath": "/a4UNvDfbgk3AY7452dr9uGhulzB.jpg",
+   "tmdb": 5.758,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Friends": {
+   "matchedBy": "title match",
+   "tmdbId": 1668,
+   "imdbId": "tt0108778",
+   "title": "Friends",
+   "firstAired": "1994-09-22",
+   "lastAired": "2004-05-06",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 24,
+     "aired": "1994-09-22"
+    },
+    {
+     "n": 2,
+     "episodes": 24,
+     "aired": "1995-09-21"
+    },
+    {
+     "n": 3,
+     "episodes": 25,
+     "aired": "1996-09-16"
+    },
+    {
+     "n": 4,
+     "episodes": 23,
+     "aired": "1997-09-25"
+    },
+    {
+     "n": 5,
+     "episodes": 23,
+     "aired": "1998-09-24"
+    },
+    {
+     "n": 6,
+     "episodes": 23,
+     "aired": "1999-09-23"
+    },
+    {
+     "n": 7,
+     "episodes": 23,
+     "aired": "2000-10-12"
+    },
+    {
+     "n": 8,
+     "episodes": 23,
+     "aired": "2001-09-27"
+    },
+    {
+     "n": 9,
+     "episodes": 23,
+     "aired": "2002-09-26"
+    },
+    {
+     "n": 10,
+     "episodes": 17,
+     "aired": "2003-09-25"
+    }
+   ],
+   "episodeRuntime": 48,
+   "genre": "Comedy",
+   "creators": "Marta Kauffman, David Crane",
+   "network": "NBC",
+   "language": "English",
+   "overview": "Six young people from New York City, on their own and struggling to survive in the real world, find the companionship, comfort and support they get from each other to be the perfect antidote to the pressures of life.",
+   "posterPath": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+   "tmdb": 8.402,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Game of Thrones": {
+   "matchedBy": "title match",
+   "tmdbId": 1399,
+   "imdbId": "tt0944947",
+   "title": "Game of Thrones",
+   "firstAired": "2011-04-17",
+   "lastAired": "2019-05-19",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2011-04-17"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2012-04-01"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2013-03-31"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2014-04-06"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2015-04-12"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2016-04-24"
+    },
+    {
+     "n": 7,
+     "episodes": 7,
+     "aired": "2017-07-16"
+    },
+    {
+     "n": 8,
+     "episodes": 6,
+     "aired": "2019-04-14"
+    }
+   ],
+   "episodeRuntime": 80,
+   "genre": "Sci-Fi & Fantasy, Drama, Action & Adventure",
+   "creators": "David Benioff, D.B. Weiss",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+   "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
+   "tmdb": 8.5,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Gilmore Girls": {
+   "matchedBy": "title match",
+   "tmdbId": 4586,
+   "imdbId": "tt0238784",
+   "title": "Gilmore Girls",
+   "firstAired": "2000-10-05",
+   "lastAired": "2007-05-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 21,
+     "aired": "2000-10-05"
+    },
+    {
+     "n": 2,
+     "episodes": 22,
+     "aired": "2001-10-09"
+    },
+    {
+     "n": 3,
+     "episodes": 22,
+     "aired": "2002-09-24"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2003-09-23"
+    },
+    {
+     "n": 5,
+     "episodes": 22,
+     "aired": "2004-09-21"
+    },
+    {
+     "n": 6,
+     "episodes": 22,
+     "aired": "2005-09-13"
+    },
+    {
+     "n": 7,
+     "episodes": 22,
+     "aired": "2006-09-26"
+    }
+   ],
+   "episodeRuntime": 44,
+   "genre": "Comedy, Drama",
+   "creators": "Amy Sherman-Palladino",
+   "network": "The WB",
+   "language": "English",
+   "overview": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of.",
+   "posterPath": "/gwtzCwU2wdLLf8oejQu2TINiWfQ.jpg",
+   "tmdb": 7.9,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Gilmore Girls: A Year in the Life": {
+   "matchedBy": "title match",
+   "tmdbId": 68799,
+   "imdbId": "tt5435008",
+   "title": "Gilmore Girls: A Year in the Life",
+   "firstAired": "2016-11-25",
+   "lastAired": "2016-11-25",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 4,
+     "aired": "2016-11-25"
+    }
+   ],
+   "episodeRuntime": 102,
+   "genre": "Drama, Comedy",
+   "creators": "Amy Sherman-Palladino",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Set nearly a decade after the finale of the original series, this revival follows Lorelai, Rory and Emily Gilmore through four seasons of change.",
+   "posterPath": "/8vqjelflnBJAsfRWRQVGDkGfCFb.jpg",
+   "tmdb": 7.3,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Good Omens": {
+   "matchedBy": "title match",
+   "tmdbId": 71915,
+   "imdbId": "tt1869454",
+   "title": "Good Omens",
+   "firstAired": "2019-05-31",
+   "lastAired": "2026-05-13",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2019-05-31"
+    },
+    {
+     "n": 2,
+     "episodes": 6,
+     "aired": "2023-07-28"
+    },
+    {
+     "n": 3,
+     "episodes": 1,
+     "aired": "2026-05-13"
+    }
+   ],
+   "episodeRuntime": 99,
+   "genre": "Comedy, Drama, Sci-Fi & Fantasy",
+   "creators": "Neil Gaiman",
+   "network": "Prime Video",
+   "language": "English",
+   "overview": "Aziraphale and Crowley, of Heaven and Hell respectively, have grown rather fond of the Earth. So it's terrible news that it's about to end. The armies of Good and Evil are amassing. The Four Horsemen are ready to ride. Everything is going according to the Divine Plan...except that someone seems to have misplaced the Antichrist. Can our heroes find him and stop Armageddon before it's too late?",
+   "posterPath": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+   "tmdb": 8.011,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Gossip Girl": {
+   "matchedBy": "pinned",
+   "tmdbId": 1395,
+   "imdbId": "tt0397442",
+   "title": "Gossip Girl",
+   "firstAired": "2007-09-19",
+   "lastAired": "2012-12-17",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 18,
+     "aired": "2007-09-19"
+    },
+    {
+     "n": 2,
+     "episodes": 25,
+     "aired": "2008-09-01"
+    },
+    {
+     "n": 3,
+     "episodes": 22,
+     "aired": "2009-09-14"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2010-09-13"
+    },
+    {
+     "n": 5,
+     "episodes": 24,
+     "aired": "2011-09-26"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2012-10-08"
+    }
+   ],
+   "episodeRuntime": 39,
+   "genre": "Drama",
+   "creators": "Stephanie Savage, Josh Schwartz",
+   "network": "The CW",
+   "language": "English",
+   "overview": "An exclusive group of privileged teens from a posh prep school on Manhattan's Upper East Side whose lives revolve around the blog of the all-knowing albeit ultra-secretive Gossip Girl.",
+   "posterPath": "/ep03M6KKZGeljOizPEbt3Geja5n.jpg",
+   "tmdb": 8.107,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "House": {
+   "matchedBy": "title match",
+   "tmdbId": 1408,
+   "imdbId": "tt0412142",
+   "title": "House",
+   "firstAired": "2004-11-16",
+   "lastAired": "2012-05-21",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 22,
+     "aired": "2004-11-16"
+    },
+    {
+     "n": 2,
+     "episodes": 24,
+     "aired": "2005-09-13"
+    },
+    {
+     "n": 3,
+     "episodes": 24,
+     "aired": "2006-09-05"
+    },
+    {
+     "n": 4,
+     "episodes": 16,
+     "aired": "2007-09-25"
+    },
+    {
+     "n": 5,
+     "episodes": 24,
+     "aired": "2008-09-16"
+    },
+    {
+     "n": 6,
+     "episodes": 21,
+     "aired": "2009-09-21"
+    },
+    {
+     "n": 7,
+     "episodes": 23,
+     "aired": "2010-09-20"
+    },
+    {
+     "n": 8,
+     "episodes": 22,
+     "aired": "2011-10-03"
+    }
+   ],
+   "episodeRuntime": 44,
+   "genre": "Drama",
+   "creators": "David Shore",
+   "network": "FOX",
+   "language": "English",
+   "overview": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey.",
+   "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
+   "tmdb": 8.556,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "House of Cards": {
+   "matchedBy": "title match",
+   "tmdbId": 1425,
+   "imdbId": "tt1856010",
+   "title": "House of Cards",
+   "firstAired": "2013-02-01",
+   "lastAired": "2018-11-02",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 13,
+     "aired": "2013-02-01"
+    },
+    {
+     "n": 2,
+     "episodes": 13,
+     "aired": "2014-02-14"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2015-02-27"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2016-03-04"
+    },
+    {
+     "n": 5,
+     "episodes": 13,
+     "aired": "2017-05-30"
+    },
+    {
+     "n": 6,
+     "episodes": 8,
+     "aired": "2018-11-02"
+    }
+   ],
+   "episodeRuntime": 55,
+   "genre": "Drama",
+   "creators": "Beau Willimon",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Betrayed by the White House, Congressman Frank Underwood embarks on a ruthless rise to power. Blackmail, seduction and ambition are his weapons.",
+   "posterPath": "/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg",
+   "tmdb": 7.997,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "How I Met Your Mother": {
+   "matchedBy": "title match",
+   "tmdbId": 1100,
+   "imdbId": "tt0460649",
+   "title": "How I Met Your Mother",
+   "firstAired": "2005-09-19",
+   "lastAired": "2014-03-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 22,
+     "aired": "2005-09-19"
+    },
+    {
+     "n": 2,
+     "episodes": 22,
+     "aired": "2006-09-18"
+    },
+    {
+     "n": 3,
+     "episodes": 20,
+     "aired": "2007-09-24"
+    },
+    {
+     "n": 4,
+     "episodes": 24,
+     "aired": "2008-09-22"
+    },
+    {
+     "n": 5,
+     "episodes": 24,
+     "aired": "2009-09-21"
+    },
+    {
+     "n": 6,
+     "episodes": 24,
+     "aired": "2010-09-20"
+    },
+    {
+     "n": 7,
+     "episodes": 24,
+     "aired": "2011-09-19"
+    },
+    {
+     "n": 8,
+     "episodes": 24,
+     "aired": "2012-09-24"
+    },
+    {
+     "n": 9,
+     "episodes": 24,
+     "aired": "2013-09-23"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Craig Thomas, Carter Bays",
+   "network": "CBS",
+   "language": "English",
+   "overview": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
+   "posterPath": "/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+   "tmdb": 8.107,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "IC 814: The Kandahar Hijack": {
+   "matchedBy": "title match",
+   "tmdbId": 247829,
+   "imdbId": "tt28106741",
+   "title": "IC 814: The Kandahar Hijack",
+   "firstAired": "2024-08-29",
+   "lastAired": "2024-08-29",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2024-08-29"
+    }
+   ],
+   "episodeRuntime": 28,
+   "genre": "Drama, War & Politics",
+   "creators": "Anubhav Sinha, Trishant Srivastava",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "When IC 814 gets hijacked on its way to Delhi, hundreds of lives are at stake as the country faces its longest and most alarming aviation crisis.",
+   "posterPath": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+   "tmdb": 6.345,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "India: The Modi Question": {
+   "matchedBy": "title match",
+   "tmdbId": 218663,
+   "imdbId": "tt26422307",
+   "title": "India: The Modi Question",
+   "firstAired": "2023-01-17",
+   "lastAired": "2023-01-24",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 2,
+     "aired": "2023-01-17"
+    }
+   ],
+   "episodeRuntime": 59,
+   "genre": "Documentary",
+   "creators": "",
+   "network": "BBC Two",
+   "language": "English",
+   "overview": "Tensions in the world’s largest democracy. India's Prime Minister Narendra Modi has been dogged by accusations over his attitude towards the nation's Muslim population. What's the truth?",
+   "posterPath": "/d1kvGuqmzm6kS5IfxqEcgklhtmz.jpg",
+   "tmdb": 6.2,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Inside Bill's Brain: Decoding Bill Gates": {
+   "matchedBy": "title match",
+   "tmdbId": 93016,
+   "imdbId": "tt10837476",
+   "title": "Inside Bill's Brain: Decoding Bill Gates",
+   "firstAired": "2019-09-20",
+   "lastAired": "2019-09-20",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 3,
+     "aired": "2019-09-20"
+    }
+   ],
+   "episodeRuntime": 56,
+   "genre": "Documentary",
+   "creators": "Davis Guggenheim",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Take a trip inside the mind of Bill Gates as the billionaire opens up about those who influenced him and the audacious goals he's still pursuing.",
+   "posterPath": "/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg",
+   "tmdb": 7.324,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Jack Ryan": {
+   "matchedBy": "closest search result",
+   "tmdbId": 73375,
+   "imdbId": "tt5057054",
+   "title": "Tom Clancy's Jack Ryan",
+   "firstAired": "2018-08-30",
+   "lastAired": "2023-07-13",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2018-08-30"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2019-10-31"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2022-12-20"
+    },
+    {
+     "n": 4,
+     "episodes": 6,
+     "aired": "2023-06-29"
+    }
+   ],
+   "episodeRuntime": 64,
+   "genre": "Action & Adventure, Drama",
+   "creators": "Graham Roland, Carlton Cuse",
+   "network": "Prime Video",
+   "language": "English",
+   "overview": "When CIA analyst Jack Ryan stumbles upon a suspicious series of bank transfers his search for answers pulls him from the safety of his desk job and catapults him into a deadly game of cat and mouse throughout Europe and the Middle East, with a rising terrorist figurehead preparing for a massive attack against the US and her allies.",
+   "posterPath": "/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
+   "tmdb": 7.662,
+   "check": "title differs",
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Kota Factory": {
+   "matchedBy": "title match",
+   "tmdbId": 89113,
+   "imdbId": "tt9432978",
+   "title": "Kota Factory",
+   "firstAired": "2019-04-16",
+   "lastAired": "2024-06-20",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 5,
+     "aired": "2019-04-16"
+    },
+    {
+     "n": 2,
+     "episodes": 5,
+     "aired": "2021-09-24"
+    },
+    {
+     "n": 3,
+     "episodes": 5,
+     "aired": "2024-06-20"
+    }
+   ],
+   "episodeRuntime": 40,
+   "genre": "Comedy, Drama",
+   "creators": "Saurabh Khanna, Arunabh Kumar, Raghav Subbu",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life.",
+   "posterPath": "/fMBookmwL6HjIgIVTjQ6EMr3pCH.jpg",
+   "tmdb": 8.093,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Little Things": {
+   "matchedBy": "title match",
+   "tmdbId": 82862,
+   "imdbId": "tt6522580",
+   "title": "Little Things",
+   "firstAired": "2016-10-25",
+   "lastAired": "2021-10-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 5,
+     "aired": "2016-10-25"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2018-10-05"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2019-11-09"
+    },
+    {
+     "n": 4,
+     "episodes": 8,
+     "aired": "2021-10-15"
+    }
+   ],
+   "episodeRuntime": 20,
+   "genre": "Drama, Comedy",
+   "creators": "Dhruv Sehgal",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "A cohabiting couple in their 20s navigate the ups and downs of work, modern-day relationships and finding themselves in contemporary Bengaluru.",
+   "posterPath": "/kQGpyOZ93Mgr1sRFfKr8Yydp87M.jpg",
+   "tmdb": 7.559,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Made in India: A Titan Story": {
+   "matchedBy": "title match",
+   "tmdbId": 297171,
+   "imdbId": "tt35674465",
+   "title": "Made in India: A Titan Story",
+   "firstAired": "2026-06-03",
+   "lastAired": "2026-06-03",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2026-06-03"
+    }
+   ],
+   "episodeRuntime": 53,
+   "genre": "Drama",
+   "creators": "",
+   "network": "Amazon MX Player",
+   "language": "Hindi",
+   "overview": "In a market ruled by smuggling and foreign brands, a determined Indian man Xerxes Desai, with the help of his team, dares to build a world-class watch from scratch. Battling rejection, failure, and global humiliation, they transform Titan into a symbol of national pride and innovation.",
+   "posterPath": "/zAWOvPc6gdA9WvssVrxaOkuSHOx.jpg",
+   "tmdb": 9.25,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Mare of Easttown": {
+   "matchedBy": "title match",
+   "tmdbId": 115004,
+   "imdbId": "tt10155688",
+   "title": "Mare of Easttown",
+   "firstAired": "2021-04-18",
+   "lastAired": "2021-05-30",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 7,
+     "aired": "2021-04-18"
+    }
+   ],
+   "episodeRuntime": 66,
+   "genre": "Drama, Crime, Mystery",
+   "creators": "Brad Ingelsby",
+   "network": "HBO",
+   "language": "English",
+   "overview": "A detective in a small Pennsylvania town investigates a local murder while trying to keep her life from falling apart.",
+   "posterPath": "/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
+   "tmdb": 8.153,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Masters of the Air": {
+   "matchedBy": "title match",
+   "tmdbId": 46518,
+   "imdbId": "tt2640044",
+   "title": "Masters of the Air",
+   "firstAired": "2024-01-25",
+   "lastAired": "2024-03-14",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2024-01-25"
+    }
+   ],
+   "episodeRuntime": 82,
+   "genre": "Drama, War & Politics",
+   "creators": "John Orloff",
+   "network": "Apple TV",
+   "language": "English",
+   "overview": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph.",
+   "posterPath": "/rSAmgcoA74371rplbqM27yVsd3y.jpg",
+   "tmdb": 7.8,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Mindhunter": {
+   "matchedBy": "title match",
+   "tmdbId": 67744,
+   "imdbId": "tt5290382",
+   "title": "MINDHUNTER",
+   "firstAired": "2017-10-13",
+   "lastAired": "2019-08-16",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2017-10-13"
+    },
+    {
+     "n": 2,
+     "episodes": 9,
+     "aired": "2019-08-16"
+    }
+   ],
+   "episodeRuntime": 74,
+   "genre": "Drama, Crime",
+   "creators": "Joe Penhall",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists.",
+   "posterPath": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
+   "tmdb": 8.149,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Mirzapur": {
+   "matchedBy": "title match",
+   "tmdbId": 84105,
+   "imdbId": "tt6473300",
+   "title": "Mirzapur",
+   "firstAired": "2018-11-15",
+   "lastAired": "2024-07-05",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2018-11-15"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2020-10-23"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2024-07-05"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Crime, Action & Adventure, Drama",
+   "creators": "Karan Anshuman, Puneet Krishna, Vineet Krishnan",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "The iron-fisted Akhandanand Tripathi is a millionaire carpet exporter and the mafia don of Mirzapur. His son, Munna, is an unworthy, power-hungry heir who will stop at nothing to inherit his father's legacy. An incident at a wedding procession forces him to cross paths with Ramakant Pandit, an upstanding lawyer, and his sons, Guddu and Bablu. It snowballs into a game of ambition, power and greed that threatens the fabric of this lawless city.",
+   "posterPath": "/p0qM8hhlMF5DuxHBzl2EZR6TehX.jpg",
+   "tmdb": 7.995,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Modern Family": {
+   "matchedBy": "title match",
+   "tmdbId": 1421,
+   "imdbId": "tt1442437",
+   "title": "Modern Family",
+   "firstAired": "2009-09-23",
+   "lastAired": "2020-04-08",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 24,
+     "aired": "2009-09-23"
+    },
+    {
+     "n": 2,
+     "episodes": 24,
+     "aired": "2010-09-22"
+    },
+    {
+     "n": 3,
+     "episodes": 24,
+     "aired": "2011-09-21"
+    },
+    {
+     "n": 4,
+     "episodes": 24,
+     "aired": "2012-09-26"
+    },
+    {
+     "n": 5,
+     "episodes": 24,
+     "aired": "2013-09-25"
+    },
+    {
+     "n": 6,
+     "episodes": 24,
+     "aired": "2014-09-24"
+    },
+    {
+     "n": 7,
+     "episodes": 22,
+     "aired": "2015-09-23"
+    },
+    {
+     "n": 8,
+     "episodes": 22,
+     "aired": "2016-09-21"
+    },
+    {
+     "n": 9,
+     "episodes": 22,
+     "aired": "2017-09-27"
+    },
+    {
+     "n": 10,
+     "episodes": 22,
+     "aired": "2018-09-26"
+    },
+    {
+     "n": 11,
+     "episodes": 18,
+     "aired": "2019-09-25"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Steven Levitan, Christopher Lloyd",
+   "network": "ABC",
+   "language": "English",
+   "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
+   "posterPath": "/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+   "tmdb": 7.911,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Modern Love Chennai": {
+   "matchedBy": "title match",
+   "tmdbId": 200874,
+   "imdbId": "tt21883062",
+   "title": "Modern Love Chennai",
+   "firstAired": "2023-05-18",
+   "lastAired": "2023-05-18",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2023-05-18"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Comedy, Drama",
+   "creators": "Thiagarajan Kumararaja",
+   "network": "Prime Video",
+   "language": "Tamil",
+   "overview": "An eclectic bouquet of love stories – funny, quirky, deep and puzzling. While the stories converse with your heart, you also catch a glimpse into the soul of Chennai with its unique terrains and diverse inhabitants.",
+   "posterPath": "/AuKtpbcL1OS2S7kIFRkHXvjcBr7.jpg",
+   "tmdb": 6.333,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Mr. Robot": {
+   "matchedBy": "title match",
+   "tmdbId": 62560,
+   "imdbId": "tt4158110",
+   "title": "Mr. Robot",
+   "firstAired": "2015-06-24",
+   "lastAired": "2019-12-22",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2015-06-24"
+    },
+    {
+     "n": 2,
+     "episodes": 12,
+     "aired": "2016-07-13"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2017-10-11"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2019-10-06"
+    }
+   ],
+   "episodeRuntime": 51,
+   "genre": "Crime, Drama",
+   "creators": "Sam Esmail",
+   "network": "USA Network",
+   "language": "English",
+   "overview": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America.",
+   "posterPath": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+   "tmdb": 8.264,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Narcos": {
+   "matchedBy": "title match",
+   "tmdbId": 63351,
+   "imdbId": "tt2707408",
+   "title": "Narcos",
+   "firstAired": "2015-08-28",
+   "lastAired": "2017-09-01",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2015-08-28"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2016-09-02"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2017-09-01"
+    }
+   ],
+   "episodeRuntime": 51,
+   "genre": "Crime, Drama",
+   "creators": "Chris Brancato, Doug Miro, Carlo Bernard",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels.",
+   "posterPath": "/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
+   "tmdb": 8.098,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "New Girl": {
+   "matchedBy": "title match",
+   "tmdbId": 1420,
+   "imdbId": "tt1826940",
+   "title": "New Girl",
+   "firstAired": "2011-09-20",
+   "lastAired": "2018-05-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 24,
+     "aired": "2011-09-20"
+    },
+    {
+     "n": 2,
+     "episodes": 25,
+     "aired": "2012-09-25"
+    },
+    {
+     "n": 3,
+     "episodes": 23,
+     "aired": "2013-09-17"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2014-09-16"
+    },
+    {
+     "n": 5,
+     "episodes": 22,
+     "aired": "2016-01-05"
+    },
+    {
+     "n": 6,
+     "episodes": 22,
+     "aired": "2016-09-20"
+    },
+    {
+     "n": 7,
+     "episodes": 8,
+     "aired": "2018-04-10"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Elizabeth Meriwether",
+   "network": "FOX",
+   "language": "English",
+   "overview": "Jessica Day is an offbeat and adorable girl in her late 20s who, after a bad breakup, moves in with three single guys. Goofy, positive, vulnerable and honest to a fault, Jess has faith in people, even when she shouldn't. Although she's dorky and awkward, she's comfortable in her own skin. More prone to friendships with women, she's not used to hanging with the boys—especially at home.",
+   "posterPath": "/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
+   "tmdb": 7.357,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Nobody Wants This": {
+   "matchedBy": "title match",
+   "tmdbId": 250923,
+   "imdbId": "tt26933824",
+   "title": "Nobody Wants This",
+   "firstAired": "2024-09-26",
+   "lastAired": "2026-10-22",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2024-09-26"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2025-10-23"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2026-10-22"
+    }
+   ],
+   "episodeRuntime": 27,
+   "genre": "Comedy, Drama",
+   "creators": "Erin Foster",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "An agnostic sex podcaster and a newly single rabbi fall in love, but can their relationship survive their wildly different lives and meddling families?",
+   "posterPath": "/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
+   "tmdb": 7.267,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Normal People": {
+   "matchedBy": "title match",
+   "tmdbId": 89905,
+   "imdbId": "tt9059760",
+   "title": "Normal People",
+   "firstAired": "2020-04-26",
+   "lastAired": "2020-04-26",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 12,
+     "aired": "2020-04-26"
+    }
+   ],
+   "episodeRuntime": 30,
+   "genre": "Drama",
+   "creators": "",
+   "network": "BBC Three (Online)",
+   "language": "English",
+   "overview": "Marianne and Connell weave in and out of each other's lives in this exploration of sex, power and the desire to love and be loved.",
+   "posterPath": "/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
+   "tmdb": 8.1,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Off Campus": {
+   "matchedBy": "title match",
+   "tmdbId": 273240,
+   "imdbId": "tt33546863",
+   "title": "Off Campus",
+   "firstAired": "2026-05-13",
+   "lastAired": "2026-05-13",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2026-05-13"
+    },
+    {
+     "n": 2,
+     "episodes": 1,
+     "aired": "2027-04-28"
+    }
+   ],
+   "episodeRuntime": 55,
+   "genre": "Drama",
+   "creators": "Louisa Levy",
+   "network": "Prime Video",
+   "language": "English",
+   "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
+   "posterPath": "/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
+   "tmdb": 8.822,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Only Murders in the Building": {
+   "matchedBy": "title match",
+   "tmdbId": 107113,
+   "imdbId": "tt11691774",
+   "title": "Only Murders in the Building",
+   "firstAired": "2021-08-31",
+   "lastAired": "2026-12-08",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2021-08-31"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2022-06-28"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2023-08-07"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2024-08-27"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2025-09-09"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2026-12-08"
+    }
+   ],
+   "episodeRuntime": 37,
+   "genre": "Comedy, Mystery, Crime",
+   "creators": "Steve Martin, John Hoffman",
+   "network": "Hulu",
+   "language": "English",
+   "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+   "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+   "tmdb": 8.387,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Operation Safed Sagar": {
+   "matchedBy": "closest search result",
+   "tmdbId": 284753,
+   "imdbId": "tt36643714",
+   "title": "Operation Safed Sagar: The Untold Story of the Kargil War",
+   "firstAired": "2026-08-07",
+   "lastAired": "2026-08-07",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2026-08-07"
+    }
+   ],
+   "episodeRuntime": 57,
+   "genre": "Drama",
+   "creators": "Abhijeet Singh Parmar, Kushal Srivastava",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "As the Kargil War erupts between India and Pakistan, the Golden Arrows squadron of the Air Force takes flight on a dangerous mission behind enemy lines.",
+   "posterPath": "/v4i6T3oDXMYJsYMKFH0Dvnd1laD.jpg",
+   "tmdb": 7.294,
+   "check": "title differs",
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Paatal Lok": {
+   "matchedBy": "title match",
+   "tmdbId": 103051,
+   "imdbId": "tt9680440",
+   "title": "Paatal Lok",
+   "firstAired": "2020-05-15",
+   "lastAired": "2025-01-17",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2020-05-15"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2025-01-17"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Crime, Drama",
+   "creators": "Sudip Sharma",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "A down and out cop lands the case of a lifetime when four suspects are nabbed in the assassination attempt of a prime time journalist. The case turns out to be a devious maze where nothing is what it looks like. The pursuit of it leads him to the dark netherworld - the 'Paatal Lok', and to shocking discoveries in the past of the four suspects.",
+   "posterPath": "/8Hcq3HoJE4shH7BWkp9UNSFCE3O.jpg",
+   "tmdb": 7.508,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Panchayat": {
+   "matchedBy": "title match",
+   "tmdbId": 101352,
+   "imdbId": "tt12004706",
+   "title": "Panchayat",
+   "firstAired": "2020-03-05",
+   "lastAired": "2026-12-03",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2020-03-05"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2022-05-18"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2024-05-28"
+    },
+    {
+     "n": 4,
+     "episodes": 8,
+     "aired": "2025-06-24"
+    },
+    {
+     "n": 5,
+     "episodes": 8,
+     "aired": "2026-12-03"
+    }
+   ],
+   "episodeRuntime": 30,
+   "genre": "Comedy, Drama",
+   "creators": "Chandan Kumar, Deepak Kumar Mishra, Arunabh Kumar, Akshat Vijaywargiya, Adarsh Kushwah",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
+   "posterPath": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
+   "tmdb": 8.222,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Parks and Recreation": {
+   "matchedBy": "title match",
+   "tmdbId": 8592,
+   "imdbId": "tt1266020",
+   "title": "Parks and Recreation",
+   "firstAired": "2009-04-09",
+   "lastAired": "2015-02-24",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2009-04-09"
+    },
+    {
+     "n": 2,
+     "episodes": 24,
+     "aired": "2009-09-17"
+    },
+    {
+     "n": 3,
+     "episodes": 16,
+     "aired": "2011-01-20"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2011-09-22"
+    },
+    {
+     "n": 5,
+     "episodes": 22,
+     "aired": "2012-09-20"
+    },
+    {
+     "n": 6,
+     "episodes": 20,
+     "aired": "2013-09-26"
+    },
+    {
+     "n": 7,
+     "episodes": 12,
+     "aired": "2015-01-13"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Michael Schur, Greg Daniels",
+   "network": "NBC",
+   "language": "English",
+   "overview": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
+   "posterPath": "/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
+   "tmdb": 8.042,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Peaky Blinders": {
+   "matchedBy": "title match",
+   "tmdbId": 60574,
+   "imdbId": "tt2442560",
+   "title": "Peaky Blinders",
+   "firstAired": "2013-09-12",
+   "lastAired": "2022-04-03",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2013-09-12"
+    },
+    {
+     "n": 2,
+     "episodes": 6,
+     "aired": "2014-10-02"
+    },
+    {
+     "n": 3,
+     "episodes": 6,
+     "aired": "2016-05-05"
+    },
+    {
+     "n": 4,
+     "episodes": 6,
+     "aired": "2017-11-15"
+    },
+    {
+     "n": 5,
+     "episodes": 6,
+     "aired": "2019-08-25"
+    },
+    {
+     "n": 6,
+     "episodes": 6,
+     "aired": "2022-02-27"
+    }
+   ],
+   "episodeRuntime": 79,
+   "genre": "Drama, Crime",
+   "creators": "Steven Knight",
+   "network": "BBC One",
+   "language": "English",
+   "overview": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
+   "posterPath": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+   "tmdb": 8.521,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Pluribus": {
+   "matchedBy": "title match",
+   "tmdbId": 225171,
+   "imdbId": "tt22202452",
+   "title": "Pluribus",
+   "firstAired": "2025-11-06",
+   "lastAired": "2025-12-23",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2025-11-06"
+    }
+   ],
+   "episodeRuntime": 58,
+   "genre": "Drama, Sci-Fi & Fantasy",
+   "creators": "Vince Gilligan",
+   "network": "Apple TV",
+   "language": "English",
+   "overview": "The most miserable person on Earth must save the world from happiness.",
+   "posterPath": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
+   "tmdb": 7.924,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Prison Break": {
+   "matchedBy": "title match",
+   "tmdbId": 2288,
+   "imdbId": "tt0455275",
+   "title": "Prison Break",
+   "firstAired": "2005-08-29",
+   "lastAired": "2017-05-30",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 22,
+     "aired": "2005-08-29"
+    },
+    {
+     "n": 2,
+     "episodes": 22,
+     "aired": "2006-08-21"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2007-09-17"
+    },
+    {
+     "n": 4,
+     "episodes": 22,
+     "aired": "2008-09-01"
+    },
+    {
+     "n": 5,
+     "episodes": 9,
+     "aired": "2017-04-04"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Action & Adventure, Crime, Drama",
+   "creators": "Paul T. Scheuring",
+   "network": "FOX",
+   "language": "English",
+   "overview": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
+   "posterPath": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
+   "tmdb": 8.058,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Rick and Morty": {
+   "matchedBy": "title match",
+   "tmdbId": 60625,
+   "imdbId": "tt2861424",
+   "title": "Rick and Morty",
+   "firstAired": "2013-12-02",
+   "lastAired": "2026-07-26",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 11,
+     "aired": "2013-12-02"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2015-07-26"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2017-04-01"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2019-11-10"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2021-06-20"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2022-09-04"
+    },
+    {
+     "n": 7,
+     "episodes": 10,
+     "aired": "2023-10-15"
+    },
+    {
+     "n": 8,
+     "episodes": 10,
+     "aired": "2025-05-25"
+    },
+    {
+     "n": 9,
+     "episodes": 10,
+     "aired": "2026-05-24"
+    }
+   ],
+   "episodeRuntime": 24,
+   "genre": "Animation, Comedy, Sci-Fi & Fantasy, Action & Adventure",
+   "creators": "Dan Harmon, Justin Roiland",
+   "network": "Adult Swim",
+   "language": "English",
+   "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
+   "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
+   "tmdb": 8.677,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Sacred Games": {
+   "matchedBy": "title match",
+   "tmdbId": 79352,
+   "imdbId": "tt6077448",
+   "title": "Sacred Games",
+   "firstAired": "2018-07-06",
+   "lastAired": "2019-08-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2018-07-06"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2019-08-15"
+    }
+   ],
+   "episodeRuntime": 50,
+   "genre": "Drama, Crime, Action & Adventure",
+   "creators": "Vikramaditya Motwane",
+   "network": "Netflix",
+   "language": "Hindi",
+   "overview": "A link in their pasts leads an honest cop to a fugitive gang boss, whose cryptic warning spurs the officer on a quest to save Mumbai from cataclysm.",
+   "posterPath": "/uEbNtFbK4At9WBDGap23lt1qO9n.jpg",
+   "tmdb": 7.794,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Scam 1992: The Harshad Mehta Story": {
+   "matchedBy": "title match",
+   "tmdbId": 111188,
+   "imdbId": "tt12392504",
+   "title": "Scam 1992: The Harshad Mehta Story",
+   "firstAired": "2020-10-09",
+   "lastAired": "2020-10-09",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2020-10-09"
+    }
+   ],
+   "episodeRuntime": 55,
+   "genre": "Crime, Drama",
+   "creators": "Hansal Mehta",
+   "network": "SonyLIV",
+   "language": "Hindi",
+   "overview": "Set in 1980's & 90's Bombay, Scam 1992 follows the life of Harshad Mehta - a stockbroker who single-handedly took the stock market to dizzying heights & his catastrophic downfall. Being directed by National Award-winning filmmaker Hansal Mehta, the series is based on journalist Debashis Basu & Sucheta Dalal's book \"The Scam\".",
+   "posterPath": "/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
+   "tmdb": 8.34,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Severance": {
+   "matchedBy": "title match",
+   "tmdbId": 95396,
+   "imdbId": "tt11280740",
+   "title": "Severance",
+   "firstAired": "2022-02-17",
+   "lastAired": "2025-03-20",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2022-02-17"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2025-01-16"
+    }
+   ],
+   "episodeRuntime": 80,
+   "genre": "Drama, Mystery, Sci-Fi & Fantasy",
+   "creators": "Dan Erickson",
+   "network": "Apple TV",
+   "language": "English",
+   "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+   "posterPath": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
+   "tmdb": 8.385,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Sex Education": {
+   "matchedBy": "title match",
+   "tmdbId": 81356,
+   "imdbId": "tt7767422",
+   "title": "Sex Education",
+   "firstAired": "2019-01-11",
+   "lastAired": "2023-09-21",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2019-01-11"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2020-01-17"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2021-09-17"
+    },
+    {
+     "n": 4,
+     "episodes": 8,
+     "aired": "2023-09-21"
+    }
+   ],
+   "episodeRuntime": 85,
+   "genre": "Comedy, Drama",
+   "creators": "Laurie Nunn",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "Inexperienced Otis channels his sex therapist mom when he teams up with rebellious Maeve to set up an underground sex therapy clinic at school.",
+   "posterPath": "/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+   "tmdb": 8.185,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Sherlock": {
+   "matchedBy": "title match",
+   "tmdbId": 19885,
+   "imdbId": "tt1475582",
+   "title": "Sherlock",
+   "firstAired": "2010-07-25",
+   "lastAired": "2017-01-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 3,
+     "aired": "2010-07-25"
+    },
+    {
+     "n": 2,
+     "episodes": 3,
+     "aired": "2012-01-01"
+    },
+    {
+     "n": 3,
+     "episodes": 3,
+     "aired": "2014-01-01"
+    },
+    {
+     "n": 4,
+     "episodes": 3,
+     "aired": "2017-01-01"
+    }
+   ],
+   "episodeRuntime": 90,
+   "genre": "Crime, Drama, Mystery",
+   "creators": "Mark Gatiss, Steven Moffat",
+   "network": "BBC One",
+   "language": "English",
+   "overview": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
+   "posterPath": "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+   "tmdb": 8.506,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Silicon Valley": {
+   "matchedBy": "title match",
+   "tmdbId": 60573,
+   "imdbId": "tt2575988",
+   "title": "Silicon Valley",
+   "firstAired": "2014-04-06",
+   "lastAired": "2019-12-08",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2014-04-06"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2015-04-12"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2016-04-24"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2017-04-23"
+    },
+    {
+     "n": 5,
+     "episodes": 8,
+     "aired": "2018-03-25"
+    },
+    {
+     "n": 6,
+     "episodes": 7,
+     "aired": "2019-10-27"
+    }
+   ],
+   "episodeRuntime": 28,
+   "genre": "Comedy",
+   "creators": "Dave Krinsky, Mike Judge, John Altschuler",
+   "network": "HBO",
+   "language": "English",
+   "overview": "In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. Partially inspired by Mike Judge’s own experiences as a Silicon Valley engineer in the late ‘80s, Silicon Valley is an American sitcom that centers around six programmers who are living together and trying to make it big in the Silicon Valley.",
+   "posterPath": "/4ptpmWBVD9HY9hMh8Cbs6SMiy7p.jpg",
+   "tmdb": 8.154,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Silo": {
+   "matchedBy": "title match",
+   "tmdbId": 125988,
+   "imdbId": "tt14688458",
+   "title": "Silo",
+   "firstAired": "2023-05-04",
+   "lastAired": "2026-09-03",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2023-05-04"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2024-11-14"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2026-07-02"
+    },
+    {
+     "n": 4,
+     "episodes": 1,
+     "aired": "2027-07-08"
+    }
+   ],
+   "episodeRuntime": 61,
+   "genre": "Sci-Fi & Fantasy, Drama",
+   "creators": "Graham Yost",
+   "network": "Apple TV",
+   "language": "English",
+   "overview": "In a ruined and toxic future, thousands live in a giant silo deep underground. After its sheriff breaks a cardinal rule and residents die mysteriously, engineer Juliette starts to uncover shocking secrets and the truth about the silo.",
+   "posterPath": "/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
+   "tmdb": 8.231,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Slow Horses": {
+   "matchedBy": "title match",
+   "tmdbId": 95480,
+   "imdbId": "tt5875444",
+   "title": "Slow Horses",
+   "firstAired": "2022-04-01",
+   "lastAired": "2026-10-21",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2022-04-01"
+    },
+    {
+     "n": 2,
+     "episodes": 6,
+     "aired": "2022-12-02"
+    },
+    {
+     "n": 3,
+     "episodes": 6,
+     "aired": "2023-11-29"
+    },
+    {
+     "n": 4,
+     "episodes": 6,
+     "aired": "2024-09-04"
+    },
+    {
+     "n": 5,
+     "episodes": 6,
+     "aired": "2025-09-24"
+    },
+    {
+     "n": 6,
+     "episodes": 6,
+     "aired": "2026-09-16"
+    }
+   ],
+   "episodeRuntime": 62,
+   "genre": "Crime, Drama, Mystery",
+   "creators": "",
+   "network": "Apple TV",
+   "language": "English",
+   "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
+   "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+   "tmdb": 8.094,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Stranger Things": {
+   "matchedBy": "title match",
+   "tmdbId": 66732,
+   "imdbId": "tt4574334",
+   "title": "Stranger Things",
+   "firstAired": "2016-07-15",
+   "lastAired": "2025-12-31",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2016-07-15"
+    },
+    {
+     "n": 2,
+     "episodes": 9,
+     "aired": "2017-10-27"
+    },
+    {
+     "n": 3,
+     "episodes": 8,
+     "aired": "2019-07-04"
+    },
+    {
+     "n": 4,
+     "episodes": 9,
+     "aired": "2022-05-27"
+    },
+    {
+     "n": 5,
+     "episodes": 8,
+     "aired": "2025-11-26"
+    }
+   ],
+   "episodeRuntime": 129,
+   "genre": "Action & Adventure, Mystery, Sci-Fi & Fantasy",
+   "creators": "Ross Duffer, Matt Duffer",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+   "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+   "tmdb": 8.536,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Succession": {
+   "matchedBy": "title match",
+   "tmdbId": 76331,
+   "imdbId": "tt7660850",
+   "title": "Succession",
+   "firstAired": "2018-06-03",
+   "lastAired": "2023-05-28",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2018-06-03"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2019-08-11"
+    },
+    {
+     "n": 3,
+     "episodes": 9,
+     "aired": "2021-10-17"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2023-03-26"
+    }
+   ],
+   "episodeRuntime": 89,
+   "genre": "Drama, Comedy",
+   "creators": "Jesse Armstrong",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control.",
+   "posterPath": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
+   "tmdb": 8.311,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "TVF Tripling": {
+   "matchedBy": "title match",
+   "tmdbId": 69710,
+   "imdbId": "tt6005644",
+   "title": "TVF Tripling",
+   "firstAired": "2016-08-28",
+   "lastAired": "2022-10-21",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 5,
+     "aired": "2016-08-28"
+    },
+    {
+     "n": 2,
+     "episodes": 5,
+     "aired": "2019-04-05"
+    },
+    {
+     "n": 3,
+     "episodes": 5,
+     "aired": "2022-10-21"
+    }
+   ],
+   "episodeRuntime": 21,
+   "genre": "Comedy, Drama",
+   "creators": "Sameer Saxena",
+   "network": "YouTube",
+   "language": "Hindi",
+   "overview": "Divorced, jobless, hopeless. Three siblings plan a road trip together. Chandan, Chanchal & Chitvan. Together they start a hilarious journey, to find themselves and their relations.",
+   "posterPath": "/nnW7gEhZB3CcJkRgWgoQTfPDaIO.jpg",
+   "tmdb": 7.605,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Bear": {
+   "matchedBy": "title match",
+   "tmdbId": 136315,
+   "imdbId": "tt14452776",
+   "title": "The Bear",
+   "firstAired": "2022-06-23",
+   "lastAired": "2026-06-25",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2022-06-23"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2023-06-22"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2024-06-26"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2025-06-25"
+    },
+    {
+     "n": 5,
+     "episodes": 8,
+     "aired": "2026-06-25"
+    }
+   ],
+   "episodeRuntime": 62,
+   "genre": "Drama, Comedy",
+   "creators": "Christopher Storer",
+   "network": "Hulu",
+   "language": "English",
+   "overview": "Carmy, a young fine-dining chef, comes home to Chicago to run his family sandwich shop. As he fights to transform the shop and himself, he works alongside a rough-around-the-edges crew that ultimately reveal themselves as his chosen family.",
+   "posterPath": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+   "tmdb": 8.145,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Big Bang Theory": {
+   "matchedBy": "title match",
+   "tmdbId": 1418,
+   "imdbId": "tt0898266",
+   "title": "The Big Bang Theory",
+   "firstAired": "2007-09-24",
+   "lastAired": "2019-05-16",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 17,
+     "aired": "2007-09-24"
+    },
+    {
+     "n": 2,
+     "episodes": 23,
+     "aired": "2008-09-22"
+    },
+    {
+     "n": 3,
+     "episodes": 23,
+     "aired": "2009-09-21"
+    },
+    {
+     "n": 4,
+     "episodes": 24,
+     "aired": "2010-09-23"
+    },
+    {
+     "n": 5,
+     "episodes": 24,
+     "aired": "2011-09-22"
+    },
+    {
+     "n": 6,
+     "episodes": 24,
+     "aired": "2012-09-27"
+    },
+    {
+     "n": 7,
+     "episodes": 24,
+     "aired": "2013-09-26"
+    },
+    {
+     "n": 8,
+     "episodes": 24,
+     "aired": "2014-09-22"
+    },
+    {
+     "n": 9,
+     "episodes": 24,
+     "aired": "2015-09-21"
+    },
+    {
+     "n": 10,
+     "episodes": 24,
+     "aired": "2016-09-19"
+    },
+    {
+     "n": 11,
+     "episodes": 24,
+     "aired": "2017-09-25"
+    },
+    {
+     "n": 12,
+     "episodes": 24,
+     "aired": "2018-09-24"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy",
+   "creators": "Chuck Lorre, Bill Prady",
+   "network": "CBS",
+   "language": "English",
+   "overview": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
+   "posterPath": "/euKFiO5M125rpngFRBbSW83beeI.jpg",
+   "tmdb": 7.927,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Business of Drugs": {
+   "matchedBy": "title match",
+   "tmdbId": 105305,
+   "imdbId": "tt12588416",
+   "title": "The Business of Drugs",
+   "firstAired": "2020-07-14",
+   "lastAired": "2020-07-14",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2020-07-14"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Documentary, Crime",
+   "creators": "",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "To detail how drugs push people into risky — even deadly — behaviors, a former CIA analyst investigates the economics of six illicit substances.",
+   "posterPath": "/blyObONhcnleib1xqcwS9uvAfIM.jpg",
+   "tmdb": 6.956,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Crown": {
+   "matchedBy": "title match",
+   "tmdbId": 65494,
+   "imdbId": "tt4786824",
+   "title": "The Crown",
+   "firstAired": "2016-11-04",
+   "lastAired": "2023-12-14",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2016-11-04"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2017-12-08"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2019-11-17"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2020-11-15"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2022-11-09"
+    },
+    {
+     "n": 6,
+     "episodes": 10,
+     "aired": "2023-11-16"
+    }
+   ],
+   "episodeRuntime": 73,
+   "genre": "Drama",
+   "creators": "Peter Morgan",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "The gripping, decades-spanning inside story of Her Majesty Queen Elizabeth II and the Prime Ministers who shaped Britain's post-war destiny. The Crown tells the inside story of two of the most famous addresses in the world – Buckingham Palace and 10 Downing Street – and the intrigues, love lives and machinations behind the great events that shaped the second half of the 20th century. Two houses, two courts, one Crown.",
+   "posterPath": "/1M876KPjulVwppEpldhdc8V4o68.jpg",
+   "tmdb": 8.179,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The End of the F***ing World": {
+   "matchedBy": "title match",
+   "tmdbId": 74577,
+   "imdbId": "tt6257970",
+   "title": "The End of the F***ing World",
+   "firstAired": "2017-10-24",
+   "lastAired": "2019-11-07",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2017-10-24"
+    },
+    {
+     "n": 2,
+     "episodes": 8,
+     "aired": "2019-11-04"
+    }
+   ],
+   "episodeRuntime": 19,
+   "genre": "Comedy, Drama, Crime",
+   "creators": "Jonathan Entwistle",
+   "network": "Channel 4",
+   "language": "English",
+   "overview": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a darkly comedic road trip in search of her real father.",
+   "posterPath": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
+   "tmdb": 8.017,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Family Man": {
+   "matchedBy": "title match",
+   "tmdbId": 93352,
+   "imdbId": "tt9544034",
+   "title": "The Family Man",
+   "firstAired": "2019-09-20",
+   "lastAired": "2025-11-21",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2019-09-20"
+    },
+    {
+     "n": 2,
+     "episodes": 9,
+     "aired": "2021-06-04"
+    },
+    {
+     "n": 3,
+     "episodes": 7,
+     "aired": "2025-11-21"
+    }
+   ],
+   "episodeRuntime": 53,
+   "genre": "Drama, Action & Adventure",
+   "creators": "Raj Nidimoru, Krishna D.K.",
+   "network": "Prime Video",
+   "language": "Hindi",
+   "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
+   "posterPath": "/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
+   "tmdb": 7.717,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Grand Tour": {
+   "matchedBy": "title match",
+   "tmdbId": 67557,
+   "imdbId": "tt5712554",
+   "title": "The Grand Tour",
+   "firstAired": "2016-11-17",
+   "lastAired": "2024-09-13",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 13,
+     "aired": "2016-11-17"
+    },
+    {
+     "n": 2,
+     "episodes": 11,
+     "aired": "2017-12-08"
+    },
+    {
+     "n": 3,
+     "episodes": 14,
+     "aired": "2019-01-17"
+    },
+    {
+     "n": 4,
+     "episodes": 4,
+     "aired": "2019-12-13"
+    },
+    {
+     "n": 5,
+     "episodes": 3,
+     "aired": "2022-09-16"
+    },
+    {
+     "n": 6,
+     "episodes": 1,
+     "aired": "2024-09-13"
+    }
+   ],
+   "episodeRuntime": 131,
+   "genre": "Reality, Comedy, Talk",
+   "creators": "Jeremy Clarkson, Richard Hammond, James May, Andy Wilman",
+   "network": "Prime Video",
+   "language": "English",
+   "overview": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure.",
+   "posterPath": "/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
+   "tmdb": 8.031,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Last of Us": {
+   "matchedBy": "title match",
+   "tmdbId": 100088,
+   "imdbId": "tt3581920",
+   "title": "The Last of Us",
+   "firstAired": "2023-01-15",
+   "lastAired": "2025-05-25",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2023-01-15"
+    },
+    {
+     "n": 2,
+     "episodes": 7,
+     "aired": "2025-04-13"
+    }
+   ],
+   "episodeRuntime": 50,
+   "genre": "Drama",
+   "creators": "Neil Druckmann, Craig Mazin",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival.",
+   "posterPath": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
+   "tmdb": 8.388,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Legend of Korra": {
+   "matchedBy": "title match",
+   "tmdbId": 33880,
+   "imdbId": "tt1695360",
+   "title": "The Legend of Korra",
+   "firstAired": "2012-04-14",
+   "lastAired": "2014-12-18",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 12,
+     "aired": "2012-04-14"
+    },
+    {
+     "n": 2,
+     "episodes": 14,
+     "aired": "2013-09-13"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2014-06-27"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2014-10-03"
+    }
+   ],
+   "episodeRuntime": 23,
+   "genre": "Animation, Action & Adventure, Sci-Fi & Fantasy",
+   "creators": "Bryan Konietzko, Michael Dante DiMartino",
+   "network": "Nickelodeon",
+   "language": "English",
+   "overview": "Avatar Korra, a headstrong, rebellious, feisty young woman who continually challenges and breaks with tradition, is on her quest to become a fully realized Avatar. In this story, the Avatar struggles to find balance within herself.",
+   "posterPath": "/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
+   "tmdb": 8.224,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Newsroom": {
+   "matchedBy": "title match",
+   "tmdbId": 15621,
+   "imdbId": "tt1870479",
+   "title": "The Newsroom",
+   "firstAired": "2012-06-24",
+   "lastAired": "2014-12-14",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2012-06-24"
+    },
+    {
+     "n": 2,
+     "episodes": 9,
+     "aired": "2013-07-14"
+    },
+    {
+     "n": 3,
+     "episodes": 6,
+     "aired": "2014-11-09"
+    }
+   ],
+   "episodeRuntime": 60,
+   "genre": "Drama",
+   "creators": "Aaron Sorkin",
+   "network": "HBO",
+   "language": "English",
+   "overview": "A behind-the-scenes look at the people who make a nightly cable-news program. Focusing on a network anchor, his new executive producer, the newsroom staff and their boss, the series tracks their quixotic mission to do the news well in the face of corporate and commercial obstacles-not to mention their own personal entanglements.",
+   "posterPath": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
+   "tmdb": 8.086,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Office (US)": {
+   "matchedBy": "pinned",
+   "tmdbId": 2316,
+   "imdbId": "tt0386676",
+   "title": "The Office",
+   "firstAired": "2005-03-24",
+   "lastAired": "2013-05-16",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2005-03-24"
+    },
+    {
+     "n": 2,
+     "episodes": 22,
+     "aired": "2005-09-20"
+    },
+    {
+     "n": 3,
+     "episodes": 23,
+     "aired": "2006-09-21"
+    },
+    {
+     "n": 4,
+     "episodes": 14,
+     "aired": "2007-09-27"
+    },
+    {
+     "n": 5,
+     "episodes": 26,
+     "aired": "2008-09-25"
+    },
+    {
+     "n": 6,
+     "episodes": 24,
+     "aired": "2009-09-17"
+    },
+    {
+     "n": 7,
+     "episodes": 24,
+     "aired": "2010-09-23"
+    },
+    {
+     "n": 8,
+     "episodes": 24,
+     "aired": "2011-09-22"
+    },
+    {
+     "n": 9,
+     "episodes": 23,
+     "aired": "2012-09-20"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Comedy",
+   "creators": "Greg Daniels",
+   "network": "NBC",
+   "language": "English",
+   "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
+   "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
+   "tmdb": 8.583,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Penguin": {
+   "matchedBy": "title match",
+   "tmdbId": 194764,
+   "imdbId": "tt15435876",
+   "title": "The Penguin",
+   "firstAired": "2024-09-19",
+   "lastAired": "2024-11-10",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2024-09-19"
+    }
+   ],
+   "episodeRuntime": 70,
+   "genre": "Drama, Crime",
+   "creators": "Lauren LeFranc",
+   "network": "HBO",
+   "language": "English",
+   "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+   "posterPath": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+   "tmdb": 8.355,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Pitt": {
+   "matchedBy": "title match",
+   "tmdbId": 250307,
+   "imdbId": "tt31938062",
+   "title": "The Pitt",
+   "firstAired": "2025-01-09",
+   "lastAired": "2026-04-16",
+   "ended": false,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 15,
+     "aired": "2025-01-09"
+    },
+    {
+     "n": 2,
+     "episodes": 15,
+     "aired": "2026-01-08"
+    },
+    {
+     "n": 3,
+     "episodes": 15,
+     "aired": "2027-01-07"
+    }
+   ],
+   "episodeRuntime": 50,
+   "genre": "Drama",
+   "creators": "R. Scott Gemmill",
+   "network": "Max",
+   "language": "English",
+   "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+   "posterPath": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+   "tmdb": 8.706,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Queen's Gambit": {
+   "matchedBy": "title match",
+   "tmdbId": 87739,
+   "imdbId": "tt10048342",
+   "title": "The Queen's Gambit",
+   "firstAired": "2020-10-23",
+   "lastAired": "2020-10-23",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 7,
+     "aired": "2020-10-23"
+    }
+   ],
+   "episodeRuntime": 68,
+   "genre": "Drama",
+   "creators": "Scott Frank, Allan Scott",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "In a 1950s orphanage, a young girl reveals an astonishing talent for chess and begins an unlikely journey to stardom while grappling with addiction.",
+   "posterPath": "/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
+   "tmdb": 8.423,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Sopranos": {
+   "matchedBy": "title match",
+   "tmdbId": 1398,
+   "imdbId": "tt0141842",
+   "title": "The Sopranos",
+   "firstAired": "1999-01-10",
+   "lastAired": "2007-06-10",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 13,
+     "aired": "1999-01-10"
+    },
+    {
+     "n": 2,
+     "episodes": 13,
+     "aired": "2000-01-16"
+    },
+    {
+     "n": 3,
+     "episodes": 13,
+     "aired": "2001-03-04"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2002-09-15"
+    },
+    {
+     "n": 5,
+     "episodes": 13,
+     "aired": "2004-03-07"
+    },
+    {
+     "n": 6,
+     "episodes": 21,
+     "aired": "2006-03-12"
+    }
+   ],
+   "episodeRuntime": 61,
+   "genre": "Crime, Drama",
+   "creators": "David Chase",
+   "network": "HBO",
+   "language": "English",
+   "overview": "The story of New Jersey-based Italian-American mobster Tony Soprano and the difficulties he faces as he tries to balance the conflicting requirements of his home life and the criminal organization he heads. Those difficulties are often highlighted through his ongoing professional relationship with psychiatrist Jennifer Melfi. The show features Tony's family members and Mafia associates in prominent roles and story arcs, most notably his wife Carmela and his cousin and protégé Christopher Moltisanti.",
+   "posterPath": "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
+   "tmdb": 8.68,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Spy": {
+   "matchedBy": "title match",
+   "tmdbId": 91725,
+   "imdbId": "tt5952634",
+   "title": "The Spy",
+   "firstAired": "2019-09-06",
+   "lastAired": "2019-09-06",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 6,
+     "aired": "2019-09-06"
+    }
+   ],
+   "episodeRuntime": 54,
+   "genre": "Drama",
+   "creators": "Gideon Raff",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "In the 1960s, Israeli clerk-turned-secret agent Eli Cohen goes deep undercover inside Syria on a perilous, years-long mission to spy for Mossad.",
+   "posterPath": "/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
+   "tmdb": 7.397,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "The Wire": {
+   "matchedBy": "title match",
+   "tmdbId": 1438,
+   "imdbId": "tt0306414",
+   "title": "The Wire",
+   "firstAired": "2002-06-02",
+   "lastAired": "2008-03-09",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 13,
+     "aired": "2002-06-02"
+    },
+    {
+     "n": 2,
+     "episodes": 12,
+     "aired": "2003-06-01"
+    },
+    {
+     "n": 3,
+     "episodes": 12,
+     "aired": "2004-09-19"
+    },
+    {
+     "n": 4,
+     "episodes": 13,
+     "aired": "2006-09-10"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2008-01-06"
+    }
+   ],
+   "episodeRuntime": 94,
+   "genre": "Crime, Drama",
+   "creators": "David Simon",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
+   "posterPath": "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
+   "tmdb": 8.641,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "This Is Us": {
+   "matchedBy": "title match",
+   "tmdbId": 67136,
+   "imdbId": "tt5555260",
+   "title": "This Is Us",
+   "firstAired": "2016-09-20",
+   "lastAired": "2022-05-24",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 18,
+     "aired": "2016-09-20"
+    },
+    {
+     "n": 2,
+     "episodes": 18,
+     "aired": "2017-09-26"
+    },
+    {
+     "n": 3,
+     "episodes": 18,
+     "aired": "2018-09-25"
+    },
+    {
+     "n": 4,
+     "episodes": 18,
+     "aired": "2019-09-24"
+    },
+    {
+     "n": 5,
+     "episodes": 15,
+     "aired": "2020-10-27"
+    },
+    {
+     "n": 6,
+     "episodes": 18,
+     "aired": "2022-01-04"
+    }
+   ],
+   "episodeRuntime": 43,
+   "genre": "Drama",
+   "creators": "Dan Fogelman",
+   "network": "NBC",
+   "language": "English",
+   "overview": "Follows the lives and families of three adults living and growing up in the United States of America in present and past times. As their paths cross and their life stories intertwine in curious ways, we find that several of them share the same birthday - and so much more than anyone would expect.",
+   "posterPath": "/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg",
+   "tmdb": 8.223,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Unbelievable": {
+   "matchedBy": "title match",
+   "tmdbId": 91275,
+   "imdbId": "tt7909970",
+   "title": "Unbelievable",
+   "firstAired": "2019-09-13",
+   "lastAired": "2019-09-13",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 8,
+     "aired": "2019-09-13"
+    }
+   ],
+   "episodeRuntime": 45,
+   "genre": "Drama, Crime",
+   "creators": "Susannah Grant",
+   "network": "Netflix",
+   "language": "English",
+   "overview": "After a young woman is accused of lying about a rape, two female detectives investigate a spate of eerily similar attacks.",
+   "posterPath": "/jHOrNJNM03Lsjdw7nsw7TlqBOhd.jpg",
+   "tmdb": 7.889,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "WandaVision": {
+   "matchedBy": "title match",
+   "tmdbId": 85271,
+   "imdbId": "tt9140560",
+   "title": "WandaVision",
+   "firstAired": "2021-01-15",
+   "lastAired": "2021-03-05",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2021-01-14"
+    }
+   ],
+   "episodeRuntime": 51,
+   "genre": "Sci-Fi & Fantasy, Mystery, Drama",
+   "creators": "Jac Schaeffer",
+   "network": "Disney+",
+   "language": "English",
+   "overview": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
+   "posterPath": "/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
+   "tmdb": 8.2,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Watchmen": {
+   "matchedBy": "title match",
+   "tmdbId": 79788,
+   "imdbId": "tt7049682",
+   "title": "Watchmen",
+   "firstAired": "2019-10-20",
+   "lastAired": "2019-12-15",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 9,
+     "aired": "2019-10-20"
+    }
+   ],
+   "episodeRuntime": 67,
+   "genre": "Drama, Crime, Sci-Fi & Fantasy, Mystery",
+   "creators": "Damon Lindelof",
+   "network": "HBO",
+   "language": "English",
+   "overview": "Set in an alternate history where “superheroes” are treated as outlaws, “Watchmen” embraces the nostalgia of the original groundbreaking graphic novel while attempting to break new ground of its own.",
+   "posterPath": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
+   "tmdb": 7.618,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "You": {
+   "matchedBy": "title match",
+   "tmdbId": 78191,
+   "imdbId": "tt7335184",
+   "title": "You",
+   "firstAired": "2018-09-09",
+   "lastAired": "2025-04-24",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 10,
+     "aired": "2018-09-09"
+    },
+    {
+     "n": 2,
+     "episodes": 10,
+     "aired": "2019-12-26"
+    },
+    {
+     "n": 3,
+     "episodes": 10,
+     "aired": "2021-10-15"
+    },
+    {
+     "n": 4,
+     "episodes": 10,
+     "aired": "2023-02-09"
+    },
+    {
+     "n": 5,
+     "episodes": 10,
+     "aired": "2025-04-24"
+    }
+   ],
+   "episodeRuntime": 54,
+   "genre": "Mystery, Crime, Drama",
+   "creators": "Greg Berlanti, Sera Gamble",
+   "network": "Lifetime",
+   "language": "English",
+   "overview": "A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him.",
+   "posterPath": "/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
+   "tmdb": 7.986,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  },
+  "Young Sheldon": {
+   "matchedBy": "title match",
+   "tmdbId": 71728,
+   "imdbId": "tt6226232",
+   "title": "Young Sheldon",
+   "firstAired": "2017-09-25",
+   "lastAired": "2024-05-16",
+   "ended": true,
+   "seasons": [
+    {
+     "n": 1,
+     "episodes": 22,
+     "aired": "2017-09-25"
+    },
+    {
+     "n": 2,
+     "episodes": 22,
+     "aired": "2018-09-24"
+    },
+    {
+     "n": 3,
+     "episodes": 21,
+     "aired": "2019-09-26"
+    },
+    {
+     "n": 4,
+     "episodes": 18,
+     "aired": "2020-11-05"
+    },
+    {
+     "n": 5,
+     "episodes": 22,
+     "aired": "2021-10-07"
+    },
+    {
+     "n": 6,
+     "episodes": 22,
+     "aired": "2022-09-29"
+    },
+    {
+     "n": 7,
+     "episodes": 14,
+     "aired": "2024-02-15"
+    }
+   ],
+   "episodeRuntime": 22,
+   "genre": "Comedy, Family, Drama",
+   "creators": "Steven Molaro, Chuck Lorre",
+   "network": "CBS",
+   "language": "English",
+   "overview": "The early life of child genius Sheldon Cooper, later seen in The Big Bang Theory.",
+   "posterPath": "/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
+   "tmdb": 8.014,
+   "imdb": null,
+   "votes": null,
+   "imdbPending": true
+  }
+ }
+}
