@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation'
 import ThemeToggle from '@/components/ThemeToggle'
 
 interface Props {
-  current: 'home' | 'stats'
+  current?: 'home' | 'stats'
   onAbout: () => void
   children?: React.ReactNode   // page-specific action, e.g. the Filters toggle
 }

@@ -8,6 +8,7 @@ import {
 } from 'recharts'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
+import { Section, Panel, RankBars, MARK, AXIS, tt } from '@/components/Report'
 import RecentStrip from '@/components/RecentStrip'
 import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
 
@@ -18,64 +19,8 @@ interface Props {
   postersOn?: boolean
 }
 
-// One neutral mark colour for every single-series chart; text stays in text tokens.
-const MARK = 'var(--chart)'
-const AXIS = { axisLine: false, tickLine: false, tick: { fontSize: 13 } } as const
-
-const tt = {
-  contentStyle: {
-    background: 'var(--surface)', border: '1px solid var(--line)',
-    borderRadius: 'var(--r-s)', boxShadow: '0 4px 12px rgb(0 0 0 / 0.12)',
-    fontFamily: 'var(--font-text)', fontSize: '14px', color: 'var(--text)',
-  },
-  labelStyle: { color: 'var(--text)', fontWeight: 600 },
-  itemStyle: { color: 'var(--text)' },
-  cursor: { fill: 'var(--sunk)' },
-}
-
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
 const monthLabel = (period: string) => { const [y, m] = period.split('-'); return `${MONTHS[+m - 1]} ${y}` }
-
-function Section({ title, intro, children, id }: { title: string; intro?: string; children: React.ReactNode; id?: string }) {
-  return (
-    <section id={id} aria-labelledby={id ? `${id}-h` : undefined} style={{ marginTop: 'var(--s-9)', scrollMarginTop: '96px' }}>
-      <h2 id={id ? `${id}-h` : undefined} className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>{title}</h2>
-      {intro && <p className="measure" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{intro}</p>}
-      <div style={{ marginTop: 'var(--s-5)' }}>{children}</div>
-    </section>
-  )
-}
-
-function Panel({ title, children, className = '' }: { title: string; children: React.ReactNode; className?: string }) {
-  return (
-    <div className={`panel flex flex-col ${className}`} style={{ padding: 'var(--s-5)' }}>
-      <h3 style={{ fontSize: 'var(--step-0)', fontWeight: 600, marginBottom: 'var(--s-4)' }}>{title}</h3>
-      {children}
-    </div>
-  )
-}
-
-/** Ranked horizontal bars in plain HTML: label, bar, value. Readable at any width. */
-function RankBars({ data, unit = 'films', note }: { data: { name: string; value: number; note?: string }[]; unit?: string; note?: string }) {
-  const max = Math.max(1, ...data.map(d => d.value))
-  if (data.length === 0) return <p style={{ color: 'var(--text-muted)' }}>No films match the current filters.</p>
-  return (
-    <ul style={{ display: 'grid', gap: 'var(--s-2)' }} aria-label={note}>
-      {data.map(d => (
-        <li key={d.name} className="grid items-center gap-3" style={{ gridTemplateColumns: 'minmax(7rem, 38%) 1fr auto' }}>
-          <span className="truncate" title={d.name}>{d.name}</span>
-          <span aria-hidden="true" style={{ height: '16px', background: 'var(--sunk)', borderRadius: '0 4px 4px 0' }}>
-            <span style={{ display: 'block', height: '100%', width: `${(d.value / max) * 100}%`, background: MARK, borderRadius: '0 4px 4px 0', transition: 'width var(--t-reveal) var(--ease)' }} />
-          </span>
-          <span className="num" style={{ minWidth: '2.5rem', textAlign: 'right' }}>
-            {d.value}<span className="sr-only"> {unit}</span>
-            {d.note && <span style={{ color: 'var(--text-muted)', fontSize: 'var(--step--1)' }}> {d.note}</span>}
-          </span>
-        </li>
-      ))}
-    </ul>
-  )
-}
 
 type SortCol = 'name'|'releaseYear'|'tmdbRating'|'timesWatched'|'genre'|'director'|'runtime'|'language'
 const COLS: { key: SortCol; label: string; num?: boolean }[] = [
