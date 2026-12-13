@@ -254,7 +254,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
     (unrated > 0 ? ` ${unrated} ${unrated === 1 ? "film has" : "films have"} no rating yet.` : '')
   const lead = [
     { value: movies.length.toLocaleString(), label: 'films on the list', href: '#section-catalogue' },
-    { value: entries.length.toLocaleString(), label: 'viewings, counting rewatches', href: '#section-trends' },
+    { value: entries.length.toLocaleString(), label: 'film viewings, counting rewatches', href: '#section-trends' },
     { value: screenHours.toLocaleString(), label: seriesMins
         ? `hours in front of a screen, about ${screenDays} days: ${totalHours.toLocaleString()} on films, ${seriesHours(seriesMins).toLocaleString()} on series`
         : `hours in front of a screen, about ${screenDays} days`, href: seriesMins ? '#section-series' : '#section-trends' },
