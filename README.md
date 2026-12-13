@@ -117,7 +117,7 @@ pushes to GitHub. Kept out of the repo because it contains a GitHub PAT.
 | `Director` | Director name(s), comma-separated |
 | `Runtime` | Runtime in minutes |
 | `Genre` | TMDb genres, comma-separated |
-| `TMDb_Rating` | TMDb/IMDb rating (0–10) |
+| `TMDb_Rating` | TMDB user score (0–10). Overridden by `public/tmdb-ratings.json`, which a weekly GitHub Action refreshes |
 | `Release_Year` | Year the film was released |
 | `Overview` | TMDb plot summary |
 | `API_Status` | Whether TMDb data was fetched |

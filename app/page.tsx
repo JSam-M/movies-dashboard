@@ -281,7 +281,7 @@ export default function DiscoverPage() {
                             {filmMeta(m)}{m.timesWatched >= 2 && `. Watched ${m.timesWatched} times`}
                           </span>
                         </span>
-                        <span className="font-display num flex-shrink-0" style={{ fontSize: 'var(--step-2)' }} aria-label={`IMDb ${m.tmdbRating.toFixed(1)}`}>
+                        <span className="font-display num flex-shrink-0" style={{ fontSize: 'var(--step-2)' }} aria-label={`TMDB ${m.tmdbRating.toFixed(1)}`}>
                           {m.tmdbRating.toFixed(1)}
                         </span>
                       </button>
@@ -352,7 +352,7 @@ export default function DiscoverPage() {
                       style={{ padding: postersOn ? 'var(--s-3)' : 'var(--s-4) var(--s-3)' }}>
                       {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={40} />}
                       <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
-                        <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
+                        <span className="sr-only">TMDB </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
                       </span>
                       <span className="min-w-0">
                         <span className="block font-display truncate" style={{ fontSize: 'var(--step-1)' }}>{m.name}</span>

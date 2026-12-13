@@ -29,6 +29,25 @@ function parseRuntime(val: string): number {
 
 let cachedMovies: Movie[] | null = null
 
+interface RatingsFile { updatedAt?: string; films?: Record<string, { rating: number; votes: number }> }
+let cachedRatings: RatingsFile | null = null
+
+/** Fresh TMDB scores written weekly by scripts/update-ratings.mjs. Empty if the file isn't there yet. */
+function getRatings(): RatingsFile {
+  if (cachedRatings) return cachedRatings
+  try {
+    cachedRatings = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'tmdb-ratings.json'), 'utf-8'))
+  } catch {
+    cachedRatings = {}
+  }
+  return cachedRatings!
+}
+
+/** The date the TMDB scores were last refreshed (YYYY-MM-DD), or null if they come only from the CSV. */
+export function ratingsUpdatedAt(): string | null {
+  return getRatings().updatedAt ?? null
+}
+
 export function getMovies(): Movie[] {
   if (cachedMovies) return cachedMovies
 
@@ -55,6 +74,13 @@ export function getMovies(): Movie[] {
     apiStatus:    row['API_Status'] || '',
     runtimeMins:  parseRuntime(row['Runtime']),
   }))
+
+  // Lay the refreshed TMDB scores over the CSV's, keyed the same way as getUniqueMovies.
+  const fresh = getRatings().films ?? {}
+  for (const m of cachedMovies) {
+    const r = fresh[`${m.name}|${m.releaseYear}`]
+    if (r && r.rating > 0) m.tmdbRating = r.rating
+  }
 
   return cachedMovies
 }

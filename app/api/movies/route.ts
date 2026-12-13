@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { getMovies, getUniqueMovies, getStats } from '@/lib/movies'
+import { getMovies, getUniqueMovies, getStats, ratingsUpdatedAt } from '@/lib/movies'
 import { postersEnabled } from '@/lib/tmdb'
 
 export const dynamic = 'force-static'
@@ -9,5 +9,5 @@ export async function GET() {
   const all     = getMovies()
   const unique  = getUniqueMovies()
   const stats   = getStats(unique, all)
-  return NextResponse.json({ movies: unique, allEntries: all, stats, posters: postersEnabled() })
+  return NextResponse.json({ movies: unique, allEntries: all, stats, posters: postersEnabled(), ratingsUpdated: ratingsUpdatedAt() })
 }

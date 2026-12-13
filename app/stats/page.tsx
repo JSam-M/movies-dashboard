@@ -20,6 +20,7 @@ export default function StatsPage() {
   const [sidebarOpen, setSidebarOpen] = useState(false)
   const [aboutOpen,   setAboutOpen]   = useState(false)
   const [postersOn,   setPostersOn]   = useState(false)
+  const [ratingsUpdated, setRatingsUpdated] = useState<string | null>(null)
 
   // Film multi-select
   const [filmQuery,    setFilmQuery]    = useState('')
@@ -39,8 +40,8 @@ export default function StatsPage() {
   useEffect(() => {
     fetch('/api/movies')
       .then(r => r.json())
-      .then(({ movies, allEntries: ae, posters: p }) => {
-        setPostersOn(!!p)
+      .then(({ movies, allEntries: ae, posters: p, ratingsUpdated: ru }) => {
+        setPostersOn(!!p); setRatingsUpdated(ru ?? null)
         setAllMovies(movies); setAllEntries(ae)
         setFiltered(movies); setLoading(false)
       })
@@ -187,7 +188,7 @@ export default function StatsPage() {
 
               <div className="flex flex-wrap items-end gap-x-8 gap-y-4">
                 <div style={{ minWidth: '180px', flex: '1 1 180px' }}>
-                  <label htmlFor="min-rating" className="label">Minimum IMDb rating: <span className="num">{minRating.toFixed(1)}</span></label>
+                  <label htmlFor="min-rating" className="label">Minimum TMDB rating: <span className="num">{minRating.toFixed(1)}</span></label>
                   <input id="min-rating" type="range" min="0" max="10" step="0.5" value={minRating}
                     onChange={e => setMinRating(parseFloat(e.target.value))}
                     className="w-full" style={{ accentColor: 'var(--text)', height: '44px' }} />
@@ -232,7 +233,7 @@ export default function StatsPage() {
 
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
-          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} />
+          <StatsContent movies={filtered} allEntries={allEntries} watchYears={watchYears} postersOn={postersOn} ratingsUpdated={ratingsUpdated} />
         </div>
       </main>
 

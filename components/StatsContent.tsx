@@ -17,6 +17,7 @@ interface Props {
   allEntries: Movie[]
   watchYears: number[]
   postersOn?: boolean
+  ratingsUpdated?: string | null
 }
 
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -114,7 +115,7 @@ function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; poste
               style={{ padding: postersOn ? 'var(--s-3) 0' : 'var(--s-4) 0' }}>
               {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={40} />}
               <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
-                <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
+                <span className="sr-only">TMDB </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
               </span>
               <span className="min-w-0">
                 <span className="block font-display" style={{ fontSize: 'var(--step-1)' }}>{m.name}</span>
@@ -131,7 +132,7 @@ function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; poste
   )
 }
 
-export default function StatsContent({ movies, allEntries, watchYears, postersOn = false }: Props) {
+export default function StatsContent({ movies, allEntries, watchYears, postersOn = false, ratingsUpdated = null }: Props) {
   const store = usePosters(postersOn)
   const recent = movies.slice(0, 6) // the list arrives newest first
   const recentKeys = recent.map(posterKey).join('\n')
@@ -241,7 +242,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
     { value: totalHours.toLocaleString(), label: `hours in front of a screen, about ${totalDays} days`, href: '#section-trends' },
   ]
   const ledger = [
-    { label: 'Average IMDb rating', value: avgRating, href: '#section-quality' },
+    { label: 'Average TMDB rating', value: avgRating, href: '#section-quality' },
     { label: 'Rated 7.5 or higher', value: `${pctHighRated}% (${highRated} films)`, href: '#section-quality' },
     { label: 'Watched more than once', value: `${rewatched.length} films`, href: '#section-rewatched' },
     { label: 'Most-watched director', value: topDir ? `${topDirStr}, ${topDirCount} films` : 'None', href: '#section-directors' },
@@ -320,9 +321,9 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
         </div>
       </Section>
 
-      <Section title="Ratings" id="section-quality" intro="IMDb scores for the films on the list, not my own ratings.">
+      <Section title="Ratings" id="section-quality" intro={`TMDB user scores for the films on the list, not my own ratings.${ratingsUpdated ? ` Refreshed weekly, last on ${new Date(ratingsUpdated).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.` : ''}`}>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <Panel title="Films by IMDb score">
+          <Panel title="Films by TMDB score">
             <div className="flex-1" style={{ minHeight: 220 }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={ratingData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>

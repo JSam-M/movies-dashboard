@@ -80,7 +80,7 @@ export default function FilmDialog({ movie, onClose, postersOn = false, posterPa
 
         <dl className="flex gap-8" style={{ marginTop: 'var(--s-5)' }}>
           <div>
-            <dt style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>IMDb rating</dt>
+            <dt style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>TMDB rating</dt>
             <dd className="font-display num" style={{ fontSize: 'var(--step-5)', lineHeight: 1 }}>
               {movie.tmdbRating > 0 ? movie.tmdbRating.toFixed(1) : 'None'}
             </dd>
