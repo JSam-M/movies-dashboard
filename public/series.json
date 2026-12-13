@@ -13,25 +13,29 @@
     {
      "n": 1,
      "episodes": 13,
-     "aired": "2017-03-31"
+     "aired": "2017-03-31",
+     "minutes": 726
     },
     {
      "n": 2,
      "episodes": 13,
-     "aired": "2018-05-18"
+     "aired": "2018-05-18",
+     "minutes": 763
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2019-08-23"
+     "aired": "2019-08-23",
+     "minutes": 749
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2020-06-05"
+     "aired": "2020-06-05",
+     "minutes": 630
     }
    ],
-   "episodeRuntime": 99,
+   "episodeRuntime": 58,
    "genre": "Drama, Mystery",
    "creators": "Brian Yorkey, Jay Asher",
    "network": "Netflix",
@@ -55,15 +59,17 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2024-03-21"
+     "aired": "2024-03-21",
+     "minutes": 447
     },
     {
      "n": 2,
      "episodes": 6,
-     "aired": "2027-01-13"
+     "aired": "2027-01-13",
+     "minutes": 348
     }
    ],
-   "episodeRuntime": 57,
+   "episodeRuntime": 58,
    "genre": "Sci-Fi & Fantasy, Mystery, Drama",
    "creators": "David Benioff, D.B. Weiss, Alexander Woo",
    "network": "Netflix",
@@ -87,40 +93,47 @@
     {
      "n": 1,
      "episodes": 21,
-     "aired": "2006-10-11"
+     "aired": "2006-10-11",
+     "minutes": 454
     },
     {
      "n": 2,
      "episodes": 15,
-     "aired": "2007-10-04"
+     "aired": "2007-10-04",
+     "minutes": 316
     },
     {
      "n": 3,
      "episodes": 22,
-     "aired": "2008-10-30"
+     "aired": "2008-10-30",
+     "minutes": 463
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2009-10-15"
+     "aired": "2009-10-15",
+     "minutes": 464
     },
     {
      "n": 5,
      "episodes": 23,
-     "aired": "2010-09-23"
+     "aired": "2010-09-23",
+     "minutes": 486
     },
     {
      "n": 6,
      "episodes": 22,
-     "aired": "2012-01-12"
+     "aired": "2012-01-12",
+     "minutes": 463
     },
     {
      "n": 7,
      "episodes": 13,
-     "aired": "2012-10-04"
+     "aired": "2012-10-04",
+     "minutes": 274
     }
    ],
-   "episodeRuntime": 22,
+   "episodeRuntime": 21,
    "genre": "Comedy",
    "creators": "Tina Fey",
    "network": "NBC",
@@ -144,7 +157,8 @@
     {
      "n": 1,
      "episodes": 4,
-     "aired": "2025-03-13"
+     "aired": "2025-03-13",
+     "minutes": 232
     }
    ],
    "episodeRuntime": 61,
@@ -171,25 +185,29 @@
     {
      "n": 1,
      "episodes": 25,
-     "aired": "2013-04-07"
+     "aired": "2013-04-07",
+     "minutes": 600
     },
     {
      "n": 2,
      "episodes": 12,
-     "aired": "2017-04-01"
+     "aired": "2017-04-01",
+     "minutes": 288
     },
     {
      "n": 3,
      "episodes": 22,
-     "aired": "2018-07-23"
+     "aired": "2018-07-23",
+     "minutes": 528
     },
     {
      "n": 4,
      "episodes": 28,
-     "aired": "2020-12-07"
+     "aired": "2020-12-07",
+     "minutes": 671
     }
    ],
-   "episodeRuntime": 23,
+   "episodeRuntime": 24,
    "genre": "Animation, Sci-Fi & Fantasy, Action & Adventure",
    "creators": "",
    "network": "MBS",
@@ -213,20 +231,23 @@
     {
      "n": 1,
      "episodes": 20,
-     "aired": "2005-02-21"
+     "aired": "2005-02-21",
+     "minutes": 497
     },
     {
      "n": 2,
      "episodes": 20,
-     "aired": "2006-03-17"
+     "aired": "2006-03-17",
+     "minutes": 496
     },
     {
      "n": 3,
      "episodes": 21,
-     "aired": "2007-09-21"
+     "aired": "2007-09-21",
+     "minutes": 511
     }
    ],
-   "episodeRuntime": 24,
+   "episodeRuntime": 25,
    "genre": "Animation, Action & Adventure, Sci-Fi & Fantasy",
    "creators": "Michael Dante DiMartino, Bryan Konietzko",
    "network": "Nickelodeon",
@@ -250,10 +271,11 @@
     {
      "n": 1,
      "episodes": 4,
-     "aired": "2020-10-05"
+     "aired": "2020-10-05",
+     "minutes": 227
     }
    ],
-   "episodeRuntime": 50,
+   "episodeRuntime": 60,
    "genre": "Crime, Documentary",
    "creators": "",
    "network": "Netflix",
@@ -277,7 +299,8 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2001-09-09"
+     "aired": "2001-09-09",
+     "minutes": 630
     }
    ],
    "episodeRuntime": 63,
@@ -304,10 +327,11 @@
     {
      "n": 1,
      "episodes": 4,
-     "aired": "2023-10-04"
+     "aired": "2023-10-04",
+     "minutes": 286
     }
    ],
-   "episodeRuntime": 77,
+   "episodeRuntime": 72,
    "genre": "Documentary",
    "creators": "",
    "network": "Netflix",
@@ -331,35 +355,41 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2015-02-08"
+     "aired": "2015-02-08",
+     "minutes": 478
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2016-02-15"
+     "aired": "2016-02-15",
+     "minutes": 466
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2017-04-10"
+     "aired": "2017-04-10",
+     "minutes": 505
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2018-08-06"
+     "aired": "2018-08-06",
+     "minutes": 497
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2020-02-23"
+     "aired": "2020-02-23",
+     "minutes": 530
     },
     {
      "n": 6,
      "episodes": 13,
-     "aired": "2022-04-18"
+     "aired": "2022-04-18",
+     "minutes": 702
     }
    ],
-   "episodeRuntime": 70,
+   "episodeRuntime": 49,
    "genre": "Crime, Drama",
    "creators": "Vince Gilligan, Peter Gould",
    "network": "AMC",
@@ -383,37 +413,44 @@
     {
      "n": 1,
      "episodes": 12,
-     "aired": "2016-01-17"
+     "aired": "2016-01-17",
+     "minutes": 688
     },
     {
      "n": 2,
      "episodes": 12,
-     "aired": "2017-02-19"
+     "aired": "2017-02-19",
+     "minutes": 699
     },
     {
      "n": 3,
      "episodes": 12,
-     "aired": "2018-03-25"
+     "aired": "2018-03-25",
+     "minutes": 689
     },
     {
      "n": 4,
      "episodes": 12,
-     "aired": "2019-03-17"
+     "aired": "2019-03-17",
+     "minutes": 697
     },
     {
      "n": 5,
      "episodes": 12,
-     "aired": "2020-05-03"
+     "aired": "2020-05-03",
+     "minutes": 701
     },
     {
      "n": 6,
      "episodes": 12,
-     "aired": "2022-01-23"
+     "aired": "2022-01-23",
+     "minutes": 649
     },
     {
      "n": 7,
      "episodes": 12,
-     "aired": "2023-08-13"
+     "aired": "2023-08-13",
+     "minutes": 678
     }
    ],
    "episodeRuntime": 58,
@@ -440,40 +477,47 @@
     {
      "n": 1,
      "episodes": 3,
-     "aired": "2011-12-04"
+     "aired": "2011-12-04",
+     "minutes": 157
     },
     {
      "n": 2,
      "episodes": 4,
-     "aired": "2013-02-11"
+     "aired": "2013-02-11",
+     "minutes": 211
     },
     {
      "n": 3,
      "episodes": 6,
-     "aired": "2016-10-21"
+     "aired": "2016-10-21",
+     "minutes": 388
     },
     {
      "n": 4,
      "episodes": 6,
-     "aired": "2017-12-29"
+     "aired": "2017-12-29",
+     "minutes": 355
     },
     {
      "n": 5,
      "episodes": 3,
-     "aired": "2019-06-05"
+     "aired": "2019-06-05",
+     "minutes": 202
     },
     {
      "n": 6,
      "episodes": 5,
-     "aired": "2023-06-15"
+     "aired": "2023-06-15",
+     "minutes": 315
     },
     {
      "n": 7,
      "episodes": 6,
-     "aired": "2025-04-10"
+     "aired": "2025-04-10",
+     "minutes": 373
     }
    ],
-   "episodeRuntime": 91,
+   "episodeRuntime": 59,
    "genre": "Sci-Fi & Fantasy, Drama, Mystery",
    "creators": "Charlie Brooker",
    "network": "Channel 4",
@@ -497,10 +541,11 @@
     {
      "n": 1,
      "episodes": 7,
-     "aired": "2025-01-10"
+     "aired": "2025-01-10",
+     "minutes": 308
     }
    ],
-   "episodeRuntime": 50,
+   "episodeRuntime": 45,
    "genre": "Drama, Crime",
    "creators": "Vikramaditya Motwane, Satyanshu Singh",
    "network": "Netflix",
@@ -524,10 +569,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2018-08-26"
+     "aired": "2018-08-26",
+     "minutes": 368
     }
    ],
-   "episodeRuntime": 60,
+   "episodeRuntime": 59,
    "genre": "Crime, Drama, War & Politics, Mystery",
    "creators": "Jed Mercurio",
    "network": "BBC One",
@@ -551,30 +597,35 @@
     {
      "n": 1,
      "episodes": 7,
-     "aired": "2008-01-20"
+     "aired": "2008-01-20",
+     "minutes": 352
     },
     {
      "n": 2,
      "episodes": 13,
-     "aired": "2009-03-08"
+     "aired": "2009-03-08",
+     "minutes": 623
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2010-03-21"
+     "aired": "2010-03-21",
+     "minutes": 624
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2011-07-17"
+     "aired": "2011-07-17",
+     "minutes": 619
     },
     {
      "n": 5,
      "episodes": 16,
-     "aired": "2012-07-15"
+     "aired": "2012-07-15",
+     "minutes": 777
     }
    ],
-   "episodeRuntime": 56,
+   "episodeRuntime": 48,
    "genre": "Drama, Crime",
    "creators": "Vince Gilligan",
    "network": "AMC",
@@ -598,17 +649,20 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2013-03-04"
+     "aired": "2013-03-04",
+     "minutes": 378
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2015-01-05"
+     "aired": "2015-01-05",
+     "minutes": 371
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2017-02-27"
+     "aired": "2017-02-27",
+     "minutes": 375
     }
    ],
    "episodeRuntime": 47,
@@ -635,45 +689,53 @@
     {
      "n": 1,
      "episodes": 22,
-     "aired": "2013-09-17"
+     "aired": "2013-09-17",
+     "minutes": 482
     },
     {
      "n": 2,
      "episodes": 23,
-     "aired": "2014-09-28"
+     "aired": "2014-09-28",
+     "minutes": 504
     },
     {
      "n": 3,
      "episodes": 23,
-     "aired": "2015-09-27"
+     "aired": "2015-09-27",
+     "minutes": 498
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2016-09-20"
+     "aired": "2016-09-20",
+     "minutes": 476
     },
     {
      "n": 5,
      "episodes": 22,
-     "aired": "2017-09-26"
+     "aired": "2017-09-26",
+     "minutes": 483
     },
     {
      "n": 6,
      "episodes": 18,
-     "aired": "2019-01-10"
+     "aired": "2019-01-10",
+     "minutes": 396
     },
     {
      "n": 7,
      "episodes": 13,
-     "aired": "2020-02-06"
+     "aired": "2020-02-06",
+     "minutes": 284
     },
     {
      "n": 8,
      "episodes": 9,
-     "aired": "2021-08-12"
+     "aired": "2021-08-12",
+     "minutes": 222
     }
    ],
-   "episodeRuntime": 46,
+   "episodeRuntime": 22,
    "genre": "Comedy, Crime",
    "creators": "Daniel J. Goor, Michael Schur",
    "network": "NBC",
@@ -697,10 +759,11 @@
     {
      "n": 1,
      "episodes": 5,
-     "aired": "2019-05-06"
+     "aired": "2019-05-06",
+     "minutes": 327
     }
    ],
-   "episodeRuntime": 72,
+   "episodeRuntime": 65,
    "genre": "Drama",
    "creators": "Craig Mazin",
    "network": "HBO",
@@ -724,15 +787,17 @@
     {
      "n": 1,
      "episodes": 20,
-     "aired": "2018-10-26"
+     "aired": "2018-10-26",
+     "minutes": 1153
     },
     {
      "n": 2,
      "episodes": 16,
-     "aired": "2020-01-24"
+     "aired": "2020-01-24",
+     "minutes": 935
     }
    ],
-   "episodeRuntime": 64,
+   "episodeRuntime": 58,
    "genre": "Mystery, Sci-Fi & Fantasy, Drama",
    "creators": "Roberto Aguirre-Sacasa",
    "network": "Netflix",
@@ -756,35 +821,41 @@
     {
      "n": 1,
      "episodes": 25,
-     "aired": "2009-09-17"
+     "aired": "2009-09-17",
+     "minutes": 552
     },
     {
      "n": 2,
      "episodes": 24,
-     "aired": "2010-09-23"
+     "aired": "2010-09-23",
+     "minutes": 520
     },
     {
      "n": 3,
      "episodes": 22,
-     "aired": "2011-09-22"
+     "aired": "2011-09-22",
+     "minutes": 482
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2013-02-07"
+     "aired": "2013-02-07",
+     "minutes": 285
     },
     {
      "n": 5,
      "episodes": 13,
-     "aired": "2014-01-02"
+     "aired": "2014-01-02",
+     "minutes": 284
     },
     {
      "n": 6,
      "episodes": 13,
-     "aired": "2015-03-17"
+     "aired": "2015-03-17",
+     "minutes": 367
     }
    ],
-   "episodeRuntime": 28,
+   "episodeRuntime": 22,
    "genre": "Comedy",
    "creators": "Dan Harmon",
    "network": "NBC",
@@ -808,20 +879,23 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2017-12-01"
+     "aired": "2017-12-01",
+     "minutes": 504
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2019-06-21"
+     "aired": "2019-06-21",
+     "minutes": 456
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2020-06-27"
+     "aired": "2020-06-27",
+     "minutes": 513
     }
    ],
-   "episodeRuntime": 74,
+   "episodeRuntime": 57,
    "genre": "Crime, Drama, Sci-Fi & Fantasy, Mystery",
    "creators": "Baran bo Odar, Jantje Friese",
    "network": "Netflix",
@@ -845,7 +919,8 @@
     {
      "n": 1,
      "episodes": 37,
-     "aired": "2006-10-04"
+     "aired": "2006-10-04",
+     "minutes": 807
     }
    ],
    "episodeRuntime": 22,
@@ -872,20 +947,23 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2018-01-04"
+     "aired": "2018-01-04",
+     "minutes": 142
     },
     {
      "n": 2,
      "episodes": 6,
-     "aired": "2019-03-05"
+     "aired": "2019-03-05",
+     "minutes": 138
     },
     {
      "n": 3,
      "episodes": 7,
-     "aired": "2022-04-12"
+     "aired": "2022-04-12",
+     "minutes": 204
     }
    ],
-   "episodeRuntime": 23,
+   "episodeRuntime": 24,
    "genre": "Comedy, Drama",
    "creators": "Lisa McGee",
    "network": "Channel 4",
@@ -909,10 +987,11 @@
     {
      "n": 1,
      "episodes": 3,
-     "aired": "2019-12-18"
+     "aired": "2019-12-18",
+     "minutes": 185
     }
    ],
-   "episodeRuntime": 62,
+   "episodeRuntime": 63,
    "genre": "Crime, Documentary",
    "creators": "Mark Lewis",
    "network": "Netflix",
@@ -936,10 +1015,11 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2021-10-13"
+     "aired": "2021-10-13",
+     "minutes": 492
     }
    ],
-   "episodeRuntime": 65,
+   "episodeRuntime": 62,
    "genre": "Crime, Drama",
    "creators": "Danny Strong",
    "network": "Hulu",
@@ -963,20 +1043,23 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2019-06-16"
+     "aired": "2019-06-16",
+     "minutes": 457
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2022-01-09"
+     "aired": "2022-01-09",
+     "minutes": 479
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2026-04-12"
+     "aired": "2026-04-12",
+     "minutes": 536
     }
    ],
-   "episodeRuntime": 93,
+   "episodeRuntime": 61,
    "genre": "Drama",
    "creators": "Sam Levinson",
    "network": "HBO",
@@ -1000,10 +1083,11 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2023-02-10"
+     "aired": "2023-02-10",
+     "minutes": 456
     }
    ],
-   "episodeRuntime": 67,
+   "episodeRuntime": 60,
    "genre": "Drama, Crime",
    "creators": "Raj Nidimoru, Krishna D.K.",
    "network": "Prime Video",
@@ -1027,10 +1111,11 @@
     {
      "n": 1,
      "episodes": 3,
-     "aired": "2020-07-22"
+     "aired": "2020-07-22",
+     "minutes": 154
     }
    ],
-   "episodeRuntime": 60,
+   "episodeRuntime": 48,
    "genre": "Documentary, Crime",
    "creators": "",
    "network": "Netflix",
@@ -1054,10 +1139,11 @@
     {
      "n": 1,
      "episodes": 11,
-     "aired": "2002-09-20"
+     "aired": "2002-09-20",
+     "minutes": 524
     }
    ],
-   "episodeRuntime": 88,
+   "episodeRuntime": 44,
    "genre": "Drama, Action & Adventure, Sci-Fi & Fantasy",
    "creators": "Joss Whedon",
    "network": "FOX",
@@ -1081,45 +1167,53 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2019-03-08"
+     "aired": "2019-03-08",
+     "minutes": 354
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2020-02-28"
+     "aired": "2020-02-28",
+     "minutes": 359
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2021-03-19"
+     "aired": "2021-03-19",
+     "minutes": 405
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2022-03-11"
+     "aired": "2022-03-11",
+     "minutes": 413
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2023-02-24"
+     "aired": "2023-02-24",
+     "minutes": 400
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2024-02-23"
+     "aired": "2024-02-23",
+     "minutes": 442
     },
     {
      "n": 7,
      "episodes": 10,
-     "aired": "2025-03-07"
+     "aired": "2025-03-07",
+     "minutes": 431
     },
     {
      "n": 8,
      "episodes": 8,
-     "aired": "2026-02-27"
+     "aired": "2026-02-27",
+     "minutes": 361
     }
    ],
-   "episodeRuntime": 51,
+   "episodeRuntime": 39,
    "genre": "Documentary",
    "creators": "James Gay-Rees",
    "network": "Netflix",
@@ -1143,25 +1237,29 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2019-01-24"
+     "aired": "2019-01-24",
+     "minutes": 311
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2020-04-17"
+     "aired": "2020-04-17",
+     "minutes": 381
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2022-10-21"
+     "aired": "2022-10-21",
+     "minutes": 386
     },
     {
      "n": 4,
      "episodes": 7,
-     "aired": "2025-12-19"
+     "aired": "2025-12-19",
+     "minutes": 264
     }
    ],
-   "episodeRuntime": 30,
+   "episodeRuntime": 37,
    "genre": "Drama, Comedy",
    "creators": "Rangita Pritish Nandy, Ishita Pritish Nandy",
    "network": "Prime Video",
@@ -1185,55 +1283,65 @@
     {
      "n": 1,
      "episodes": 24,
-     "aired": "1994-09-22"
+     "aired": "1994-09-22",
+     "minutes": 550
     },
     {
      "n": 2,
      "episodes": 24,
-     "aired": "1995-09-21"
+     "aired": "1995-09-21",
+     "minutes": 552
     },
     {
      "n": 3,
      "episodes": 25,
-     "aired": "1996-09-16"
+     "aired": "1996-09-16",
+     "minutes": 576
     },
     {
      "n": 4,
      "episodes": 23,
-     "aired": "1997-09-25"
+     "aired": "1997-09-25",
+     "minutes": 552
     },
     {
      "n": 5,
      "episodes": 23,
-     "aired": "1998-09-24"
+     "aired": "1998-09-24",
+     "minutes": 552
     },
     {
      "n": 6,
      "episodes": 23,
-     "aired": "1999-09-23"
+     "aired": "1999-09-23",
+     "minutes": 557
     },
     {
      "n": 7,
      "episodes": 23,
-     "aired": "2000-10-12"
+     "aired": "2000-10-12",
+     "minutes": 528
     },
     {
      "n": 8,
      "episodes": 23,
-     "aired": "2001-09-27"
+     "aired": "2001-09-27",
+     "minutes": 530
     },
     {
      "n": 9,
      "episodes": 23,
-     "aired": "2002-09-26"
+     "aired": "2002-09-26",
+     "minutes": 602
     },
     {
      "n": 10,
      "episodes": 17,
-     "aired": "2003-09-25"
+     "aired": "2003-09-25",
+     "minutes": 453
     }
    ],
-   "episodeRuntime": 48,
+   "episodeRuntime": 23,
    "genre": "Comedy",
    "creators": "Marta Kauffman, David Crane",
    "network": "NBC",
@@ -1257,45 +1365,53 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2011-04-17"
+     "aired": "2011-04-17",
+     "minutes": 567
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2012-04-01"
+     "aired": "2012-04-01",
+     "minutes": 549
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2013-03-31"
+     "aired": "2013-03-31",
+     "minutes": 561
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2014-04-06"
+     "aired": "2014-04-06",
+     "minutes": 552
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2015-04-12"
+     "aired": "2015-04-12",
+     "minutes": 564
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2016-04-24"
+     "aired": "2016-04-24",
+     "minutes": 564
     },
     {
      "n": 7,
      "episodes": 7,
-     "aired": "2017-07-16"
+     "aired": "2017-07-16",
+     "minutes": 440
     },
     {
      "n": 8,
      "episodes": 6,
-     "aired": "2019-04-14"
+     "aired": "2019-04-14",
+     "minutes": 435
     }
    ],
-   "episodeRuntime": 80,
+   "episodeRuntime": 56,
    "genre": "Sci-Fi & Fantasy, Drama, Action & Adventure",
    "creators": "David Benioff, D.B. Weiss",
    "network": "HBO",
@@ -1319,40 +1435,47 @@
     {
      "n": 1,
      "episodes": 21,
-     "aired": "2000-10-05"
+     "aired": "2000-10-05",
+     "minutes": 905
     },
     {
      "n": 2,
      "episodes": 22,
-     "aired": "2001-10-09"
+     "aired": "2001-10-09",
+     "minutes": 954
     },
     {
      "n": 3,
      "episodes": 22,
-     "aired": "2002-09-24"
+     "aired": "2002-09-24",
+     "minutes": 944
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2003-09-23"
+     "aired": "2003-09-23",
+     "minutes": 949
     },
     {
      "n": 5,
      "episodes": 22,
-     "aired": "2004-09-21"
+     "aired": "2004-09-21",
+     "minutes": 944
     },
     {
      "n": 6,
      "episodes": 22,
-     "aired": "2005-09-13"
+     "aired": "2005-09-13",
+     "minutes": 941
     },
     {
      "n": 7,
      "episodes": 22,
-     "aired": "2006-09-26"
+     "aired": "2006-09-26",
+     "minutes": 917
     }
    ],
-   "episodeRuntime": 44,
+   "episodeRuntime": 43,
    "genre": "Comedy, Drama",
    "creators": "Amy Sherman-Palladino",
    "network": "The WB",
@@ -1376,10 +1499,11 @@
     {
      "n": 1,
      "episodes": 4,
-     "aired": "2016-11-25"
+     "aired": "2016-11-25",
+     "minutes": 372
     }
    ],
-   "episodeRuntime": 102,
+   "episodeRuntime": 91,
    "genre": "Drama, Comedy",
    "creators": "Amy Sherman-Palladino",
    "network": "Netflix",
@@ -1403,20 +1527,23 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2019-05-31"
+     "aired": "2019-05-31",
+     "minutes": 332
     },
     {
      "n": 2,
      "episodes": 6,
-     "aired": "2023-07-28"
+     "aired": "2023-07-28",
+     "minutes": 298
     },
     {
      "n": 3,
      "episodes": 1,
-     "aired": "2026-05-13"
+     "aired": "2026-05-13",
+     "minutes": 99
     }
    ],
-   "episodeRuntime": 99,
+   "episodeRuntime": 53,
    "genre": "Comedy, Drama, Sci-Fi & Fantasy",
    "creators": "Neil Gaiman",
    "network": "Prime Video",
@@ -1440,35 +1567,41 @@
     {
      "n": 1,
      "episodes": 18,
-     "aired": "2007-09-19"
+     "aired": "2007-09-19",
+     "minutes": 736
     },
     {
      "n": 2,
      "episodes": 25,
-     "aired": "2008-09-01"
+     "aired": "2008-09-01",
+     "minutes": 1046
     },
     {
      "n": 3,
      "episodes": 22,
-     "aired": "2009-09-14"
+     "aired": "2009-09-14",
+     "minutes": 918
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2010-09-13"
+     "aired": "2010-09-13",
+     "minutes": 911
     },
     {
      "n": 5,
      "episodes": 24,
-     "aired": "2011-09-26"
+     "aired": "2011-09-26",
+     "minutes": 987
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2012-10-08"
+     "aired": "2012-10-08",
+     "minutes": 411
     }
    ],
-   "episodeRuntime": 39,
+   "episodeRuntime": 41,
    "genre": "Drama",
    "creators": "Stephanie Savage, Josh Schwartz",
    "network": "The CW",
@@ -1492,42 +1625,50 @@
     {
      "n": 1,
      "episodes": 22,
-     "aired": "2004-11-16"
+     "aired": "2004-11-16",
+     "minutes": 965
     },
     {
      "n": 2,
      "episodes": 24,
-     "aired": "2005-09-13"
+     "aired": "2005-09-13",
+     "minutes": 1055
     },
     {
      "n": 3,
      "episodes": 24,
-     "aired": "2006-09-05"
+     "aired": "2006-09-05",
+     "minutes": 1054
     },
     {
      "n": 4,
      "episodes": 16,
-     "aired": "2007-09-25"
+     "aired": "2007-09-25",
+     "minutes": 704
     },
     {
      "n": 5,
      "episodes": 24,
-     "aired": "2008-09-16"
+     "aired": "2008-09-16",
+     "minutes": 1055
     },
     {
      "n": 6,
      "episodes": 21,
-     "aired": "2009-09-21"
+     "aired": "2009-09-21",
+     "minutes": 969
     },
     {
      "n": 7,
      "episodes": 23,
-     "aired": "2010-09-20"
+     "aired": "2010-09-20",
+     "minutes": 1010
     },
     {
      "n": 8,
      "episodes": 22,
-     "aired": "2011-10-03"
+     "aired": "2011-10-03",
+     "minutes": 967
     }
    ],
    "episodeRuntime": 44,
@@ -1554,35 +1695,41 @@
     {
      "n": 1,
      "episodes": 13,
-     "aired": "2013-02-01"
+     "aired": "2013-02-01",
+     "minutes": 674
     },
     {
      "n": 2,
      "episodes": 13,
-     "aired": "2014-02-14"
+     "aired": "2014-02-14",
+     "minutes": 662
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2015-02-27"
+     "aired": "2015-02-27",
+     "minutes": 688
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2016-03-04"
+     "aired": "2016-03-04",
+     "minutes": 642
     },
     {
      "n": 5,
      "episodes": 13,
-     "aired": "2017-05-30"
+     "aired": "2017-05-30",
+     "minutes": 681
     },
     {
      "n": 6,
      "episodes": 8,
-     "aired": "2018-11-02"
+     "aired": "2018-11-02",
+     "minutes": 440
     }
    ],
-   "episodeRuntime": 55,
+   "episodeRuntime": 52,
    "genre": "Drama",
    "creators": "Beau Willimon",
    "network": "Netflix",
@@ -1606,50 +1753,59 @@
     {
      "n": 1,
      "episodes": 22,
-     "aired": "2005-09-19"
+     "aired": "2005-09-19",
+     "minutes": 488
     },
     {
      "n": 2,
      "episodes": 22,
-     "aired": "2006-09-18"
+     "aired": "2006-09-18",
+     "minutes": 496
     },
     {
      "n": 3,
      "episodes": 20,
-     "aired": "2007-09-24"
+     "aired": "2007-09-24",
+     "minutes": 442
     },
     {
      "n": 4,
      "episodes": 24,
-     "aired": "2008-09-22"
+     "aired": "2008-09-22",
+     "minutes": 533
     },
     {
      "n": 5,
      "episodes": 24,
-     "aired": "2009-09-21"
+     "aired": "2009-09-21",
+     "minutes": 550
     },
     {
      "n": 6,
      "episodes": 24,
-     "aired": "2010-09-20"
+     "aired": "2010-09-20",
+     "minutes": 548
     },
     {
      "n": 7,
      "episodes": 24,
-     "aired": "2011-09-19"
+     "aired": "2011-09-19",
+     "minutes": 549
     },
     {
      "n": 8,
      "episodes": 24,
-     "aired": "2012-09-24"
+     "aired": "2012-09-24",
+     "minutes": 542
     },
     {
      "n": 9,
      "episodes": 24,
-     "aired": "2013-09-23"
+     "aired": "2013-09-23",
+     "minutes": 542
     }
    ],
-   "episodeRuntime": 22,
+   "episodeRuntime": 23,
    "genre": "Comedy",
    "creators": "Craig Thomas, Carter Bays",
    "network": "CBS",
@@ -1673,10 +1829,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2024-08-29"
+     "aired": "2024-08-29",
+     "minutes": 229
     }
    ],
-   "episodeRuntime": 28,
+   "episodeRuntime": 39,
    "genre": "Drama, War & Politics",
    "creators": "Anubhav Sinha, Trishant Srivastava",
    "network": "Netflix",
@@ -1700,7 +1857,8 @@
     {
      "n": 1,
      "episodes": 2,
-     "aired": "2023-01-17"
+     "aired": "2023-01-17",
+     "minutes": 118
     }
    ],
    "episodeRuntime": 59,
@@ -1727,10 +1885,11 @@
     {
      "n": 1,
      "episodes": 3,
-     "aired": "2019-09-20"
+     "aired": "2019-09-20",
+     "minutes": 159
     }
    ],
-   "episodeRuntime": 56,
+   "episodeRuntime": 52,
    "genre": "Documentary",
    "creators": "Davis Guggenheim",
    "network": "Netflix",
@@ -1754,25 +1913,29 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2018-08-30"
+     "aired": "2018-08-30",
+     "minutes": 422
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2019-10-31"
+     "aired": "2019-10-31",
+     "minutes": 392
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2022-12-20"
+     "aired": "2022-12-20",
+     "minutes": 416
     },
     {
      "n": 4,
      "episodes": 6,
-     "aired": "2023-06-29"
+     "aired": "2023-06-29",
+     "minutes": 342
     }
    ],
-   "episodeRuntime": 64,
+   "episodeRuntime": 51,
    "genre": "Action & Adventure, Drama",
    "creators": "Graham Roland, Carlton Cuse",
    "network": "Prime Video",
@@ -1797,20 +1960,23 @@
     {
      "n": 1,
      "episodes": 5,
-     "aired": "2019-04-16"
+     "aired": "2019-04-16",
+     "minutes": 195
     },
     {
      "n": 2,
      "episodes": 5,
-     "aired": "2021-09-24"
+     "aired": "2021-09-24",
+     "minutes": 196
     },
     {
      "n": 3,
      "episodes": 5,
-     "aired": "2024-06-20"
+     "aired": "2024-06-20",
+     "minutes": 246
     }
    ],
-   "episodeRuntime": 40,
+   "episodeRuntime": 43,
    "genre": "Comedy, Drama",
    "creators": "Saurabh Khanna, Arunabh Kumar, Raghav Subbu",
    "network": "Netflix",
@@ -1834,25 +2000,29 @@
     {
      "n": 1,
      "episodes": 5,
-     "aired": "2016-10-25"
+     "aired": "2016-10-25",
+     "minutes": 82
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2018-10-05"
+     "aired": "2018-10-05",
+     "minutes": 198
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2019-11-09"
+     "aired": "2019-11-09",
+     "minutes": 251
     },
     {
      "n": 4,
      "episodes": 8,
-     "aired": "2021-10-15"
+     "aired": "2021-10-15",
+     "minutes": 210
     }
    ],
-   "episodeRuntime": 20,
+   "episodeRuntime": 26,
    "genre": "Drama, Comedy",
    "creators": "Dhruv Sehgal",
    "network": "Netflix",
@@ -1876,10 +2046,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2026-06-03"
+     "aired": "2026-06-03",
+     "minutes": 329
     }
    ],
-   "episodeRuntime": 53,
+   "episodeRuntime": 54,
    "genre": "Drama",
    "creators": "",
    "network": "Amazon MX Player",
@@ -1903,10 +2074,11 @@
     {
      "n": 1,
      "episodes": 7,
-     "aired": "2021-04-18"
+     "aired": "2021-04-18",
+     "minutes": 415
     }
    ],
-   "episodeRuntime": 66,
+   "episodeRuntime": 59,
    "genre": "Drama, Crime, Mystery",
    "creators": "Brad Ingelsby",
    "network": "HBO",
@@ -1930,10 +2102,11 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2024-01-25"
+     "aired": "2024-01-25",
+     "minutes": 547
     }
    ],
-   "episodeRuntime": 82,
+   "episodeRuntime": 57,
    "genre": "Drama, War & Politics",
    "creators": "John Orloff",
    "network": "Apple TV",
@@ -1957,15 +2130,17 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2017-10-13"
+     "aired": "2017-10-13",
+     "minutes": 505
     },
     {
      "n": 2,
      "episodes": 9,
-     "aired": "2019-08-16"
+     "aired": "2019-08-16",
+     "minutes": 526
     }
    ],
-   "episodeRuntime": 74,
+   "episodeRuntime": 54,
    "genre": "Drama, Crime",
    "creators": "Joe Penhall",
    "network": "Netflix",
@@ -1989,20 +2164,23 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2018-11-15"
+     "aired": "2018-11-15",
+     "minutes": 426
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2020-10-23"
+     "aired": "2020-10-23",
+     "minutes": 542
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2024-07-05"
+     "aired": "2024-07-05",
+     "minutes": 511
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 52,
    "genre": "Crime, Action & Adventure, Drama",
    "creators": "Karan Anshuman, Puneet Krishna, Vineet Krishnan",
    "network": "Prime Video",
@@ -2026,60 +2204,71 @@
     {
      "n": 1,
      "episodes": 24,
-     "aired": "2009-09-23"
+     "aired": "2009-09-23",
+     "minutes": 540
     },
     {
      "n": 2,
      "episodes": 24,
-     "aired": "2010-09-22"
+     "aired": "2010-09-22",
+     "minutes": 540
     },
     {
      "n": 3,
      "episodes": 24,
-     "aired": "2011-09-21"
+     "aired": "2011-09-21",
+     "minutes": 544
     },
     {
      "n": 4,
      "episodes": 24,
-     "aired": "2012-09-26"
+     "aired": "2012-09-26",
+     "minutes": 546
     },
     {
      "n": 5,
      "episodes": 24,
-     "aired": "2013-09-25"
+     "aired": "2013-09-25",
+     "minutes": 543
     },
     {
      "n": 6,
      "episodes": 24,
-     "aired": "2014-09-24"
+     "aired": "2014-09-24",
+     "minutes": 548
     },
     {
      "n": 7,
      "episodes": 22,
-     "aired": "2015-09-23"
+     "aired": "2015-09-23",
+     "minutes": 503
     },
     {
      "n": 8,
      "episodes": 22,
-     "aired": "2016-09-21"
+     "aired": "2016-09-21",
+     "minutes": 504
     },
     {
      "n": 9,
      "episodes": 22,
-     "aired": "2017-09-27"
+     "aired": "2017-09-27",
+     "minutes": 506
     },
     {
      "n": 10,
      "episodes": 22,
-     "aired": "2018-09-26"
+     "aired": "2018-09-26",
+     "minutes": 506
     },
     {
      "n": 11,
      "episodes": 18,
-     "aired": "2019-09-25"
+     "aired": "2019-09-25",
+     "minutes": 407
     }
    ],
-   "episodeRuntime": 22,
+   "episodeRuntime": 23,
    "genre": "Comedy",
    "creators": "Steven Levitan, Christopher Lloyd",
    "network": "ABC",
@@ -2103,10 +2292,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2023-05-18"
+     "aired": "2023-05-18",
+     "minutes": 286
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 47,
    "genre": "Comedy, Drama",
    "creators": "Thiagarajan Kumararaja",
    "network": "Prime Video",
@@ -2130,25 +2320,29 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2015-06-24"
+     "aired": "2015-06-24",
+     "minutes": 485
     },
     {
      "n": 2,
      "episodes": 12,
-     "aired": "2016-07-13"
+     "aired": "2016-07-13",
+     "minutes": 599
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2017-10-11"
+     "aired": "2017-10-11",
+     "minutes": 492
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2019-10-06"
+     "aired": "2019-10-06",
+     "minutes": 648
     }
    ],
-   "episodeRuntime": 51,
+   "episodeRuntime": 48,
    "genre": "Crime, Drama",
    "creators": "Sam Esmail",
    "network": "USA Network",
@@ -2172,20 +2366,23 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2015-08-28"
+     "aired": "2015-08-28",
+     "minutes": 499
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2016-09-02"
+     "aired": "2016-09-02",
+     "minutes": 533
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2017-09-01"
+     "aired": "2017-09-01",
+     "minutes": 536
     }
    ],
-   "episodeRuntime": 51,
+   "episodeRuntime": 52,
    "genre": "Crime, Drama",
    "creators": "Chris Brancato, Doug Miro, Carlo Bernard",
    "network": "Netflix",
@@ -2209,37 +2406,44 @@
     {
      "n": 1,
      "episodes": 24,
-     "aired": "2011-09-20"
+     "aired": "2011-09-20",
+     "minutes": 531
     },
     {
      "n": 2,
      "episodes": 25,
-     "aired": "2012-09-25"
+     "aired": "2012-09-25",
+     "minutes": 550
     },
     {
      "n": 3,
      "episodes": 23,
-     "aired": "2013-09-17"
+     "aired": "2013-09-17",
+     "minutes": 506
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2014-09-16"
+     "aired": "2014-09-16",
+     "minutes": 482
     },
     {
      "n": 5,
      "episodes": 22,
-     "aired": "2016-01-05"
+     "aired": "2016-01-05",
+     "minutes": 484
     },
     {
      "n": 6,
      "episodes": 22,
-     "aired": "2016-09-20"
+     "aired": "2016-09-20",
+     "minutes": 481
     },
     {
      "n": 7,
      "episodes": 8,
-     "aired": "2018-04-10"
+     "aired": "2018-04-10",
+     "minutes": 176
     }
    ],
    "episodeRuntime": 22,
@@ -2266,20 +2470,23 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2024-09-26"
+     "aired": "2024-09-26",
+     "minutes": 269
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2025-10-23"
+     "aired": "2025-10-23",
+     "minutes": 266
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2026-10-22"
+     "aired": "2026-10-22",
+     "minutes": 285
     }
    ],
-   "episodeRuntime": 27,
+   "episodeRuntime": 28,
    "genre": "Comedy, Drama",
    "creators": "Erin Foster",
    "network": "Netflix",
@@ -2303,10 +2510,11 @@
     {
      "n": 1,
      "episodes": 12,
-     "aired": "2020-04-26"
+     "aired": "2020-04-26",
+     "minutes": 339
     }
    ],
-   "episodeRuntime": 30,
+   "episodeRuntime": 28,
    "genre": "Drama",
    "creators": "",
    "network": "BBC Three (Online)",
@@ -2330,15 +2538,17 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2026-05-13"
+     "aired": "2026-05-13",
+     "minutes": 412
     },
     {
      "n": 2,
      "episodes": 1,
-     "aired": "2027-04-28"
+     "aired": "2027-04-28",
+     "minutes": 53
     }
    ],
-   "episodeRuntime": 55,
+   "episodeRuntime": 53,
    "genre": "Drama",
    "creators": "Louisa Levy",
    "network": "Prime Video",
@@ -2362,35 +2572,41 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2021-08-31"
+     "aired": "2021-08-31",
+     "minutes": 324
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2022-06-28"
+     "aired": "2022-06-28",
+     "minutes": 343
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2023-08-07"
+     "aired": "2023-08-07",
+     "minutes": 369
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2024-08-27"
+     "aired": "2024-08-27",
+     "minutes": 370
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2025-09-09"
+     "aired": "2025-09-09",
+     "minutes": 376
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2026-12-08"
+     "aired": "2026-12-08",
+     "minutes": 364
     }
    ],
-   "episodeRuntime": 37,
+   "episodeRuntime": 36,
    "genre": "Comedy, Mystery, Crime",
    "creators": "Steve Martin, John Hoffman",
    "network": "Hulu",
@@ -2414,7 +2630,8 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2026-08-07"
+     "aired": "2026-08-07",
+     "minutes": 329
     }
    ],
    "episodeRuntime": 57,
@@ -2442,15 +2659,17 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2020-05-15"
+     "aired": "2020-05-15",
+     "minutes": 398
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2025-01-17"
+     "aired": "2025-01-17",
+     "minutes": 357
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 44,
    "genre": "Crime, Drama",
    "creators": "Sudip Sharma",
    "network": "Prime Video",
@@ -2474,30 +2693,35 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2020-03-05"
+     "aired": "2020-03-05",
+     "minutes": 245
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2022-05-18"
+     "aired": "2022-05-18",
+     "minutes": 291
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2024-05-28"
+     "aired": "2024-05-28",
+     "minutes": 314
     },
     {
      "n": 4,
      "episodes": 8,
-     "aired": "2025-06-24"
+     "aired": "2025-06-24",
+     "minutes": 298
     },
     {
      "n": 5,
      "episodes": 8,
-     "aired": "2026-12-03"
+     "aired": "2026-12-03",
+     "minutes": 307
     }
    ],
-   "episodeRuntime": 30,
+   "episodeRuntime": 35,
    "genre": "Comedy, Drama",
    "creators": "Chandan Kumar, Deepak Kumar Mishra, Arunabh Kumar, Akshat Vijaywargiya, Adarsh Kushwah",
    "network": "Prime Video",
@@ -2521,37 +2745,44 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2009-04-09"
+     "aired": "2009-04-09",
+     "minutes": 137
     },
     {
      "n": 2,
      "episodes": 24,
-     "aired": "2009-09-17"
+     "aired": "2009-09-17",
+     "minutes": 546
     },
     {
      "n": 3,
      "episodes": 16,
-     "aired": "2011-01-20"
+     "aired": "2011-01-20",
+     "minutes": 367
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2011-09-22"
+     "aired": "2011-09-22",
+     "minutes": 496
     },
     {
      "n": 5,
      "episodes": 22,
-     "aired": "2012-09-20"
+     "aired": "2012-09-20",
+     "minutes": 484
     },
     {
      "n": 6,
      "episodes": 20,
-     "aired": "2013-09-26"
+     "aired": "2013-09-26",
+     "minutes": 484
     },
     {
      "n": 7,
      "episodes": 12,
-     "aired": "2015-01-13"
+     "aired": "2015-01-13",
+     "minutes": 286
     }
    ],
    "episodeRuntime": 22,
@@ -2578,35 +2809,41 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2013-09-12"
+     "aired": "2013-09-12",
+     "minutes": 338
     },
     {
      "n": 2,
      "episodes": 6,
-     "aired": "2014-10-02"
+     "aired": "2014-10-02",
+     "minutes": 348
     },
     {
      "n": 3,
      "episodes": 6,
-     "aired": "2016-05-05"
+     "aired": "2016-05-05",
+     "minutes": 337
     },
     {
      "n": 4,
      "episodes": 6,
-     "aired": "2017-11-15"
+     "aired": "2017-11-15",
+     "minutes": 344
     },
     {
      "n": 5,
      "episodes": 6,
-     "aired": "2019-08-25"
+     "aired": "2019-08-25",
+     "minutes": 348
     },
     {
      "n": 6,
      "episodes": 6,
-     "aired": "2022-02-27"
+     "aired": "2022-02-27",
+     "minutes": 365
     }
    ],
-   "episodeRuntime": 79,
+   "episodeRuntime": 57,
    "genre": "Drama, Crime",
    "creators": "Steven Knight",
    "network": "BBC One",
@@ -2630,10 +2867,11 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2025-11-06"
+     "aired": "2025-11-06",
+     "minutes": 453
     }
    ],
-   "episodeRuntime": 58,
+   "episodeRuntime": 46,
    "genre": "Drama, Sci-Fi & Fantasy",
    "creators": "Vince Gilligan",
    "network": "Apple TV",
@@ -2657,27 +2895,32 @@
     {
      "n": 1,
      "episodes": 22,
-     "aired": "2005-08-29"
+     "aired": "2005-08-29",
+     "minutes": 986
     },
     {
      "n": 2,
      "episodes": 22,
-     "aired": "2006-08-21"
+     "aired": "2006-08-21",
+     "minutes": 990
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2007-09-17"
+     "aired": "2007-09-17",
+     "minutes": 578
     },
     {
      "n": 4,
      "episodes": 22,
-     "aired": "2008-09-01"
+     "aired": "2008-09-01",
+     "minutes": 990
     },
     {
      "n": 5,
      "episodes": 9,
-     "aired": "2017-04-04"
+     "aired": "2017-04-04",
+     "minutes": 405
     }
    ],
    "episodeRuntime": 45,
@@ -2704,50 +2947,59 @@
     {
      "n": 1,
      "episodes": 11,
-     "aired": "2013-12-02"
+     "aired": "2013-12-02",
+     "minutes": 244
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2015-07-26"
+     "aired": "2015-07-26",
+     "minutes": 228
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2017-04-01"
+     "aired": "2017-04-01",
+     "minutes": 230
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2019-11-10"
+     "aired": "2019-11-10",
+     "minutes": 227
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2021-06-20"
+     "aired": "2021-06-20",
+     "minutes": 225
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2022-09-04"
+     "aired": "2022-09-04",
+     "minutes": 223
     },
     {
      "n": 7,
      "episodes": 10,
-     "aired": "2023-10-15"
+     "aired": "2023-10-15",
+     "minutes": 230
     },
     {
      "n": 8,
      "episodes": 10,
-     "aired": "2025-05-25"
+     "aired": "2025-05-25",
+     "minutes": 227
     },
     {
      "n": 9,
      "episodes": 10,
-     "aired": "2026-05-24"
+     "aired": "2026-05-24",
+     "minutes": 235
     }
    ],
-   "episodeRuntime": 24,
+   "episodeRuntime": 23,
    "genre": "Animation, Comedy, Sci-Fi & Fantasy, Action & Adventure",
    "creators": "Dan Harmon, Justin Roiland",
    "network": "Adult Swim",
@@ -2771,15 +3023,17 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2018-07-06"
+     "aired": "2018-07-06",
+     "minutes": 382
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2019-08-15"
+     "aired": "2019-08-15",
+     "minutes": 404
     }
    ],
-   "episodeRuntime": 50,
+   "episodeRuntime": 48,
    "genre": "Drama, Crime, Action & Adventure",
    "creators": "Vikramaditya Motwane",
    "network": "Netflix",
@@ -2803,10 +3057,11 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2020-10-09"
+     "aired": "2020-10-09",
+     "minutes": 527
     }
    ],
-   "episodeRuntime": 55,
+   "episodeRuntime": 54,
    "genre": "Crime, Drama",
    "creators": "Hansal Mehta",
    "network": "SonyLIV",
@@ -2830,15 +3085,17 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2022-02-17"
+     "aired": "2022-02-17",
+     "minutes": 464
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2025-01-16"
+     "aired": "2025-01-16",
+     "minutes": 538
     }
    ],
-   "episodeRuntime": 80,
+   "episodeRuntime": 52,
    "genre": "Drama, Mystery, Sci-Fi & Fantasy",
    "creators": "Dan Erickson",
    "network": "Apple TV",
@@ -2862,25 +3119,29 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2019-01-11"
+     "aired": "2019-01-11",
+     "minutes": 404
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2020-01-17"
+     "aired": "2020-01-17",
+     "minutes": 422
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2021-09-17"
+     "aired": "2021-09-17",
+     "minutes": 458
     },
     {
      "n": 4,
      "episodes": 8,
-     "aired": "2023-09-21"
+     "aired": "2023-09-21",
+     "minutes": 485
     }
    ],
-   "episodeRuntime": 85,
+   "episodeRuntime": 54,
    "genre": "Comedy, Drama",
    "creators": "Laurie Nunn",
    "network": "Netflix",
@@ -2904,25 +3165,29 @@
     {
      "n": 1,
      "episodes": 3,
-     "aired": "2010-07-25"
+     "aired": "2010-07-25",
+     "minutes": 267
     },
     {
      "n": 2,
      "episodes": 3,
-     "aired": "2012-01-01"
+     "aired": "2012-01-01",
+     "minutes": 268
     },
     {
      "n": 3,
      "episodes": 3,
-     "aired": "2014-01-01"
+     "aired": "2014-01-01",
+     "minutes": 264
     },
     {
      "n": 4,
      "episodes": 3,
-     "aired": "2017-01-01"
+     "aired": "2017-01-01",
+     "minutes": 267
     }
    ],
-   "episodeRuntime": 90,
+   "episodeRuntime": 89,
    "genre": "Crime, Drama, Mystery",
    "creators": "Mark Gatiss, Steven Moffat",
    "network": "BBC One",
@@ -2946,32 +3211,38 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2014-04-06"
+     "aired": "2014-04-06",
+     "minutes": 224
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2015-04-12"
+     "aired": "2015-04-12",
+     "minutes": 280
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2016-04-24"
+     "aired": "2016-04-24",
+     "minutes": 281
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2017-04-23"
+     "aired": "2017-04-23",
+     "minutes": 283
     },
     {
      "n": 5,
      "episodes": 8,
-     "aired": "2018-03-25"
+     "aired": "2018-03-25",
+     "minutes": 225
     },
     {
      "n": 6,
      "episodes": 7,
-     "aired": "2019-10-27"
+     "aired": "2019-10-27",
+     "minutes": 213
     }
    ],
    "episodeRuntime": 28,
@@ -2998,25 +3269,29 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2023-05-04"
+     "aired": "2023-05-04",
+     "minutes": 534
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2024-11-14"
+     "aired": "2024-11-14",
+     "minutes": 506
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2026-07-02"
+     "aired": "2026-07-02",
+     "minutes": 543
     },
     {
      "n": 4,
      "episodes": 1,
-     "aired": "2027-07-08"
+     "aired": "2027-07-08",
+     "minutes": 52
     }
    ],
-   "episodeRuntime": 61,
+   "episodeRuntime": 52,
    "genre": "Sci-Fi & Fantasy, Drama",
    "creators": "Graham Yost",
    "network": "Apple TV",
@@ -3040,35 +3315,41 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2022-04-01"
+     "aired": "2022-04-01",
+     "minutes": 289
     },
     {
      "n": 2,
      "episodes": 6,
-     "aired": "2022-12-02"
+     "aired": "2022-12-02",
+     "minutes": 280
     },
     {
      "n": 3,
      "episodes": 6,
-     "aired": "2023-11-29"
+     "aired": "2023-11-29",
+     "minutes": 267
     },
     {
      "n": 4,
      "episodes": 6,
-     "aired": "2024-09-04"
+     "aired": "2024-09-04",
+     "minutes": 275
     },
     {
      "n": 5,
      "episodes": 6,
-     "aired": "2025-09-24"
+     "aired": "2025-09-24",
+     "minutes": 271
     },
     {
      "n": 6,
      "episodes": 6,
-     "aired": "2026-09-16"
+     "aired": "2026-09-16",
+     "minutes": 304
     }
    ],
-   "episodeRuntime": 62,
+   "episodeRuntime": 46,
    "genre": "Crime, Drama, Mystery",
    "creators": "",
    "network": "Apple TV",
@@ -3092,30 +3373,35 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2016-07-15"
+     "aired": "2016-07-15",
+     "minutes": 398
     },
     {
      "n": 2,
      "episodes": 9,
-     "aired": "2017-10-27"
+     "aired": "2017-10-27",
+     "minutes": 467
     },
     {
      "n": 3,
      "episodes": 8,
-     "aired": "2019-07-04"
+     "aired": "2019-07-04",
+     "minutes": 451
     },
     {
      "n": 4,
      "episodes": 9,
-     "aired": "2022-05-27"
+     "aired": "2022-05-27",
+     "minutes": 778
     },
     {
      "n": 5,
      "episodes": 8,
-     "aired": "2025-11-26"
+     "aired": "2025-11-26",
+     "minutes": 628
     }
    ],
-   "episodeRuntime": 129,
+   "episodeRuntime": 58,
    "genre": "Action & Adventure, Mystery, Sci-Fi & Fantasy",
    "creators": "Ross Duffer, Matt Duffer",
    "network": "Netflix",
@@ -3139,25 +3425,29 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2018-06-03"
+     "aired": "2018-06-03",
+     "minutes": 589
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2019-08-11"
+     "aired": "2019-08-11",
+     "minutes": 600
     },
     {
      "n": 3,
      "episodes": 9,
-     "aired": "2021-10-17"
+     "aired": "2021-10-17",
+     "minutes": 539
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2023-03-26"
+     "aired": "2023-03-26",
+     "minutes": 657
     }
    ],
-   "episodeRuntime": 89,
+   "episodeRuntime": 59,
    "genre": "Drama, Comedy",
    "creators": "Jesse Armstrong",
    "network": "HBO",
@@ -3181,20 +3471,23 @@
     {
      "n": 1,
      "episodes": 5,
-     "aired": "2016-08-28"
+     "aired": "2016-08-28",
+     "minutes": 117
     },
     {
      "n": 2,
      "episodes": 5,
-     "aired": "2019-04-05"
+     "aired": "2019-04-05",
+     "minutes": 146
     },
     {
      "n": 3,
      "episodes": 5,
-     "aired": "2022-10-21"
+     "aired": "2022-10-21",
+     "minutes": 125
     }
    ],
-   "episodeRuntime": 21,
+   "episodeRuntime": 24,
    "genre": "Comedy, Drama",
    "creators": "Sameer Saxena",
    "network": "YouTube",
@@ -3218,30 +3511,35 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2022-06-23"
+     "aired": "2022-06-23",
+     "minutes": 247
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2023-06-22"
+     "aired": "2023-06-22",
+     "minutes": 369
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2024-06-26"
+     "aired": "2024-06-26",
+     "minutes": 355
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2025-06-25"
+     "aired": "2025-06-25",
+     "minutes": 378
     },
     {
      "n": 5,
      "episodes": 8,
-     "aired": "2026-06-25"
+     "aired": "2026-06-25",
+     "minutes": 284
     }
    ],
-   "episodeRuntime": 62,
+   "episodeRuntime": 33,
    "genre": "Drama, Comedy",
    "creators": "Christopher Storer",
    "network": "Hulu",
@@ -3265,65 +3563,77 @@
     {
      "n": 1,
      "episodes": 17,
-     "aired": "2007-09-24"
+     "aired": "2007-09-24",
+     "minutes": 355
     },
     {
      "n": 2,
      "episodes": 23,
-     "aired": "2008-09-22"
+     "aired": "2008-09-22",
+     "minutes": 478
     },
     {
      "n": 3,
      "episodes": 23,
-     "aired": "2009-09-21"
+     "aired": "2009-09-21",
+     "minutes": 468
     },
     {
      "n": 4,
      "episodes": 24,
-     "aired": "2010-09-23"
+     "aired": "2010-09-23",
+     "minutes": 497
     },
     {
      "n": 5,
      "episodes": 24,
-     "aired": "2011-09-22"
+     "aired": "2011-09-22",
+     "minutes": 493
     },
     {
      "n": 6,
      "episodes": 24,
-     "aired": "2012-09-27"
+     "aired": "2012-09-27",
+     "minutes": 492
     },
     {
      "n": 7,
      "episodes": 24,
-     "aired": "2013-09-26"
+     "aired": "2013-09-26",
+     "minutes": 485
     },
     {
      "n": 8,
      "episodes": 24,
-     "aired": "2014-09-22"
+     "aired": "2014-09-22",
+     "minutes": 475
     },
     {
      "n": 9,
      "episodes": 24,
-     "aired": "2015-09-21"
+     "aired": "2015-09-21",
+     "minutes": 462
     },
     {
      "n": 10,
      "episodes": 24,
-     "aired": "2016-09-19"
+     "aired": "2016-09-19",
+     "minutes": 469
     },
     {
      "n": 11,
      "episodes": 24,
-     "aired": "2017-09-25"
+     "aired": "2017-09-25",
+     "minutes": 485
     },
     {
      "n": 12,
      "episodes": 24,
-     "aired": "2018-09-24"
+     "aired": "2018-09-24",
+     "minutes": 517
     }
    ],
-   "episodeRuntime": 22,
+   "episodeRuntime": 20,
    "genre": "Comedy",
    "creators": "Chuck Lorre, Bill Prady",
    "network": "CBS",
@@ -3347,10 +3657,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2020-07-14"
+     "aired": "2020-07-14",
+     "minutes": 256
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 44,
    "genre": "Documentary, Crime",
    "creators": "",
    "network": "Netflix",
@@ -3374,35 +3685,41 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2016-11-04"
+     "aired": "2016-11-04",
+     "minutes": 580
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2017-12-08"
+     "aired": "2017-12-08",
+     "minutes": 588
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2019-11-17"
+     "aired": "2019-11-17",
+     "minutes": 528
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2020-11-15"
+     "aired": "2020-11-15",
+     "minutes": 539
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2022-11-09"
+     "aired": "2022-11-09",
+     "minutes": 535
     },
     {
      "n": 6,
      "episodes": 10,
-     "aired": "2023-11-16"
+     "aired": "2023-11-16",
+     "minutes": 531
     }
    ],
-   "episodeRuntime": 73,
+   "episodeRuntime": 55,
    "genre": "Drama",
    "creators": "Peter Morgan",
    "network": "Netflix",
@@ -3426,15 +3743,17 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2017-10-24"
+     "aired": "2017-10-24",
+     "minutes": 168
     },
     {
      "n": 2,
      "episodes": 8,
-     "aired": "2019-11-04"
+     "aired": "2019-11-04",
+     "minutes": 174
     }
    ],
-   "episodeRuntime": 19,
+   "episodeRuntime": 22,
    "genre": "Comedy, Drama, Crime",
    "creators": "Jonathan Entwistle",
    "network": "Channel 4",
@@ -3458,20 +3777,23 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2019-09-20"
+     "aired": "2019-09-20",
+     "minutes": 458
     },
     {
      "n": 2,
      "episodes": 9,
-     "aired": "2021-06-04"
+     "aired": "2021-06-04",
+     "minutes": 424
     },
     {
      "n": 3,
      "episodes": 7,
-     "aired": "2025-11-21"
+     "aired": "2025-11-21",
+     "minutes": 376
     }
    ],
-   "episodeRuntime": 53,
+   "episodeRuntime": 49,
    "genre": "Drama, Action & Adventure",
    "creators": "Raj Nidimoru, Krishna D.K.",
    "network": "Prime Video",
@@ -3495,35 +3817,41 @@
     {
      "n": 1,
      "episodes": 13,
-     "aired": "2016-11-17"
+     "aired": "2016-11-17",
+     "minutes": 851
     },
     {
      "n": 2,
      "episodes": 11,
-     "aired": "2017-12-08"
+     "aired": "2017-12-08",
+     "minutes": 709
     },
     {
      "n": 3,
      "episodes": 14,
-     "aired": "2019-01-17"
+     "aired": "2019-01-17",
+     "minutes": 1021
     },
     {
      "n": 4,
      "episodes": 4,
-     "aired": "2019-12-13"
+     "aired": "2019-12-13",
+     "minutes": 341
     },
     {
      "n": 5,
      "episodes": 3,
-     "aired": "2022-09-16"
+     "aired": "2022-09-16",
+     "minutes": 341
     },
     {
      "n": 6,
      "episodes": 1,
-     "aired": "2024-09-13"
+     "aired": "2024-09-13",
+     "minutes": 131
     }
    ],
-   "episodeRuntime": 131,
+   "episodeRuntime": 65,
    "genre": "Reality, Comedy, Talk",
    "creators": "Jeremy Clarkson, Richard Hammond, James May, Andy Wilman",
    "network": "Prime Video",
@@ -3547,15 +3875,17 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2023-01-15"
+     "aired": "2023-01-15",
+     "minutes": 534
     },
     {
      "n": 2,
      "episodes": 7,
-     "aired": "2025-04-13"
+     "aired": "2025-04-13",
+     "minutes": 381
     }
    ],
-   "episodeRuntime": 50,
+   "episodeRuntime": 57,
    "genre": "Drama",
    "creators": "Neil Druckmann, Craig Mazin",
    "network": "HBO",
@@ -3579,22 +3909,26 @@
     {
      "n": 1,
      "episodes": 12,
-     "aired": "2012-04-14"
+     "aired": "2012-04-14",
+     "minutes": 276
     },
     {
      "n": 2,
      "episodes": 14,
-     "aired": "2013-09-13"
+     "aired": "2013-09-13",
+     "minutes": 322
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2014-06-27"
+     "aired": "2014-06-27",
+     "minutes": 299
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2014-10-03"
+     "aired": "2014-10-03",
+     "minutes": 299
     }
    ],
    "episodeRuntime": 23,
@@ -3621,20 +3955,23 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2012-06-24"
+     "aired": "2012-06-24",
+     "minutes": 588
     },
     {
      "n": 2,
      "episodes": 9,
-     "aired": "2013-07-14"
+     "aired": "2013-07-14",
+     "minutes": 493
     },
     {
      "n": 3,
      "episodes": 6,
-     "aired": "2014-11-09"
+     "aired": "2014-11-09",
+     "minutes": 346
     }
    ],
-   "episodeRuntime": 60,
+   "episodeRuntime": 58,
    "genre": "Drama",
    "creators": "Aaron Sorkin",
    "network": "HBO",
@@ -3658,50 +3995,59 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2005-03-24"
+     "aired": "2005-03-24",
+     "minutes": 137
     },
     {
      "n": 2,
      "episodes": 22,
-     "aired": "2005-09-20"
+     "aired": "2005-09-20",
+     "minutes": 490
     },
     {
      "n": 3,
      "episodes": 23,
-     "aired": "2006-09-21"
+     "aired": "2006-09-21",
+     "minutes": 585
     },
     {
      "n": 4,
      "episodes": 14,
-     "aired": "2007-09-27"
+     "aired": "2007-09-27",
+     "minutes": 409
     },
     {
      "n": 5,
      "episodes": 26,
-     "aired": "2008-09-25"
+     "aired": "2008-09-25",
+     "minutes": 610
     },
     {
      "n": 6,
      "episodes": 24,
-     "aired": "2009-09-17"
+     "aired": "2009-09-17",
+     "minutes": 596
     },
     {
      "n": 7,
      "episodes": 24,
-     "aired": "2010-09-23"
+     "aired": "2010-09-23",
+     "minutes": 609
     },
     {
      "n": 8,
      "episodes": 24,
-     "aired": "2011-09-22"
+     "aired": "2011-09-22",
+     "minutes": 552
     },
     {
      "n": 9,
      "episodes": 23,
-     "aired": "2012-09-20"
+     "aired": "2012-09-20",
+     "minutes": 611
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 23,
    "genre": "Comedy",
    "creators": "Greg Daniels",
    "network": "NBC",
@@ -3725,10 +4071,11 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2024-09-19"
+     "aired": "2024-09-19",
+     "minutes": 467
     }
    ],
-   "episodeRuntime": 70,
+   "episodeRuntime": 59,
    "genre": "Drama, Crime",
    "creators": "Lauren LeFranc",
    "network": "HBO",
@@ -3752,20 +4099,23 @@
     {
      "n": 1,
      "episodes": 15,
-     "aired": "2025-01-09"
+     "aired": "2025-01-09",
+     "minutes": 737
     },
     {
      "n": 2,
      "episodes": 15,
-     "aired": "2026-01-08"
+     "aired": "2026-01-08",
+     "minutes": 719
     },
     {
      "n": 3,
      "episodes": 15,
-     "aired": "2027-01-07"
+     "aired": "2027-01-07",
+     "minutes": 735
     }
    ],
-   "episodeRuntime": 50,
+   "episodeRuntime": 49,
    "genre": "Drama",
    "creators": "R. Scott Gemmill",
    "network": "Max",
@@ -3789,10 +4139,11 @@
     {
      "n": 1,
      "episodes": 7,
-     "aired": "2020-10-23"
+     "aired": "2020-10-23",
+     "minutes": 395
     }
    ],
-   "episodeRuntime": 68,
+   "episodeRuntime": 59,
    "genre": "Drama",
    "creators": "Scott Frank, Allan Scott",
    "network": "Netflix",
@@ -3816,35 +4167,41 @@
     {
      "n": 1,
      "episodes": 13,
-     "aired": "1999-01-10"
+     "aired": "1999-01-10",
+     "minutes": 679
     },
     {
      "n": 2,
      "episodes": 13,
-     "aired": "2000-01-16"
+     "aired": "2000-01-16",
+     "minutes": 694
     },
     {
      "n": 3,
      "episodes": 13,
-     "aired": "2001-03-04"
+     "aired": "2001-03-04",
+     "minutes": 723
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2002-09-15"
+     "aired": "2002-09-15",
+     "minutes": 738
     },
     {
      "n": 5,
      "episodes": 13,
-     "aired": "2004-03-07"
+     "aired": "2004-03-07",
+     "minutes": 709
     },
     {
      "n": 6,
      "episodes": 21,
-     "aired": "2006-03-12"
+     "aired": "2006-03-12",
+     "minutes": 1150
     }
    ],
-   "episodeRuntime": 61,
+   "episodeRuntime": 55,
    "genre": "Crime, Drama",
    "creators": "David Chase",
    "network": "HBO",
@@ -3868,10 +4225,11 @@
     {
      "n": 1,
      "episodes": 6,
-     "aired": "2019-09-06"
+     "aired": "2019-09-06",
+     "minutes": 319
     }
    ],
-   "episodeRuntime": 54,
+   "episodeRuntime": 55,
    "genre": "Drama",
    "creators": "Gideon Raff",
    "network": "Netflix",
@@ -3895,30 +4253,35 @@
     {
      "n": 1,
      "episodes": 13,
-     "aired": "2002-06-02"
+     "aired": "2002-06-02",
+     "minutes": 767
     },
     {
      "n": 2,
      "episodes": 12,
-     "aired": "2003-06-01"
+     "aired": "2003-06-01",
+     "minutes": 710
     },
     {
      "n": 3,
      "episodes": 12,
-     "aired": "2004-09-19"
+     "aired": "2004-09-19",
+     "minutes": 709
     },
     {
      "n": 4,
      "episodes": 13,
-     "aired": "2006-09-10"
+     "aired": "2006-09-10",
+     "minutes": 786
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2008-01-06"
+     "aired": "2008-01-06",
+     "minutes": 626
     }
    ],
-   "episodeRuntime": 94,
+   "episodeRuntime": 59,
    "genre": "Crime, Drama",
    "creators": "David Simon",
    "network": "HBO",
@@ -3942,32 +4305,38 @@
     {
      "n": 1,
      "episodes": 18,
-     "aired": "2016-09-20"
+     "aired": "2016-09-20",
+     "minutes": 774
     },
     {
      "n": 2,
      "episodes": 18,
-     "aired": "2017-09-26"
+     "aired": "2017-09-26",
+     "minutes": 774
     },
     {
      "n": 3,
      "episodes": 18,
-     "aired": "2018-09-25"
+     "aired": "2018-09-25",
+     "minutes": 774
     },
     {
      "n": 4,
      "episodes": 18,
-     "aired": "2019-09-24"
+     "aired": "2019-09-24",
+     "minutes": 774
     },
     {
      "n": 5,
      "episodes": 15,
-     "aired": "2020-10-27"
+     "aired": "2020-10-27",
+     "minutes": 688
     },
     {
      "n": 6,
      "episodes": 18,
-     "aired": "2022-01-04"
+     "aired": "2022-01-04",
+     "minutes": 776
     }
    ],
    "episodeRuntime": 43,
@@ -3994,10 +4363,11 @@
     {
      "n": 1,
      "episodes": 8,
-     "aired": "2019-09-13"
+     "aired": "2019-09-13",
+     "minutes": 388
     }
    ],
-   "episodeRuntime": 45,
+   "episodeRuntime": 46,
    "genre": "Drama, Crime",
    "creators": "Susannah Grant",
    "network": "Netflix",
@@ -4021,10 +4391,11 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2021-01-14"
+     "aired": "2021-01-14",
+     "minutes": 363
     }
    ],
-   "episodeRuntime": 51,
+   "episodeRuntime": 39,
    "genre": "Sci-Fi & Fantasy, Mystery, Drama",
    "creators": "Jac Schaeffer",
    "network": "Disney+",
@@ -4048,10 +4419,11 @@
     {
      "n": 1,
      "episodes": 9,
-     "aired": "2019-10-20"
+     "aired": "2019-10-20",
+     "minutes": 530
     }
    ],
-   "episodeRuntime": 67,
+   "episodeRuntime": 60,
    "genre": "Drama, Crime, Sci-Fi & Fantasy, Mystery",
    "creators": "Damon Lindelof",
    "network": "HBO",
@@ -4075,30 +4447,35 @@
     {
      "n": 1,
      "episodes": 10,
-     "aired": "2018-09-09"
+     "aired": "2018-09-09",
+     "minutes": 455
     },
     {
      "n": 2,
      "episodes": 10,
-     "aired": "2019-12-26"
+     "aired": "2019-12-26",
+     "minutes": 490
     },
     {
      "n": 3,
      "episodes": 10,
-     "aired": "2021-10-15"
+     "aired": "2021-10-15",
+     "minutes": 502
     },
     {
      "n": 4,
      "episodes": 10,
-     "aired": "2023-02-09"
+     "aired": "2023-02-09",
+     "minutes": 493
     },
     {
      "n": 5,
      "episodes": 10,
-     "aired": "2025-04-24"
+     "aired": "2025-04-24",
+     "minutes": 501
     }
    ],
-   "episodeRuntime": 54,
+   "episodeRuntime": 49,
    "genre": "Mystery, Crime, Drama",
    "creators": "Greg Berlanti, Sera Gamble",
    "network": "Lifetime",
@@ -4122,40 +4499,47 @@
     {
      "n": 1,
      "episodes": 22,
-     "aired": "2017-09-25"
+     "aired": "2017-09-25",
+     "minutes": 442
     },
     {
      "n": 2,
      "episodes": 22,
-     "aired": "2018-09-24"
+     "aired": "2018-09-24",
+     "minutes": 430
     },
     {
      "n": 3,
      "episodes": 21,
-     "aired": "2019-09-26"
+     "aired": "2019-09-26",
+     "minutes": 407
     },
     {
      "n": 4,
      "episodes": 18,
-     "aired": "2020-11-05"
+     "aired": "2020-11-05",
+     "minutes": 332
     },
     {
      "n": 5,
      "episodes": 22,
-     "aired": "2021-10-07"
+     "aired": "2021-10-07",
+     "minutes": 428
     },
     {
      "n": 6,
      "episodes": 22,
-     "aired": "2022-09-29"
+     "aired": "2022-09-29",
+     "minutes": 430
     },
     {
      "n": 7,
      "episodes": 14,
-     "aired": "2024-02-15"
+     "aired": "2024-02-15",
+     "minutes": 286
     }
    ],
-   "episodeRuntime": 22,
+   "episodeRuntime": 20,
    "genre": "Comedy, Family, Drama",
    "creators": "Steven Molaro, Chuck Lorre",
    "network": "CBS",
