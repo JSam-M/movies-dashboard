@@ -6,6 +6,8 @@ import React from 'react'
 
 // One neutral mark colour for every single-series chart; text stays in text tokens.
 export const MARK = 'var(--chart)'
+/** Second series in a stacked chart: a lighter ink, still 3:1 on the surface. */
+export const MARK_2 = 'var(--chart-2)'
 export const AXIS = { axisLine: false, tickLine: false, tick: { fontSize: 13 } } as const
 
 export const tt = {

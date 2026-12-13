@@ -3,12 +3,12 @@
 import type { Movie } from '@/lib/movies'
 import React from 'react'
 import {
-  BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer,
+  BarChart, Bar, LabelList, XAxis, YAxis, Tooltip, ResponsiveContainer,
   LineChart, Line, CartesianGrid
 } from 'recharts'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
-import { Section, Panel, RankBars, MARK, AXIS, tt } from '@/components/Report'
+import { Section, Panel, RankBars, MARK, MARK_2, AXIS, tt } from '@/components/Report'
 import RecentStrip, { latestWatched } from '@/components/RecentStrip'
 import SeriesDialog, { hours as seriesHours } from '@/components/SeriesDialog'
 import type { SeriesViewing } from '@/lib/series'
@@ -202,8 +202,12 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
   const timelineData = Object.entries(monthData).sort((a,b)=>a[0].localeCompare(b[0]))
     .map(([k,v]) => ({ period: k, films: v.movies, hours: Math.round(v.hours) }))
 
-  const annualData = Object.entries(yearCount).sort((a,b)=>+a[0]-+b[0])
-    .map(([y,c]) => ({ year: y, films: c }))
+  // Films and series per year, stacked. A series counts in the year it was finished (or started, if still going).
+  const seriesYear: Record<string, number> = {}
+  series.forEach(v => { if (v.year) seriesYear[v.year] = (seriesYear[v.year] || 0) + 1 })
+  const annualData = [...new Set([...Object.keys(yearCount), ...Object.keys(seriesYear)])].sort((a,b)=>+a-+b)
+    .map(y => ({ year: y, films: yearCount[+y] || 0, series: seriesYear[y] || 0, total: (yearCount[+y] || 0) + (seriesYear[y] || 0) }))
+  const hasSeriesYears = Object.keys(seriesYear).length > 0
 
   const langAll = Object.entries(movies.reduce((a,m)=>{a[m.language]=(a[m.language]||0)+1;return a},{} as Record<string,number>))
     .sort((a,b)=>b[1]-a[1]).map(([name,value])=>({name,value}))
@@ -324,15 +328,26 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
               </LineChart>
             </ResponsiveContainer>
           </Panel>
-          <Panel title="Viewings per year" className="lg:col-span-4">
+          <Panel title={hasSeriesYears ? 'Films and series per year' : 'Viewings per year'} className="lg:col-span-4">
             <ResponsiveContainer width="100%" height={240}>
               <BarChart data={annualData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>
                 <XAxis dataKey="year" {...AXIS} tickFormatter={(y: string) => `’${String(y).slice(2)}`} />
                 <YAxis {...AXIS} allowDecimals={false} width={48} hide />
                 <Tooltip {...tt} />
-                <Bar dataKey="films" name="Viewings" radius={[4,4,0,0]} fill={MARK} label={{ position: 'top', fontSize: 13 }} />
+                {hasSeriesYears ? <>
+                  <Bar dataKey="films" name="Films" stackId="y" fill={MARK} />
+                  <Bar dataKey="series" name="Series" stackId="y" fill={MARK_2} radius={[4,4,0,0]}>
+                    <LabelList dataKey="total" position="top" fontSize={13} fill="var(--text)" />
+                  </Bar>
+                </> : <Bar dataKey="films" name="Viewings" radius={[4,4,0,0]} fill={MARK} label={{ position: 'top', fontSize: 13 }} />}
               </BarChart>
             </ResponsiveContainer>
+            {hasSeriesYears && (
+              <p className="flex gap-4" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>
+                <span><span aria-hidden="true" style={{ display: 'inline-block', width: 10, height: 10, background: MARK, marginRight: 6 }} />Films</span>
+                <span><span aria-hidden="true" style={{ display: 'inline-block', width: 10, height: 10, background: MARK_2, marginRight: 6 }} />Series</span>
+              </p>
+            )}
           </Panel>
         </div>
       </Section>

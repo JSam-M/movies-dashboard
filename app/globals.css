@@ -31,6 +31,7 @@
   --on-accent:   #ffffff;
   --danger:      #a3191f;   /* errors always carry words, never colour alone */
   --chart:       #3a3f46;
+  --chart-2:     #80858d;
   --focus:       #16181b;
   --scrim:       rgb(16 17 19 / 0.55);
 
@@ -75,6 +76,7 @@ html.dark {
   --on-accent:   #101113;
   --danger:      #ff7a7f;
   --chart:       #c9cdd3;
+  --chart-2:     #6f757d;
   --focus:       #eceef1;
   --scrim:       rgb(0 0 0 / 0.7);
   color-scheme:  dark;
