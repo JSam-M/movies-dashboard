@@ -65,7 +65,9 @@ function score(f, d) {
 async function candidates(f) {
   const seen = new Set(), out = []
   const queries = [{ query: f.name }]
-  if (f.userYear) queries.unshift({ query: f.name, year: String(f.userYear) })
+  // Narrow by the logged year, else by the year it was watched and the one before.
+  const years = f.userYear ? [f.userYear] : f.firstWatch ? [f.firstWatch.getUTCFullYear(), f.firstWatch.getUTCFullYear() - 1] : []
+  for (const y of years.reverse()) queries.unshift({ query: f.name, year: String(y) })
   for (const q of queries) {
     const r = await tmdb.get('/search/movie', { ...q, include_adult: 'false' })
     for (const hit of (r.results ?? []).slice(0, 8)) {

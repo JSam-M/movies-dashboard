@@ -1,4 +1,24 @@
 {
  "_how": "Pin a film's IMDb id when the weekly lookup matches the wrong film. Key: the film's Name|Release year exactly as in movies.csv. Value: the tt… code from the film's IMDb address (imdb.com/title/tt0068646/ → tt0068646). Saving this file on main re-runs the ratings job.",
- "_example: The Godfather|1972": "tt0068646"
+ "_example: The Godfather|1972": "tt0068646",
+ "Ayogya|2018": "tt9304360",
+ "Burning|2021": "tt7282468",
+ "DC|2026": "tt37501035",
+ "Dia|2020": "tt11235142",
+ "Dragon|2025": "tt32080876",
+ "Drishyam 3|2026": "tt14113634",
+ "Gangs of Wasseypur - Part 2|2012": "tt2024469",
+ "June|2019": "tt8638640",
+ "KD|2018": "tt8747560",
+ "Kadal|2013": "tt2344672",
+ "Kesari|2023": "tt6264938",
+ "Lover|2024": "tt28566478",
+ "Ludo|2019": "tt7212754",
+ "Master|2021": "tt10579952",
+ "Petta|2024": "tt8959820",
+ "Photograph|2018": "tt7778680",
+ "Revenge|2018": "tt6738136",
+ "The Batman|2022": "tt1877830",
+ "The Professor|2018": "tt6865690",
+ "Writer|2021": "tt14452368"
 }

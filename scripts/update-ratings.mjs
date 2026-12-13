@@ -157,6 +157,7 @@ async function worker() {
       const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
       if (pin) {
         entry.pinned = true
+        if (found) entry.imdbTitle = `${o.Title} (${o.Year})`   // to confirm the pin points at the intended film
         if (tmdbId) {
           const d = await client.details(tmdbId)
           entry.meta = { year: d.year, overview: d.overview, genre: d.genre, director: d.director, runtime: d.runtime }
