@@ -24,8 +24,9 @@ const CSV = path.join(ROOT, 'public', 'movies.csv')
 const OUT = path.join(ROOT, 'public', 'ratings.json')
 const CONCURRENCY = 6
 
-const tmdbKey = process.env.TMDB_API_KEY
-const omdbKey = process.env.OMDB_API_KEY
+// Trim: a space pasted into a GitHub secret is easy to miss and breaks the key.
+const tmdbKey = process.env.TMDB_API_KEY?.trim()
+const omdbKey = process.env.OMDB_API_KEY?.trim()
 if (!tmdbKey || !omdbKey) { console.error('Set both TMDB_API_KEY and OMDB_API_KEY.'); process.exit(1) }
 const isToken = tmdbKey.startsWith('eyJ')
 
@@ -52,7 +53,8 @@ async function omdb(params) {
   const q = new URLSearchParams({ ...params, apikey: omdbKey })
   const res = await fetch(`${OMDB}?${q}`, { headers: { accept: 'application/json' } })
   const body = await res.json().catch(() => ({}))
-  if (/invalid api key/i.test(body.Error || '')) throw fatal('OMDb rejected the API key.')
+  if (/invalid api key/i.test(body.Error || ''))
+    throw fatal(`OMDb rejected the API key ("${body.Error}"). New keys only work after clicking the activation link OMDb emails you.`)
   if (/limit reached/i.test(body.Error || '')) { omdbStopped = 'OMDb daily request limit reached'; throw new Error(omdbStopped) }
   if (!res.ok) throw new Error(`OMDb ${res.status}`)
   return body
