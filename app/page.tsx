@@ -10,6 +10,7 @@ import ScrollJump from '@/components/ScrollJump'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
+import Poster from '@/components/Poster'
 import Link from 'next/link'
 
 type SortKey = 'rating' | 'rewatched' | 'date'
@@ -92,6 +93,8 @@ function getDailyPicks(movies: Movie[]): Movie[] {
   return shuffled.slice(0, 6)
 }
 
+const posterKey = (m: Movie) => `${m.name}|${m.releaseYear}`
+
 const SORT_LABELS: Record<SortKey, string> = { rating: 'Rating', rewatched: 'Times watched', date: 'Release year' }
 
 export default function DiscoverPage() {
@@ -113,6 +116,8 @@ export default function DiscoverPage() {
   const [selectedMovie,setSelectedMovie]= useState<Movie|null>(null)
   const [dailyPicks,   setDailyPicks]   = useState<Movie[]>([])
   const [quickPrompts, setQuickPrompts] = useState<string[]>([])
+  const [postersOn,    setPostersOn]    = useState(false)
+  const [posters,      setPosters]      = useState<Record<string, string | null>>({})
   const aiInputRef = useRef<HTMLInputElement>(null)
 
   useEffect(() => { track('page_view', '/') }, [])
@@ -120,14 +125,26 @@ export default function DiscoverPage() {
   useEffect(() => {
     fetch('/api/movies')
       .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json() })
-      .then(({ movies, stats: s }) => {
-        setAllMovies(movies); setStats(s)
+      .then(({ movies, stats: s, posters: p }) => {
+        setAllMovies(movies); setStats(s); setPostersOn(!!p)
         setDailyPicks(getDailyPicks(movies))
         setQuickPrompts(getDailyChips(movies))
         setLoading(false)
       })
       .catch(() => { setLoadError(true); setLoading(false) })
   }, [])
+
+  useEffect(() => {
+    if (!postersOn || dailyPicks.length === 0) return
+    const qs = dailyPicks.map(m => `f=${encodeURIComponent(posterKey(m))}`).join('&')
+    fetch(`/api/posters?${qs}`)
+      .then(r => r.ok ? r.json() : { posters: {} })
+      .then(({ posters: found }) => {
+        // Anything TMDb didn't answer for becomes null, so its slot settles instead of waiting forever.
+        setPosters(Object.fromEntries(dailyPicks.map(m => [posterKey(m), found?.[posterKey(m)] ?? null])))
+      })
+      .catch(() => setPosters(Object.fromEntries(dailyPicks.map(m => [posterKey(m), null]))))
+  }, [postersOn, dailyPicks])
 
   useEffect(() => {
     let f = [...allMovies]
@@ -231,7 +248,9 @@ export default function DiscoverPage() {
 
               <div className="grid lg:grid-cols-12 gap-x-12 gap-y-8">
                 <button type="button" onClick={() => setSelectedMovie(featured)}
-                  className="feature-btn lg:col-span-7 self-start">
+                  className="feature-btn lg:col-span-7 self-start flex flex-col sm:flex-row gap-x-8 gap-y-5">
+                  {postersOn && <Poster path={posters[posterKey(featured)]} title={featured.name} width={200} eager />}
+                  <span className="block min-w-0">
                   <span className="block num" style={{ color: 'var(--text-muted)' }}>
                     {featured.genre.split(',')[0].trim()}, rated {featured.tmdbRating.toFixed(1)}
                   </span>
@@ -245,14 +264,17 @@ export default function DiscoverPage() {
                     {featured.overview}
                   </span>
                   <span className="link inline-block" style={{ marginTop: 'var(--s-4)' }}>Read more about this film</span>
+                  </span>
                 </button>
 
                 <ul className="lg:col-span-5 ledger" aria-label="More picks for today">
                   {restPicks.map(m => (
                     <li key={m.name}>
-                      <button type="button" onClick={() => setSelectedMovie(m)} className="row-btn flex items-baseline justify-between gap-4"
-                        style={{ padding: 'var(--s-4) 0' }}>
-                        <span className="min-w-0">
+                      <button type="button" onClick={() => setSelectedMovie(m)}
+                        className={`row-btn flex ${postersOn ? 'items-center' : 'items-baseline'} justify-between gap-4`}
+                        style={{ padding: postersOn ? 'var(--s-3) 0' : 'var(--s-4) 0' }}>
+                        {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={56} />}
+                        <span className="min-w-0 flex-1">
                           <span className="block font-display" style={{ fontSize: 'var(--step-2)', lineHeight: 1.15 }}>{m.name}</span>
                           <span className="block num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginTop: 'var(--s-1)' }}>
                             {filmMeta(m)}{m.timesWatched >= 2 && `. Watched ${m.timesWatched} times`}

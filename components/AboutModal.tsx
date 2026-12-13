@@ -106,6 +106,13 @@ export default function AboutModal({ onClose }: Props) {
           below is posted as a public GitHub issue, so please don&apos;t include personal details.
         </p>
 
+        <h3 className="font-display" style={{ fontSize: 'var(--step-2)', marginTop: 'var(--s-6)' }}>Credits</h3>
+        <p className="measure" style={{ marginTop: 'var(--s-2)', color: 'var(--text-muted)' }}>
+          Synopses, ratings and posters come from{' '}
+          <a href="https://www.themoviedb.org" className="link" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.
+          This site uses the TMDB API but is not endorsed or certified by TMDB.
+        </p>
+
         <div style={{ marginTop: 'var(--s-6)' }}>
           <FeedbackForm />
         </div>
