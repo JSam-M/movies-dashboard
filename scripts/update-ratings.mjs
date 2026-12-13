@@ -184,6 +184,11 @@ async function worker() {
           const d = await client.details(tmdbId, tmdbType)
           entry.meta = { year: d.year, overview: d.overview, genre: d.genre, director: d.director, runtime: d.runtime }
         }
+        else if (pinned.details && found) {
+          // TMDB doesn't know this IMDb id: take the details from OMDb instead.
+          const text = v => (v && v !== 'N/A' ? v : undefined)
+          entry.meta = { year: parseInt(o.Year) || undefined, overview: text(o.Plot), genre: text(o.Genre), director: text(o.Director), runtime: parseInt(o.Runtime) || undefined }
+        }
       }
       if (entry.tmdbId || entry.imdbId) next[k] = entry
       if (o.Response === 'Pending') entry.imdbPending = true
