@@ -15,6 +15,6 @@
 
 ## Design rules
 - Tokens live in `app/globals.css`. Use them, not raw hex.
-- Fonts: Bodoni Moda (display) and Libre Franklin (text), loaded via `next/font` in `app/layout.tsx`.
+- Fonts: Bodoni Moda (display) and Libre Franklin (text), self-hosted from `app/fonts` via `next/font/local` in `app/layout.tsx` (not `next/font/google`: a Google Fonts hiccup once failed a Vercel build).
 - The red `--accent` marks only the one main action per screen. Everything else is ink and paper.
 - No gradients, glass effects, small uppercase eyebrow labels, pill metadata or decorative colour. Keep text at 13px or larger and every text pair at WCAG AA contrast.

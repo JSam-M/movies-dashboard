@@ -1,24 +1,28 @@
 import type { Metadata, Viewport } from 'next'
-import { Bodoni_Moda, Libre_Franklin } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 
 // Bodoni: the didone of film title cards and repertory posters.
 // Libre Franklin: Franklin Gothic, the face newspapers set cinema listings in.
-const display = Bodoni_Moda({
-  subsets: ['latin'],
-  style: ['normal', 'italic'],
+// Both are served from app/fonts (OFL, via Fontsource) rather than fetched from
+// Google at build time, so a Google Fonts hiccup can't fail a deploy.
+const display = localFont({
+  src: [
+    { path: './fonts/bodoni-moda-latin-wght-normal.woff2', weight: '400 900', style: 'normal' },
+    { path: './fonts/bodoni-moda-latin-wght-italic.woff2', weight: '400 900', style: 'italic' },
+  ],
   display: 'swap',
   preload: true,
-  // next/font has no metric overrides for Bodoni Moda; fall back to Georgia as-is
+  // no metric overrides for Bodoni Moda; fall back to Georgia as-is
   adjustFontFallback: false,
   fallback: ['Didot', 'Georgia', 'serif'],
   variable: '--font-bodoni',
 })
-const text = Libre_Franklin({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const text = localFont({
+  src: [{ path: './fonts/libre-franklin-latin-wght-normal.woff2', weight: '100 900', style: 'normal' }],
   display: 'swap',
   preload: true,
+  fallback: ['Franklin Gothic Book', 'Helvetica Neue', 'Arial', 'sans-serif'],
   variable: '--font-franklin',
 })
 
