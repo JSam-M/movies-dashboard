@@ -10,7 +10,6 @@ import ScrollJump from '@/components/ScrollJump'
 import AboutModal from '@/components/AboutModal'
 import SiteNav from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
-import { listRatingName } from '@/lib/rating'
 
 export default function StatsPage() {
   const [allMovies,   setAllMovies]   = useState<Movie[]>([])
@@ -189,7 +188,7 @@ export default function StatsPage() {
 
               <div className="flex flex-wrap items-end gap-x-8 gap-y-4">
                 <div style={{ minWidth: '180px', flex: '1 1 180px' }}>
-                  <label htmlFor="min-rating" className="label">Minimum {listRatingName(allMovies)} rating: <span className="num">{minRating.toFixed(1)}</span></label>
+                  <label htmlFor="min-rating" className="label">Minimum IMDb rating: <span className="num">{minRating.toFixed(1)}</span></label>
                   <input id="min-rating" type="range" min="0" max="10" step="0.5" value={minRating}
                     onChange={e => setMinRating(parseFloat(e.target.value))}
                     className="w-full" style={{ accentColor: 'var(--text)', height: '44px' }} />

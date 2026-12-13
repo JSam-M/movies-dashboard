@@ -6,7 +6,6 @@ export interface HeuristicMovie {
   genre: string
   director: string
   tmdbRating: number
-  ratingSource?: 'imdb' | 'tmdb'
   releaseYear: number
   timesWatched: number
   runtime: string
@@ -131,7 +130,7 @@ export function heuristicRecommend(query: string, movies: HeuristicMovie[]): str
 
   const lines = results.map(m => {
     const rw = m.timesWatched >= 2 ? ' ★' : ''
-    return `**${m.name}** (${m.releaseYear}, ${m.language}) — ${m.genre.split(',')[0].trim()}, ${m.tmdbRating.toFixed(1)} on ${m.ratingSource === 'imdb' ? 'IMDb' : 'TMDB'}${rw}.`
+    return `**${m.name}** (${m.releaseYear}, ${m.language}) — ${m.genre.split(',')[0].trim()}, ${m.tmdbRating > 0 ? `${m.tmdbRating.toFixed(1)} on IMDb` : 'not yet rated on IMDb'}${rw}.`
   })
   return lines.join('\n\n') + '\n\nWant something different? Tell me more about your mood or a film you love.'
 }

@@ -8,7 +8,6 @@ import {
 } from 'recharts'
 import FilmDialog, { filmMeta } from '@/components/FilmDialog'
 import Poster from '@/components/Poster'
-import { ratingName, listRatingName } from '@/lib/rating'
 import { Section, Panel, RankBars, MARK, AXIS, tt } from '@/components/Report'
 import RecentStrip from '@/components/RecentStrip'
 import { usePosters, useLazyPosters, posterKey } from '@/lib/usePosters'
@@ -116,7 +115,7 @@ function CatalogueSection({ movies, postersOn, store }: { movies: Movie[]; poste
               style={{ padding: postersOn ? 'var(--s-3) 0' : 'var(--s-4) 0' }}>
               {postersOn && <Poster path={posters[posterKey(m)]} title={m.name} width={40} />}
               <span className="font-display num" style={{ fontSize: 'var(--step-2)', lineHeight: 1 }}>
-                <span className="sr-only">{ratingName(m)} </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
+                <span className="sr-only">IMDb </span>{m.tmdbRating > 0 ? m.tmdbRating.toFixed(1) : '–'}
               </span>
               <span className="min-w-0">
                 <span className="block font-display" style={{ fontSize: 'var(--step-1)' }}>{m.name}</span>
@@ -237,20 +236,18 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
       rating: m.tmdbRating,
     }))
 
-  const src = listRatingName(movies)
-  const notImdb = movies.filter(m => m.ratingSource !== 'imdb').length
+  const unrated = movies.filter(m => !(m.tmdbRating > 0)).length
   const refreshed = ratingsUpdated ? new Date(ratingsUpdated).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : null
-  const ratingsIntro = src === 'IMDb'
-    ? `IMDb ratings for the films on the list, not my own. Refreshed weekly${refreshed ? `, last on ${refreshed}` : ''}.` +
-      (notImdb > 0 ? ` ${notImdb} ${notImdb === 1 ? 'film has' : 'films have'} no IMDb rating yet and ${notImdb === 1 ? 'shows its' : 'show their'} TMDB score instead.` : '')
-    : 'TMDB user scores for the films on the list, not my own ratings.'
+  const ratingsIntro = `IMDb ratings for the films on the list, not my own.` +
+    (refreshed ? ` Refreshed weekly, last on ${refreshed}.` : '') +
+    (unrated > 0 ? ` ${unrated} ${unrated === 1 ? "film isn't" : "films aren't"} rated on IMDb yet.` : '')
   const lead = [
     { value: movies.length.toLocaleString(), label: 'films on the list', href: '#section-catalogue' },
     { value: entries.length.toLocaleString(), label: 'viewings, counting rewatches', href: '#section-trends' },
     { value: totalHours.toLocaleString(), label: `hours in front of a screen, about ${totalDays} days`, href: '#section-trends' },
   ]
   const ledger = [
-    { label: `Average ${src} rating`, value: avgRating, href: '#section-quality' },
+    { label: 'Average IMDb rating', value: avgRating, href: '#section-quality' },
     { label: 'Rated 7.5 or higher', value: `${pctHighRated}% (${highRated} films)`, href: '#section-quality' },
     { label: 'Watched more than once', value: `${rewatched.length} films`, href: '#section-rewatched' },
     { label: 'Most-watched director', value: topDir ? `${topDirStr}, ${topDirCount} films` : 'None', href: '#section-directors' },
@@ -331,7 +328,7 @@ export default function StatsContent({ movies, allEntries, watchYears, postersOn
 
       <Section title="Ratings" id="section-quality" intro={ratingsIntro}>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <Panel title={`Films by ${src} rating`}>
+          <Panel title="Films by IMDb rating">
             <div className="flex-1" style={{ minHeight: 220 }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={ratingData} margin={{ left: -16, right: 8, top: 20, bottom: 0 }}>

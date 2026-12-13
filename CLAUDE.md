@@ -8,7 +8,7 @@
 - `public/movies.csv` is written by an external updater ("JSam Movie Updater" commits). Don't hand-edit it unless asked.
 - `next build` needs `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY` set, or it fails collecting data for `/api/analytics`. Placeholder values are fine for local builds.
 - Posters come from TMDB via `/api/posters` and only show when `TMDB_API_KEY` is set (it is in Vercel). That route must stay `force-dynamic`.
-- Ratings: `public/ratings.json` holds IMDb ratings that override the CSV's `TMDb_Rating` (a TMDB score). Films IMDb hasn't rated keep the TMDB score, marked by `ratingSource`, and labels follow it. The "Update IMDb ratings" GitHub Action (`scripts/update-ratings.mjs`) rewrites the file every Monday: TMDB finds each IMDb id once, OMDb gives the rating. It needs the `TMDB_API_KEY` and `OMDB_API_KEY` repository secrets. Don't hand-edit the file.
+- Ratings: `public/ratings.json` holds IMDb ratings that override the CSV's `TMDb_Rating`. Once that file exists, films IMDb hasn't rated show no rating. The site names only IMDb for ratings, never TMDB or OMDb (the owner's wish); the TMDB credit in the About box stays because TMDB's API terms require it for the posters. The "Update IMDb ratings" GitHub Action (`scripts/update-ratings.mjs`) rewrites the file every Monday: TMDB finds each IMDb id once, OMDb gives the rating. It needs the `TMDB_API_KEY` and `OMDB_API_KEY` repository secrets. Don't hand-edit the file.
 - Deploys are on Vercel: a push to `main` redeploys jsam.uk.
 
 ## Design rules

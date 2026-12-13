@@ -108,7 +108,7 @@ export default function AboutModal({ onClose }: Props) {
 
         <h3 className="font-display" style={{ fontSize: 'var(--step-2)', marginTop: 'var(--s-6)' }}>Credits</h3>
         <p className="measure" style={{ marginTop: 'var(--s-2)', color: 'var(--text-muted)' }}>
-          Synopses, ratings and posters come from{' '}
+          Ratings are from IMDb. Synopses and posters come from{' '}
           <a href="https://www.themoviedb.org" className="link" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.
           This site uses the TMDB API but is not endorsed or certified by TMDB.
         </p>

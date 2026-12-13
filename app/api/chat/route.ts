@@ -24,7 +24,7 @@ function formatEntry(m: Movie): string {
   const genre = m.genre.split(',')[0].trim()
   const director = m.director.split(',')[0].trim()
   const rw = m.timesWatched >= 2 ? '★' : ''
-  return `${m.name}|${m.releaseYear}|${m.language}|${genre}|${director}|${m.tmdbRating}${rw}`
+  return `${m.name}|${m.releaseYear}|${m.language}|${genre}|${director}|${m.tmdbRating > 0 ? m.tmdbRating : 'unrated'}${rw}`
 }
 
 export async function POST(req: NextRequest) {
@@ -140,7 +140,7 @@ Rules:
 - Give 3-5 recommendations, or list all matching films when responding to a director listing request. ★=personally rewatched.
 - End with exactly one short closing line inviting refinement (e.g. "Want me to narrow it down by mood or language?").
 
-CATALOGUE (Name|Year|Language|Genre|Director|Rating):\n${catalogue}`
+CATALOGUE (Name|Year|Language|Genre|Director|IMDb rating):\n${catalogue}`
 
     const trimmedMessages = rewrittenMessages.slice(-4)
 
