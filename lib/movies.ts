@@ -17,6 +17,8 @@ export interface Movie {
   /** IMDb rating from public/ratings.json; where IMDb has none, TMDB's current score (then the CSV's) stands in. 0 means no score anywhere. */
   tmdbRating: number
   ratingSource: 'imdb' | 'tmdb'
+  /** The film's TMDB id when the ratings job has matched it; posters use it. */
+  tmdbId?: number
   releaseYear: number
   overview: string
   apiStatus: string
@@ -31,7 +33,11 @@ function parseRuntime(val: string): number {
 
 let cachedMovies: Movie[] | null = null
 
-interface RatingsFile { updatedAt?: string; films?: Record<string, { imdb?: number | null; tmdb?: number | null; votes?: number | null }> }
+interface RatingMeta { year?: number; overview?: string; genre?: string; director?: string; runtime?: number }
+interface RatingsFile {
+  updatedAt?: string
+  films?: Record<string, { tmdbId?: number | null; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta }>
+}
 let cachedRatings: RatingsFile | null = null
 
 /** IMDb ratings written weekly by scripts/update-ratings.mjs. Empty if the file isn't there yet. */
@@ -84,8 +90,19 @@ export function getMovies(): Movie[] {
   const fresh = getRatings().films ?? {}
   for (const m of cachedMovies) {
     const r = fresh[`${m.name}|${m.releaseYear}`]
-    if (r?.imdb && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
-    else if (r?.tmdb && r.tmdb > 0) m.tmdbRating = r.tmdb
+    if (!r) continue
+    if (r.imdb && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
+    else if (r.tmdb && r.tmdb > 0) m.tmdbRating = r.tmdb
+    if (r.tmdbId) m.tmdbId = r.tmdbId
+    // A pinned film (data/imdb-ids.json) brings its own facts, replacing the CSV's wrong match.
+    const meta = r.meta
+    if (meta) {
+      if (meta.year)     m.releaseYear = meta.year
+      if (meta.overview) m.overview = meta.overview
+      if (meta.genre)    m.genre = meta.genre
+      if (meta.director) m.director = meta.director
+      if (meta.runtime)  { m.runtime = `${meta.runtime} min`; m.runtimeMins = meta.runtime }
+    }
   }
 
   return cachedMovies

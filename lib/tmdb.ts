@@ -28,6 +28,22 @@ async function search(name: string, year?: number): Promise<string | null> {
   return hit?.poster_path ?? null
 }
 
+/** Poster for a known TMDB id: the film the ratings job matched (or the owner pinned). */
+export async function findPosterById(id: number): Promise<string | null> {
+  const key = process.env.TMDB_API_KEY
+  if (!key) return null
+  const isToken = key.startsWith('eyJ')
+  const params = new URLSearchParams()
+  if (!isToken) params.set('api_key', key)
+  const res = await fetch(`${API}/movie/${id}?${params}`, {
+    headers: isToken ? { Authorization: `Bearer ${key}`, accept: 'application/json' } : { accept: 'application/json' },
+    next: { revalidate: MONTH },
+  })
+  if (!res.ok) throw new Error(`TMDb ${res.status}`)
+  const data = await res.json() as { poster_path?: string | null }
+  return data.poster_path ?? null
+}
+
 /** Poster path such as "/abc123.jpg", or null when TMDb has none. */
 export async function findPoster(name: string, year?: number): Promise<string | null> {
   const exact = await search(name, year)

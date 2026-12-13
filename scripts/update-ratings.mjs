@@ -10,7 +10,9 @@
 //      fallback the site shows in their place.
 //
 // data/imdb-ids.json pins the IMDb id for films the automatic lookup gets
-// wrong: { "Name|Release year": "tt1234567" }. Pinned ids always win.
+// wrong: { "Name|Release year": "tt1234567" }. Pinned ids always win, and a
+// pinned film also gets its description, genre, director, runtime and year
+// from that film (stored as "meta"), replacing what the CSV got wrong.
 //
 // movies.csv belongs to the external updater and is never touched here;
 // lib/movies.ts lays these ratings over the CSV's TMDb_Rating column.
@@ -21,6 +23,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import Papa from 'papaparse'
+import { tmdbClient } from './tmdb-client.mjs'
 
 // The *_BASE overrides exist only for testing against a local fake.
 const TMDB = process.env.TMDB_API_BASE || 'https://api.themoviedb.org/3'
@@ -125,7 +128,9 @@ const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).f
 const next = {}
 const tally = { rated: 0, changed: 0, noImdbRating: 0, notFound: 0, failed: 0, kept: 0 }
 
-const queue = [...films.entries()]
+// Pinned films first, so a correction lands even if OMDb's daily limit runs out.
+const queue = [...films.entries()].sort(([a], [b]) => (b in pins) - (a in pins))
+const client = tmdbClient(tmdbKey)
 async function worker() {
   while (queue.length) {
     const [k, f] = queue.shift()
@@ -150,7 +155,13 @@ async function worker() {
       if (rating == null && tmdbId) tmdbScore = (await tmdb(`/movie/${tmdbId}`)).vote_average || null
 
       const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
-      if (pin) entry.pinned = true
+      if (pin) {
+        entry.pinned = true
+        if (tmdbId) {
+          const d = await client.details(tmdbId)
+          entry.meta = { year: d.year, overview: d.overview, genre: d.genre, director: d.director, runtime: d.runtime }
+        }
+      }
       if (entry.tmdbId || entry.imdbId) next[k] = entry
       if (!found) tally.notFound++
       else if (rating == null) tally.noImdbRating++
