@@ -498,8 +498,9 @@ EXCEL_FILE  = "/Users/jsam/path/to/Movies.xlsx"
 | `ANALYTICS_PASSWORD` | Yes | Password to access `/analytics` dashboard |
 | `GITHUB_TOKEN` | Yes | GitHub PAT with issue-write access — used by `/api/feedback` to file feedback issues |
 | `SUPABASE_SERVICE_ROLE_KEY` | Yes* | Supabase service_role key (Project Settings → API) — used by `/api/analytics` to read tables once RLS is enabled. *Optional until `migration_enable_rls.sql` is run; analytics falls back to the anon key. |
+| `TMDB_API_KEY` | No | TMDB v3 API key or v4 read access token ([themoviedb.org → Settings → API](https://www.themoviedb.org/settings/api)). Turns on posters in Today's picks; without it the section shows text only. Redeploy after adding. |
 
-All of these must be set in Vercel (Settings → Environment Variables) for production.
+All required ones must be set in Vercel (Settings → Environment Variables) for production.
 
 ---
 
