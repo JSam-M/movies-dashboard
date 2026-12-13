@@ -1,4 +1,4 @@
-name: Update TMDB ratings
+name: Update IMDb ratings
 
 on:
   schedule:
@@ -26,21 +26,22 @@ jobs:
       - name: Install papaparse
         run: npm install --no-save --no-package-lock --ignore-scripts papaparse@5
 
-      - name: Fetch scores from TMDB
+      - name: Fetch IMDb ratings (TMDB finds the IMDb id, OMDb gives the rating)
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
         run: node scripts/update-ratings.mjs
 
       - name: Commit if anything changed
         run: |
-          git add public/tmdb-ratings.json
+          git add public/ratings.json
           if git diff --cached --quiet; then
             echo "No rating changed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update TMDB ratings"
+          git commit -m "Update IMDb ratings"
           # The movie updater also commits to main; rebase onto it rather than force-pushing.
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0

@@ -14,7 +14,9 @@ export interface Movie {
   director: string
   runtime: string
   genre: string
+  /** The film's rating: IMDb's when public/ratings.json has one, else the CSV's TMDB score. See ratingSource. */
   tmdbRating: number
+  ratingSource: 'imdb' | 'tmdb'
   releaseYear: number
   overview: string
   apiStatus: string
@@ -29,21 +31,21 @@ function parseRuntime(val: string): number {
 
 let cachedMovies: Movie[] | null = null
 
-interface RatingsFile { updatedAt?: string; films?: Record<string, { rating: number; votes: number }> }
+interface RatingsFile { updatedAt?: string; films?: Record<string, { imdb?: number | null; votes?: number | null }> }
 let cachedRatings: RatingsFile | null = null
 
-/** Fresh TMDB scores written weekly by scripts/update-ratings.mjs. Empty if the file isn't there yet. */
+/** IMDb ratings written weekly by scripts/update-ratings.mjs. Empty if the file isn't there yet. */
 function getRatings(): RatingsFile {
   if (cachedRatings) return cachedRatings
   try {
-    cachedRatings = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'tmdb-ratings.json'), 'utf-8'))
+    cachedRatings = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public', 'ratings.json'), 'utf-8'))
   } catch {
     cachedRatings = {}
   }
   return cachedRatings!
 }
 
-/** The date the TMDB scores were last refreshed (YYYY-MM-DD), or null if they come only from the CSV. */
+/** The date the IMDb ratings were last refreshed (YYYY-MM-DD), or null if they come only from the CSV. */
 export function ratingsUpdatedAt(): string | null {
   return getRatings().updatedAt ?? null
 }
@@ -69,17 +71,19 @@ export function getMovies(): Movie[] {
     runtime:      row['Runtime'] || '',
     genre:        row['Genre'] || '',
     tmdbRating:   parseFloat(row['TMDb_Rating']) || 0,
+    ratingSource: 'tmdb' as const,
     releaseYear:  parseInt(row['Release_Year']) || 0,
     overview:     row['Overview'] || '',
     apiStatus:    row['API_Status'] || '',
     runtimeMins:  parseRuntime(row['Runtime']),
   }))
 
-  // Lay the refreshed TMDB scores over the CSV's, keyed the same way as getUniqueMovies.
+  // Lay IMDb ratings over the CSV's TMDB scores, keyed the same way as getUniqueMovies.
+  // Films IMDb hasn't rated keep their TMDB score and say so through ratingSource.
   const fresh = getRatings().films ?? {}
   for (const m of cachedMovies) {
     const r = fresh[`${m.name}|${m.releaseYear}`]
-    if (r && r.rating > 0) m.tmdbRating = r.rating
+    if (r && typeof r.imdb === 'number' && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
   }
 
   return cachedMovies
