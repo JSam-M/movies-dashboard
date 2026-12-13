@@ -146,6 +146,7 @@ async function worker() {
 
       // No IMDb rating: keep TMDB's current score as the stand-in.
       let tmdbScore = null
+      if (rating == null && !tmdbId && imdbId) tmdbId = (await tmdbByImdb(imdbId)).tmdbId   // matched via OMDb's title search
       if (rating == null && tmdbId) tmdbScore = (await tmdb(`/movie/${tmdbId}`)).vote_average || null
 
       const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
