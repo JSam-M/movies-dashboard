@@ -26,7 +26,7 @@ export async function GET(req: Request) {
     const linked = (list: Provider[]) => list.map(p => ({ ...p, href: providerLink(p.name, title.name, options?.link ?? null) }))
     const body = options && { link: options.link, stream: linked(options.stream), free: linked(options.free), rent: linked(options.rent), buy: linked(options.buy) }
     // Private: the CDN must not hand one country's answer to a visitor from another.
-    return NextResponse.json({ enabled: true, country, ...body }, { headers: { 'Cache-Control': 'private, max-age=3600' } })
+    return NextResponse.json({ enabled: true, country, ...body }, { headers: { 'Cache-Control': 'private, max-age=600' } })
   } catch {
     return NextResponse.json({ enabled: false }, { headers: { 'Cache-Control': 'no-store' } })
   }

@@ -10,6 +10,8 @@ interface Answer {
   stream?: Provider[]; free?: Provider[]; rent?: Provider[]; buy?: Provider[]
 }
 
+// Bump when /api/where's answer changes shape or content rules, so browsers don't reuse a saved older answer.
+const VERSION = 2
 const LOGO_BASE = 'https://image.tmdb.org/t/p/w92'
 // Country names that read better with "the" in front.
 const WITH_THE: Record<string, string> = { GB: 'the UK', US: 'the US', AE: 'the UAE', NL: 'the Netherlands', PH: 'the Philippines', CZ: 'the Czech Republic' }
@@ -31,7 +33,7 @@ export default function WhereToWatch({ kind, slug }: { kind: 'film' | 'series'; 
   useEffect(() => {
     let live = true
     setAnswer(null)
-    fetch(`/api/where?${kind}=${encodeURIComponent(slug)}`)
+    fetch(`/api/where?${kind}=${encodeURIComponent(slug)}&v=${VERSION}`)
       .then(r => r.ok ? r.json() : { enabled: false })
       .then((a: Answer) => { if (live) setAnswer(a) })
       .catch(() => { if (live) setAnswer({ enabled: false }) })
