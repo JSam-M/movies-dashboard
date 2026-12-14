@@ -46,7 +46,12 @@
    "imdb": 7.4,
    "votes": 343833,
    "imdbTitle": "13 Reasons Why (2017–2020)",
-   "imdbGenre": "Drama, Mystery, Thriller"
+   "omdb": {
+    "overview": "Follows teenager Clay Jensen, in his quest to uncover the story behind his classmate and crush, Hannah, and her decision to end her life.",
+    "genre": "Drama, Mystery, Thriller",
+    "creators": "Brian Yorkey",
+    "episodeRuntime": 60
+   }
   },
   "3 Body Problem": {
    "matchedBy": "title match",
@@ -79,9 +84,7 @@
    "posterPath": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
    "tmdb": 7.5,
    "imdb": 7.5,
-   "votes": 185889,
-   "imdbTitle": "3 Body Problem (2024–)",
-   "imdbGenre": "Adventure, Drama, Fantasy"
+   "votes": 185889
   },
   "30 Rock": {
    "matchedBy": "title match",
@@ -144,9 +147,7 @@
    "posterPath": "/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
    "tmdb": 7.5,
    "imdb": 8.3,
-   "votes": 140300,
-   "imdbTitle": "30 Rock (2006–2013)",
-   "imdbGenre": "Comedy"
+   "votes": 140300
   },
   "Adolescence": {
    "matchedBy": "title match",
@@ -173,9 +174,7 @@
    "posterPath": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
    "tmdb": 7.824,
    "imdb": 8.1,
-   "votes": 318380,
-   "imdbTitle": "Adolescence (2025)",
-   "imdbGenre": "Crime, Drama, Thriller"
+   "votes": 318380
   },
   "Attack on Titan": {
    "matchedBy": "title match",
@@ -220,9 +219,7 @@
    "posterPath": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
    "tmdb": 8.7,
    "imdb": 9.1,
-   "votes": 746262,
-   "imdbTitle": "Attack on Titan (2013–2023)",
-   "imdbGenre": "Animation, Action, Adventure"
+   "votes": 746262
   },
   "Avatar: The Last Airbender": {
    "matchedBy": "title match",
@@ -261,9 +258,7 @@
    "posterPath": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
    "tmdb": 8.789,
    "imdb": 9.3,
-   "votes": 457457,
-   "imdbTitle": "Avatar: The Last Airbender (2005–2008)",
-   "imdbGenre": "Animation, Action, Adventure"
+   "votes": 457457
   },
   "Bad Boy Billionaires: India": {
    "matchedBy": "title match",
@@ -290,9 +285,7 @@
    "posterPath": "/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg",
    "tmdb": 7.9,
    "imdb": 7.8,
-   "votes": 3761,
-   "imdbTitle": "Bad Boy Billionaires: India (2020–2026)",
-   "imdbGenre": "Documentary, Biography, Crime"
+   "votes": 3761
   },
   "Band of Brothers": {
    "matchedBy": "title match",
@@ -319,9 +312,7 @@
    "posterPath": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
    "tmdb": 8.617,
    "imdb": 9.4,
-   "votes": 608176,
-   "imdbTitle": "Band of Brothers (2001)",
-   "imdbGenre": "Action, Drama, History"
+   "votes": 608176
   },
   "Beckham": {
    "matchedBy": "title match",
@@ -348,9 +339,7 @@
    "posterPath": "/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
    "tmdb": 8.032,
    "imdb": 8.1,
-   "votes": 40800,
-   "imdbTitle": "Beckham (2023)",
-   "imdbGenre": "Documentary, Biography, Sport"
+   "votes": 40800
   },
   "Better Call Saul": {
    "matchedBy": "title match",
@@ -409,7 +398,12 @@
    "imdb": 9,
    "votes": 877740,
    "imdbTitle": "Better Call Saul (2015–2022)",
-   "imdbGenre": "Crime, Drama"
+   "omdb": {
+    "overview": "Albuquerque lawyer Jimmy McGill scrapes for clients and respect, but every win drags him closer to shady deals, dangerous players, and the alter ego Saul Goodman.",
+    "genre": "Crime, Drama",
+    "creators": "Vince Gilligan, Peter Gould",
+    "episodeRuntime": 46
+   }
   },
   "Billions": {
    "matchedBy": "title match",
@@ -472,9 +466,7 @@
    "posterPath": "/edwYPQdZE998d748AdwWLsfy0rl.jpg",
    "tmdb": 7.765,
    "imdb": 8.3,
-   "votes": 119412,
-   "imdbTitle": "Billions (2016–2023)",
-   "imdbGenre": "Drama"
+   "votes": 119412
   },
   "Black Mirror": {
    "matchedBy": "title match",
@@ -537,9 +529,7 @@
    "posterPath": "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
    "tmdb": 8.295,
    "imdb": 8.7,
-   "votes": 750977,
-   "imdbTitle": "Black Mirror (2011–)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 750977
   },
   "Black Warrant": {
    "matchedBy": "title match",
@@ -566,9 +556,7 @@
    "posterPath": "/u6Gs1IzzPJsmXKdc9alGaxtChQu.jpg",
    "tmdb": 7.744,
    "imdb": 7.9,
-   "votes": 8765,
-   "imdbTitle": "Black Warrant (2025–)",
-   "imdbGenre": "Crime, Drama"
+   "votes": 8765
   },
   "Bodyguard": {
    "matchedBy": "title match",
@@ -597,7 +585,12 @@
    "imdb": 8,
    "votes": 173743,
    "imdbTitle": "Bodyguard (2018)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "omdb": {
+    "overview": "War veteran David Budd finds work as a police sergeant in the Royalty and Specialist Protection branch. He is assigned to protect the home secretary, the Rt. Hon. Julia Montague MP, a controversial and ambitious politician.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Jed Mercurio",
+    "episodeRuntime": 60
+   }
   },
   "Breaking Bad": {
    "matchedBy": "title match",
@@ -650,7 +643,12 @@
    "imdb": 9.5,
    "votes": 2701947,
    "imdbTitle": "Breaking Bad (2008–2013)",
-   "imdbGenre": "Crime, Drama, Thriller"
+   "omdb": {
+    "overview": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
+    "genre": "Crime, Drama, Thriller",
+    "creators": "Vince Gilligan",
+    "episodeRuntime": 49
+   }
   },
   "Broadchurch": {
    "matchedBy": "title match",
@@ -689,9 +687,7 @@
    "posterPath": "/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg",
    "tmdb": 7.899,
    "imdb": 8.3,
-   "votes": 144662,
-   "imdbTitle": "Broadchurch (2013–2017)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 144662
   },
   "Brooklyn Nine-Nine": {
    "matchedBy": "title match",
@@ -760,9 +756,7 @@
    "posterPath": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
    "tmdb": 8.205,
    "imdb": 8.4,
-   "votes": 425022,
-   "imdbTitle": "Brooklyn Nine-Nine (2013–2021)",
-   "imdbGenre": "Comedy, Crime"
+   "votes": 425022
   },
   "Chernobyl": {
    "matchedBy": "title match",
@@ -791,7 +785,12 @@
    "imdb": 9.3,
    "votes": 1069369,
    "imdbTitle": "Chernobyl (2019)",
-   "imdbGenre": "Drama, History, Thriller"
+   "omdb": {
+    "overview": "In April 1986, the city of Chernobyl in the Soviet Union suffers one of the worst nuclear disasters in the history of mankind. Consequently, many heroes put their lives on the line in the following days, weeks and months.",
+    "genre": "Drama, History, Thriller",
+    "creators": "Craig Mazin",
+    "episodeRuntime": 330
+   }
   },
   "Chilling Adventures of Sabrina": {
    "matchedBy": "title match",
@@ -826,7 +825,12 @@
    "imdb": 7.4,
    "votes": 120729,
    "imdbTitle": "Chilling Adventures of Sabrina (2018–2020)",
-   "imdbGenre": "Drama, Fantasy, Horror"
+   "omdb": {
+    "overview": "As her 16th birthday nears, Sabrina Spellman must reconcile her dual nature as a half-witch, half-mortal while fighting the evil forces that threaten her, her family, and the daylight world humans inhabit.",
+    "genre": "Drama, Fantasy, Horror",
+    "creators": "Roberto Aguirre-Sacasa",
+    "episodeRuntime": 60
+   }
   },
   "Community": {
    "matchedBy": "title match",
@@ -883,9 +887,7 @@
    "posterPath": "/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
    "tmdb": 7.991,
    "imdb": 8.5,
-   "votes": 315180,
-   "imdbTitle": "Community (2009–2015)",
-   "imdbGenre": "Comedy"
+   "votes": 315180
   },
   "Dark": {
    "matchedBy": "title match",
@@ -924,9 +926,7 @@
    "posterPath": "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
    "tmdb": 8.428,
    "imdb": 8.7,
-   "votes": 564441,
-   "imdbTitle": "Dark (2017–2020)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 564441
   },
   "Death Note": {
    "matchedBy": "title match",
@@ -953,9 +953,7 @@
    "posterPath": "/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
    "tmdb": 8.614,
    "imdb": 8.9,
-   "votes": 502096,
-   "imdbTitle": "Death Note (2006–2007)",
-   "imdbGenre": "Animation, Crime, Drama"
+   "votes": 502096
   },
   "Derry Girls": {
    "matchedBy": "title match",
@@ -994,9 +992,7 @@
    "posterPath": "/ix9lphODnzRCAVG5F6w3jEyaGj1.jpg",
    "tmdb": 8.143,
    "imdb": 8.5,
-   "votes": 80241,
-   "imdbTitle": "Derry Girls (2018–2022)",
-   "imdbGenre": "Comedy"
+   "votes": 80241
   },
   "Don't F**k with Cats: Hunting an Internet Killer": {
    "matchedBy": "title match",
@@ -1023,9 +1019,7 @@
    "posterPath": "/Crc4XkhLddMTNJfj1iLca0w1Bb.jpg",
    "tmdb": 7.59,
    "imdb": 8,
-   "votes": 70861,
-   "imdbTitle": "Don't F**k with Cats: Hunting an Internet Killer (2019)",
-   "imdbGenre": "Documentary, Crime, Mystery"
+   "votes": 70861
   },
   "Dopesick": {
    "matchedBy": "title match",
@@ -1052,9 +1046,7 @@
    "posterPath": "/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
    "tmdb": 8.027,
    "imdb": 8.6,
-   "votes": 95064,
-   "imdbTitle": "Dopesick (2021)",
-   "imdbGenre": "Drama"
+   "votes": 95064
   },
   "Euphoria": {
    "matchedBy": "title match",
@@ -1093,9 +1085,7 @@
    "posterPath": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
    "tmdb": 8.3,
    "imdb": 8.1,
-   "votes": 326186,
-   "imdbTitle": "Euphoria (2019–2026)",
-   "imdbGenre": "Drama"
+   "votes": 326186
   },
   "Farzi": {
    "matchedBy": "title match",
@@ -1122,9 +1112,7 @@
    "posterPath": "/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
    "tmdb": 7.781,
    "imdb": 8.3,
-   "votes": 58056,
-   "imdbTitle": "Farzi (2023–)",
-   "imdbGenre": "Comedy, Crime, Drama"
+   "votes": 58056
   },
   "Fear City: New York vs. the Mafia": {
    "matchedBy": "title match",
@@ -1151,9 +1139,7 @@
    "posterPath": "/jQntaJvCakqbGJs8ihahXV8xk9f.jpg",
    "tmdb": 6.7,
    "imdb": 7.1,
-   "votes": 9146,
-   "imdbTitle": "Fear City: New York vs the Mafia (2020)",
-   "imdbGenre": "Documentary, Crime"
+   "votes": 9146
   },
   "Firefly": {
    "matchedBy": "title match",
@@ -1180,9 +1166,7 @@
    "posterPath": "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
    "tmdb": 8.356,
    "imdb": 8.9,
-   "votes": 304834,
-   "imdbTitle": "Firefly (2002–2003)",
-   "imdbGenre": "Adventure, Sci-Fi"
+   "votes": 304834
   },
   "Formula 1: Drive to Survive": {
    "matchedBy": "title match",
@@ -1251,9 +1235,7 @@
    "posterPath": "/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
    "tmdb": 8.2,
    "imdb": 8.5,
-   "votes": 60908,
-   "imdbTitle": "Formula 1: Drive to Survive (2019–)",
-   "imdbGenre": "Documentary, Sport"
+   "votes": 60908
   },
   "Four More Shots Please!": {
    "matchedBy": "title match",
@@ -1300,7 +1282,12 @@
    "imdb": 5.6,
    "votes": 54915,
    "imdbTitle": "Four More Shots Please (2019–2022)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "omdb": {
+    "overview": "Four female friends from different walks of life deal with romance, work-life conflicts, ambitions and anxieties in modern-day India.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Rangita Pritish Nandy",
+    "episodeRuntime": 60
+   }
   },
   "Friends": {
    "matchedBy": "title match",
@@ -1383,7 +1370,12 @@
    "imdb": 8.8,
    "votes": 1210578,
    "imdbTitle": "Friends (1994–2004)",
-   "imdbGenre": "Comedy, Romance"
+   "omdb": {
+    "overview": "The personal and professional lives of six friends living in the Manhattan borough of New York City.",
+    "genre": "Comedy, Romance",
+    "creators": "David Crane, Marta Kauffman",
+    "episodeRuntime": 22
+   }
   },
   "Game of Thrones": {
    "matchedBy": "title match",
@@ -1452,9 +1444,7 @@
    "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
    "tmdb": 8.476,
    "imdb": 9.2,
-   "votes": 2671155,
-   "imdbTitle": "Game of Thrones (2011–2019)",
-   "imdbGenre": "Drama, Fantasy"
+   "votes": 2671155
   },
   "Gilmore Girls": {
    "matchedBy": "title match",
@@ -1517,9 +1507,7 @@
    "posterPath": "/gwtzCwU2wdLLf8oejQu2TINiWfQ.jpg",
    "tmdb": 7.864,
    "imdb": 8.2,
-   "votes": 178341,
-   "imdbTitle": "Gilmore Girls (2000–2007)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 178341
   },
   "Gilmore Girls: A Year in the Life": {
    "matchedBy": "title match",
@@ -1546,9 +1534,7 @@
    "posterPath": "/8vqjelflnBJAsfRWRQVGDkGfCFb.jpg",
    "tmdb": 7.3,
    "imdb": 7.4,
-   "votes": 51004,
-   "imdbTitle": "Gilmore Girls: A Year in the Life (2016)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 51004
   },
   "Good Omens": {
    "matchedBy": "title match",
@@ -1587,9 +1573,7 @@
    "posterPath": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
    "tmdb": 8.013,
    "imdb": 8,
-   "votes": 127827,
-   "imdbTitle": "Good Omens (2019–2026)",
-   "imdbGenre": "Comedy, Drama, Fantasy"
+   "votes": 127827
   },
   "Gossip Girl": {
    "matchedBy": "pinned",
@@ -1646,9 +1630,7 @@
    "posterPath": "/ep03M6KKZGeljOizPEbt3Geja5n.jpg",
    "tmdb": 8.108,
    "imdb": 7.5,
-   "votes": 217393,
-   "imdbTitle": "Gossip Girl (2007–2012)",
-   "imdbGenre": "Drama, Romance"
+   "votes": 217393
   },
   "House": {
    "matchedBy": "title match",
@@ -1717,9 +1699,7 @@
    "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
    "tmdb": 8.556,
    "imdb": 8.7,
-   "votes": 602002,
-   "imdbTitle": "House (2004–2012)",
-   "imdbGenre": "Drama"
+   "votes": 602002
   },
   "House of Cards": {
    "matchedBy": "title match",
@@ -1776,9 +1756,7 @@
    "posterPath": "/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg",
    "tmdb": 7.997,
    "imdb": 8.6,
-   "votes": 564142,
-   "imdbTitle": "House of Cards (2013–2018)",
-   "imdbGenre": "Drama, Thriller"
+   "votes": 564142
   },
   "How I Met Your Mother": {
    "matchedBy": "title match",
@@ -1853,9 +1831,7 @@
    "posterPath": "/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
    "tmdb": 8.108,
    "imdb": 8.3,
-   "votes": 790886,
-   "imdbTitle": "How I Met Your Mother (2005–2014)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "votes": 790886
   },
   "IC 814: The Kandahar Hijack": {
    "matchedBy": "title match",
@@ -1882,9 +1858,7 @@
    "posterPath": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
    "tmdb": 6.345,
    "imdb": 5.8,
-   "votes": 23685,
-   "imdbTitle": "IC 814: The Kandahar Hijack (2024)",
-   "imdbGenre": "Drama, History, Thriller"
+   "votes": 23685
   },
   "India: The Modi Question": {
    "matchedBy": "title match",
@@ -1911,9 +1885,7 @@
    "posterPath": "/d1kvGuqmzm6kS5IfxqEcgklhtmz.jpg",
    "tmdb": 6.2,
    "imdb": 7.5,
-   "votes": 1145,
-   "imdbTitle": "India: The Modi Question (2023)",
-   "imdbGenre": "Documentary"
+   "votes": 1145
   },
   "Inside Bill's Brain: Decoding Bill Gates": {
    "matchedBy": "title match",
@@ -1940,9 +1912,7 @@
    "posterPath": "/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg",
    "tmdb": 7.324,
    "imdb": 7.8,
-   "votes": 12176,
-   "imdbTitle": "Inside Bill's Brain: Decoding Bill Gates (2019)",
-   "imdbGenre": "Documentary, Biography"
+   "votes": 12176
   },
   "Jack Ryan": {
    "matchedBy": "closest search result",
@@ -1990,7 +1960,12 @@
    "imdb": 8,
    "votes": 197426,
    "imdbTitle": "Jack Ryan (2018–2023)",
-   "imdbGenre": "Action, Crime, Drama"
+   "omdb": {
+    "overview": "Up-and-coming CIA analyst, Jack Ryan, is thrust into dangerous field assignments.",
+    "genre": "Action, Crime, Drama",
+    "creators": "Carlton Cuse, Graham Roland",
+    "episodeRuntime": 60
+   }
   },
   "Kota Factory": {
    "matchedBy": "title match",
@@ -2029,9 +2004,7 @@
    "posterPath": "/fMBookmwL6HjIgIVTjQ6EMr3pCH.jpg",
    "tmdb": 8.107,
    "imdb": 9,
-   "votes": 93742,
-   "imdbTitle": "Kota Factory (2019–2021)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 93742
   },
   "Little Things": {
    "matchedBy": "title match",
@@ -2076,9 +2049,7 @@
    "posterPath": "/kQGpyOZ93Mgr1sRFfKr8Yydp87M.jpg",
    "tmdb": 7.559,
    "imdb": 8.2,
-   "votes": 8788,
-   "imdbTitle": "Little Things (2016–)",
-   "imdbGenre": "Comedy, Romance"
+   "votes": 8788
   },
   "Made in India: A Titan Story": {
    "matchedBy": "title match",
@@ -2105,9 +2076,7 @@
    "posterPath": "/zAWOvPc6gdA9WvssVrxaOkuSHOx.jpg",
    "tmdb": 9.25,
    "imdb": 8.5,
-   "votes": 13516,
-   "imdbTitle": "Made in India: A Titan Story (2026–)",
-   "imdbGenre": "Biography, Drama, History"
+   "votes": 13516
   },
   "Mare of Easttown": {
    "matchedBy": "title match",
@@ -2134,9 +2103,7 @@
    "posterPath": "/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
    "tmdb": 8.153,
    "imdb": 8.4,
-   "votes": 228488,
-   "imdbTitle": "Mare of Easttown (2021)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 228488
   },
   "Masters of the Air": {
    "matchedBy": "title match",
@@ -2163,9 +2130,7 @@
    "posterPath": "/rSAmgcoA74371rplbqM27yVsd3y.jpg",
    "tmdb": 7.8,
    "imdb": 7.8,
-   "votes": 72551,
-   "imdbTitle": "Masters of the Air (2024)",
-   "imdbGenre": "Action, Drama, History"
+   "votes": 72551
   },
   "Mindhunter": {
    "matchedBy": "title match",
@@ -2198,9 +2163,7 @@
    "posterPath": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
    "tmdb": 8.151,
    "imdb": 8.6,
-   "votes": 407457,
-   "imdbTitle": "Mindhunter (2017–2019)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 407457
   },
   "Mirzapur": {
    "matchedBy": "title match",
@@ -2239,9 +2202,7 @@
    "posterPath": "/qpXfFi4lWkuHdThFkPWtUmU1OWc.jpg",
    "tmdb": 8,
    "imdb": 8.4,
-   "votes": 95458,
-   "imdbTitle": "Mirzapur (2018–)",
-   "imdbGenre": "Action, Crime, Drama"
+   "votes": 95458
   },
   "Modern Family": {
    "matchedBy": "title match",
@@ -2330,7 +2291,12 @@
    "imdb": 8.5,
    "votes": 548795,
    "imdbTitle": "Modern Family (2009–2020)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "omdb": {
+    "overview": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Steven Levitan, Christopher Lloyd",
+    "episodeRuntime": 22
+   }
   },
   "Modern Love Chennai": {
    "matchedBy": "title match",
@@ -2357,9 +2323,7 @@
    "posterPath": "/AuKtpbcL1OS2S7kIFRkHXvjcBr7.jpg",
    "tmdb": 6.333,
    "imdb": 7.1,
-   "votes": 887,
-   "imdbTitle": "Modern Love Chennai (2023–)",
-   "imdbGenre": "Comedy"
+   "votes": 887
   },
   "Mr. Robot": {
    "matchedBy": "title match",
@@ -2404,9 +2368,7 @@
    "posterPath": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
    "tmdb": 8.265,
    "imdb": 8.5,
-   "votes": 475884,
-   "imdbTitle": "Mr. Robot (2015–2019)",
-   "imdbGenre": "Crime, Drama, Thriller"
+   "votes": 475884
   },
   "Narcos": {
    "matchedBy": "title match",
@@ -2447,7 +2409,12 @@
    "imdb": 8.7,
    "votes": 537587,
    "imdbTitle": "Narcos (2015–2017)",
-   "imdbGenre": "Biography, Crime, Drama"
+   "omdb": {
+    "overview": "A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years.",
+    "genre": "Biography, Crime, Drama",
+    "creators": "Carlo Bernard, Chris Brancato, Doug Miro",
+    "episodeRuntime": 49
+   }
   },
   "New Girl": {
    "matchedBy": "title match",
@@ -2510,9 +2477,7 @@
    "posterPath": "/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
    "tmdb": 7.357,
    "imdb": 7.8,
-   "votes": 266540,
-   "imdbTitle": "New Girl (2011–2018)",
-   "imdbGenre": "Comedy, Romance"
+   "votes": 266540
   },
   "Nobody Wants This": {
    "matchedBy": "title match",
@@ -2551,9 +2516,7 @@
    "posterPath": "/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
    "tmdb": 7.267,
    "imdb": 7.7,
-   "votes": 85426,
-   "imdbTitle": "Nobody Wants This (2024–)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "votes": 85426
   },
   "Normal People": {
    "matchedBy": "title match",
@@ -2580,9 +2543,7 @@
    "posterPath": "/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
    "tmdb": 8.127,
    "imdb": 8.4,
-   "votes": 119404,
-   "imdbTitle": "Normal People (2020)",
-   "imdbGenre": "Drama, Romance"
+   "votes": 119404
   },
   "Off Campus": {
    "matchedBy": "title match",
@@ -2615,9 +2576,7 @@
    "posterPath": "/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
    "tmdb": 8.823,
    "imdb": 7.8,
-   "votes": 57639,
-   "imdbTitle": "Off Campus (2026–)",
-   "imdbGenre": "Drama, Romance, Sport"
+   "votes": 57639
   },
   "Only Murders in the Building": {
    "matchedBy": "title match",
@@ -2674,9 +2633,7 @@
    "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "tmdb": 8.386,
    "imdb": 8,
-   "votes": 208715,
-   "imdbTitle": "Only Murders in the Building (2021–)",
-   "imdbGenre": "Comedy, Crime, Drama"
+   "votes": 208715
   },
   "Operation Safed Sagar": {
    "matchedBy": "closest search result",
@@ -2705,8 +2662,7 @@
    "check": "title differs",
    "imdb": null,
    "votes": null,
-   "imdbTitle": "Operation Safed Sagar (2026–)",
-   "imdbGenre": "Action, Drama, War"
+   "imdbPending": true
   },
   "Paatal Lok": {
    "matchedBy": "title match",
@@ -2739,9 +2695,7 @@
    "posterPath": "/8Hcq3HoJE4shH7BWkp9UNSFCE3O.jpg",
    "tmdb": 7.504,
    "imdb": 8.1,
-   "votes": 66205,
-   "imdbTitle": "Paatal Lok (2020–)",
-   "imdbGenre": "Crime, Drama, Thriller"
+   "votes": 66205
   },
   "Panchayat": {
    "matchedBy": "title match",
@@ -2792,9 +2746,7 @@
    "posterPath": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
    "tmdb": 8.233,
    "imdb": 9,
-   "votes": 119639,
-   "imdbTitle": "Panchayat (2020–)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 119639
   },
   "Parks and Recreation": {
    "matchedBy": "title match",
@@ -2857,9 +2809,7 @@
    "posterPath": "/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
    "tmdb": 8.042,
    "imdb": 8.6,
-   "votes": 320027,
-   "imdbTitle": "Parks and Recreation (2009–2015)",
-   "imdbGenre": "Comedy"
+   "votes": 320027
   },
   "Peaky Blinders": {
    "matchedBy": "title match",
@@ -2916,9 +2866,7 @@
    "posterPath": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
    "tmdb": 8.521,
    "imdb": 8.7,
-   "votes": 795530,
-   "imdbTitle": "Peaky Blinders (2013–2022)",
-   "imdbGenre": "Crime, Drama"
+   "votes": 795530
   },
   "Pluribus": {
    "matchedBy": "title match",
@@ -2945,9 +2893,7 @@
    "posterPath": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
    "tmdb": 7.926,
    "imdb": 7.9,
-   "votes": 179061,
-   "imdbTitle": "Pluribus (2025–)",
-   "imdbGenre": "Drama, Sci-Fi"
+   "votes": 179061
   },
   "Prison Break": {
    "matchedBy": "title match",
@@ -2998,9 +2944,7 @@
    "posterPath": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
    "tmdb": 8.06,
    "imdb": 8.3,
-   "votes": 684795,
-   "imdbTitle": "Prison Break (2005–2017)",
-   "imdbGenre": "Action, Crime, Drama"
+   "votes": 684795
   },
   "Rick and Morty": {
    "matchedBy": "title match",
@@ -3075,9 +3019,7 @@
    "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
    "tmdb": 8.677,
    "imdb": 9,
-   "votes": 716348,
-   "imdbTitle": "Rick and Morty (2013–)",
-   "imdbGenre": "Animation, Adventure, Comedy"
+   "votes": 716348
   },
   "Sacred Games": {
    "matchedBy": "title match",
@@ -3112,7 +3054,12 @@
    "imdb": 8.5,
    "votes": 99606,
    "imdbTitle": "Sacred Games (2018–2019)",
-   "imdbGenre": "Action, Crime, Drama"
+   "omdb": {
+    "overview": "A link in their pasts leads an honest cop to a fugitive gang boss, whose cryptic warning spurs the officer on a quest to save Mumbai from cataclysm.",
+    "genre": "Action, Crime, Drama",
+    "creators": "Varun Grover",
+    "episodeRuntime": 1
+   }
   },
   "Scam 1992: The Harshad Mehta Story": {
    "matchedBy": "title match",
@@ -3139,9 +3086,7 @@
    "posterPath": "/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
    "tmdb": 8.344,
    "imdb": 9.2,
-   "votes": 175440,
-   "imdbTitle": "Scam 1992: The Harshad Mehta Story (2020)",
-   "imdbGenre": "Biography, Crime, Drama"
+   "votes": 175440
   },
   "Severance": {
    "matchedBy": "title match",
@@ -3174,9 +3119,7 @@
    "posterPath": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
    "tmdb": 8.386,
    "imdb": 8.6,
-   "votes": 410618,
-   "imdbTitle": "Severance (2022–)",
-   "imdbGenre": "Drama, Mystery, Sci-Fi"
+   "votes": 410618
   },
   "Sex Education": {
    "matchedBy": "title match",
@@ -3221,9 +3164,7 @@
    "posterPath": "/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
    "tmdb": 8.185,
    "imdb": 8.2,
-   "votes": 404883,
-   "imdbTitle": "Sex Education (2019–2023)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "votes": 404883
   },
   "Sherlock": {
    "matchedBy": "title match",
@@ -3268,9 +3209,7 @@
    "posterPath": "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
    "tmdb": 8.506,
    "imdb": 9,
-   "votes": 1102281,
-   "imdbTitle": "Sherlock (2010–2017)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 1102281
   },
   "Silicon Valley": {
    "matchedBy": "title match",
@@ -3329,7 +3268,12 @@
    "imdb": 8.5,
    "votes": 184747,
    "imdbTitle": "Silicon Valley (2014–2019)",
-   "imdbGenre": "Comedy"
+   "omdb": {
+    "overview": "Follows the struggle of Richard Hendricks, a Silicon Valley engineer trying to build his own company called Pied Piper.",
+    "genre": "Comedy",
+    "creators": "John Altschuler, Mike Judge, Dave Krinsky",
+    "episodeRuntime": 28
+   }
   },
   "Silo": {
    "matchedBy": "title match",
@@ -3374,9 +3318,7 @@
    "posterPath": "/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
    "tmdb": 8.232,
    "imdb": 8.1,
-   "votes": 247661,
-   "imdbTitle": "Silo (2023–)",
-   "imdbGenre": "Adventure, Drama, Mystery"
+   "votes": 247661
   },
   "Slow Horses": {
    "matchedBy": "title match",
@@ -3433,9 +3375,7 @@
    "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
    "tmdb": 8.094,
    "imdb": 8.4,
-   "votes": 162097,
-   "imdbTitle": "Slow Horses (2022–)",
-   "imdbGenre": "Drama, Thriller"
+   "votes": 162097
   },
   "Stranger Things": {
    "matchedBy": "title match",
@@ -3486,9 +3426,7 @@
    "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
    "tmdb": 8.536,
    "imdb": 8.6,
-   "votes": 1740231,
-   "imdbTitle": "Stranger Things (2016–2025)",
-   "imdbGenre": "Drama, Fantasy, Horror"
+   "votes": 1740231
   },
   "Succession": {
    "matchedBy": "title match",
@@ -3533,9 +3471,7 @@
    "posterPath": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
    "tmdb": 8.311,
    "imdb": 8.8,
-   "votes": 369529,
-   "imdbTitle": "Succession (2018–2023)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 369529
   },
   "TVF Tripling": {
    "matchedBy": "title match",
@@ -3574,9 +3510,7 @@
    "posterPath": "/nnW7gEhZB3CcJkRgWgoQTfPDaIO.jpg",
    "tmdb": 7.605,
    "imdb": 8.5,
-   "votes": 20781,
-   "imdbTitle": "TVF Tripling (2016–)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 20781
   },
   "The Bear": {
    "matchedBy": "title match",
@@ -3627,9 +3561,7 @@
    "posterPath": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
    "tmdb": 8.147,
    "imdb": 8.5,
-   "votes": 327658,
-   "imdbTitle": "The Bear (2022–2026)",
-   "imdbGenre": "Comedy, Drama"
+   "votes": 327658
   },
   "The Big Bang Theory": {
    "matchedBy": "title match",
@@ -3724,7 +3656,12 @@
    "imdb": 8.1,
    "votes": 948022,
    "imdbTitle": "The Big Bang Theory (2007–2019)",
-   "imdbGenre": "Comedy, Romance"
+   "omdb": {
+    "overview": "The lives of four socially awkward scientists take a wild turn when a beautiful and free-spirited girl moves in next door.",
+    "genre": "Comedy, Romance",
+    "creators": "Chuck Lorre, Bill Prady",
+    "episodeRuntime": 22
+   }
   },
   "The Business of Drugs": {
    "matchedBy": "title match",
@@ -3751,9 +3688,7 @@
    "posterPath": "/blyObONhcnleib1xqcwS9uvAfIM.jpg",
    "tmdb": 6.956,
    "imdb": 7.2,
-   "votes": 2017,
-   "imdbTitle": "The Business of Drugs (2020)",
-   "imdbGenre": "Documentary"
+   "votes": 2017
   },
   "The Crown": {
    "matchedBy": "title match",
@@ -3812,7 +3747,12 @@
    "imdb": 8.6,
    "votes": 285454,
    "imdbTitle": "The Crown (2016–2023)",
-   "imdbGenre": "Biography, Drama, History"
+   "omdb": {
+    "overview": "Follows the political rivalries and romances of Queen Elizabeth II's reign and the events that shaped Britain for the second half of the 20th century.",
+    "genre": "Biography, Drama, History",
+    "creators": "Peter Morgan",
+    "episodeRuntime": 58
+   }
   },
   "The End of the F***ing World": {
    "matchedBy": "title match",
@@ -3845,9 +3785,7 @@
    "posterPath": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
    "tmdb": 8.017,
    "imdb": 8,
-   "votes": 250099,
-   "imdbTitle": "The End of the F***ing World (2017–2019)",
-   "imdbGenre": "Adventure, Comedy, Crime"
+   "votes": 250099
   },
   "The Family Man": {
    "matchedBy": "title match",
@@ -3886,9 +3824,7 @@
    "posterPath": "/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
    "tmdb": 7.723,
    "imdb": 8.6,
-   "votes": 114385,
-   "imdbTitle": "The Family Man (2019–)",
-   "imdbGenre": "Action, Comedy, Crime"
+   "votes": 114385
   },
   "The Grand Tour": {
    "matchedBy": "title match",
@@ -3945,9 +3881,7 @@
    "posterPath": "/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
    "tmdb": 8.031,
    "imdb": 8.7,
-   "votes": 96503,
-   "imdbTitle": "The Grand Tour (2016–2024)",
-   "imdbGenre": "Adventure, Comedy, Sport"
+   "votes": 96503
   },
   "The Last of Us": {
    "matchedBy": "title match",
@@ -3980,9 +3914,7 @@
    "posterPath": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
    "tmdb": 8.387,
    "imdb": 8.4,
-   "votes": 756620,
-   "imdbTitle": "The Last of Us (2023–)",
-   "imdbGenre": "Action, Adventure, Drama"
+   "votes": 756620
   },
   "The Legend of Korra": {
    "matchedBy": "title match",
@@ -4027,9 +3959,7 @@
    "posterPath": "/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
    "tmdb": 8.222,
    "imdb": 8.3,
-   "votes": 154904,
-   "imdbTitle": "The Legend of Korra (2012–2014)",
-   "imdbGenre": "Animation, Action, Adventure"
+   "votes": 154904
   },
   "The Newsroom": {
    "matchedBy": "title match",
@@ -4068,9 +3998,7 @@
    "posterPath": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
    "tmdb": 8.086,
    "imdb": 8.6,
-   "votes": 136800,
-   "imdbTitle": "The Newsroom (2012–2014)",
-   "imdbGenre": "Drama"
+   "votes": 136800
   },
   "The Office (US)": {
    "matchedBy": "pinned",
@@ -4145,9 +4073,7 @@
    "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
    "tmdb": 8.583,
    "imdb": 9,
-   "votes": 854105,
-   "imdbTitle": "The Office (2005–2013)",
-   "imdbGenre": "Comedy"
+   "votes": 854105
   },
   "The Penguin": {
    "matchedBy": "title match",
@@ -4174,9 +4100,7 @@
    "posterPath": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
    "tmdb": 8.355,
    "imdb": 8.6,
-   "votes": 251105,
-   "imdbTitle": "The Penguin (2024)",
-   "imdbGenre": "Crime, Drama"
+   "votes": 251105
   },
   "The Pitt": {
    "matchedBy": "title match",
@@ -4215,9 +4139,7 @@
    "posterPath": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
    "tmdb": 8.706,
    "imdb": 8.9,
-   "votes": 168895,
-   "imdbTitle": "The Pitt (2025–)",
-   "imdbGenre": "Drama"
+   "votes": 168895
   },
   "The Queen's Gambit": {
    "matchedBy": "title match",
@@ -4244,9 +4166,7 @@
    "posterPath": "/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
    "tmdb": 8.423,
    "imdb": 8.5,
-   "votes": 680749,
-   "imdbTitle": "The Queen's Gambit (2020)",
-   "imdbGenre": "Drama"
+   "votes": 680749
   },
   "The Sopranos": {
    "matchedBy": "title match",
@@ -4303,9 +4223,7 @@
    "posterPath": "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
    "tmdb": 8.68,
    "imdb": 9.2,
-   "votes": 600509,
-   "imdbTitle": "The Sopranos (1999–2007)",
-   "imdbGenre": "Crime, Drama"
+   "votes": 600509
   },
   "The Spy": {
    "matchedBy": "title match",
@@ -4332,9 +4250,7 @@
    "posterPath": "/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
    "tmdb": 7.393,
    "imdb": 7.9,
-   "votes": 58606,
-   "imdbTitle": "The Spy (2019)",
-   "imdbGenre": "Biography, Drama, History"
+   "votes": 58606
   },
   "The Wire": {
    "matchedBy": "title match",
@@ -4385,9 +4301,7 @@
    "posterPath": "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
    "tmdb": 8.6,
    "imdb": 9.3,
-   "votes": 441233,
-   "imdbTitle": "The Wire (2002–2008)",
-   "imdbGenre": "Crime, Drama, Thriller"
+   "votes": 441233
   },
   "This Is Us": {
    "matchedBy": "title match",
@@ -4444,9 +4358,7 @@
    "posterPath": "/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg",
    "tmdb": 8.223,
    "imdb": 8.7,
-   "votes": 177002,
-   "imdbTitle": "This Is Us (2016–2022)",
-   "imdbGenre": "Comedy, Drama, Romance"
+   "votes": 177002
   },
   "Unbelievable": {
    "matchedBy": "title match",
@@ -4473,9 +4385,7 @@
    "posterPath": "/jHOrNJNM03Lsjdw7nsw7TlqBOhd.jpg",
    "tmdb": 7.889,
    "imdb": 8.3,
-   "votes": 139787,
-   "imdbTitle": "Unbelievable (2019)",
-   "imdbGenre": "Crime, Drama"
+   "votes": 139787
   },
   "WandaVision": {
    "matchedBy": "title match",
@@ -4502,9 +4412,7 @@
    "posterPath": "/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
    "tmdb": 8.177,
    "imdb": 7.9,
-   "votes": 426431,
-   "imdbTitle": "WandaVision (2021)",
-   "imdbGenre": "Action, Comedy, Drama"
+   "votes": 426431
   },
   "Watchmen": {
    "matchedBy": "title match",
@@ -4531,9 +4439,7 @@
    "posterPath": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
    "tmdb": 7.618,
    "imdb": 8.2,
-   "votes": 148708,
-   "imdbTitle": "Watchmen (2019)",
-   "imdbGenre": "Crime, Drama, Mystery"
+   "votes": 148708
   },
   "You": {
    "matchedBy": "title match",
@@ -4586,7 +4492,12 @@
    "imdb": 7.6,
    "votes": 376827,
    "imdbTitle": "You (2018–2025)",
-   "imdbGenre": "Crime, Drama, Romance"
+   "omdb": {
+    "overview": "A charming and intense young man inserts himself into the lives of women who fascinate him.",
+    "genre": "Crime, Drama, Romance",
+    "creators": "Greg Berlanti, Sera Gamble",
+    "episodeRuntime": 45
+   }
   },
   "Young Sheldon": {
    "matchedBy": "title match",
@@ -4649,9 +4560,7 @@
    "posterPath": "/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
    "tmdb": 8.014,
    "imdb": 7.8,
-   "votes": 153353,
-   "imdbTitle": "Young Sheldon (2017–2024)",
-   "imdbGenre": "Comedy"
+   "votes": 153353
   }
  }
 }
