@@ -28,9 +28,9 @@
   --line:        #d5d8dd;   /* decorative rules in tables/ledgers only */
   --field-line:  #80858d;   /* control outlines: ≥3:1 on surface and bg */
   --accent:      #a3191f;
-  /* December only: the snow's twinkling sparkles (Snow.tsx). Muted, so the accent stays the only bright red. */
-  --holiday-red:   #8e3a46;
-  --holiday-green: #2f6a4e;
+  /* December only: the snow's glowing red and green sparkles (Snow.tsx). */
+  --holiday-red:   #d62839;
+  --holiday-green: #169652;
   --on-accent:   #ffffff;
   --danger:      #a3191f;   /* errors always carry words, never colour alone */
   --chart:       #3a3f46;
@@ -76,8 +76,8 @@ html.dark {
   --line:        #33373c;
   --field-line:  #7b8189;
   --accent:      #ff7a7f;
-  --holiday-red:   #c98892;
-  --holiday-green: #7fb79b;
+  --holiday-red:   #ff4d5e;
+  --holiday-green: #3ddc84;
   --on-accent:   #101113;
   --danger:      #ff7a7f;
   --chart:       #c9cdd3;
