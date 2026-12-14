@@ -147,7 +147,10 @@ for (const s of shows.values()) {
     const o = entry.imdbId ? await omdb({ i: entry.imdbId }) : { Response: 'False' }
     if (o.Response === 'Pending') {
       entry.imdb = before?.imdb ?? null; entry.votes = before?.votes ?? null
+      // OMDb is out of requests: keep everything the last run got from it.
       if (before?.omdb) entry.omdb = before.omdb
+      if (before?.imdbGenre) entry.imdbGenre = before.imdbGenre
+      if (before?.imdbTitle) entry.imdbTitle = before.imdbTitle
       if (entry.imdb == null) { entry.imdbPending = true; tally.pending++ }
     } else {
       entry.imdb = o.Response === 'True' ? num(o.imdbRating) : null
