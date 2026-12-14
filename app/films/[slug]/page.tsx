@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import Shell from '@/components/Shell'
 import TitleHeader from '@/components/TitleHeader'
 import FilmPoster from '@/components/FilmPoster'
-import PosterGrid from '@/components/PosterGrid'
+import TitleRows from '@/components/TitleRows'
 import AskMore from '@/components/AskMore'
 import { getFilm, getFilms, getShows, postersEnabled, type Film } from '@/lib/catalog'
 import { monthLabel, listOf } from '@/lib/format'
@@ -64,10 +64,10 @@ export default function FilmPage({ params }: { params: { slug: string } }) {
         {more.length > 0 && (
           <section aria-labelledby="more-h" style={{ marginTop: 'var(--s-9)' }}>
             <h2 id="more-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>More like it on the list</h2>
-            <div style={{ marginTop: 'var(--s-5)' }}>
-              <PosterGrid postersOn={postersOn} items={more.map(x => ({
-                href: `/films/${x.slug}`, title: x.name, posterKey: x.posterKey,
-                sub: [x.releaseYear || '', x.rating > 0 ? `IMDb ${x.rating.toFixed(1)}` : ''].filter(Boolean).join(', '),
+            <div className="measure" style={{ marginTop: 'var(--s-4)', borderTop: '1px solid var(--text)', maxWidth: '48rem' }}>
+              <TitleRows postersOn={postersOn} items={more.map(x => ({
+                href: `/films/${x.slug}`, title: x.name, posterKey: x.posterKey, rating: x.rating,
+                meta: [x.releaseYear || '', listOf(x.director)[0], x.language, x.runtimeMins ? `${x.runtimeMins} min` : ''].filter(Boolean).join(', '),
               }))} />
             </div>
           </section>

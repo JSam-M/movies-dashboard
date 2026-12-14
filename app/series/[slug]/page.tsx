@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import Shell from '@/components/Shell'
 import TitleHeader from '@/components/TitleHeader'
 import Poster from '@/components/Poster'
-import PosterGrid from '@/components/PosterGrid'
+import TitleRows from '@/components/TitleRows'
 import AskMore from '@/components/AskMore'
 import { getShow, getShows, getFilms, type Show } from '@/lib/catalog'
 import { hours, listOf } from '@/lib/format'
@@ -57,10 +57,10 @@ export default function ShowPage({ params }: { params: { slug: string } }) {
         {more.length > 0 && (
           <section aria-labelledby="more-h" style={{ marginTop: 'var(--s-9)' }}>
             <h2 id="more-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>More like it on the list</h2>
-            <div style={{ marginTop: 'var(--s-5)' }}>
-              <PosterGrid postersOn={false} items={more.map(x => ({
-                href: `/series/${x.slug}`, title: x.name, poster: x.posterPath,
-                sub: [parseInt(x.firstAired ?? '') || '', x.rating > 0 ? `IMDb ${x.rating.toFixed(1)}` : ''].filter(Boolean).join(', '),
+            <div className="measure" style={{ marginTop: 'var(--s-4)', borderTop: '1px solid var(--text)', maxWidth: '48rem' }}>
+              <TitleRows postersOn={false} items={more.map(x => ({
+                href: `/series/${x.slug}`, title: x.name, poster: x.posterPath, rating: x.rating,
+                meta: [airedLabel(x), x.network, x.seasonCount ? `${x.seasonCount} ${x.seasonCount === 1 ? 'season' : 'seasons'}` : ''].filter(Boolean).join(', '),
               }))} />
             </div>
           </section>

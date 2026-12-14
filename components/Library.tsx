@@ -41,7 +41,7 @@ export default function Library({ kind, items, postersOn }: Props) {
   const minRating = Number(params.get('rating')) || 0
   const watchedIn = Number(params.get('year')) || 0
   const sort = (SORTS.some(s => s.key === params.get('sort')) ? params.get('sort') : 'rating') as Sort
-  const view = params.get('view') === 'list' ? 'list' : 'grid'
+  const view = params.get('view') === 'posters' ? 'grid' : 'list'
 
   // Typing updates the list at once; the address catches up after a pause.
   const [search, setSearch] = useState(q)
@@ -51,7 +51,7 @@ export default function Library({ kind, items, postersOn }: Props) {
     const next = new URLSearchParams(params.toString())
     for (const [k, v] of Object.entries(patch)) {
       const val = Array.isArray(v) ? v.join('|') : v == null ? '' : String(v)
-      if (!val || val === '0' || (k === 'sort' && val === 'rating') || (k === 'view' && val === 'grid')) next.delete(k)
+      if (!val || val === '0' || (k === 'sort' && val === 'rating') || (k === 'view' && val === 'list')) next.delete(k)
       else next.set(k, val)
     }
     const qs = next.toString()
@@ -154,8 +154,8 @@ export default function Library({ kind, items, postersOn }: Props) {
             </select>
           </div>
           <div role="group" aria-label="Layout" className="flex gap-2">
-            <button type="button" className="btn" aria-pressed={view === 'grid'} onClick={() => set({ view: 'grid' })}>Posters</button>
             <button type="button" className="btn" aria-pressed={view === 'list'} onClick={() => set({ view: 'list' })}>List</button>
+            <button type="button" className="btn" aria-pressed={view === 'grid'} onClick={() => set({ view: 'posters' })}>Posters</button>
           </div>
           {filtered && <button type="button" className="btn btn-quiet" onClick={clear}>Clear filters</button>}
         </div>

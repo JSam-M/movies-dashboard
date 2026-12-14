@@ -25,16 +25,27 @@ const tally = <T,>(list: T[], keys: (x: T) => string[]) => {
 /** One entry per title, keeping the first seen. */
 const distinct = <T extends { slug: string }>(list: T[]) => [...new Map(list.map(x => [x.slug, x])).values()]
 
-function Figures({ items }: { items: { value: string | number; label: string }[] }) {
+/** Big figures on the left, a ledger of facts on the right. */
+function Overview({ lead, ledger }: { lead: { value: string | number; label: string }[]; ledger: { label: string; value: string }[] }) {
   return (
-    <ul className="grid grid-cols-2 sm:grid-cols-4 gap-6">
-      {items.map(f => (
-        <li key={f.label}>
-          <span className="block font-display num" style={{ fontSize: 'clamp(2.5rem, 5vw, 4rem)', lineHeight: 1 }}>{typeof f.value === 'number' ? f.value.toLocaleString() : f.value}</span>
-          <span className="block" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{f.label}</span>
-        </li>
-      ))}
-    </ul>
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-8">
+      <ul className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6 self-start">
+        {lead.map(f => (
+          <li key={f.label}>
+            <span className="block font-display num" style={{ fontSize: 'clamp(3rem, 6vw, 4.5rem)', lineHeight: 1 }}>{typeof f.value === 'number' ? f.value.toLocaleString() : f.value}</span>
+            <span className="block" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{f.label}</span>
+          </li>
+        ))}
+      </ul>
+      <dl className="lg:col-span-5 ledger" style={{ borderTop: '1px solid var(--text)' }}>
+        {ledger.map(r => (
+          <div key={r.label} className="flex items-baseline justify-between gap-4" style={{ padding: 'var(--s-3) 0' }}>
+            <dt style={{ color: 'var(--text-muted)', whiteSpace: 'nowrap' }}>{r.label}</dt>
+            <dd className="num text-right">{r.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
   )
 }
 
@@ -101,6 +112,8 @@ export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Pr
   const filmAvg = ratedFilms.length ? (ratedFilms.reduce((n, f) => n + f.rating, 0) / ratedFilms.length).toFixed(1) : '–'
   const topDirector = top(tally(films, f => f.directors), 1)[0]
   const rewatchedHere = year ? fv.length - films.length : 0
+  const highRated = films.filter(f => f.rating >= 7.5).length
+  const rewatchedFilms = films.filter(f => f.times >= 2).length
 
   // Series in the period (a viewing belongs to the year it was finished, or started if still going)
   const sv = year ? seriesViews.filter(v => v.year === year) : seriesViews
@@ -108,6 +121,9 @@ export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Pr
   const done = sv.filter(v => !v.inProgress)
   const seriesMins = done.reduce((n, v) => n + v.mins, 0)
   const undated = seriesViews.filter(v => !v.year).length
+  const ratedShows = shows.filter(s => s.rating > 0)
+  const seriesAvg = ratedShows.length ? (ratedShows.reduce((n, s) => n + s.rating, 0) / ratedShows.length).toFixed(1) : '–'
+  const topNetwork = top(tally(shows, s => [s.network]), 1)[0]
 
   const filmChart = perPeriod(fv.map(v => v.date), year, [...years].reverse())
   const seriesChart = perPeriod(sv.map(v => v.date ?? (v.year ? `${v.year}-00-00` : null)), year, [...years].reverse())
@@ -121,7 +137,7 @@ export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Pr
   return (
     <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>
       <header>
-        <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>{year ? <>{year} <em>in review</em></> : 'Stats'}</h1>
+        <h1 className="font-display" style={{ fontSize: 'clamp(2.75rem, 7vw, 5rem)', lineHeight: 1 }}>{year ? <>{year} <em>in review</em></> : 'My viewing stats'}</h1>
         <p className="measure num" style={{ fontSize: 'var(--step-1)', color: 'var(--text-muted)', marginTop: 'var(--s-3)' }}>
           {hours(filmMins + seriesMins).toLocaleString()} hours in front of a screen {year ? `in ${year}` : 'since 2019'}: {hours(filmMins).toLocaleString()} on films, {hours(seriesMins).toLocaleString()} on series.
         </p>
@@ -132,17 +148,21 @@ export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Pr
       </header>
 
       <Section title="Films" id="films">
-        <Figures items={[
-          { value: films.length, label: year ? 'films watched' : 'films on the list' },
-          { value: fv.length, label: 'viewings, counting rewatches' },
-          { value: hours(filmMins), label: 'hours' },
-          { value: filmAvg, label: 'average IMDb rating' },
-        ]} />
-        <p className="measure" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-5)' }}>
-          {filmPeak?.value ? `Busiest ${periodWord}: ${peakName(filmPeak.label)}, with ${filmPeak.value} viewings. ` : ''}
-          {topDirector && topDirector.value > 1 ? `Most-watched director: ${topDirector.name}, ${topDirector.value} films. ` : ''}
-          {rewatchedHere > 0 ? `${rewatchedHere} of the viewings were rewatches.` : ''}
-        </p>
+        <Overview
+          lead={[
+            { value: films.length, label: year ? 'films watched' : 'films on the list' },
+            { value: fv.length, label: 'viewings, counting rewatches' },
+            { value: hours(filmMins), label: 'hours' },
+          ]}
+          ledger={[
+            { label: 'Average IMDb rating', value: filmAvg },
+            { label: 'Rated 7.5 or higher', value: `${films.length ? Math.round(highRated / films.length * 100) : 0}% (${highRated} films)` },
+            ...(filmPeak?.value ? [{ label: `Busiest ${periodWord}`, value: `${peakName(filmPeak.label)}, ${filmPeak.value} viewings` }] : []),
+            ...(topDirector && topDirector.value > 1 ? [{ label: 'Most-watched director', value: `${topDirector.name}, ${topDirector.value} films` }] : []),
+            ...(year ? (rewatchedHere > 0 ? [{ label: 'Rewatches', value: `${rewatchedHere} viewings` }] : [])
+              : [{ label: 'Watched more than once', value: `${rewatchedFilms} films` }]),
+          ]}
+        />
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6" style={{ marginTop: 'var(--s-6)' }}>
           <Panel title={`Films per ${periodWord}`} className="lg:col-span-7"><CountChart data={filmChart} unit="Viewings" /></Panel>
           <Panel title="Highest rated" className="lg:col-span-5">
@@ -158,14 +178,20 @@ export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Pr
 
       <Section title="Series" id="series">
         {sv.length === 0 ? <p style={{ color: 'var(--text-muted)' }}>No series logged in {year}.</p> : <>
-          <Figures items={[
-            { value: shows.length, label: 'series' },
-            { value: done.reduce((n, v) => n + v.seasons, 0), label: 'seasons finished' },
-            { value: done.reduce((n, v) => n + v.episodes, 0), label: 'episodes' },
-            { value: hours(seriesMins), label: 'hours, roughly' },
-          ]} />
-          <p className="measure" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-5)' }}>
-            {seriesPeak?.value ? `Busiest ${periodWord}: ${peakName(seriesPeak.label)}, with ${seriesPeak.value} series. ` : ''}
+          <Overview
+            lead={[
+              { value: shows.length, label: 'series' },
+              { value: done.reduce((n, v) => n + v.episodes, 0), label: 'episodes' },
+              { value: hours(seriesMins), label: 'hours, roughly' },
+            ]}
+            ledger={[
+              { label: 'Seasons finished', value: String(done.reduce((n, v) => n + v.seasons, 0)) },
+              { label: 'Average IMDb rating', value: seriesAvg },
+              ...(seriesPeak?.value ? [{ label: `Busiest ${periodWord}`, value: `${peakName(seriesPeak.label)}, ${seriesPeak.value} series` }] : []),
+              ...(topNetwork ? [{ label: 'Where most aired', value: `${topNetwork.name}, ${topNetwork.value} series` }] : []),
+            ]}
+          />
+          <p className="measure" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-4)', fontSize: 'var(--step--1)' }}>
             Seasons, episodes and hours count finished viewings, at each show&apos;s usual episode length.
           </p>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6" style={{ marginTop: 'var(--s-6)' }}>

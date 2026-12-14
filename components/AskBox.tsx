@@ -16,14 +16,14 @@ const STARTERS = [
   'Something thought-provoking',
 ]
 
-/** The home page's first thing: ask for a pick, answered only from the list. */
-export default function AskBox({ films, series }: { films: number; series: number }) {
+/** The home page's ask form: answered only from the list, in the chat. */
+export default function AskBox({ className = '', style }: { className?: string; style?: React.CSSProperties }) {
   const ask = useAsk()
   const [q, setQ] = useState('')
   const input = useRef<HTMLInputElement>(null)
   // Picked in the browser so they change each visit without upsetting the server render.
-  const [starters, setStarters] = useState(STARTERS.slice(0, 4))
-  useEffect(() => { setStarters([...STARTERS].sort(() => Math.random() - 0.5).slice(0, 4)) }, [])
+  const [starters, setStarters] = useState<string[]>([])
+  useEffect(() => { setStarters([...STARTERS].sort(() => Math.random() - 0.5).slice(0, 5)) }, [])
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault()
@@ -32,30 +32,24 @@ export default function AskBox({ films, series }: { films: number; series: numbe
   }
 
   return (
-    <section aria-labelledby="ask-h" style={{ paddingTop: 'var(--s-8)' }}>
-      <h1 id="ask-h" className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
-        What should I <em>watch?</em>
-      </h1>
-      <p className="measure num" style={{ fontSize: 'var(--step-1)', lineHeight: 1.5, color: 'var(--text-muted)', marginTop: 'var(--s-4)' }}>
-        Ask for a mood, a language, or something like a film you loved. The answer comes only from the {films} films and {series} series I&apos;ve watched since 2019.
-      </p>
-      <form onSubmit={submit} role="search" aria-label="Ask for a recommendation" style={{ marginTop: 'var(--s-6)', maxWidth: '44rem' }}>
-        <label htmlFor="ask" className="sr-only">What are you in the mood for?</label>
-        <div className="flex gap-2">
-          <input id="ask" ref={input} value={q} onChange={e => setQ(e.target.value)}
-            className="field" type="text" enterKeyHint="send" autoComplete="off"
-            placeholder="e.g. I loved Premam" style={{ minHeight: 56, fontSize: 'var(--step-1)' }} />
-          <button type="submit" className="btn btn-primary flex-shrink-0" style={{ minHeight: 56, paddingInline: 'var(--s-6)' }}>Ask</button>
-        </div>
-        <ul className="flex flex-wrap" style={{ gap: 'var(--s-2)', marginTop: 'var(--s-4)' }} aria-label="Or start with one of these">
+    <form onSubmit={submit} className={className} style={style} role="search" aria-label="Ask for a recommendation">
+      <label htmlFor="ask" className="label">What are you in the mood for?</label>
+      <div className="flex gap-2">
+        <input id="ask" ref={input} value={q} onChange={e => setQ(e.target.value)}
+          className="field" type="text" enterKeyHint="send" autoComplete="off" placeholder="e.g. a slow-burn thriller" />
+        <button type="submit" className="btn btn-primary flex-shrink-0">Ask</button>
+      </div>
+      <div style={{ marginTop: 'var(--s-4)', minHeight: 100 }}>
+        <p id="try-these" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginBottom: 'var(--s-2)' }}>Or start with one of these</p>
+        <ul className="flex flex-wrap" style={{ gap: 'var(--s-2)' }} aria-labelledby="try-these">
           {starters.map(s => (
             <li key={s}>
               <button type="button" className="btn" onClick={() => ask(s)}
-                style={{ fontSize: 'var(--step--1)', fontWeight: 400, whiteSpace: 'normal', textAlign: 'left', paddingBlock: 'var(--s-2)', minHeight: 44 }}>{s}</button>
+                style={{ fontSize: 'var(--step--1)', fontWeight: 400, whiteSpace: 'normal', textAlign: 'left', paddingBlock: 'var(--s-2)' }}>{s}</button>
             </li>
           ))}
         </ul>
-      </form>
-    </section>
+      </div>
+    </form>
   )
 }

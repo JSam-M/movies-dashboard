@@ -193,13 +193,13 @@ export function getRecent(count: number): RecentEntry[] {
 }
 
 /** Slim records for the stats page: one per film viewing, one per series viewing. Dates are yyyy-mm. */
-export interface FilmView { slug: string; name: string; date: string; mins: number; language: string; genres: string[]; directors: string[]; rating: number }
+export interface FilmView { slug: string; name: string; date: string; mins: number; times: number; language: string; genres: string[]; directors: string[]; rating: number }
 export interface SeriesView { slug: string; name: string; date: string | null; year: number | null; inProgress: boolean; seasons: number; episodes: number; mins: number; language: string; genres: string[]; network: string; rating: number }
 
 export function getStatsData() {
   const filmViews: FilmView[] = []
   for (const f of getFilms()) for (const d of f.watched) filmViews.push({
-    slug: f.slug, name: f.name, date: toMonth(d), mins: f.runtimeMins, language: f.language,
+    slug: f.slug, name: f.name, date: toMonth(d), mins: f.runtimeMins, times: f.times, language: f.language,
     genres: listOf(f.genre), directors: listOf(f.director), rating: f.rating,
   })
   const seriesViews: SeriesView[] = []
