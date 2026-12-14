@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react'
 
-interface Provider { name: string; logo: string | null }
+interface Provider { name: string; logo: string | null; href?: string | null }
 interface Answer {
   enabled: boolean
   country?: string
@@ -55,13 +55,17 @@ export default function WhereToWatch({ kind, slug }: { kind: 'film' | 'series'; 
             <div key={label} className="contents">
               <dt style={{ color: 'var(--text-muted)' }}>{label}</dt>
               <dd className="flex flex-wrap gap-x-4 gap-y-2">
-                {list.map(p => (
-                  <span key={p.name} className="inline-flex items-center gap-2">
+                {list.map(p => {
+                  const inner = <>
                     {p.logo && <img src={`${LOGO_BASE}${p.logo}`} alt="" width={24} height={24} loading="lazy"
                       style={{ width: 24, height: 24, borderRadius: 'var(--r-s)', flex: 'none' }} />}
-                    {p.name}
-                  </span>
-                ))}
+                    <span>{p.name}</span>
+                  </>
+                  return p.href ? (
+                    <a key={p.name} href={p.href} target="_blank" rel="noopener noreferrer" className="provider-link inline-flex items-center gap-2"
+                      aria-label={`${p.name}, opens in a new tab`}>{inner}</a>
+                  ) : <span key={p.name} className="inline-flex items-center gap-2">{inner}</span>
+                })}
               </dd>
             </div>
           ))}

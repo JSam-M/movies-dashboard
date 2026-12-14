@@ -280,3 +280,9 @@ button:disabled { cursor: not-allowed; }
 .title-card:hover .title-card-name, .door:hover .door-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 .door { transition: box-shadow var(--t-fast) var(--ease); }
 .door:hover { box-shadow: inset 0 0 0 1px var(--text); }
+
+/* A streaming service under "Where to watch": logo and name are one link. */
+.provider-link { color: var(--text); text-decoration: none; min-height: 32px; }
+.provider-link span { text-decoration: underline; text-decoration-color: var(--text-muted); text-underline-offset: 3px; }
+.provider-link:hover span { text-decoration-color: currentColor; }
+.provider-link:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; border-radius: var(--r-s); }
