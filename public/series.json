@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-14",
  "shows": {
   "13 Reasons Why": {
    "matchedBy": "title match",
@@ -43,9 +43,10 @@
    "overview": "High school student Clay Jensen lands in the center of a series of heartbreaking mysteries set in motion by a friend's tragic suicide.",
    "posterPath": "/nel144y4dIOdFFid6twN5mAX9Yd.jpg",
    "tmdb": 7.518,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.4,
+   "votes": 343833,
+   "imdbTitle": "13 Reasons Why (2017–2020)",
+   "imdbGenre": "Drama, Mystery, Thriller"
   },
   "3 Body Problem": {
    "matchedBy": "title match",
@@ -77,9 +78,10 @@
    "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
    "posterPath": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
    "tmdb": 7.5,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.5,
+   "votes": 185889,
+   "imdbTitle": "3 Body Problem (2024–)",
+   "imdbGenre": "Adventure, Drama, Fantasy"
   },
   "30 Rock": {
    "matchedBy": "title match",
@@ -141,9 +143,10 @@
    "overview": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream.",
    "posterPath": "/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
    "tmdb": 7.5,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.3,
+   "votes": 140300,
+   "imdbTitle": "30 Rock (2006–2013)",
+   "imdbGenre": "Comedy"
   },
   "Adolescence": {
    "matchedBy": "title match",
@@ -169,9 +172,10 @@
    "overview": "When a 13-year-old is accused of the murder of a classmate, his family, the psychological expert and the detective in charge are all left asking: what really happened?",
    "posterPath": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
    "tmdb": 7.824,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.1,
+   "votes": 318380,
+   "imdbTitle": "Adolescence (2025)",
+   "imdbGenre": "Crime, Drama, Thriller"
   },
   "Attack on Titan": {
    "matchedBy": "title match",
@@ -214,10 +218,11 @@
    "language": "Japanese",
    "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
    "posterPath": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
-   "tmdb": 8.689,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.7,
+   "imdb": 9.1,
+   "votes": 746262,
+   "imdbTitle": "Attack on Titan (2013–2023)",
+   "imdbGenre": "Animation, Action, Adventure"
   },
   "Avatar: The Last Airbender": {
    "matchedBy": "title match",
@@ -255,9 +260,10 @@
    "overview": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
    "posterPath": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
    "tmdb": 8.789,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9.3,
+   "votes": 457457,
+   "imdbTitle": "Avatar: The Last Airbender (2005–2008)",
+   "imdbGenre": "Animation, Action, Adventure"
   },
   "Bad Boy Billionaires: India": {
    "matchedBy": "title match",
@@ -283,9 +289,10 @@
    "overview": "This investigative docuseries explores the greed, fraud, and corruption that built up - and ultimately brought down - India's most infamous tycoons.",
    "posterPath": "/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg",
    "tmdb": 7.9,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.8,
+   "votes": 3761,
+   "imdbTitle": "Bad Boy Billionaires: India (2020–2026)",
+   "imdbGenre": "Documentary, Biography, Crime"
   },
   "Band of Brothers": {
    "matchedBy": "title match",
@@ -310,10 +317,11 @@
    "language": "English",
    "overview": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name.",
    "posterPath": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
-   "tmdb": 8.619,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.617,
+   "imdb": 9.4,
+   "votes": 608176,
+   "imdbTitle": "Band of Brothers (2001)",
+   "imdbGenre": "Action, Drama, History"
   },
   "Beckham": {
    "matchedBy": "title match",
@@ -339,9 +347,10 @@
    "overview": "With never-before-seen footage, this docuseries follows David Beckham's meteoric rise from humble beginnings to global football stardom.",
    "posterPath": "/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
    "tmdb": 8.032,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.1,
+   "votes": 40800,
+   "imdbTitle": "Beckham (2023)",
+   "imdbGenre": "Documentary, Biography, Sport"
   },
   "Better Call Saul": {
    "matchedBy": "title match",
@@ -397,9 +406,10 @@
    "overview": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\".",
    "posterPath": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
    "tmdb": 8.716,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9,
+   "votes": 877740,
+   "imdbTitle": "Better Call Saul (2015–2022)",
+   "imdbGenre": "Crime, Drama"
   },
   "Billions": {
    "matchedBy": "title match",
@@ -461,9 +471,10 @@
    "overview": "Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
    "posterPath": "/edwYPQdZE998d748AdwWLsfy0rl.jpg",
    "tmdb": 7.765,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.3,
+   "votes": 119412,
+   "imdbTitle": "Billions (2016–2023)",
+   "imdbGenre": "Drama"
   },
   "Black Mirror": {
    "matchedBy": "title match",
@@ -525,9 +536,10 @@
    "overview": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more.",
    "posterPath": "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
    "tmdb": 8.295,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 750977,
+   "imdbTitle": "Black Mirror (2011–)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Black Warrant": {
    "matchedBy": "title match",
@@ -553,9 +565,10 @@
    "overview": "When an upright officer accepts a job at Tihar Jail, he vows to make amends after witnessing cold-blooded corruption within its walls.",
    "posterPath": "/u6Gs1IzzPJsmXKdc9alGaxtChQu.jpg",
    "tmdb": 7.744,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.9,
+   "votes": 8765,
+   "imdbTitle": "Black Warrant (2025–)",
+   "imdbGenre": "Crime, Drama"
   },
   "Bodyguard": {
    "matchedBy": "title match",
@@ -581,9 +594,10 @@
    "overview": "A troubled war veteran is assigned to protect a controversial politician who may be the target of a terror plot.",
    "posterPath": "/5DUJTrHTRLHLCKWriPhdusQogAv.jpg",
    "tmdb": 7.758,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8,
+   "votes": 173743,
+   "imdbTitle": "Bodyguard (2018)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Breaking Bad": {
    "matchedBy": "title match",
@@ -633,9 +647,10 @@
    "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
    "posterPath": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
    "tmdb": 8.961,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9.5,
+   "votes": 2701947,
+   "imdbTitle": "Breaking Bad (2008–2013)",
+   "imdbGenre": "Crime, Drama, Thriller"
   },
   "Broadchurch": {
    "matchedBy": "title match",
@@ -673,9 +688,10 @@
    "overview": "The murder of a young boy in a small coastal town brings a media frenzy, which threatens to tear the community apart.",
    "posterPath": "/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg",
    "tmdb": 7.899,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.3,
+   "votes": 144662,
+   "imdbTitle": "Broadchurch (2013–2017)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Brooklyn Nine-Nine": {
    "matchedBy": "title match",
@@ -743,9 +759,10 @@
    "overview": "A single-camera ensemble comedy following the lives of an eclectic group of detectives in a New York precinct, including one slacker who is forced to shape up when he gets a new boss.",
    "posterPath": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
    "tmdb": 8.205,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.4,
+   "votes": 425022,
+   "imdbTitle": "Brooklyn Nine-Nine (2013–2021)",
+   "imdbGenre": "Comedy, Crime"
   },
   "Chernobyl": {
    "matchedBy": "title match",
@@ -771,9 +788,10 @@
    "overview": "The true story of one of the worst man-made catastrophes in history: the catastrophic nuclear accident at Chernobyl. A tale of the brave men and women who sacrificed to save Europe from unimaginable disaster.",
    "posterPath": "/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg",
    "tmdb": 8.734,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9.3,
+   "votes": 1069369,
+   "imdbTitle": "Chernobyl (2019)",
+   "imdbGenre": "Drama, History, Thriller"
   },
   "Chilling Adventures of Sabrina": {
    "matchedBy": "title match",
@@ -805,9 +823,10 @@
    "overview": "Magic and mischief collide as half-human, half-witch Sabrina navigates between two worlds: mortal teen life and her family's legacy, the Church of Night.",
    "posterPath": "/yxMpoHO0CXP5o9gB7IfsciilQS4.jpg",
    "tmdb": 8.2,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.4,
+   "votes": 120729,
+   "imdbTitle": "Chilling Adventures of Sabrina (2018–2020)",
+   "imdbGenre": "Drama, Fantasy, Horror"
   },
   "Community": {
    "matchedBy": "title match",
@@ -863,9 +882,10 @@
    "overview": "Follow the lives of a group of students at what is possibly the world’s worst community college in the fictional locale of Greendale, Colorado.",
    "posterPath": "/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
    "tmdb": 7.991,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 315180,
+   "imdbTitle": "Community (2009–2015)",
+   "imdbGenre": "Comedy"
   },
   "Dark": {
    "matchedBy": "title match",
@@ -902,10 +922,11 @@
    "language": "German",
    "overview": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations.",
    "posterPath": "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
-   "tmdb": 8.4,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.428,
+   "imdb": 8.7,
+   "votes": 564441,
+   "imdbTitle": "Dark (2017–2020)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Death Note": {
    "matchedBy": "title match",
@@ -930,10 +951,11 @@
    "language": "Japanese",
    "overview": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
    "posterPath": "/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
-   "tmdb": 8.6,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.614,
+   "imdb": 8.9,
+   "votes": 502096,
+   "imdbTitle": "Death Note (2006–2007)",
+   "imdbGenre": "Animation, Crime, Drama"
   },
   "Derry Girls": {
    "matchedBy": "title match",
@@ -971,9 +993,10 @@
    "overview": "Amidst the political conflict of 1990s Northern Ireland, five secondary school students square off with the universal challenges of being a teenager.",
    "posterPath": "/ix9lphODnzRCAVG5F6w3jEyaGj1.jpg",
    "tmdb": 8.143,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 80241,
+   "imdbTitle": "Derry Girls (2018–2022)",
+   "imdbGenre": "Comedy"
   },
   "Don't F**k with Cats: Hunting an Internet Killer": {
    "matchedBy": "title match",
@@ -999,9 +1022,10 @@
    "overview": "A twisted criminal's gruesome videos drive a group of amateur online sleuths to launch a risky manhunt that pulls them into a dark underworld.",
    "posterPath": "/Crc4XkhLddMTNJfj1iLca0w1Bb.jpg",
    "tmdb": 7.59,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8,
+   "votes": 70861,
+   "imdbTitle": "Don't F**k with Cats: Hunting an Internet Killer (2019)",
+   "imdbGenre": "Documentary, Crime, Mystery"
   },
   "Dopesick": {
    "matchedBy": "title match",
@@ -1026,10 +1050,11 @@
    "language": "English",
    "overview": "The story of how one company triggered the worst drug epidemic in American history. Look into the epicenter of America's struggle with opioid addiction, from a distressed Virginia mining community, to the hallways of the DEA, and to the opulence of \"one percenter\" Big Pharma Manhattan.",
    "posterPath": "/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
-   "tmdb": 8.025,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.027,
+   "imdb": 8.6,
+   "votes": 95064,
+   "imdbTitle": "Dopesick (2021)",
+   "imdbGenre": "Drama"
   },
   "Euphoria": {
    "matchedBy": "title match",
@@ -1067,9 +1092,10 @@
    "overview": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
    "posterPath": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
    "tmdb": 8.3,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.1,
+   "votes": 326186,
+   "imdbTitle": "Euphoria (2019–2026)",
+   "imdbGenre": "Drama"
   },
   "Farzi": {
    "matchedBy": "title match",
@@ -1094,10 +1120,11 @@
    "language": "Hindi",
    "overview": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
    "posterPath": "/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
-   "tmdb": 7.779,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.781,
+   "imdb": 8.3,
+   "votes": 58056,
+   "imdbTitle": "Farzi (2023–)",
+   "imdbGenre": "Comedy, Crime, Drama"
   },
   "Fear City: New York vs. the Mafia": {
    "matchedBy": "title match",
@@ -1123,9 +1150,10 @@
    "overview": "New York City in the 1970s was ruled with a bloody fist by five mafia families, until a group of federal agents tried the unthinkable: taking them down.",
    "posterPath": "/jQntaJvCakqbGJs8ihahXV8xk9f.jpg",
    "tmdb": 6.7,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.1,
+   "votes": 9146,
+   "imdbTitle": "Fear City: New York vs the Mafia (2020)",
+   "imdbGenre": "Documentary, Crime"
   },
   "Firefly": {
    "matchedBy": "title match",
@@ -1151,9 +1179,10 @@
    "overview": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters.",
    "posterPath": "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
    "tmdb": 8.356,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.9,
+   "votes": 304834,
+   "imdbTitle": "Firefly (2002–2003)",
+   "imdbGenre": "Adventure, Sci-Fi"
   },
   "Formula 1: Drive to Survive": {
    "matchedBy": "title match",
@@ -1221,9 +1250,10 @@
    "overview": "Drivers, managers and team owners live life in the fast lane — both on and off the track — during each cutthroat season of Formula 1 racing.",
    "posterPath": "/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
    "tmdb": 8.2,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 60908,
+   "imdbTitle": "Formula 1: Drive to Survive (2019–)",
+   "imdbGenre": "Documentary, Sport"
   },
   "Four More Shots Please!": {
    "matchedBy": "title match",
@@ -1267,9 +1297,10 @@
    "overview": "Four unapologetically flawed women live, love, blunder and discover what really makes them tick through friendship and tequila in millennial Mumbai.",
    "posterPath": "/a4UNvDfbgk3AY7452dr9uGhulzB.jpg",
    "tmdb": 5.758,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 5.6,
+   "votes": 54915,
+   "imdbTitle": "Four More Shots Please (2019–2022)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "Friends": {
    "matchedBy": "title match",
@@ -1349,9 +1380,10 @@
    "overview": "Six young people from New York City, on their own and struggling to survive in the real world, find the companionship, comfort and support they get from each other to be the perfect antidote to the pressures of life.",
    "posterPath": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
    "tmdb": 8.402,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.8,
+   "votes": 1210578,
+   "imdbTitle": "Friends (1994–2004)",
+   "imdbGenre": "Comedy, Romance"
   },
   "Game of Thrones": {
    "matchedBy": "title match",
@@ -1418,10 +1450,11 @@
    "language": "English",
    "overview": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
    "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
-   "tmdb": 8.5,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.476,
+   "imdb": 9.2,
+   "votes": 2671155,
+   "imdbTitle": "Game of Thrones (2011–2019)",
+   "imdbGenre": "Drama, Fantasy"
   },
   "Gilmore Girls": {
    "matchedBy": "title match",
@@ -1482,10 +1515,11 @@
    "language": "English",
    "overview": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of.",
    "posterPath": "/gwtzCwU2wdLLf8oejQu2TINiWfQ.jpg",
-   "tmdb": 7.9,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.864,
+   "imdb": 8.2,
+   "votes": 178341,
+   "imdbTitle": "Gilmore Girls (2000–2007)",
+   "imdbGenre": "Comedy, Drama"
   },
   "Gilmore Girls: A Year in the Life": {
    "matchedBy": "title match",
@@ -1511,9 +1545,10 @@
    "overview": "Set nearly a decade after the finale of the original series, this revival follows Lorelai, Rory and Emily Gilmore through four seasons of change.",
    "posterPath": "/8vqjelflnBJAsfRWRQVGDkGfCFb.jpg",
    "tmdb": 7.3,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.4,
+   "votes": 51004,
+   "imdbTitle": "Gilmore Girls: A Year in the Life (2016)",
+   "imdbGenre": "Comedy, Drama"
   },
   "Good Omens": {
    "matchedBy": "title match",
@@ -1550,10 +1585,11 @@
    "language": "English",
    "overview": "Aziraphale and Crowley, of Heaven and Hell respectively, have grown rather fond of the Earth. So it's terrible news that it's about to end. The armies of Good and Evil are amassing. The Four Horsemen are ready to ride. Everything is going according to the Divine Plan...except that someone seems to have misplaced the Antichrist. Can our heroes find him and stop Armageddon before it's too late?",
    "posterPath": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
-   "tmdb": 8.011,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.013,
+   "imdb": 8,
+   "votes": 127827,
+   "imdbTitle": "Good Omens (2019–2026)",
+   "imdbGenre": "Comedy, Drama, Fantasy"
   },
   "Gossip Girl": {
    "matchedBy": "pinned",
@@ -1608,10 +1644,11 @@
    "language": "English",
    "overview": "An exclusive group of privileged teens from a posh prep school on Manhattan's Upper East Side whose lives revolve around the blog of the all-knowing albeit ultra-secretive Gossip Girl.",
    "posterPath": "/ep03M6KKZGeljOizPEbt3Geja5n.jpg",
-   "tmdb": 8.107,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.108,
+   "imdb": 7.5,
+   "votes": 217393,
+   "imdbTitle": "Gossip Girl (2007–2012)",
+   "imdbGenre": "Drama, Romance"
   },
   "House": {
    "matchedBy": "title match",
@@ -1679,9 +1716,10 @@
    "overview": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey.",
    "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
    "tmdb": 8.556,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 602002,
+   "imdbTitle": "House (2004–2012)",
+   "imdbGenre": "Drama"
   },
   "House of Cards": {
    "matchedBy": "title match",
@@ -1737,9 +1775,10 @@
    "overview": "Betrayed by the White House, Congressman Frank Underwood embarks on a ruthless rise to power. Blackmail, seduction and ambition are his weapons.",
    "posterPath": "/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg",
    "tmdb": 7.997,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 564142,
+   "imdbTitle": "House of Cards (2013–2018)",
+   "imdbGenre": "Drama, Thriller"
   },
   "How I Met Your Mother": {
    "matchedBy": "title match",
@@ -1812,10 +1851,11 @@
    "language": "English",
    "overview": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
    "posterPath": "/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-   "tmdb": 8.107,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.108,
+   "imdb": 8.3,
+   "votes": 790886,
+   "imdbTitle": "How I Met Your Mother (2005–2014)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "IC 814: The Kandahar Hijack": {
    "matchedBy": "title match",
@@ -1841,9 +1881,10 @@
    "overview": "When IC 814 gets hijacked on its way to Delhi, hundreds of lives are at stake as the country faces its longest and most alarming aviation crisis.",
    "posterPath": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
    "tmdb": 6.345,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 5.8,
+   "votes": 23685,
+   "imdbTitle": "IC 814: The Kandahar Hijack (2024)",
+   "imdbGenre": "Drama, History, Thriller"
   },
   "India: The Modi Question": {
    "matchedBy": "title match",
@@ -1869,9 +1910,10 @@
    "overview": "Tensions in the world’s largest democracy. India's Prime Minister Narendra Modi has been dogged by accusations over his attitude towards the nation's Muslim population. What's the truth?",
    "posterPath": "/d1kvGuqmzm6kS5IfxqEcgklhtmz.jpg",
    "tmdb": 6.2,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.5,
+   "votes": 1145,
+   "imdbTitle": "India: The Modi Question (2023)",
+   "imdbGenre": "Documentary"
   },
   "Inside Bill's Brain: Decoding Bill Gates": {
    "matchedBy": "title match",
@@ -1897,9 +1939,10 @@
    "overview": "Take a trip inside the mind of Bill Gates as the billionaire opens up about those who influenced him and the audacious goals he's still pursuing.",
    "posterPath": "/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg",
    "tmdb": 7.324,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.8,
+   "votes": 12176,
+   "imdbTitle": "Inside Bill's Brain: Decoding Bill Gates (2019)",
+   "imdbGenre": "Documentary, Biography"
   },
   "Jack Ryan": {
    "matchedBy": "closest search result",
@@ -1944,9 +1987,10 @@
    "posterPath": "/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
    "tmdb": 7.662,
    "check": "title differs",
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8,
+   "votes": 197426,
+   "imdbTitle": "Jack Ryan (2018–2023)",
+   "imdbGenre": "Action, Crime, Drama"
   },
   "Kota Factory": {
    "matchedBy": "title match",
@@ -1983,10 +2027,11 @@
    "language": "Hindi",
    "overview": "In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life.",
    "posterPath": "/fMBookmwL6HjIgIVTjQ6EMr3pCH.jpg",
-   "tmdb": 8.093,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.107,
+   "imdb": 9,
+   "votes": 93742,
+   "imdbTitle": "Kota Factory (2019–2021)",
+   "imdbGenre": "Comedy, Drama"
   },
   "Little Things": {
    "matchedBy": "title match",
@@ -2030,9 +2075,10 @@
    "overview": "A cohabiting couple in their 20s navigate the ups and downs of work, modern-day relationships and finding themselves in contemporary Bengaluru.",
    "posterPath": "/kQGpyOZ93Mgr1sRFfKr8Yydp87M.jpg",
    "tmdb": 7.559,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.2,
+   "votes": 8788,
+   "imdbTitle": "Little Things (2016–)",
+   "imdbGenre": "Comedy, Romance"
   },
   "Made in India: A Titan Story": {
    "matchedBy": "title match",
@@ -2058,9 +2104,10 @@
    "overview": "In a market ruled by smuggling and foreign brands, a determined Indian man Xerxes Desai, with the help of his team, dares to build a world-class watch from scratch. Battling rejection, failure, and global humiliation, they transform Titan into a symbol of national pride and innovation.",
    "posterPath": "/zAWOvPc6gdA9WvssVrxaOkuSHOx.jpg",
    "tmdb": 9.25,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 13516,
+   "imdbTitle": "Made in India: A Titan Story (2026–)",
+   "imdbGenre": "Biography, Drama, History"
   },
   "Mare of Easttown": {
    "matchedBy": "title match",
@@ -2086,9 +2133,10 @@
    "overview": "A detective in a small Pennsylvania town investigates a local murder while trying to keep her life from falling apart.",
    "posterPath": "/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
    "tmdb": 8.153,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.4,
+   "votes": 228488,
+   "imdbTitle": "Mare of Easttown (2021)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Masters of the Air": {
    "matchedBy": "title match",
@@ -2114,9 +2162,10 @@
    "overview": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph.",
    "posterPath": "/rSAmgcoA74371rplbqM27yVsd3y.jpg",
    "tmdb": 7.8,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.8,
+   "votes": 72551,
+   "imdbTitle": "Masters of the Air (2024)",
+   "imdbGenre": "Action, Drama, History"
   },
   "Mindhunter": {
    "matchedBy": "title match",
@@ -2147,10 +2196,11 @@
    "language": "English",
    "overview": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists.",
    "posterPath": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
-   "tmdb": 8.149,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.151,
+   "imdb": 8.6,
+   "votes": 407457,
+   "imdbTitle": "Mindhunter (2017–2019)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Mirzapur": {
    "matchedBy": "title match",
@@ -2186,11 +2236,12 @@
    "network": "Prime Video",
    "language": "Hindi",
    "overview": "The iron-fisted Akhandanand Tripathi is a millionaire carpet exporter and the mafia don of Mirzapur. His son, Munna, is an unworthy, power-hungry heir who will stop at nothing to inherit his father's legacy. An incident at a wedding procession forces him to cross paths with Ramakant Pandit, an upstanding lawyer, and his sons, Guddu and Bablu. It snowballs into a game of ambition, power and greed that threatens the fabric of this lawless city.",
-   "posterPath": "/p0qM8hhlMF5DuxHBzl2EZR6TehX.jpg",
-   "tmdb": 7.995,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "posterPath": "/qpXfFi4lWkuHdThFkPWtUmU1OWc.jpg",
+   "tmdb": 8,
+   "imdb": 8.4,
+   "votes": 95458,
+   "imdbTitle": "Mirzapur (2018–)",
+   "imdbGenre": "Action, Crime, Drama"
   },
   "Modern Family": {
    "matchedBy": "title match",
@@ -2276,9 +2327,10 @@
    "overview": "The Pritchett-Dunphy-Tucker clan is a wonderfully large and blended family. They give us an honest and often hilarious look into the sometimes warm, sometimes twisted, embrace of the modern family.",
    "posterPath": "/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
    "tmdb": 7.911,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 548795,
+   "imdbTitle": "Modern Family (2009–2020)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "Modern Love Chennai": {
    "matchedBy": "title match",
@@ -2304,9 +2356,10 @@
    "overview": "An eclectic bouquet of love stories – funny, quirky, deep and puzzling. While the stories converse with your heart, you also catch a glimpse into the soul of Chennai with its unique terrains and diverse inhabitants.",
    "posterPath": "/AuKtpbcL1OS2S7kIFRkHXvjcBr7.jpg",
    "tmdb": 6.333,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.1,
+   "votes": 887,
+   "imdbTitle": "Modern Love Chennai (2023–)",
+   "imdbGenre": "Comedy"
   },
   "Mr. Robot": {
    "matchedBy": "title match",
@@ -2349,10 +2402,11 @@
    "language": "English",
    "overview": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America.",
    "posterPath": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-   "tmdb": 8.264,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.265,
+   "imdb": 8.5,
+   "votes": 475884,
+   "imdbTitle": "Mr. Robot (2015–2019)",
+   "imdbGenre": "Crime, Drama, Thriller"
   },
   "Narcos": {
    "matchedBy": "title match",
@@ -2390,9 +2444,10 @@
    "overview": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels.",
    "posterPath": "/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
    "tmdb": 8.098,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 537587,
+   "imdbTitle": "Narcos (2015–2017)",
+   "imdbGenre": "Biography, Crime, Drama"
   },
   "New Girl": {
    "matchedBy": "title match",
@@ -2454,9 +2509,10 @@
    "overview": "Jessica Day is an offbeat and adorable girl in her late 20s who, after a bad breakup, moves in with three single guys. Goofy, positive, vulnerable and honest to a fault, Jess has faith in people, even when she shouldn't. Although she's dorky and awkward, she's comfortable in her own skin. More prone to friendships with women, she's not used to hanging with the boys—especially at home.",
    "posterPath": "/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
    "tmdb": 7.357,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.8,
+   "votes": 266540,
+   "imdbTitle": "New Girl (2011–2018)",
+   "imdbGenre": "Comedy, Romance"
   },
   "Nobody Wants This": {
    "matchedBy": "title match",
@@ -2494,9 +2550,10 @@
    "overview": "An agnostic sex podcaster and a newly single rabbi fall in love, but can their relationship survive their wildly different lives and meddling families?",
    "posterPath": "/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
    "tmdb": 7.267,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.7,
+   "votes": 85426,
+   "imdbTitle": "Nobody Wants This (2024–)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "Normal People": {
    "matchedBy": "title match",
@@ -2521,10 +2578,11 @@
    "language": "English",
    "overview": "Marianne and Connell weave in and out of each other's lives in this exploration of sex, power and the desire to love and be loved.",
    "posterPath": "/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
-   "tmdb": 8.1,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.127,
+   "imdb": 8.4,
+   "votes": 119404,
+   "imdbTitle": "Normal People (2020)",
+   "imdbGenre": "Drama, Romance"
   },
   "Off Campus": {
    "matchedBy": "title match",
@@ -2555,10 +2613,11 @@
    "language": "English",
    "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
    "posterPath": "/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
-   "tmdb": 8.822,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.823,
+   "imdb": 7.8,
+   "votes": 57639,
+   "imdbTitle": "Off Campus (2026–)",
+   "imdbGenre": "Drama, Romance, Sport"
   },
   "Only Murders in the Building": {
    "matchedBy": "title match",
@@ -2613,10 +2672,11 @@
    "language": "English",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
    "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-   "tmdb": 8.387,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.386,
+   "imdb": 8,
+   "votes": 208715,
+   "imdbTitle": "Only Murders in the Building (2021–)",
+   "imdbGenre": "Comedy, Crime, Drama"
   },
   "Operation Safed Sagar": {
    "matchedBy": "closest search result",
@@ -2645,7 +2705,8 @@
    "check": "title differs",
    "imdb": null,
    "votes": null,
-   "imdbPending": true
+   "imdbTitle": "Operation Safed Sagar (2026–)",
+   "imdbGenre": "Action, Drama, War"
   },
   "Paatal Lok": {
    "matchedBy": "title match",
@@ -2676,10 +2737,11 @@
    "language": "Hindi",
    "overview": "A down and out cop lands the case of a lifetime when four suspects are nabbed in the assassination attempt of a prime time journalist. The case turns out to be a devious maze where nothing is what it looks like. The pursuit of it leads him to the dark netherworld - the 'Paatal Lok', and to shocking discoveries in the past of the four suspects.",
    "posterPath": "/8Hcq3HoJE4shH7BWkp9UNSFCE3O.jpg",
-   "tmdb": 7.508,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.504,
+   "imdb": 8.1,
+   "votes": 66205,
+   "imdbTitle": "Paatal Lok (2020–)",
+   "imdbGenre": "Crime, Drama, Thriller"
   },
   "Panchayat": {
    "matchedBy": "title match",
@@ -2728,10 +2790,11 @@
    "language": "Hindi",
    "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
    "posterPath": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
-   "tmdb": 8.222,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.233,
+   "imdb": 9,
+   "votes": 119639,
+   "imdbTitle": "Panchayat (2020–)",
+   "imdbGenre": "Comedy, Drama"
   },
   "Parks and Recreation": {
    "matchedBy": "title match",
@@ -2793,9 +2856,10 @@
    "overview": "In an attempt to beautify her town — and advance her career — Leslie Knope, a mid-level bureaucrat in the Parks and Recreation Department of Pawnee, Indiana, takes on bureaucrats, cranky neighbors, and single-issue fanatics whose weapons are lawsuits, the jumble of city codes, and the democratic process she loves so much.",
    "posterPath": "/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
    "tmdb": 8.042,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 320027,
+   "imdbTitle": "Parks and Recreation (2009–2015)",
+   "imdbGenre": "Comedy"
   },
   "Peaky Blinders": {
    "matchedBy": "title match",
@@ -2851,9 +2915,10 @@
    "overview": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
    "posterPath": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
    "tmdb": 8.521,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 795530,
+   "imdbTitle": "Peaky Blinders (2013–2022)",
+   "imdbGenre": "Crime, Drama"
   },
   "Pluribus": {
    "matchedBy": "title match",
@@ -2878,10 +2943,11 @@
    "language": "English",
    "overview": "The most miserable person on Earth must save the world from happiness.",
    "posterPath": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
-   "tmdb": 7.924,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.926,
+   "imdb": 7.9,
+   "votes": 179061,
+   "imdbTitle": "Pluribus (2025–)",
+   "imdbGenre": "Drama, Sci-Fi"
   },
   "Prison Break": {
    "matchedBy": "title match",
@@ -2930,10 +2996,11 @@
    "language": "English",
    "overview": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out.",
    "posterPath": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
-   "tmdb": 8.058,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.06,
+   "imdb": 8.3,
+   "votes": 684795,
+   "imdbTitle": "Prison Break (2005–2017)",
+   "imdbGenre": "Action, Crime, Drama"
   },
   "Rick and Morty": {
    "matchedBy": "title match",
@@ -3007,9 +3074,10 @@
    "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
    "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
    "tmdb": 8.677,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9,
+   "votes": 716348,
+   "imdbTitle": "Rick and Morty (2013–)",
+   "imdbGenre": "Animation, Adventure, Comedy"
   },
   "Sacred Games": {
    "matchedBy": "title match",
@@ -3040,10 +3108,11 @@
    "language": "Hindi",
    "overview": "A link in their pasts leads an honest cop to a fugitive gang boss, whose cryptic warning spurs the officer on a quest to save Mumbai from cataclysm.",
    "posterPath": "/uEbNtFbK4At9WBDGap23lt1qO9n.jpg",
-   "tmdb": 7.794,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.791,
+   "imdb": 8.5,
+   "votes": 99606,
+   "imdbTitle": "Sacred Games (2018–2019)",
+   "imdbGenre": "Action, Crime, Drama"
   },
   "Scam 1992: The Harshad Mehta Story": {
    "matchedBy": "title match",
@@ -3068,10 +3137,11 @@
    "language": "Hindi",
    "overview": "Set in 1980's & 90's Bombay, Scam 1992 follows the life of Harshad Mehta - a stockbroker who single-handedly took the stock market to dizzying heights & his catastrophic downfall. Being directed by National Award-winning filmmaker Hansal Mehta, the series is based on journalist Debashis Basu & Sucheta Dalal's book \"The Scam\".",
    "posterPath": "/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
-   "tmdb": 8.34,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.344,
+   "imdb": 9.2,
+   "votes": 175440,
+   "imdbTitle": "Scam 1992: The Harshad Mehta Story (2020)",
+   "imdbGenre": "Biography, Crime, Drama"
   },
   "Severance": {
    "matchedBy": "title match",
@@ -3102,10 +3172,11 @@
    "language": "English",
    "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
    "posterPath": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
-   "tmdb": 8.385,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.386,
+   "imdb": 8.6,
+   "votes": 410618,
+   "imdbTitle": "Severance (2022–)",
+   "imdbGenre": "Drama, Mystery, Sci-Fi"
   },
   "Sex Education": {
    "matchedBy": "title match",
@@ -3149,9 +3220,10 @@
    "overview": "Inexperienced Otis channels his sex therapist mom when he teams up with rebellious Maeve to set up an underground sex therapy clinic at school.",
    "posterPath": "/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
    "tmdb": 8.185,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.2,
+   "votes": 404883,
+   "imdbTitle": "Sex Education (2019–2023)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "Sherlock": {
    "matchedBy": "title match",
@@ -3195,9 +3267,10 @@
    "overview": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
    "posterPath": "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
    "tmdb": 8.506,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9,
+   "votes": 1102281,
+   "imdbTitle": "Sherlock (2010–2017)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "Silicon Valley": {
    "matchedBy": "title match",
@@ -3253,9 +3326,10 @@
    "overview": "In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. Partially inspired by Mike Judge’s own experiences as a Silicon Valley engineer in the late ‘80s, Silicon Valley is an American sitcom that centers around six programmers who are living together and trying to make it big in the Silicon Valley.",
    "posterPath": "/4ptpmWBVD9HY9hMh8Cbs6SMiy7p.jpg",
    "tmdb": 8.154,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 184747,
+   "imdbTitle": "Silicon Valley (2014–2019)",
+   "imdbGenre": "Comedy"
   },
   "Silo": {
    "matchedBy": "title match",
@@ -3298,10 +3372,11 @@
    "language": "English",
    "overview": "In a ruined and toxic future, thousands live in a giant silo deep underground. After its sheriff breaks a cardinal rule and residents die mysteriously, engineer Juliette starts to uncover shocking secrets and the truth about the silo.",
    "posterPath": "/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
-   "tmdb": 8.231,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.232,
+   "imdb": 8.1,
+   "votes": 247661,
+   "imdbTitle": "Silo (2023–)",
+   "imdbGenre": "Adventure, Drama, Mystery"
   },
   "Slow Horses": {
    "matchedBy": "title match",
@@ -3357,9 +3432,10 @@
    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
    "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
    "tmdb": 8.094,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.4,
+   "votes": 162097,
+   "imdbTitle": "Slow Horses (2022–)",
+   "imdbGenre": "Drama, Thriller"
   },
   "Stranger Things": {
    "matchedBy": "title match",
@@ -3409,9 +3485,10 @@
    "overview": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
    "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
    "tmdb": 8.536,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 1740231,
+   "imdbTitle": "Stranger Things (2016–2025)",
+   "imdbGenre": "Drama, Fantasy, Horror"
   },
   "Succession": {
    "matchedBy": "title match",
@@ -3455,9 +3532,10 @@
    "overview": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control.",
    "posterPath": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
    "tmdb": 8.311,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.8,
+   "votes": 369529,
+   "imdbTitle": "Succession (2018–2023)",
+   "imdbGenre": "Comedy, Drama"
   },
   "TVF Tripling": {
    "matchedBy": "title match",
@@ -3495,9 +3573,10 @@
    "overview": "Divorced, jobless, hopeless. Three siblings plan a road trip together. Chandan, Chanchal & Chitvan. Together they start a hilarious journey, to find themselves and their relations.",
    "posterPath": "/nnW7gEhZB3CcJkRgWgoQTfPDaIO.jpg",
    "tmdb": 7.605,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 20781,
+   "imdbTitle": "TVF Tripling (2016–)",
+   "imdbGenre": "Comedy, Drama"
   },
   "The Bear": {
    "matchedBy": "title match",
@@ -3546,10 +3625,11 @@
    "language": "English",
    "overview": "Carmy, a young fine-dining chef, comes home to Chicago to run his family sandwich shop. As he fights to transform the shop and himself, he works alongside a rough-around-the-edges crew that ultimately reveal themselves as his chosen family.",
    "posterPath": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
-   "tmdb": 8.145,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.147,
+   "imdb": 8.5,
+   "votes": 327658,
+   "imdbTitle": "The Bear (2022–2026)",
+   "imdbGenre": "Comedy, Drama"
   },
   "The Big Bang Theory": {
    "matchedBy": "title match",
@@ -3641,9 +3721,10 @@
    "overview": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
    "posterPath": "/euKFiO5M125rpngFRBbSW83beeI.jpg",
    "tmdb": 7.927,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.1,
+   "votes": 948022,
+   "imdbTitle": "The Big Bang Theory (2007–2019)",
+   "imdbGenre": "Comedy, Romance"
   },
   "The Business of Drugs": {
    "matchedBy": "title match",
@@ -3669,9 +3750,10 @@
    "overview": "To detail how drugs push people into risky — even deadly — behaviors, a former CIA analyst investigates the economics of six illicit substances.",
    "posterPath": "/blyObONhcnleib1xqcwS9uvAfIM.jpg",
    "tmdb": 6.956,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.2,
+   "votes": 2017,
+   "imdbTitle": "The Business of Drugs (2020)",
+   "imdbGenre": "Documentary"
   },
   "The Crown": {
    "matchedBy": "title match",
@@ -3727,9 +3809,10 @@
    "overview": "The gripping, decades-spanning inside story of Her Majesty Queen Elizabeth II and the Prime Ministers who shaped Britain's post-war destiny. The Crown tells the inside story of two of the most famous addresses in the world – Buckingham Palace and 10 Downing Street – and the intrigues, love lives and machinations behind the great events that shaped the second half of the 20th century. Two houses, two courts, one Crown.",
    "posterPath": "/1M876KPjulVwppEpldhdc8V4o68.jpg",
    "tmdb": 8.179,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 285454,
+   "imdbTitle": "The Crown (2016–2023)",
+   "imdbGenre": "Biography, Drama, History"
   },
   "The End of the F***ing World": {
    "matchedBy": "title match",
@@ -3761,9 +3844,10 @@
    "overview": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a darkly comedic road trip in search of her real father.",
    "posterPath": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
    "tmdb": 8.017,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8,
+   "votes": 250099,
+   "imdbTitle": "The End of the F***ing World (2017–2019)",
+   "imdbGenre": "Adventure, Comedy, Crime"
   },
   "The Family Man": {
    "matchedBy": "title match",
@@ -3800,10 +3884,11 @@
    "language": "Hindi",
    "overview": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job.",
    "posterPath": "/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
-   "tmdb": 7.717,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.723,
+   "imdb": 8.6,
+   "votes": 114385,
+   "imdbTitle": "The Family Man (2019–)",
+   "imdbGenre": "Action, Comedy, Crime"
   },
   "The Grand Tour": {
    "matchedBy": "title match",
@@ -3859,9 +3944,10 @@
    "overview": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure.",
    "posterPath": "/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
    "tmdb": 8.031,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 96503,
+   "imdbTitle": "The Grand Tour (2016–2024)",
+   "imdbGenre": "Adventure, Comedy, Sport"
   },
   "The Last of Us": {
    "matchedBy": "title match",
@@ -3892,10 +3978,11 @@
    "language": "English",
    "overview": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival.",
    "posterPath": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
-   "tmdb": 8.388,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.387,
+   "imdb": 8.4,
+   "votes": 756620,
+   "imdbTitle": "The Last of Us (2023–)",
+   "imdbGenre": "Action, Adventure, Drama"
   },
   "The Legend of Korra": {
    "matchedBy": "title match",
@@ -3938,10 +4025,11 @@
    "language": "English",
    "overview": "Avatar Korra, a headstrong, rebellious, feisty young woman who continually challenges and breaks with tradition, is on her quest to become a fully realized Avatar. In this story, the Avatar struggles to find balance within herself.",
    "posterPath": "/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
-   "tmdb": 8.224,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.222,
+   "imdb": 8.3,
+   "votes": 154904,
+   "imdbTitle": "The Legend of Korra (2012–2014)",
+   "imdbGenre": "Animation, Action, Adventure"
   },
   "The Newsroom": {
    "matchedBy": "title match",
@@ -3979,9 +4067,10 @@
    "overview": "A behind-the-scenes look at the people who make a nightly cable-news program. Focusing on a network anchor, his new executive producer, the newsroom staff and their boss, the series tracks their quixotic mission to do the news well in the face of corporate and commercial obstacles-not to mention their own personal entanglements.",
    "posterPath": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
    "tmdb": 8.086,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 136800,
+   "imdbTitle": "The Newsroom (2012–2014)",
+   "imdbGenre": "Drama"
   },
   "The Office (US)": {
    "matchedBy": "pinned",
@@ -4055,9 +4144,10 @@
    "overview": "The everyday lives of office employees in the Scranton, Pennsylvania branch of the fictional Dunder Mifflin Paper Company.",
    "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
    "tmdb": 8.583,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9,
+   "votes": 854105,
+   "imdbTitle": "The Office (2005–2013)",
+   "imdbGenre": "Comedy"
   },
   "The Penguin": {
    "matchedBy": "title match",
@@ -4083,9 +4173,10 @@
    "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
    "posterPath": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
    "tmdb": 8.355,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.6,
+   "votes": 251105,
+   "imdbTitle": "The Penguin (2024)",
+   "imdbGenre": "Crime, Drama"
   },
   "The Pitt": {
    "matchedBy": "title match",
@@ -4123,9 +4214,10 @@
    "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
    "posterPath": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
    "tmdb": 8.706,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.9,
+   "votes": 168895,
+   "imdbTitle": "The Pitt (2025–)",
+   "imdbGenre": "Drama"
   },
   "The Queen's Gambit": {
    "matchedBy": "title match",
@@ -4151,9 +4243,10 @@
    "overview": "In a 1950s orphanage, a young girl reveals an astonishing talent for chess and begins an unlikely journey to stardom while grappling with addiction.",
    "posterPath": "/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
    "tmdb": 8.423,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.5,
+   "votes": 680749,
+   "imdbTitle": "The Queen's Gambit (2020)",
+   "imdbGenre": "Drama"
   },
   "The Sopranos": {
    "matchedBy": "title match",
@@ -4209,9 +4302,10 @@
    "overview": "The story of New Jersey-based Italian-American mobster Tony Soprano and the difficulties he faces as he tries to balance the conflicting requirements of his home life and the criminal organization he heads. Those difficulties are often highlighted through his ongoing professional relationship with psychiatrist Jennifer Melfi. The show features Tony's family members and Mafia associates in prominent roles and story arcs, most notably his wife Carmela and his cousin and protégé Christopher Moltisanti.",
    "posterPath": "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
    "tmdb": 8.68,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 9.2,
+   "votes": 600509,
+   "imdbTitle": "The Sopranos (1999–2007)",
+   "imdbGenre": "Crime, Drama"
   },
   "The Spy": {
    "matchedBy": "title match",
@@ -4236,10 +4330,11 @@
    "language": "English",
    "overview": "In the 1960s, Israeli clerk-turned-secret agent Eli Cohen goes deep undercover inside Syria on a perilous, years-long mission to spy for Mossad.",
    "posterPath": "/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
-   "tmdb": 7.397,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 7.393,
+   "imdb": 7.9,
+   "votes": 58606,
+   "imdbTitle": "The Spy (2019)",
+   "imdbGenre": "Biography, Drama, History"
   },
   "The Wire": {
    "matchedBy": "title match",
@@ -4288,10 +4383,11 @@
    "language": "English",
    "overview": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
    "posterPath": "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-   "tmdb": 8.641,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.6,
+   "imdb": 9.3,
+   "votes": 441233,
+   "imdbTitle": "The Wire (2002–2008)",
+   "imdbGenre": "Crime, Drama, Thriller"
   },
   "This Is Us": {
    "matchedBy": "title match",
@@ -4347,9 +4443,10 @@
    "overview": "Follows the lives and families of three adults living and growing up in the United States of America in present and past times. As their paths cross and their life stories intertwine in curious ways, we find that several of them share the same birthday - and so much more than anyone would expect.",
    "posterPath": "/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg",
    "tmdb": 8.223,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.7,
+   "votes": 177002,
+   "imdbTitle": "This Is Us (2016–2022)",
+   "imdbGenre": "Comedy, Drama, Romance"
   },
   "Unbelievable": {
    "matchedBy": "title match",
@@ -4375,9 +4472,10 @@
    "overview": "After a young woman is accused of lying about a rape, two female detectives investigate a spate of eerily similar attacks.",
    "posterPath": "/jHOrNJNM03Lsjdw7nsw7TlqBOhd.jpg",
    "tmdb": 7.889,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.3,
+   "votes": 139787,
+   "imdbTitle": "Unbelievable (2019)",
+   "imdbGenre": "Crime, Drama"
   },
   "WandaVision": {
    "matchedBy": "title match",
@@ -4402,10 +4500,11 @@
    "language": "English",
    "overview": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
    "posterPath": "/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
-   "tmdb": 8.2,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8.177,
+   "imdb": 7.9,
+   "votes": 426431,
+   "imdbTitle": "WandaVision (2021)",
+   "imdbGenre": "Action, Comedy, Drama"
   },
   "Watchmen": {
    "matchedBy": "title match",
@@ -4431,9 +4530,10 @@
    "overview": "Set in an alternate history where “superheroes” are treated as outlaws, “Watchmen” embraces the nostalgia of the original groundbreaking graphic novel while attempting to break new ground of its own.",
    "posterPath": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
    "tmdb": 7.618,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 8.2,
+   "votes": 148708,
+   "imdbTitle": "Watchmen (2019)",
+   "imdbGenre": "Crime, Drama, Mystery"
   },
   "You": {
    "matchedBy": "title match",
@@ -4482,10 +4582,11 @@
    "language": "English",
    "overview": "A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him.",
    "posterPath": "/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
-   "tmdb": 7.986,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "tmdb": 8,
+   "imdb": 7.6,
+   "votes": 376827,
+   "imdbTitle": "You (2018–2025)",
+   "imdbGenre": "Crime, Drama, Romance"
   },
   "Young Sheldon": {
    "matchedBy": "title match",
@@ -4547,9 +4648,10 @@
    "overview": "The early life of child genius Sheldon Cooper, later seen in The Big Bang Theory.",
    "posterPath": "/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
    "tmdb": 8.014,
-   "imdb": null,
-   "votes": null,
-   "imdbPending": true
+   "imdb": 7.8,
+   "votes": 153353,
+   "imdbTitle": "Young Sheldon (2017–2024)",
+   "imdbGenre": "Comedy"
   }
  }
 }
