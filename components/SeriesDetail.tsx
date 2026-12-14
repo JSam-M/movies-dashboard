@@ -1,4 +1,5 @@
 import TitleHeader from '@/components/TitleHeader'
+import WhereToWatch from '@/components/WhereToWatch'
 import Poster from '@/components/Poster'
 import TitleRows from '@/components/TitleRows'
 import AskMore from '@/components/AskMore'
@@ -42,6 +43,7 @@ export default function SeriesDetail({ slug, modal = false }: { slug: string; mo
           overview={s.overview}
           genres={listOf(s.genre)}
           action={<AskMore title={s.name} />}
+          after={s.tmdb ? <WhereToWatch kind="series" slug={s.slug} /> : null}
         />
 
         {more.length > 0 && (

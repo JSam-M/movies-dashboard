@@ -51,3 +51,36 @@ export async function findPoster(name: string, year?: number): Promise<string | 
   // Regional releases are often dated a year apart on TMDb; retry without the year.
   return search(name)
 }
+
+export interface Provider { name: string; logo: string | null }
+export interface WatchOptions { link: string | null; stream: Provider[]; free: Provider[]; rent: Provider[]; buy: Provider[] }
+
+interface RawProvider { provider_id: number; provider_name: string; logo_path: string | null; display_priority: number }
+type RawCountry = { link?: string } & Partial<Record<'flatrate' | 'free' | 'ads' | 'rent' | 'buy', RawProvider[]>>
+
+/**
+ * Where a title can be watched in one country (data from JustWatch, through TMDB; credit it where shown).
+ * One TMDB call per title covers every country and is cached for a day.
+ */
+export async function watchProviders(id: number, type: 'movie' | 'tv', country: string): Promise<WatchOptions | null> {
+  const key = process.env.TMDB_API_KEY
+  if (!key) return null
+  const isToken = key.startsWith('eyJ')
+  const params = new URLSearchParams()
+  if (!isToken) params.set('api_key', key)
+  const res = await fetch(`${API}/${type}/${id}/watch/providers?${params}`, {
+    headers: isToken ? { Authorization: `Bearer ${key}`, accept: 'application/json' } : { accept: 'application/json' },
+    next: { revalidate: 60 * 60 * 24 },
+  })
+  if (!res.ok) throw new Error(`TMDb ${res.status}`)
+  const data = await res.json() as { results?: Record<string, RawCountry> }
+  const c = data.results?.[country] ?? {}
+  const list = (...groups: (RawProvider[] | undefined)[]) => {
+    const seen = new Set<number>()
+    return groups.flatMap(g => g ?? []).sort((a, b) => a.display_priority - b.display_priority)
+      .filter(p => !seen.has(p.provider_id) && seen.add(p.provider_id))
+      .slice(0, 6)
+      .map(p => ({ name: p.provider_name, logo: p.logo_path }))
+  }
+  return { link: c.link ?? null, stream: list(c.flatrate), free: list(c.free, c.ads), rent: list(c.rent), buy: list(c.buy) }
+}

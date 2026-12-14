@@ -1,4 +1,5 @@
 import TitleHeader from '@/components/TitleHeader'
+import WhereToWatch from '@/components/WhereToWatch'
 import FilmPoster from '@/components/FilmPoster'
 import TitleRows from '@/components/TitleRows'
 import AskMore from '@/components/AskMore'
@@ -49,6 +50,7 @@ export default function FilmDetail({ slug, modal = false }: { slug: string; moda
           overview={f.overview}
           genres={listOf(f.genre)}
           action={<AskMore title={f.name} />}
+          after={f.tmdb ? <WhereToWatch kind="film" slug={f.slug} /> : null}
         />
 
         {more.length > 0 && (

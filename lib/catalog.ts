@@ -26,7 +26,11 @@ export interface Film {
   watched: string[]
   /** Key for /api/posters. */
   posterKey: string
+  /** The TMDB entry the ratings job matched, for where-to-watch. */
+  tmdb: TmdbRef | null
 }
+
+export interface TmdbRef { id: number; type: 'movie' | 'tv' }
 
 export interface ShowViewing {
   no: number
@@ -56,6 +60,7 @@ export interface Show {
   times: number
   overview: string
   posterPath: string | null
+  tmdb: TmdbRef | null
   seasonCount: number
   episodeRuntime: number | null
   /** Oldest first. */
@@ -106,6 +111,7 @@ export function getFilms(): Film[] {
       director: m.director === 'N/A' ? '' : m.director, runtime: m.runtime, runtimeMins: m.runtimeMins,
       rating: m.tmdbRating, times: Math.max(m.timesWatched, watched.length, 1),
       overview: m.overview, watched, posterKey: key,
+      tmdb: m.tmdbId ? { id: m.tmdbId, type: m.tmdbType ?? 'movie' } : null,
     }
   })
   // The same film logged under two spellings ("American Beauty" and "American Beauty ") is one title.
@@ -115,6 +121,7 @@ export function getFilms(): Film[] {
     if (!prev) { bySlug.set(f.slug, f); continue }
     prev.watched = [...new Set([...prev.watched, ...f.watched])].sort().reverse()
     prev.times = Math.max(prev.times, f.times, prev.watched.length)
+    prev.tmdb ??= f.tmdb
   }
   films = [...bySlug.values()]
   return films
@@ -131,7 +138,7 @@ export function getShows(): Show[] {
         kind: 'series', slug: seriesSlug(v.name), name: v.name,
         firstAired: s.firstAired ?? null, lastAired: s.lastAired ?? null, ended: !!s.ended,
         language: s.language ?? '', genre: s.genre ?? '', creators: s.creators ?? '', network: s.network ?? '',
-        rating: v.rating, times: 0, overview: s.overview ?? '', posterPath: s.posterPath ?? null,
+        rating: v.rating, times: 0, overview: s.overview ?? '', posterPath: s.posterPath ?? null, tmdb: s.tmdbId ? { id: s.tmdbId, type: 'tv' } : null,
         seasonCount: s.seasons?.length ?? 0, episodeRuntime: s.episodeRuntime ?? null, viewings: [],
       }
       byName.set(v.name, show)

@@ -111,6 +111,9 @@ export default function AboutModal({ onClose }: Props) {
           Ratings are from IMDb. Synopses and posters come from{' '}
           <a href="https://www.themoviedb.org" className="link" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.
           This site uses the TMDB API but is not endorsed or certified by TMDB.
+          Where-to-watch information is from{' '}
+          <a href="https://www.justwatch.com" className="link" target="_blank" rel="noopener noreferrer">JustWatch</a>, through TMDB, for the
+          country your connection is in; the country is not stored.
         </p>
 
         <div style={{ marginTop: 'var(--s-6)' }}>
