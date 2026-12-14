@@ -177,6 +177,15 @@ async function worker() {
 
       const entry = { tmdbId: tmdbId ?? null, imdbId: imdbId ?? null, imdb: rating, votes: found ? parseNum(o.imdbVotes) : null, tmdb: tmdbScore }
       if (tmdbType === 'tv') entry.tmdbType = 'tv'
+      // IMDb's own details (through OMDb, from the same call) are the site's main source; the CSV's TMDB
+      // details are the backup. Not for a rating-only pin, whose IMDb entry is a different cut of the film.
+      if (!(pin && !pinned.details)) {
+        if (found) {
+          const text = v => (v && v !== 'N/A' ? v : undefined)
+          const omdbDetails = { overview: text(o.Plot), genre: text(o.Genre), director: text(o.Director), runtime: parseInt(o.Runtime) || undefined }
+          if (Object.values(omdbDetails).some(Boolean)) entry.omdb = omdbDetails
+        } else if (o.Response === 'Pending' && before.omdb) entry.omdb = before.omdb
+      }
       if (pin) {
         entry.pinned = true
         if (found) entry.imdbTitle = `${o.Title} (${o.Year})`   // to confirm the pin points at the intended film

@@ -43,3 +43,15 @@ export function genresToShow(genres: string[]): string[] {
   if (!genres.includes(ROM_COM)) return genres
   return [ROM_COM, ...genres.filter(g => g !== ROM_COM && !/^(romance|comedy)$/i.test(g))]
 }
+
+// TMDB's genre names, in IMDb's words, so titles whose details fall back to TMDB use the same genres.
+const TMDB_TO_IMDB: Record<string, string> = {
+  'science fiction': 'Sci-Fi', 'sci-fi & fantasy': 'Sci-Fi, Fantasy', 'action & adventure': 'Action, Adventure',
+  'war & politics': 'War', 'kids': 'Family', 'reality': 'Reality-TV', 'talk': 'Talk-Show', 'soap': 'Drama', 'tv movie': '',
+}
+
+/** A genre list in IMDb's vocabulary (IMDb is the main source, TMDB the backup), without repeats. */
+export function imdbGenres(genre: string): string {
+  const out = listOf(genre).flatMap(g => listOf(TMDB_TO_IMDB[g.toLowerCase()] ?? g))
+  return [...new Set(out)].join(', ')
+}

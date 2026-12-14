@@ -34,7 +34,7 @@ function seriesCatalogue(): string {
   for (const v of getSeries().viewings) {
     const s = v.show
     const years = s.firstAired ? s.firstAired.slice(0, 4) : ''
-    shows.set(v.name, `${v.name}|${years}|${s.language ?? ''}|${(s.genre ?? '').split(',')[0].trim()}|${(s.creators ?? '').split(',')[0].trim()}|${v.rating > 0 ? +v.rating.toFixed(1) : 'unrated'}`)
+    shows.set(v.name, `${v.name}|${years}|${s.language ?? ''}|${(s.omdb?.genre || s.genre || '').split(',')[0].trim()}|${(s.omdb?.creators || s.creators || '').split(',')[0].trim()}|${v.rating > 0 ? +v.rating.toFixed(1) : 'unrated'}`)
   }
   return [...shows.values()].join('\n')
 }

@@ -1,6 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import Papa from 'papaparse'
+import { imdbGenres } from '@/lib/format'
 
 export interface Movie {
   no: number
@@ -35,10 +36,12 @@ function parseRuntime(val: string): number {
 
 let cachedMovies: Movie[] | null = null
 
+/** IMDb's details through OMDb: the main source for a film's details, over the CSV's TMDB ones. */
+interface OmdbDetails { overview?: string; genre?: string; director?: string; runtime?: number }
 interface RatingMeta { year?: number; overview?: string; genre?: string; director?: string; runtime?: number }
 interface RatingsFile {
   updatedAt?: string
-  films?: Record<string, { tmdbId?: number | null; tmdbType?: 'movie' | 'tv'; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta }>
+  films?: Record<string, { tmdbId?: number | null; tmdbType?: 'movie' | 'tv'; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta; omdb?: OmdbDetails }>
 }
 let cachedRatings: RatingsFile | null = null
 
@@ -105,7 +108,17 @@ export function getMovies(): Movie[] {
       if (meta.director) m.director = meta.director
       if (meta.runtime)  { m.runtime = `${meta.runtime} min`; m.runtimeMins = meta.runtime }
     }
+    // IMDb's details (through OMDb) come first; the CSV's and the pin's TMDB details are the backup.
+    const o = r.omdb
+    if (o) {
+      if (o.overview) m.overview = o.overview
+      if (o.genre)    m.genre = o.genre
+      if (o.director) m.director = o.director
+      if (o.runtime)  { m.runtime = `${o.runtime} min`; m.runtimeMins = o.runtime }
+    }
   }
+  // One genre vocabulary (IMDb's) whichever source a film's details came from.
+  for (const m of cachedMovies) m.genre = imdbGenres(m.genre)
 
   // One film logged under two names ("Care of Kancharapalem" and "C/o Kancharapalem") is one film:
   // rows that matched the same TMDB entry all take the most recently logged name (the CSV is newest first).

@@ -17,7 +17,9 @@ export interface SeriesShow {
   seasons?: SeriesSeason[]
   episodeRuntime?: number | null
   genre?: string
-  /** IMDb's genres (from OMDb); used to spot romantic comedies, which TMDB's series genres can't show. */
+  /** IMDb's details through OMDb: the site prefers these to TMDB's. */
+  omdb?: { overview?: string; genre?: string; creators?: string; episodeRuntime?: number }
+  /** Older runs saved only IMDb's genres. */
   imdbGenre?: string
   creators?: string
   network?: string

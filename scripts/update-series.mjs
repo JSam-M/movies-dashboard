@@ -147,14 +147,19 @@ for (const s of shows.values()) {
     const o = entry.imdbId ? await omdb({ i: entry.imdbId }) : { Response: 'False' }
     if (o.Response === 'Pending') {
       entry.imdb = before?.imdb ?? null; entry.votes = before?.votes ?? null
-      if (before?.imdbGenre) entry.imdbGenre = before.imdbGenre
+      if (before?.omdb) entry.omdb = before.omdb
       if (entry.imdb == null) { entry.imdbPending = true; tally.pending++ }
     } else {
       entry.imdb = o.Response === 'True' ? num(o.imdbRating) : null
       entry.votes = o.Response === 'True' ? num(o.imdbVotes) : null
       if (o.Response === 'True') entry.imdbTitle = `${o.Title} (${o.Year})`
-      // IMDb's genres: TMDB's series genres have no Romance, so the site reads rom-coms from these.
-      if (o.Response === 'True' && o.Genre && o.Genre !== 'N/A') entry.imdbGenre = o.Genre
+      // IMDb's own details (through OMDb, same call) are the site's main source; TMDB's are the backup.
+      // TMDB still gives the seasons, episodes and network, which OMDb doesn't have.
+      if (o.Response === 'True') {
+        const text = v => (v && v !== 'N/A' ? v : undefined)
+        const omdbDetails = { overview: text(o.Plot), genre: text(o.Genre), creators: text(o.Writer), episodeRuntime: parseInt(o.Runtime) || undefined }
+        if (Object.values(omdbDetails).some(Boolean)) entry.omdb = omdbDetails
+      }
       if (!entry.title && o.Response === 'True') {   // pinned, but TMDB doesn't know it: OMDb's details stand in
         const text = v => (v && v !== 'N/A' ? v : '')
         Object.assign(entry, { title: o.Title, overview: text(o.Plot), genre: text(o.Genre), creators: text(o.Writer), language: text(o.Language).split(',')[0], episodeRuntime: parseInt(o.Runtime) || null, seasons: [] })

@@ -5,7 +5,7 @@ import { getMovies, getUniqueMovies, ratingsUpdatedAt } from '@/lib/movies'
 import { getSeries } from '@/lib/series'
 import { postersEnabled } from '@/lib/tmdb'
 import { filmSlug, seriesSlug } from '@/lib/slug'
-import { isoFromLog, listOf, toMonth, withRomCom } from '@/lib/format'
+import { imdbGenres, isoFromLog, listOf, toMonth, withRomCom } from '@/lib/format'
 import { viewingKey } from '@/lib/seriesFormat'
 
 export interface Film {
@@ -137,9 +137,9 @@ export function getShows(): Show[] {
       show = {
         kind: 'series', slug: seriesSlug(v.name), name: v.name,
         firstAired: s.firstAired ?? null, lastAired: s.lastAired ?? null, ended: !!s.ended,
-        language: s.language ?? '', genre: withRomCom(s.genre ?? '', s.imdbGenre), creators: s.creators ?? '', network: s.network ?? '',
-        rating: v.rating, times: 0, overview: s.overview ?? '', posterPath: s.posterPath ?? null, tmdb: s.tmdbId ? { id: s.tmdbId, type: 'tv' } : null,
-        seasonCount: s.seasons?.length ?? 0, episodeRuntime: s.episodeRuntime ?? null, viewings: [],
+        language: s.language ?? '', genre: withRomCom(imdbGenres(s.omdb?.genre || s.genre || ''), s.imdbGenre), creators: s.omdb?.creators || s.creators || '', network: s.network ?? '',
+        rating: v.rating, times: 0, overview: s.omdb?.overview || s.overview || '', posterPath: s.posterPath ?? null, tmdb: s.tmdbId ? { id: s.tmdbId, type: 'tv' } : null,
+        seasonCount: s.seasons?.length ?? 0, episodeRuntime: s.omdb?.episodeRuntime ?? s.episodeRuntime ?? null, viewings: [],
       }
       byName.set(v.name, show)
     }
