@@ -43,38 +43,40 @@ movies-dashboard/
 ├── public/
 │   └── movies.csv              ← Single source of truth. All apps read from here.
 │
-├── app/                        ← Next.js App Router
+├── app/                        ← Next.js App Router (pages read the data at build time)
 │   ├── layout.tsx              ← Root layout (fonts, dark-mode inline script, metadata)
 │   ├── globals.css             ← Design tokens (CSS vars), Tailwind, animations
-│   ├── page.tsx                ← Main page: hero, AI search, daily picks, browse/filter
-│   ├── stats/
-│   │   └── page.tsx            ← Stats page: charts, filters, full catalogue table
-│   ├── analytics/
-│   │   └── page.tsx            ← Analytics dashboard (password-gated, sessionStorage auth)
+│   ├── page.tsx                ← Home: what was watched lately, and doors to Films, Series, Stats
+│   ├── films/page.tsx          ← Every film: search, filters, sort, posters or list
+│   ├── films/[slug]/page.tsx   ← One film: details, every watch date, more like it
+│   ├── series/page.tsx         ← Every series, same layout and controls as Films
+│   ├── series/[slug]/page.tsx  ← One series: details, season-by-season viewings, more like it
+│   ├── stats/page.tsx          ← Stats by year: a Films section and a Series section
+│   ├── analytics/page.tsx      ← Analytics dashboard (password-gated, sessionStorage auth)
 │   └── api/
-│       ├── movies/route.ts     ← GET /api/movies — returns parsed movies + stats
-│       ├── chat/route.ts       ← POST /api/chat — Claude Haiku recommender (rate-limited)
+│       ├── movies/route.ts     ← GET /api/movies — films, viewings and series (used by the chat)
+│       ├── posters/route.ts    ← GET /api/posters — film posters from TMDB (needs TMDB_API_KEY)
+│       ├── chat/route.ts       ← POST /api/chat — Claude recommender (rate-limited)
 │       ├── track/route.ts      ← POST /api/track — records page_view/chat events to Supabase (rate-limited)
 │       ├── feedback/route.ts   ← POST /api/feedback — files feedback as a GitHub issue (rate-limited)
-│       └── analytics/route.ts ← GET /api/analytics — returns aggregated analytics (password-protected)
+│       └── analytics/route.ts  ← GET /api/analytics — aggregated analytics (password-protected)
 │
 ├── components/
-│   ├── ChatPanel.tsx           ← Floating chat UI, message history, disambiguation chips
-│   ├── StatsContent.tsx        ← All charts for the stats page (Recharts)
-│   ├── FilterBar.tsx           ← Filter sidebar for stats page
-│   ├── CatalogueTab.tsx        ← Full film table in stats page
-│   ├── CompositionTab.tsx      ← Composition charts tab
-│   ├── RankingsTab.tsx         ← Rankings tab
-│   ├── TrendsTab.tsx           ← Trends over time tab
-│   ├── KPIBar.tsx              ← KPI row (total films, hours, avg rating, rewatched)
-│   ├── MultiSelect.tsx         ← Reusable searchable multi-select dropdown
-│   ├── AboutModal.tsx          ← "About" modal accessible from nav
-│   ├── FeedbackWidget.tsx      ← Feedback widget
-│   ├── ScrollJump.tsx          ← Floating scroll-to-top button
-│   └── ThemeToggle.tsx         ← Dark/light mode toggle (persists to localStorage)
+│   ├── Shell.tsx               ← Every page's frame: nav, footer, About, the chat button
+│   ├── Library.tsx             ← The Films and Series pages (filters live in the address)
+│   ├── TitleHeader.tsx         ← Top of a film or series page
+│   ├── StatsView.tsx           ← The stats page
+│   ├── PosterGrid.tsx, TitleCard.tsx, Poster.tsx, FilmPoster.tsx ← Posters
+│   ├── ChatPanel.tsx           ← Chat; links the titles it recommends
+│   ├── Report.tsx              ← Chart panels and ranked bars
+│   └── MultiSelect.tsx, AboutModal.tsx, ScrollJump.tsx, ThemeToggle.tsx, SiteNav.tsx, SiteFooter.tsx
 │
 ├── lib/
-│   ├── movies.ts               ← CSV parsing, Movie type, getMovies(), getUniqueMovies(), getStats()
+│   ├── catalog.ts              ← Films and series as titles with their viewings (server-only)
+│   ├── movies.ts               ← movies.csv + ratings.json parsing
+│   ├── series.ts               ← series.csv + series.json parsing
+│   ├── slug.ts                 ← Title page URLs (/films/premam-2015, /series/breaking-bad)
+│   ├── format.ts, seriesFormat.ts ← Dates and wording
 │   ├── heuristic.ts            ← Client-side fallback recommender (no API needed)
 │   ├── supabase.ts             ← Supabase clients (anon for inserts, service-role for analytics reads)
 │   ├── rateLimit.ts            ← In-memory per-IP rate limiter for API routes
@@ -155,31 +157,25 @@ interface Movie {
 
 ## Pages & Features
 
-### `/` — Main Dashboard (`app/page.tsx`)
+### `/` — Home
 
-- **Hero** with animated gradient heading and AI search pill
-- **Quick prompt chips** — generated from the actual collection on every page load (a top director, a language, a highly-rated film, a genre, and two mood prompts). Refreshes on every visit.
-- **Daily Picks** — 6 films selected deterministically each day using a seeded shuffle (seed = YYYYMMDD, hashed per full film name). Always pulls from films rated ≥7.0. Picks rotate every midnight. Clicks open a detail modal.
-- **Movie detail modal** — shows genre tag, rating, year/language/runtime, overview, director, genre tags
-- **Browse/filter** — search by title or director, filter by genre (multi-select) and language (multi-select), sort by rating/rewatched/date, filter to rewatched favourites only
-- Shows first 60 results; "View full collection →" links to stats page
-- Floating chat button (bottom-right) opens ChatPanel
-- Tracks `page_view` event on mount
+What was watched lately (films and series together, newest first), one line of totals, and three doors: Films, Series, Stats.
 
-### `/stats` — Stats Page (`app/stats/page.tsx` + `components/StatsContent.tsx`)
+### `/films` and `/series`
 
-- Full filter sidebar: by language, genre, director, minimum rating, watch year, rewatch status, individual film search
-- **KPI bar**: total films, total watch time (hours/days), average rating, rewatched count
-- **Charts** (all via Recharts):
-  - Films by language (bar chart)
-  - Films by genre (bar chart)
-  - Top directors (bar chart)
-  - Films watched per year (line chart)
-  - Rating distribution (bar chart)
-  - Language composition (pie chart)
-- **Full catalogue table** (`CatalogueTab`) — sortable, paginated list of all films
-- Rankings, Trends, Composition sub-tabs
-- Tracks `page_view` event on mount
+The same page for both (`components/Library.tsx`): search, genre, language, IMDb rating, year watched, sort (last watched, rating, release year, title, times watched), and posters or a list. Filters are kept in the address, so Back returns to the same view. Titles load a page at a time as you scroll.
+
+### `/films/<slug>` and `/series/<slug>`
+
+A page per title, built at deploy time: poster, details, IMDb rating, synopsis, every logged watch (series: season by season), and more like it from the list. Film slugs carry the release year (`/films/premam-2015`); the same film logged under two spellings shares one page.
+
+### `/stats`
+
+A year picker (All time, or one year as "2025 in review"), then a Films section and a Series section, each with four figures and four panels: how much per year or month, highest rated, and two breakdowns. Total screen time (films plus series) is the only combined figure.
+
+### The chat
+
+One "Ask what to watch" button on every page. Titles in its replies link to their pages.
 
 ### `/analytics` — Analytics Dashboard (`app/analytics/page.tsx`)
 

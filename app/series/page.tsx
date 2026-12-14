@@ -1,16 +1,17 @@
 import type { Metadata } from 'next'
-import { getSeries, getSeriesForClient } from '@/lib/series'
-import SeriesView from '@/components/SeriesView'
-import { getUniqueMovies } from '@/lib/movies'
+import { Suspense } from 'react'
+import Shell from '@/components/Shell'
+import Library from '@/components/Library'
+import { getFilms, getShows, showItem } from '@/lib/catalog'
 
-export const metadata: Metadata = {
-  title: 'Series log',
-  description: 'Every series watched, with the seasons and dates.',
-}
+export const metadata: Metadata = { title: 'Series', description: 'Every series watched, season by season, with IMDb ratings.' }
 
 // Read at build time: a change to series.csv or series.json is a push, and a push redeploys.
 export default function SeriesPage() {
-  const { updatedAt } = getSeries()
-  const viewings = getSeriesForClient()
-  return <SeriesView viewings={viewings} updatedAt={updatedAt} filmCount={getUniqueMovies().length} />
+  const shows = getShows()
+  return (
+    <Shell current="series" footerNote={`${getFilms().length} films and ${shows.length} series logged since 2019.`}>
+      <Suspense><Library kind="series" items={shows.map(showItem)} postersOn /></Suspense>
+    </Shell>
+  )
 }

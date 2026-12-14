@@ -34,7 +34,7 @@ export default function Poster({ path, title, width, eager, fluid }: Props) {
     return (
       <span aria-hidden="true" className="font-display" style={{
         ...frame, display: 'flex', alignItems: 'flex-end', padding: 'var(--s-4)',
-        fontSize: 'var(--step-3)', lineHeight: 1.05, color: 'var(--text-muted)', overflowWrap: 'anywhere',
+        fontSize: fluid ? 'var(--step-2)' : 'var(--step-3)', lineHeight: 1.1, color: 'var(--text-muted)', overflowWrap: 'break-word', hyphens: 'auto',
       }}>
         {title}
       </span>

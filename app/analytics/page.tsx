@@ -167,11 +167,11 @@ export default function AnalyticsPage() {
 
   const shell = (children: React.ReactNode) => (
     <div className="min-h-screen flex flex-col">
-      <SiteNav onAbout={() => setAboutOpen(true)} />
+      <SiteNav />
       <main className="flex-1">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)' }}>{children}</div>
       </main>
-      <SiteFooter note="Site analytics, private to the owner." />
+      <SiteFooter note="Site analytics, private to the owner." onAbout={() => setAboutOpen(true)} />
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
     </div>
   )

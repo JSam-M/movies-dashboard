@@ -1,38 +1,60 @@
 'use client'
 
-import { useState, useRef, useEffect } from 'react'
+import { useState, useRef, useEffect, useMemo } from 'react'
+import Link from 'next/link'
+import { filmHref, seriesHref } from '@/lib/slug'
 import type { Movie } from '@/lib/movies'
 import { heuristicRecommend } from '@/lib/heuristic'
 import { track } from '@/lib/track'
 
 interface DisambigOption { name: string; year: number; language: string }
 interface Message { role: 'user' | 'assistant'; content: string; disambiguate?: DisambigOption[] }
-interface Props { movies: Movie[]; onClose: () => void; initialMessage?: string; /** Series on the list; the chat recommends them too. */ seriesCount?: number }
+interface Props { onClose: () => void; initialMessage?: string }
 
 const QUICK_PROMPTS = [
   'I loved Parasite. What should I watch?',
-  'Recommend Tamil films from your collection',
+  'The best Tamil films on the list',
   'Something feel-good for tonight',
   'A series to binge',
   'Hidden gems with high ratings',
   'Great films to watch with family',
 ]
 
-function formatMessage(text: string) {
+/** Bold titles in a reply link to their pages when they're on the list. */
+function formatMessage(text: string, links: Map<string, string>) {
   const parts = text.split(/(\*\*[^*]+\*\*)/g)
   return parts.map((p, i) => {
-    if (p.startsWith('**') && p.endsWith('**'))
-      return <strong key={i} className="font-display" style={{ fontWeight: 400, fontSize: '1.125em' }}>{p.slice(2, -2)}</strong>
+    if (p.startsWith('**') && p.endsWith('**')) {
+      const title = p.slice(2, -2)
+      const href = links.get(title.replace(/\s*\(\d{4}\)\s*$/, '').trim().toLowerCase())
+      const strong = <strong className="font-display" style={{ fontWeight: 400, fontSize: '1.125em' }}>{title}</strong>
+      return href ? <Link key={i} href={href} className="link">{strong}</Link> : <span key={i}>{strong}</span>
+    }
     return <span key={i}>{p}</span>
   })
 }
 
-export default function ChatPanel({ movies, onClose, initialMessage, seriesCount = 0 }: Props) {
-  const pool = `${movies.length} films${seriesCount ? ` and ${seriesCount} series` : ''}`
+export default function ChatPanel({ onClose, initialMessage }: Props) {
+  // The list, for the instant fallback answer and for linking titles in replies.
+  const [movies, setMovies] = useState<Movie[]>([])
+  const [seriesNames, setSeriesNames] = useState<string[]>([])
+  useEffect(() => {
+    fetch('/api/movies').then(r => r.json()).then(({ movies: m, series }) => {
+      setMovies(m ?? [])
+      setSeriesNames(Array.from(new Set(((series ?? []) as { name: string }[]).map(v => v.name))))
+    }).catch(() => {})
+  }, [])
+  const links = useMemo(() => {
+    const map = new Map<string, string>()
+    seriesNames.forEach(n => map.set(n.toLowerCase(), seriesHref(n)))
+    movies.forEach(m => { if (!map.has(m.name.toLowerCase())) map.set(m.name.toLowerCase(), filmHref(m.name, m.releaseYear)) })
+    return map
+  }, [movies, seriesNames])
+  const pool = movies.length ? `${movies.length} films${seriesNames.length ? ` and ${seriesNames.length} series` : ''}` : 'everything on the list'
   const [messages, setMessages] = useState<Message[]>([
     {
       role: 'assistant',
-      content: `Name a film or series you loved, a mood, a language or a genre, and I'll suggest something from these ${pool}.`,
+      content: "Name a film or series you loved, a mood, a language or a genre, and I'll suggest something from the list.",
     },
   ])
   const [input, setInput]     = useState('')
@@ -102,7 +124,7 @@ export default function ChatPanel({ movies, onClose, initialMessage, seriesCount
 
         <div className="flex items-center gap-3" style={{ padding: 'var(--s-3) var(--s-2) var(--s-3) var(--s-5)', boxShadow: '0 1px 0 var(--line)' }}>
           <div className="min-w-0">
-            <h2 id="chat-title" className="font-display" style={{ fontSize: 'var(--step-2)', lineHeight: 1.1 }}>Ask the collection</h2>
+            <h2 id="chat-title" className="font-display" style={{ fontSize: 'var(--step-2)', lineHeight: 1.1 }}>Ask what to watch</h2>
             <p className="num" style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)' }}>{pool} to choose from</p>
           </div>
           <button type="button" onClick={onClose} className="icon-btn ml-auto" aria-label="Close">
@@ -142,13 +164,13 @@ export default function ChatPanel({ movies, onClose, initialMessage, seriesCount
                     ? { background: 'var(--sunk)', padding: 'var(--s-3) var(--s-4)', borderRadius: 'var(--r-m)' }
                     : {}),
                 }}>
-                  {formatMessage(m.content)}
+                  {formatMessage(m.content, links)}
                 </div>
               )}
             </div>
           ))}
           {loading && (
-            <p role="status" style={{ color: 'var(--text-muted)' }}>Looking through the collection…</p>
+            <p role="status" style={{ color: 'var(--text-muted)' }}>Looking through the list…</p>
           )}
           {messages.length === 1 && (
             <div>
@@ -186,7 +208,7 @@ export default function ChatPanel({ movies, onClose, initialMessage, seriesCount
             </button>
           </div>
           <p style={{ fontSize: 'var(--step--1)', color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>
-            Suggestions come only from films in this collection.
+            Suggestions come only from films and series on this list.
           </p>
         </form>
       </div>

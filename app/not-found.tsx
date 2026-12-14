@@ -13,8 +13,8 @@ export default function NotFound() {
         There&apos;s no page at this address. It may have moved, or the link was mistyped.
       </p>
       <div className="flex flex-wrap gap-3" style={{ marginTop: 'var(--s-6)' }}>
-        <Link href="/" className="btn btn-primary no-underline">Back to the collection</Link>
-        <Link href="/stats" className="btn no-underline">See the stats</Link>
+        <Link href="/" className="btn btn-primary no-underline">Back to the start</Link>
+        <Link href="/films" className="btn no-underline">Browse the films</Link>
       </div>
     </main>
   )

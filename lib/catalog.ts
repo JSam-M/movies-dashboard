@@ -1,0 +1,212 @@
+// The site's one view of the data: every film and every series as a title with its viewings.
+// Server-only (reads the CSVs through lib/movies and lib/series). Pages pass slim pieces to the browser.
+
+import { getMovies, getUniqueMovies, ratingsUpdatedAt } from '@/lib/movies'
+import { getSeries } from '@/lib/series'
+import { postersEnabled } from '@/lib/tmdb'
+import { filmSlug, seriesSlug } from '@/lib/slug'
+import { isoFromLog, listOf } from '@/lib/format'
+import { viewingKey } from '@/lib/seriesFormat'
+
+export interface Film {
+  kind: 'film'
+  slug: string
+  name: string
+  releaseYear: number
+  language: string
+  genre: string
+  director: string
+  runtime: string
+  runtimeMins: number
+  rating: number
+  /** Times watched in all, from the log's "N'th time" column (counts watches before the log began). */
+  times: number
+  overview: string
+  /** Logged watch dates, newest first (yyyy-mm-dd). */
+  watched: string[]
+  /** Key for /api/posters. */
+  posterKey: string
+}
+
+export interface ShowViewing {
+  no: number
+  started: string | null
+  finished: string | null
+  year: number | null
+  inProgress: boolean
+  seasons: number[]
+  seasonsLogged: string
+  episodes: number
+  minutes: number
+  timesWatched: number
+}
+
+export interface Show {
+  kind: 'series'
+  slug: string
+  name: string
+  firstAired: string | null
+  lastAired: string | null
+  ended: boolean
+  language: string
+  genre: string
+  creators: string
+  network: string
+  rating: number
+  times: number
+  overview: string
+  posterPath: string | null
+  seasonCount: number
+  episodeRuntime: number | null
+  /** Oldest first. */
+  viewings: ShowViewing[]
+}
+
+/** One card or row in the Films and Series libraries: the same shape for both. */
+export interface LibItem {
+  kind: 'film' | 'series'
+  slug: string
+  title: string
+  year: number
+  language: string
+  genres: string[]
+  people: string
+  rating: number
+  times: number
+  /** Latest watch, yyyy-mm-dd ('' if undated). */
+  last: string
+  /** Years with a viewing, for the "Watched in" filter. */
+  years: number[]
+  /** Film runtime or series seasons, in words. */
+  length: string
+  /** Series: the poster path. Films: undefined (looked up by posterKey). */
+  poster?: string | null
+  posterKey?: string
+}
+
+let films: Film[] | null = null
+let shows: Show[] | null = null
+
+export function getFilms(): Film[] {
+  if (films) return films
+  const entries = getMovies()
+  const dates = new Map<string, string[]>()
+  for (const e of entries) {
+    const key = `${e.name}|${e.releaseYear}`
+    const d = isoFromLog(e.date)
+    if (d) dates.set(key, [...(dates.get(key) ?? []), d])
+  }
+  const list = getUniqueMovies().map(m => {
+    const key = `${m.name}|${m.releaseYear}`
+    const watched = [...new Set(dates.get(key) ?? [])].sort().reverse()
+    return {
+      kind: 'film' as const,
+      slug: filmSlug(m.name, m.releaseYear),
+      name: m.name, releaseYear: m.releaseYear, language: m.language, genre: m.genre,
+      director: m.director === 'N/A' ? '' : m.director, runtime: m.runtime, runtimeMins: m.runtimeMins,
+      rating: m.tmdbRating, times: Math.max(m.timesWatched, watched.length, 1),
+      overview: m.overview, watched, posterKey: key,
+    }
+  })
+  // The same film logged under two spellings ("American Beauty" and "American Beauty ") is one title.
+  const bySlug = new Map<string, Film>()
+  for (const f of list) {
+    const prev = bySlug.get(f.slug)
+    if (!prev) { bySlug.set(f.slug, f); continue }
+    prev.watched = [...new Set([...prev.watched, ...f.watched])].sort().reverse()
+    prev.times = Math.max(prev.times, f.times, prev.watched.length)
+  }
+  films = [...bySlug.values()]
+  return films
+}
+
+export function getShows(): Show[] {
+  if (shows) return shows
+  const byName = new Map<string, Show>()
+  for (const v of getSeries().viewings) {
+    const s = v.show
+    let show = byName.get(v.name)
+    if (!show) {
+      show = {
+        kind: 'series', slug: seriesSlug(v.name), name: v.name,
+        firstAired: s.firstAired ?? null, lastAired: s.lastAired ?? null, ended: !!s.ended,
+        language: s.language ?? '', genre: s.genre ?? '', creators: s.creators ?? '', network: s.network ?? '',
+        rating: v.rating, times: 0, overview: s.overview ?? '', posterPath: s.posterPath ?? null,
+        seasonCount: s.seasons?.length ?? 0, episodeRuntime: s.episodeRuntime ?? null, viewings: [],
+      }
+      byName.set(v.name, show)
+    }
+    show.times = Math.max(show.times, v.timesWatched)
+    show.viewings.push({
+      no: v.no, started: v.started, finished: v.finished, year: v.year, inProgress: v.inProgress,
+      seasons: v.seasons, seasonsLogged: v.seasonsLogged, episodes: v.episodes, minutes: v.minutes, timesWatched: v.timesWatched,
+    })
+  }
+  shows = [...byName.values()]
+  shows.forEach(s => s.viewings.sort((a, b) => viewingKey(a).localeCompare(viewingKey(b)) || a.no - b.no))
+  return shows
+}
+
+export const getFilm = (slug: string) => getFilms().find(f => f.slug === slug)
+export const getShow = (slug: string) => getShows().find(s => s.slug === slug)
+export { postersEnabled, ratingsUpdatedAt }
+
+export const showLast = (s: Show) => {
+  const dated = s.viewings.map(v => v.finished ?? v.started).filter(Boolean) as string[]
+  return dated.sort().reverse()[0] ?? ''
+}
+
+export function filmItem(f: Film): LibItem {
+  return {
+    kind: 'film', slug: f.slug, title: f.name, year: f.releaseYear, language: f.language,
+    genres: listOf(f.genre), people: f.director, rating: f.rating, times: f.times,
+    last: f.watched[0] ?? '', years: [...new Set(f.watched.map(d => +d.slice(0, 4)))],
+    length: f.runtimeMins ? `${f.runtimeMins} min` : '', posterKey: f.posterKey,
+  }
+}
+
+export function showItem(s: Show): LibItem {
+  return {
+    kind: 'series', slug: s.slug, title: s.name, year: parseInt(s.firstAired ?? '') || 0, language: s.language,
+    genres: listOf(s.genre), people: s.creators, rating: s.rating, times: s.times,
+    last: showLast(s), years: [...new Set(s.viewings.map(v => v.year).filter((y): y is number => !!y))],
+    length: s.seasonCount ? `${s.seasonCount} ${s.seasonCount === 1 ? 'season' : 'seasons'}` : '', poster: s.posterPath,
+  }
+}
+
+/** What was watched lately, films and series together, newest first: one entry per title. */
+export interface RecentEntry { item: LibItem; date: string; note: string }
+
+export function getRecent(count: number): RecentEntry[] {
+  const events: RecentEntry[] = []
+  for (const f of getFilms()) for (const d of f.watched.slice(0, 1)) events.push({ item: filmItem(f), date: d, note: 'Film' })
+  for (const s of getShows()) {
+    const v = [...s.viewings].reverse().find(x => x.finished || x.started)
+    if (!v) continue
+    const seasons = v.seasons.length === 1 ? `season ${v.seasons[0]}` : v.seasons.length > 1 ? `${v.seasons.length} seasons` : ''
+    events.push({
+      item: showItem(s), date: (v.finished ?? v.started)!,
+      note: v.inProgress ? `Series, watching now${seasons ? ` (${seasons})` : ''}` : `Series${seasons ? `, ${seasons}` : ''}`,
+    })
+  }
+  return events.sort((a, b) => b.date.localeCompare(a.date)).slice(0, count)
+}
+
+/** Slim records for the stats page: one per film viewing, one per series viewing. */
+export interface FilmView { slug: string; name: string; date: string; mins: number; language: string; genres: string[]; directors: string[]; rating: number }
+export interface SeriesView { slug: string; name: string; date: string | null; year: number | null; inProgress: boolean; seasons: number; episodes: number; mins: number; language: string; genres: string[]; network: string; rating: number }
+
+export function getStatsData() {
+  const filmViews: FilmView[] = []
+  for (const f of getFilms()) for (const d of f.watched) filmViews.push({
+    slug: f.slug, name: f.name, date: d, mins: f.runtimeMins, language: f.language,
+    genres: listOf(f.genre), directors: listOf(f.director), rating: f.rating,
+  })
+  const seriesViews: SeriesView[] = []
+  for (const s of getShows()) for (const v of s.viewings) seriesViews.push({
+    slug: s.slug, name: s.name, date: v.finished ?? v.started, year: v.year, inProgress: v.inProgress,
+    seasons: v.seasons.length, episodes: v.episodes, mins: v.minutes, language: s.language,
+    genres: listOf(s.genre), network: s.network, rating: s.rating,
+  })
+  return { filmViews, seriesViews, filmCount: getFilms().length, seriesCount: getShows().length }
+}
