@@ -5,7 +5,7 @@ import { getMovies, getUniqueMovies, ratingsUpdatedAt } from '@/lib/movies'
 import { getSeries } from '@/lib/series'
 import { postersEnabled } from '@/lib/tmdb'
 import { filmSlug, seriesSlug } from '@/lib/slug'
-import { isoFromLog, listOf } from '@/lib/format'
+import { isoFromLog, listOf, toMonth } from '@/lib/format'
 import { viewingKey } from '@/lib/seriesFormat'
 
 export interface Film {
@@ -73,7 +73,7 @@ export interface LibItem {
   people: string
   rating: number
   times: number
-  /** Latest watch, yyyy-mm-dd ('' if undated). */
+  /** Latest watch, yyyy-mm ('' if undated). Never the day: this goes to the browser. */
   last: string
   /** Years with a viewing, for the "Watched in" filter. */
   years: number[]
@@ -160,7 +160,7 @@ export function filmItem(f: Film): LibItem {
   return {
     kind: 'film', slug: f.slug, title: f.name, year: f.releaseYear, language: f.language,
     genres: listOf(f.genre), people: f.director, rating: f.rating, times: f.times,
-    last: f.watched[0] ?? '', years: [...new Set(f.watched.map(d => +d.slice(0, 4)))],
+    last: toMonth(f.watched[0]), years: [...new Set(f.watched.map(d => +d.slice(0, 4)))],
     length: f.runtimeMins ? `${f.runtimeMins} min` : '', posterKey: f.posterKey,
   }
 }
@@ -169,12 +169,12 @@ export function showItem(s: Show): LibItem {
   return {
     kind: 'series', slug: s.slug, title: s.name, year: parseInt(s.firstAired ?? '') || 0, language: s.language,
     genres: listOf(s.genre), people: s.creators, rating: s.rating, times: s.times,
-    last: showLast(s), years: [...new Set(s.viewings.map(v => v.year).filter((y): y is number => !!y))],
+    last: toMonth(showLast(s)), years: [...new Set(s.viewings.map(v => v.year).filter((y): y is number => !!y))],
     length: s.seasonCount ? `${s.seasonCount} ${s.seasonCount === 1 ? 'season' : 'seasons'}` : '', poster: s.posterPath,
   }
 }
 
-/** What was watched lately, films and series together, newest first: one entry per title. */
+/** What was watched lately, films and series together, newest first: one entry per title. `date` is yyyy-mm. */
 export interface RecentEntry { item: LibItem; date: string; note: string }
 
 export function getRecent(count: number): RecentEntry[] {
@@ -189,24 +189,69 @@ export function getRecent(count: number): RecentEntry[] {
       note: v.inProgress ? `Series, watching now${seasons ? ` (${seasons})` : ''}` : `Series${seasons ? `, ${seasons}` : ''}`,
     })
   }
-  return events.sort((a, b) => b.date.localeCompare(a.date)).slice(0, count)
+  return events.sort((a, b) => b.date.localeCompare(a.date)).slice(0, count).map(e => ({ ...e, date: toMonth(e.date) }))
 }
 
-/** Slim records for the stats page: one per film viewing, one per series viewing. */
+/** Slim records for the stats page: one per film viewing, one per series viewing. Dates are yyyy-mm. */
 export interface FilmView { slug: string; name: string; date: string; mins: number; language: string; genres: string[]; directors: string[]; rating: number }
 export interface SeriesView { slug: string; name: string; date: string | null; year: number | null; inProgress: boolean; seasons: number; episodes: number; mins: number; language: string; genres: string[]; network: string; rating: number }
 
 export function getStatsData() {
   const filmViews: FilmView[] = []
   for (const f of getFilms()) for (const d of f.watched) filmViews.push({
-    slug: f.slug, name: f.name, date: d, mins: f.runtimeMins, language: f.language,
+    slug: f.slug, name: f.name, date: toMonth(d), mins: f.runtimeMins, language: f.language,
     genres: listOf(f.genre), directors: listOf(f.director), rating: f.rating,
   })
   const seriesViews: SeriesView[] = []
   for (const s of getShows()) for (const v of s.viewings) seriesViews.push({
-    slug: s.slug, name: s.name, date: v.finished ?? v.started, year: v.year, inProgress: v.inProgress,
+    slug: s.slug, name: s.name, date: toMonth(v.finished ?? v.started) || null, year: v.year, inProgress: v.inProgress,
     seasons: v.seasons.length, episodes: v.episodes, mins: v.minutes, language: s.language,
     genres: listOf(s.genre), network: s.network, rating: s.rating,
   })
   return { filmViews, seriesViews, filmCount: getFilms().length, seriesCount: getShows().length }
+}
+
+/** A row of titles on the home page, for someone looking for something to watch. */
+export interface Shelf { id: string; title: string; note: string; items: LibItem[]; all?: string }
+
+export function getShelves(): Shelf[] {
+  const films = getFilms(), shows = getShows()
+  const byRating = <T extends { rating: number }>(a: T, b: T) => b.rating - a.rating
+  const fi = (list: Film[]) => list.map(filmItem)
+  const shelves: Shelf[] = [
+    {
+      id: 'again', title: 'Watched again and again', note: 'The films I keep going back to.',
+      items: fi([...films].filter(f => f.times >= 3).sort((a, b) => b.times - a.times || byRating(a, b)).slice(0, 12)),
+      all: '/films?sort=times',
+    },
+    {
+      id: 'best', title: 'Highest rated films', note: 'The best-rated films on the list, by IMDb.',
+      items: fi([...films].filter(f => f.rating >= 8).sort(byRating).slice(0, 12)),
+      all: '/films?sort=rating&rating=8',
+    },
+    {
+      id: 'series', title: 'Series worth starting', note: 'The best-rated series on the list.',
+      items: [...shows].filter(s => s.rating > 0).sort(byRating).slice(0, 12).map(showItem),
+      all: '/series?sort=rating',
+    },
+    {
+      id: 'short', title: 'Short and great', note: 'Under 100 minutes, rated 7.5 or higher.',
+      items: fi([...films].filter(f => f.runtimeMins > 0 && f.runtimeMins < 100 && f.rating >= 7.5).sort(byRating).slice(0, 12)),
+    },
+    {
+      id: 'limited', title: 'One season and done', note: 'Series with a single season. A weekend each.',
+      items: [...shows].filter(s => s.seasonCount === 1 && s.rating > 0).sort(byRating).slice(0, 12).map(showItem),
+    },
+  ]
+  // The best of the main languages other than English.
+  const langs = new Map<string, number>()
+  films.forEach(f => f.language && f.language !== 'English' && langs.set(f.language, (langs.get(f.language) ?? 0) + 1))
+  for (const [lang] of [...langs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4)) {
+    shelves.push({
+      id: `lang-${lang.toLowerCase()}`, title: `Best in ${lang}`, note: `The highest-rated ${lang} films on the list.`,
+      items: fi(films.filter(f => f.language === lang && f.rating > 0).sort(byRating).slice(0, 12)),
+      all: `/films?sort=rating&lang=${encodeURIComponent(lang)}`,
+    })
+  }
+  return shelves.filter(s => s.items.length >= 4)
 }

@@ -4,6 +4,7 @@ import Shell from '@/components/Shell'
 import TitleHeader from '@/components/TitleHeader'
 import Poster from '@/components/Poster'
 import PosterGrid from '@/components/PosterGrid'
+import AskMore from '@/components/AskMore'
 import { getShow, getShows, getFilms, type Show } from '@/lib/catalog'
 import { hours, listOf } from '@/lib/format'
 import { airedLabel, seasonsLabel, watchedLabel } from '@/lib/seriesFormat'
@@ -50,8 +51,20 @@ export default function ShowPage({ params }: { params: { slug: string } }) {
           ]}
           overview={s.overview}
           genres={listOf(s.genre)}
+          action={<AskMore title={s.name} />}
         />
 
+        {more.length > 0 && (
+          <section aria-labelledby="more-h" style={{ marginTop: 'var(--s-9)' }}>
+            <h2 id="more-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>More like it on the list</h2>
+            <div style={{ marginTop: 'var(--s-5)' }}>
+              <PosterGrid postersOn={false} items={more.map(x => ({
+                href: `/series/${x.slug}`, title: x.name, poster: x.posterPath,
+                sub: [parseInt(x.firstAired ?? '') || '', x.rating > 0 ? `IMDb ${x.rating.toFixed(1)}` : ''].filter(Boolean).join(', '),
+              }))} />
+            </div>
+          </section>
+        )}
         <section aria-labelledby="watched-h" style={{ marginTop: 'var(--s-9)' }}>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
             <h2 id="watched-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>When I watched it</h2>
@@ -69,17 +82,6 @@ export default function ShowPage({ params }: { params: { slug: string } }) {
           </ul>
         </section>
 
-        {more.length > 0 && (
-          <section aria-labelledby="more-h" style={{ marginTop: 'var(--s-9)' }}>
-            <h2 id="more-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>More like it on the list</h2>
-            <div style={{ marginTop: 'var(--s-5)' }}>
-              <PosterGrid postersOn={false} items={more.map(x => ({
-                href: `/series/${x.slug}`, title: x.name, poster: x.posterPath,
-                sub: [parseInt(x.firstAired ?? '') || '', x.rating > 0 ? `IMDb ${x.rating.toFixed(1)}` : ''].filter(Boolean).join(', '),
-              }))} />
-            </div>
-          </section>
-        )}
       </article>
     </Shell>
   )

@@ -8,10 +8,11 @@ interface Props {
   figures: { label: string; value: React.ReactNode }[]
   overview: string
   genres: string[]
+  action?: React.ReactNode
 }
 
 /** The top of a film or series page: the same layout for both. */
-export default function TitleHeader({ back, poster, title, facts, figures, overview, genres }: Props) {
+export default function TitleHeader({ back, poster, title, facts, figures, overview, genres, action }: Props) {
   return (
     <>
       <p><Link href={back.href} className="link" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>
@@ -36,6 +37,7 @@ export default function TitleHeader({ back, poster, title, facts, figures, overv
           {genres.length > 0 && (
             <p style={{ marginTop: 'var(--s-4)', color: 'var(--text-muted)' }}>Filed under {genres.slice(0, 3).join(', ').toLowerCase()}.</p>
           )}
+          {action && <div style={{ marginTop: 'var(--s-6)' }}>{action}</div>}
         </div>
       </div>
     </>

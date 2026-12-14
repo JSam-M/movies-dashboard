@@ -1,54 +1,56 @@
 import Link from 'next/link'
 import Shell from '@/components/Shell'
-import PosterGrid from '@/components/PosterGrid'
-import { getFilms, getShows, getRecent, getStatsData, postersEnabled } from '@/lib/catalog'
-import { dayLabel, hours } from '@/lib/format'
+import AskBox from '@/components/AskBox'
+import PosterRow from '@/components/PosterRow'
+import { getFilms, getShows, getRecent, getShelves, postersEnabled, type LibItem } from '@/lib/catalog'
+import { monthLabel } from '@/lib/format'
+
+const href = (i: LibItem) => `/${i.kind === 'film' ? 'films' : 'series'}/${i.slug}`
+const sub = (i: LibItem) => [i.year || '', i.rating > 0 ? `IMDb ${i.rating.toFixed(1)}` : '', i.times >= 3 && i.kind === 'film' ? `watched ${i.times} times` : ''].filter(Boolean).join(', ')
+
+function Shelf({ id, title, note, all, children }: { id: string; title: string; note: string; all?: string; children: React.ReactNode }) {
+  return (
+    <section aria-labelledby={`${id}-h`} style={{ marginTop: 'var(--s-8)' }}>
+      <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1" style={{ marginBottom: 'var(--s-4)' }}>
+        <div>
+          <h2 id={`${id}-h`} className="font-display" style={{ fontSize: 'var(--step-3)', lineHeight: 1.1 }}>{title}</h2>
+          <p style={{ color: 'var(--text-muted)', marginTop: 'var(--s-1)' }}>{note}</p>
+        </div>
+        {all && <Link href={all} className="link" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>See all</Link>}
+      </div>
+      {children}
+    </section>
+  )
+}
 
 // Read at build time: a new log entry is a push, and a push redeploys.
 export default function Home() {
   const films = getFilms(), shows = getShows()
+  const postersOn = postersEnabled()
+  const thisYear = String(new Date().getFullYear())
   const recent = getRecent(12)
-  const { filmViews, seriesViews } = getStatsData()
-  const screenHours = hours(filmViews.reduce((n, v) => n + v.mins, 0) + seriesViews.filter(v => !v.inProgress).reduce((n, v) => n + v.mins, 0))
-  const thisYear = new Date().getFullYear()
-
-  const doors = [
-    { href: '/films', title: 'Films', line: `All ${films.length}, with ratings. Search, filter and sort.` },
-    { href: '/series', title: 'Series', line: `All ${shows.length}, season by season.` },
-    { href: '/stats', title: 'Stats', line: `${thisYear} in review, and every year since 2019.` },
-  ]
 
   return (
-    <Shell footerNote={`${films.length} films and ${shows.length} series logged since 2019.`}>
+    <Shell askInPage footerNote={`${films.length} films and ${shows.length} series logged since 2019.`}>
       <div className="max-w-[1200px] mx-auto px-4 sm:px-8">
-        <header style={{ paddingTop: 'var(--s-8)' }}>
-          <h1 className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
-            A life on <em>screen</em>
-          </h1>
-          <p className="measure num" style={{ fontSize: 'var(--step-1)', lineHeight: 1.5, color: 'var(--text-muted)', marginTop: 'var(--s-5)' }}>
-            {films.length} films and {shows.length} series since 2019, about {screenHours.toLocaleString()} hours in all, every one logged.
-          </p>
-        </header>
+        <AskBox films={films.length} series={shows.length} />
 
-        <section aria-labelledby="lately-h" style={{ marginTop: 'var(--s-8)' }}>
-          <h2 id="lately-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1, marginBottom: 'var(--s-5)' }}>Lately</h2>
-          <PosterGrid postersOn={postersEnabled()} items={recent.map(r => ({
-            href: `/${r.item.kind === 'film' ? 'films' : 'series'}/${r.item.slug}`,
-            title: r.item.title, poster: r.item.poster, posterKey: r.item.posterKey,
-            sub: `${r.note}, ${dayLabel(r.date, { year: !r.date.startsWith(String(thisYear)) })}`,
+        <p style={{ marginTop: 'var(--s-8)', color: 'var(--text-muted)' }} className="measure">
+          Or browse. Every title here is one I&apos;ve watched; ratings are IMDb&apos;s.
+        </p>
+        {getShelves().map(s => (
+          <Shelf key={s.id} id={s.id} title={s.title} note={s.note} all={s.all}>
+            <PosterRow label={s.title} postersOn={postersOn}
+              items={s.items.map(i => ({ href: href(i), title: i.title, sub: sub(i), poster: i.poster, posterKey: i.posterKey }))} />
+          </Shelf>
+        ))}
+
+        <Shelf id="recent" title="Just watched" note="The latest additions, films and series." all="/films">
+          <PosterRow label="Just watched" postersOn={postersOn} items={recent.map(r => ({
+            href: href(r.item), title: r.item.title, poster: r.item.poster, posterKey: r.item.posterKey,
+            sub: `${r.note}, ${monthLabel(r.date, { short: true, year: !r.date.startsWith(thisYear) })}`,
           }))} />
-        </section>
-
-        <nav aria-label="Browse" className="grid grid-cols-1 md:grid-cols-3 gap-4" style={{ marginTop: 'var(--s-9)' }}>
-          {doors.map(d => (
-            <Link key={d.href} href={d.href} className="door panel block no-underline" style={{ padding: 'var(--s-6)', color: 'inherit' }}>
-              <span className="door-title block font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>
-                {d.title} <span aria-hidden="true">→</span>
-              </span>
-              <span className="block num" style={{ color: 'var(--text-muted)', marginTop: 'var(--s-2)' }}>{d.line}</span>
-            </Link>
-          ))}
-        </nav>
+        </Shelf>
       </div>
     </Shell>
   )

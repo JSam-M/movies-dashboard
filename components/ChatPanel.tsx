@@ -38,11 +38,12 @@ export default function ChatPanel({ onClose, initialMessage }: Props) {
   // The list, for the instant fallback answer and for linking titles in replies.
   const [movies, setMovies] = useState<Movie[]>([])
   const [seriesNames, setSeriesNames] = useState<string[]>([])
+  const [listReady, setListReady] = useState(false)
   useEffect(() => {
     fetch('/api/movies').then(r => r.json()).then(({ movies: m, series }) => {
       setMovies(m ?? [])
       setSeriesNames(Array.from(new Set(((series ?? []) as { name: string }[]).map(v => v.name))))
-    }).catch(() => {})
+    }).catch(() => {}).finally(() => setListReady(true))
   }, [])
   const links = useMemo(() => {
     const map = new Map<string, string>()
@@ -74,8 +75,9 @@ export default function ChatPanel({ onClose, initialMessage }: Props) {
   useEffect(() => { inputRef.current?.focus() }, [])
   useEffect(() => { track('chat_open') }, [])
   useEffect(() => {
-    if (initialMessage && messages.length === 1) send(initialMessage)
-  }, [initialMessage]) // eslint-disable-line react-hooks/exhaustive-deps
+    // Wait for the list, so the instant fallback answer has something to draw on.
+    if (initialMessage && listReady && messages.length === 1) send(initialMessage)
+  }, [initialMessage, listReady]) // eslint-disable-line react-hooks/exhaustive-deps
 
   const send = async (text?: string) => {
     const content = text || input.trim()

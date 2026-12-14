@@ -1,16 +1,19 @@
 // Wording for series viewings. Browser-safe (no fs).
 import type { SeriesViewing } from '@/lib/series'
-import { dayLabel } from '@/lib/format'
+import { monthLabel } from '@/lib/format'
 
 /** When it was watched, in words. */
 export function watchedLabel(v: Pick<SeriesViewing, 'started' | 'finished' | 'year'>): string {
+  // Months only: the site never shows the day.
   const { started: s, finished: f } = v
   if (s && f) {
-    if (s === f) return dayLabel(f)
-    return s.slice(0, 4) === f.slice(0, 4) ? `${dayLabel(s, { year: false })} to ${dayLabel(f)}` : `${dayLabel(s)} to ${dayLabel(f)}`
+    if (s.slice(0, 7) === f.slice(0, 7)) return monthLabel(f)
+    return s.slice(0, 4) === f.slice(0, 4)
+      ? `${monthLabel(s, { short: true, year: false })} to ${monthLabel(f, { short: true })}`
+      : `${monthLabel(s, { short: true })} to ${monthLabel(f, { short: true })}`
   }
-  if (s) return `Started ${dayLabel(s)}, still watching`
-  if (f) return `Finished ${dayLabel(f)}`
+  if (s) return `Started ${monthLabel(s)}, still watching`
+  if (f) return `Finished ${monthLabel(f)}`
   return v.year ? String(v.year) : 'Before June 2020'
 }
 

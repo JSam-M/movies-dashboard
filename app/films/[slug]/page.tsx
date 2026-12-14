@@ -4,8 +4,9 @@ import Shell from '@/components/Shell'
 import TitleHeader from '@/components/TitleHeader'
 import FilmPoster from '@/components/FilmPoster'
 import PosterGrid from '@/components/PosterGrid'
+import AskMore from '@/components/AskMore'
 import { getFilm, getFilms, getShows, postersEnabled, type Film } from '@/lib/catalog'
-import { dayLabel, listOf } from '@/lib/format'
+import { monthLabel, listOf } from '@/lib/format'
 
 export const dynamicParams = false
 export const generateStaticParams = () => getFilms().map(f => ({ slug: f.slug }))
@@ -13,6 +14,13 @@ export const generateStaticParams = () => getFilms().map(f => ({ slug: f.slug })
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const f = getFilm(params.slug)
   return f ? { title: `${f.name} (${f.releaseYear})`, description: f.overview.slice(0, 160) } : {}
+}
+
+/** Watch dates as months (newest first) with how many times in each. The day is never shown. */
+function byMonth(dates: string[]): [string, number][] {
+  const m = new Map<string, number>()
+  dates.forEach(d => m.set(d.slice(0, 7), (m.get(d.slice(0, 7)) ?? 0) + 1))
+  return [...m.entries()]
 }
 
 /** Films by the same director first, then the best-rated in the same language and genre. */
@@ -50,19 +58,8 @@ export default function FilmPage({ params }: { params: { slug: string } }) {
           ]}
           overview={f.overview}
           genres={listOf(f.genre)}
+          action={<AskMore title={f.name} />}
         />
-
-        <section aria-labelledby="watched-h" style={{ marginTop: 'var(--s-9)' }}>
-          <h2 id="watched-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>When I watched it</h2>
-          <ul className="ledger num measure" style={{ marginTop: 'var(--s-4)', borderTop: '1px solid var(--text)' }}>
-            {f.watched.map(d => <li key={d} style={{ padding: 'var(--s-3) 0' }}>{dayLabel(d, { long: true })}</li>)}
-            {unlogged > 0 && (
-              <li style={{ padding: 'var(--s-3) 0', color: 'var(--text-muted)' }}>
-                {unlogged === 1 ? 'Once more' : `${unlogged} more times`} before the log began
-              </li>
-            )}
-          </ul>
-        </section>
 
         {more.length > 0 && (
           <section aria-labelledby="more-h" style={{ marginTop: 'var(--s-9)' }}>
@@ -75,6 +72,20 @@ export default function FilmPage({ params }: { params: { slug: string } }) {
             </div>
           </section>
         )}
+        <section aria-labelledby="watched-h" style={{ marginTop: 'var(--s-9)' }}>
+          <h2 id="watched-h" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>When I watched it</h2>
+          <ul className="ledger num measure" style={{ marginTop: 'var(--s-4)', borderTop: '1px solid var(--text)' }}>
+            {byMonth(f.watched).map(([m, n]) => (
+              <li key={m} style={{ padding: 'var(--s-3) 0' }}>{monthLabel(m)}{n > 1 && <span style={{ color: 'var(--text-muted)' }}>, {n === 2 ? 'twice' : `${n} times`}</span>}</li>
+            ))}
+            {unlogged > 0 && (
+              <li style={{ padding: 'var(--s-3) 0', color: 'var(--text-muted)' }}>
+                {unlogged === 1 ? 'Once more' : `${unlogged} more times`} before the log began
+              </li>
+            )}
+          </ul>
+        </section>
+
       </article>
     </Shell>
   )

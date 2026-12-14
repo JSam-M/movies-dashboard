@@ -8,12 +8,12 @@ import MultiSelect from '@/components/MultiSelect'
 import Poster from '@/components/Poster'
 import TitleCard from '@/components/TitleCard'
 import { usePosters, useLazyPosters } from '@/lib/usePosters'
-import { dayLabel } from '@/lib/format'
+import { monthLabel } from '@/lib/format'
 
 type Sort = 'last' | 'rating' | 'year' | 'title' | 'times'
 const SORTS: { key: Sort; label: string }[] = [
-  { key: 'last', label: 'Last watched' },
   { key: 'rating', label: 'IMDb rating' },
+  { key: 'last', label: 'Recently watched' },
   { key: 'year', label: 'Release year' },
   { key: 'title', label: 'Title' },
   { key: 'times', label: 'Times watched' },
@@ -40,7 +40,7 @@ export default function Library({ kind, items, postersOn }: Props) {
   const languages = params.get('lang')?.split('|').filter(Boolean) ?? []
   const minRating = Number(params.get('rating')) || 0
   const watchedIn = Number(params.get('year')) || 0
-  const sort = (SORTS.some(s => s.key === params.get('sort')) ? params.get('sort') : 'last') as Sort
+  const sort = (SORTS.some(s => s.key === params.get('sort')) ? params.get('sort') : 'rating') as Sort
   const view = params.get('view') === 'list' ? 'list' : 'grid'
 
   // Typing updates the list at once; the address catches up after a pause.
@@ -51,7 +51,7 @@ export default function Library({ kind, items, postersOn }: Props) {
     const next = new URLSearchParams(params.toString())
     for (const [k, v] of Object.entries(patch)) {
       const val = Array.isArray(v) ? v.join('|') : v == null ? '' : String(v)
-      if (!val || val === '0' || (k === 'sort' && val === 'last') || (k === 'view' && val === 'grid')) next.delete(k)
+      if (!val || val === '0' || (k === 'sort' && val === 'rating') || (k === 'view' && val === 'grid')) next.delete(k)
       else next.set(k, val)
     }
     const qs = next.toString()
@@ -77,7 +77,7 @@ export default function Library({ kind, items, postersOn }: Props) {
       (!watchedIn || i.years.includes(watchedIn)))
     const by: Record<Sort, (a: LibItem, b: LibItem) => number> = {
       last: (a, b) => b.last.localeCompare(a.last) || b.rating - a.rating,
-      rating: (a, b) => b.rating - a.rating,
+      rating: (a, b) => b.rating - a.rating || b.times - a.times,
       year: (a, b) => b.year - a.year || a.title.localeCompare(b.title),
       title: (a, b) => a.title.localeCompare(b.title),
       times: (a, b) => b.times - a.times || b.rating - a.rating,
@@ -194,7 +194,7 @@ export default function Library({ kind, items, postersOn }: Props) {
                   </span>
                   <span className="hidden md:block truncate" style={{ color: 'var(--text-muted)' }}>{i.genres.slice(0, 2).join(', ')}</span>
                   <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{i.length}</span>
-                  <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{i.last ? dayLabel(i.last) : ''}</span>
+                  <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{i.last ? monthLabel(i.last, { short: true }) : ''}</span>
                 </Link>
               </li>
             ))}

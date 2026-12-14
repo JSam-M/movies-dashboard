@@ -1,14 +1,13 @@
 import { NextResponse } from 'next/server'
-import { getMovies, getUniqueMovies, getStats, ratingsUpdatedAt } from '@/lib/movies'
-import { postersEnabled } from '@/lib/tmdb'
-import { getSeriesForClient } from '@/lib/series'
+import { getUniqueMovies } from '@/lib/movies'
+import { getSeries } from '@/lib/series'
 
 export const dynamic = 'force-static'
 export const revalidate = 3600
 
+// For the chat: what's on the list, with no watch dates (the site never shows when anything was watched).
 export async function GET() {
-  const all     = getMovies()
-  const unique  = getUniqueMovies()
-  const stats   = getStats(unique, all)
-  return NextResponse.json({ movies: unique, allEntries: all, stats, posters: postersEnabled(), ratingsUpdated: ratingsUpdatedAt(), series: getSeriesForClient() })
+  const movies = getUniqueMovies().map(({ date: _date, location: _location, ...m }) => m) // eslint-disable-line @typescript-eslint/no-unused-vars
+  const series = Array.from(new Set(getSeries().viewings.map(v => v.name))).map(name => ({ name }))
+  return NextResponse.json({ movies, series })
 }
