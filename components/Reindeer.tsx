@@ -2,11 +2,11 @@
 
 import { useEffect, useRef, useState } from 'react'
 
-type Mode = 'still' | 'walk' | 'graze'
+type Mode = 'still' | 'walk' | 'look' | 'hop'
 
 /**
- * A reindeer in the page's ink that walks along the rule above Home's holiday shelf, now and then stopping to
- * lower its head, and turning at the ends. `moving` false (the visitor stopped the snow, or their device asks for
+ * A cheerful reindeer in the page's ink that walks along the rule above Home's holiday shelf, now and then
+ * stopping for a couple of little hops or to look up at the snow, and turning at the ends. `moving` false (the visitor stopped the snow, or their device asks for
  * less motion) leaves it standing. It only moves while on screen.
  */
 export default function Reindeer({ moving }: { moving: boolean }) {
@@ -42,8 +42,11 @@ export default function Reindeer({ moving }: { moving: boolean }) {
           x = Math.min(max, Math.max(0, x))
           dir = dir === 1 ? -1 : 1
           setFacing(dir)
-          set('graze', 1800)   // a moment at the end before turning back
-        } else if (t > nextStop) set('graze', 2500 + Math.random() * 2000)
+          set('look', 1800)   // looks up at the snow before heading back
+        } else if (t > nextStop) {
+          if (Math.random() < 0.5) set('hop', 1300)   // two little hops (see .reindeer-hop)
+          else set('look', 2500 + Math.random() * 1500)
+        }
         place()
       } else if (t > until) { set('walk', 0); nextStop = t + walkFor() }
       raf = visible ? requestAnimationFrame(tick) : 0
@@ -66,19 +69,21 @@ export default function Reindeer({ moving }: { moving: boolean }) {
             <g transform="translate(56 82)"><path className="leg leg-a" d="M0 0 L-4 20 L-1 41" /></g>
             <g transform="translate(103 80)"><path className="leg leg-b" d="M0 0 L1 21 L0 43" /></g>
             <path d="M38 60 C40 52 52 50 66 51 C82 52 96 50 106 47 C110 56 113 66 114 74 C113 78 112 81 110 82 C106 86 100 86 95 85 C85 86 70 86 60 85 C52 87 44 84 41 78 C36 72 35 66 38 60 Z" />
-            <path d="M38 60 C34 57 31 59 32 63 C35 63 37 62 38 61 Z" />
+            {/* tail up */}
+            <path d="M39 58 C35 52 31 50 29 52 C31 56 35 59 39 61 Z" />
             <g transform="translate(49 82)"><path className="leg leg-b" d="M0 0 L-4 20 L-1 41" /></g>
             <g transform="translate(97 80)"><path className="leg leg-a" d="M0 0 L1 21 L0 43" /></g>
-            {/* neck and head lower together when it grazes */}
+            {/* neck and head, held high; they tilt up together to look at the snow */}
             <g className="reindeer-neck">
-              <path d="M98 50 C108 44 115 38 120 31 L129 41 C125 50 120 62 114 74 C107 70 100 62 98 50 Z" />
-              <path d="M118 34 C120 29 126 26 131 28 L146 38 C149 40 149 44 146 45 L134 46 C130 47 127 48 125 50 C121 46 118 40 118 34 Z" />
-              <path d="M124 30 C119 26 114 27 112 31 C116 32 121 32 124 31 Z" />
+              <path d="M96 50 C108 42 114 34 118 26 L128 35 C125 44 120 54 112 66 C106 70 99 62 96 50 Z" />
+              <path d="M116 28 C118 22 124 19 130 21 L145 27 C149 29 149 33 145 35 L133 37 C129 38 126 40 124 42 C119 38 116 33 116 28 Z" />
+              <path d="M121 23 C118 16 113 12 109 12 C110 17 114 22 119 26 Z" />
               <g fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
-                <path d="M124 28 C120 18 114 10 104 6 M116 15 C111 14 106 16 102 19 M110 9 C109 4 111 1 114 0" />
-                <path d="M128 27 C130 18 136 11 144 8 M134 16 C138 13 140 9 140 4 M139 11 C143 11 147 13 150 16 M129 24 C133 24 136 26 138 30" />
+                <path d="M123 21 C119 11 113 4 103 0 M115 8 C110 7 105 9 101 12 M109 3 C108 -2 110 -5 113 -6" />
+                <path d="M127 20 C129 11 135 4 143 1 M133 9 C137 6 139 2 139 -3 M138 4 C142 4 146 6 149 9 M128 17 C132 17 135 19 137 23" />
               </g>
-              <circle cx="133" cy="33" r="1.3" fill="var(--bg)" />
+              {/* a smiling, closed eye */}
+              <path d="M128 26.5 C129.5 24.5 132.5 24.5 134 26.5" fill="none" stroke="var(--bg)" strokeWidth="1.4" strokeLinecap="round" />
             </g>
           </g>
         </svg>

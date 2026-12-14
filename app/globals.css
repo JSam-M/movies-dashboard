@@ -297,13 +297,20 @@ button:disabled { cursor: not-allowed; }
 @media (min-width: 768px) { .holiday-row > li { flex-basis: 160px; } }
 .holiday-title { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
-/* Home's holiday reindeer (components/Reindeer.tsx): legs swing in pairs while it walks; the neck lowers to graze. */
-.reindeer .leg { fill: none; stroke: currentColor; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; transform-box: view-box; transform-origin: 0 0; }
-.reindeer .reindeer-neck { transform-box: view-box; transform-origin: 104px 52px; transition: transform 0.9s var(--ease); }
+/* Home's holiday reindeer (components/Reindeer.tsx): legs swing in pairs while it walks; it hops, and looks up at the snow. */
+.reindeer .leg { fill: none; stroke: currentColor; stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; transform-box: view-box; transform-origin: 0 0; transition: transform 0.3s var(--ease); }
+.reindeer .reindeer-neck { transform-box: view-box; transform-origin: 104px 52px; transition: transform 0.7s var(--ease); }
+.reindeer .reindeer-body { transform-box: view-box; }
 .reindeer-walk .leg-a { animation: reindeer-step 0.9s ease-in-out infinite; }
 .reindeer-walk .leg-b { animation: reindeer-step 0.9s ease-in-out -0.45s infinite; }
 .reindeer-walk .reindeer-body { animation: reindeer-bob 0.45s ease-in-out infinite; }
-.reindeer-graze .reindeer-neck { transform: rotate(38deg); }
+.reindeer-look .reindeer-neck { transform: rotate(-14deg); }
+.reindeer-hop .reindeer-body { animation: reindeer-hop 0.6s ease-in-out 2; }
+.reindeer-hop .leg-a { animation: reindeer-tuck-a 0.6s ease-in-out 2; }
+.reindeer-hop .leg-b { animation: reindeer-tuck-b 0.6s ease-in-out 2; }
 @keyframes reindeer-step { 0%, 100% { transform: rotate(16deg); } 50% { transform: rotate(-16deg); } }
-@keyframes reindeer-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.2px); } }
+@keyframes reindeer-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.5px); } }
+@keyframes reindeer-hop { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-14px); } }
+@keyframes reindeer-tuck-a { 0%, 100% { transform: rotate(0); } 45% { transform: rotate(-22deg); } }
+@keyframes reindeer-tuck-b { 0%, 100% { transform: rotate(0); } 45% { transform: rotate(18deg); } }
 @media (prefers-reduced-motion: reduce) { .reindeer * { animation: none !important; transition: none !important; } }
