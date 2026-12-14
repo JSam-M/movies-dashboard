@@ -107,6 +107,17 @@ export function getMovies(): Movie[] {
     }
   }
 
+  // One film logged under two names ("Care of Kancharapalem" and "C/o Kancharapalem") is one film:
+  // rows that matched the same TMDB entry all take the most recently logged name (the CSV is newest first).
+  const canonical = new Map<string, { name: string; releaseYear: number }>()
+  for (const m of cachedMovies) {
+    if (!m.tmdbId) continue
+    const key = `${m.tmdbType ?? 'movie'}:${m.tmdbId}`
+    const first = canonical.get(key)
+    if (!first) canonical.set(key, { name: m.name, releaseYear: m.releaseYear })
+    else { m.name = first.name; m.releaseYear = first.releaseYear }
+  }
+
   return cachedMovies
 }
 
