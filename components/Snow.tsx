@@ -4,12 +4,14 @@ import { useEffect, useRef } from 'react'
 import { useHolidaySeason, useSnow } from '@/lib/holidaySeason'
 
 interface Flake { x: number; y: number; r: number; speed: number; sway: number; phase: number; alpha: number
-  /** About one in eight is a sparkle in a muted red or green that twinkles; the rest are ink dots. */
-  sparkle: 'red' | 'green' | null; twinkle: number; spin: number }
+  /** About one in eight is a red or green sparkle; the rest are white flakes. Any of them can glint. */
+  sparkle: 'red' | 'green' | null; twinkle: number; spin: number
+  /** Frames into a quick glint (0 when not glinting). */
+  flash: number }
 
 /**
- * A light snowfall, with the odd twinkling red or green sparkle, behind the whole page (December to early January only). Flakes are drawn in the
- * page's own ink, faintly, so it stays ink and paper in both themes. Off for reduced motion, or by the visitor.
+ * A light white snowfall that sparkles, with red and green glitter, behind the whole page (December to early January only).
+ * Off for reduced motion, or by the visitor.
  */
 export default function Snow() {
   const season = useHolidaySeason()
@@ -29,7 +31,7 @@ export default function Snow() {
       speed: 0.25 + Math.random() * 0.6, sway: 0.3 + Math.random() * 0.7, phase: Math.random() * Math.PI * 2,
       alpha: 0.55 + Math.random() * 0.35,
       sparkle: Math.random() < 0.13 ? (Math.random() < 0.5 ? 'red' : 'green') : null,
-      twinkle: Math.random() * Math.PI * 2, spin: Math.random() * Math.PI,
+      twinkle: Math.random() * Math.PI * 2, spin: Math.random() * Math.PI, flash: 0,
     })
     const rgb = (token: string, fallback: string) => {
       const hex = getComputedStyle(document.documentElement).getPropertyValue(token).trim().match(/^#([0-9a-f]{6})$/i)
@@ -40,11 +42,11 @@ export default function Snow() {
     // Re-read now and then, so a switch between light and dark is picked up.
     const readInk = () => { ink = rgb('--text', ink); red = rgb('--holiday-red', red); green = rgb('--holiday-green', green) }
     // A four-pointed sparkle: long thin points, small waist.
-    const star = (x: number, y: number, size: number, turn: number) => {
+    const star = (x: number, y: number, size: number, turn: number, waist = 0.28) => {
       ctx.beginPath()
       for (let i = 0; i < 8; i++) {
         const a = turn + (i * Math.PI) / 4
-        const r = i % 2 === 0 ? size : size * 0.28
+        const r = i % 2 === 0 ? size : size * waist
         ctx.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r)
       }
       ctx.closePath()
@@ -57,42 +59,55 @@ export default function Snow() {
       const count = Math.min(90, Math.round((w * h) / 9000))
       flakes = Array.from({ length: count }, () => make())
     }
+    // A glint is a quick flash: about a quarter of a second, a few at a time across the page.
+    const FLASH = 16
+    const glint = (f: Flake) => {
+      if (f.flash === 0 && Math.random() < 0.004) f.flash = 1
+      if (f.flash === 0) return 0
+      const e = Math.sin((Math.PI * f.flash) / FLASH)
+      f.flash = f.flash >= FLASH ? 0 : f.flash + 1
+      return e
+    }
+    // An eight-pointed twinkle: long thin rays, with shorter ones between.
+    const twinkleStar = (x: number, y: number, size: number, turn: number) => {
+      star(x, y, size, turn, 0.12); ctx.fill()
+      star(x, y, size * 0.5, turn + Math.PI / 4, 0.2); ctx.fill()
+    }
     const draw = () => {
       if (frame++ % 60 === 0) readInk()
       ctx.clearRect(0, 0, w, h)
       const dark = document.documentElement.classList.contains('dark')
-      // White snow: on the pale light theme a faint ink shadow lets white flakes read as white.
-      ctx.shadowColor = dark ? 'rgba(255, 255, 255, 0.5)' : `rgba(${ink}, 0.6)`
-      ctx.shadowBlur = dark ? 4 : 5
       for (const f of flakes) {
         f.y += f.speed
         f.phase += 0.01
         f.x += Math.sin(f.phase) * f.sway * 0.3
-        f.twinkle += f.sparkle ? 0.035 : 0.025
+        f.twinkle += 0.09
         if (f.y > h + 5) Object.assign(f, make(true))
-        if (f.sparkle) continue
-        const shine = Math.max(0, Math.sin(f.twinkle)) ** 4 // mostly soft, now and then a bright peak
+        const e = glint(f)
+        if (f.sparkle) {
+          // Red and green glitter: pulses quickly, with a glow of its own colour, and flares on a glint.
+          const c = f.sparkle === 'red' ? red : green
+          const pulse = 0.35 + 0.65 * Math.max(0, Math.sin(f.twinkle)) ** 2
+          ctx.shadowColor = `rgba(${c}, 0.9)`
+          ctx.shadowBlur = 6 + 8 * Math.max(pulse, e)
+          ctx.fillStyle = `rgba(${c}, ${0.6 + 0.4 * Math.max(pulse, e)})`
+          if (e > 0) twinkleStar(f.x, f.y, (f.r + 5) * (1 + 1.2 * e), f.spin)
+          else { star(f.x, f.y, (f.r + 4) * (0.75 + 0.45 * pulse), f.spin); ctx.fill() }
+          continue
+        }
+        // White snow: on the pale light theme a faint ink shadow lets white flakes read as white.
+        ctx.shadowColor = dark ? 'rgba(255, 255, 255, 0.6)' : `rgba(${ink}, 0.6)`
+        ctx.shadowBlur = dark ? 4 + 10 * e : 5
         ctx.beginPath()
         ctx.arc(f.x, f.y, dark ? f.r : f.r + 0.6, 0, Math.PI * 2)
-        ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, f.alpha + 0.4 * shine)})`
+        ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, f.alpha + 0.4 * e)})`
         ctx.fill()
-        // A glint: as a flake peaks it catches the light as a small white star.
-        if (shine > 0.55) {
-          star(f.x, f.y, (f.r + 3.5) * shine, f.spin + f.phase)
-          ctx.fillStyle = `rgba(255, 255, 255, ${shine})`
-          ctx.fill()
+        if (e > 0) {
+          // On the light theme a tight ink edge keeps the white flash visible against the paper.
+          if (!dark) { ctx.shadowColor = `rgba(${ink}, ${0.75 * e})`; ctx.shadowBlur = 2 }
+          ctx.fillStyle = `rgba(255, 255, 255, ${e})`
+          twinkleStar(f.x, f.y, (f.r + 8) * e, f.spin)
         }
-      }
-      // Red and green glitter, each with a glow of its own colour.
-      ctx.shadowBlur = 8
-      for (const f of flakes) {
-        if (!f.sparkle) continue
-        const glow = 0.3 + 0.7 * Math.max(0, Math.sin(f.twinkle)) ** 2
-        const c = f.sparkle === 'red' ? red : green
-        ctx.shadowColor = `rgba(${c}, ${0.8 * glow})`
-        star(f.x, f.y, (f.r + 4) * (0.8 + 0.5 * glow), f.spin)
-        ctx.fillStyle = `rgba(${c}, ${0.55 + 0.45 * glow})`
-        ctx.fill()
       }
       ctx.shadowBlur = 0
       raf = requestAnimationFrame(draw)
