@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
 import './globals.css'
+import ChatProvider from '@/components/ChatProvider'
 
 // Bodoni: the didone of film title cards and repertory posters.
 // Libre Franklin: Franklin Gothic, the face newspapers set cinema listings in.
@@ -47,7 +48,8 @@ export const viewport: Viewport = {
   ],
 }
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+// `modal` is the pop-up slot (app/@modal): a film or series opened from a list shows there, over the page.
+export default function RootLayout({ children, modal }: { children: React.ReactNode; modal: React.ReactNode }) {
   return (
     <html lang="en" className={`${display.variable} ${text.variable}`} style={{ touchAction: 'manipulation' }} suppressHydrationWarning>
       <body>
@@ -60,7 +62,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             } catch(e){}
           })();
         `}} />
-        {children}
+        <ChatProvider>
+          {children}
+          {modal}
+        </ChatProvider>
       </body>
     </html>
   )

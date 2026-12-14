@@ -1,17 +1,16 @@
 'use client'
 
-import { createContext, useContext, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { track } from '@/lib/track'
 import SiteNav, { type NavKey } from '@/components/SiteNav'
 import SiteFooter from '@/components/SiteFooter'
 import AboutModal from '@/components/AboutModal'
-import ChatPanel from '@/components/ChatPanel'
+import { useAsk, useChatOpen } from '@/components/ChatProvider'
 import ScrollJump from '@/components/ScrollJump'
 
-/** Lets a page open the chat with a question already asked. */
-const AskContext = createContext<(question?: string) => void>(() => {})
-export const useAsk = () => useContext(AskContext)
+/** Pages import useAsk from here or from ChatProvider. */
+export { useAsk }
 
 interface Props {
   current?: NavKey
@@ -25,14 +24,12 @@ interface Props {
 /** Every page's frame: the nav, the footer, About, and the one way into the chat. */
 export default function Shell({ current, footerNote, children, askInPage = false }: Props) {
   const [aboutOpen, setAboutOpen] = useState(false)
-  const [chatOpen, setChatOpen] = useState(false)
-  const [question, setQuestion] = useState('')
-  const ask = (q = '') => { setQuestion(q); setChatOpen(true) }
+  const ask = useAsk()
+  const chatOpen = useChatOpen()
   const pathname = usePathname()
   useEffect(() => { track('page_view', pathname) }, [pathname])
 
   return (
-    <AskContext.Provider value={ask}>
     <div className="min-h-screen flex flex-col">
       <SiteNav current={current} />
       <main className="flex-1">{children}</main>
@@ -48,9 +45,7 @@ export default function Shell({ current, footerNote, children, askInPage = false
         </button>
       )}
       <ScrollJump />
-      {chatOpen && <ChatPanel initialMessage={question} onClose={() => { setChatOpen(false); setQuestion('') }} />}
       {aboutOpen && <AboutModal onClose={() => setAboutOpen(false)} />}
     </div>
-    </AskContext.Provider>
   )
 }

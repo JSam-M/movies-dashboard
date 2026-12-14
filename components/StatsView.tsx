@@ -2,7 +2,8 @@
 
 import { useMemo } from 'react'
 import Link from 'next/link'
-import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import { useRouter } from 'next/navigation'
+import { usePageParams } from '@/lib/usePageParams'
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts'
 import type { FilmView, SeriesView } from '@/lib/catalog'
 import { Section, Panel, RankBars, MARK, AXIS, tt } from '@/components/Report'
@@ -93,8 +94,7 @@ function perPeriod(dates: (string | null)[], year: number | null, years: number[
 
 export default function StatsView({ filmViews, seriesViews, ratingsUpdated }: Props) {
   const router = useRouter()
-  const pathname = usePathname()
-  const params = useSearchParams()
+  const { pathname, params } = usePageParams()
 
   const years = useMemo(() => [...new Set([
     ...filmViews.map(v => +v.date.slice(0, 4)),

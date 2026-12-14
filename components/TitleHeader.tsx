@@ -1,7 +1,8 @@
 import Link from 'next/link'
 
 interface Props {
-  back: { href: string; label: string }
+  /** Left out in the pop-up, which has its own close button. */
+  back?: { href: string; label: string }
   poster: React.ReactNode
   title: string
   facts: React.ReactNode
@@ -15,10 +16,10 @@ interface Props {
 export default function TitleHeader({ back, poster, title, facts, figures, overview, genres, action }: Props) {
   return (
     <>
-      <p><Link href={back.href} className="link" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>
+      {back && <p><Link href={back.href} className="link" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>
         <span aria-hidden="true" style={{ marginRight: 6 }}>←</span>{back.label}
-      </Link></p>
-      <div className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-10 gap-y-6" style={{ marginTop: 'var(--s-4)' }}>
+      </Link></p>}
+      <div className="grid grid-cols-1 sm:grid-cols-[auto_1fr] gap-x-10 gap-y-6" style={{ marginTop: back ? 'var(--s-4)' : 0 }}>
         <div style={{ width: 'clamp(140px, 42vw, 220px)' }}>{poster}</div>
         <div className="min-w-0">
           <h1 className="font-display" style={{ fontSize: 'clamp(2.5rem, 6vw, 4.5rem)', lineHeight: 1.02 }}>{title}</h1>

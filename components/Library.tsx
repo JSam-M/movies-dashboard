@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
-import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import { useRouter } from 'next/navigation'
+import { usePageParams } from '@/lib/usePageParams'
 import type { LibItem } from '@/lib/catalog'
 import MultiSelect from '@/components/MultiSelect'
 import Poster from '@/components/Poster'
@@ -30,8 +31,7 @@ interface Props {
 /** The Films and Series pages: one layout, one set of controls, kept in the address so Back returns to the same view. */
 export default function Library({ kind, items, postersOn }: Props) {
   const router = useRouter()
-  const pathname = usePathname()
-  const params = useSearchParams()
+  const { pathname, params } = usePageParams()
   const noun = kind === 'film' ? 'films' : 'series'
   const base = kind === 'film' ? '/films' : '/series'
 

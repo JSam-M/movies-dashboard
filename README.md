@@ -167,7 +167,9 @@ The same page for both (`components/Library.tsx`): search, genre, language, IMDb
 
 ### `/films/<slug>` and `/series/<slug>`
 
-A page per title, built at deploy time: poster, details, IMDb rating, synopsis, every logged watch (series: season by season), and more like it from the list. Film slugs carry the release year (`/films/premam-2015`); the same film logged under two spellings shares one page.
+A page per title, built at deploy time: poster, details, IMDb rating, synopsis, the month of every logged watch (series: season by season), and more like it from the list. Film slugs carry the release year (`/films/premam-2015`); the same film logged under two spellings shares one page.
+
+Clicking a title anywhere on the site opens it as a pop-up over the current page, at the same address, so it can be shared or bookmarked; Back, Escape or a click outside closes it and leaves the list as it was. Opening that address directly shows the full page. Both come from `components/FilmDetail.tsx` and `components/SeriesDetail.tsx` (pop-up routes in `app/@modal`).
 
 ### `/stats`
 

@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { useAsk } from '@/components/Shell'
+import { useAsk } from '@/components/ChatProvider'
 
 const STARTERS = [
   'Something feel-good for tonight',
