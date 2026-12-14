@@ -1,6 +1,8 @@
 // The site's one view of the data: every film and every series as a title with its viewings.
 // Server-only (reads the CSVs through lib/movies and lib/series). Pages pass slim pieces to the browser.
 
+import fs from 'fs'
+import path from 'path'
 import { getMovies, getUniqueMovies, ratingsUpdatedAt } from '@/lib/movies'
 import { getSeries } from '@/lib/series'
 import { postersEnabled } from '@/lib/tmdb'
@@ -28,6 +30,8 @@ export interface Film {
   posterKey: string
   /** The TMDB entry the ratings job matched, for where-to-watch. */
   tmdb: TmdbRef | null
+  /** On Home's December holiday shelf: TMDB's Christmas keywords, or data/holiday-films.json. */
+  holiday: boolean
 }
 
 export interface TmdbRef { id: number; type: 'movie' | 'tv' }
@@ -92,8 +96,22 @@ export interface LibItem {
 let films: Film[] | null = null
 let shows: Show[] | null = null
 
+/** data/holiday-films.json: films added to or taken off the holiday shelf by hand ("Name|Release year"). */
+function readHolidayList() {
+  try {
+    const raw = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'holiday-films.json'), 'utf8'))
+    return { add: new Set<string>(raw.add ?? []), remove: new Set<string>(raw.remove ?? []) }
+  } catch { return { add: new Set<string>(), remove: new Set<string>() } }
+}
+
+/** Films for Home's "For the holidays" shelf, best rated first. */
+export function getHolidayFilms(): Film[] {
+  return getFilms().filter(f => f.holiday).sort((a, b) => b.rating - a.rating)
+}
+
 export function getFilms(): Film[] {
   if (films) return films
+  const holidayList = readHolidayList()
   const entries = getMovies()
   const dates = new Map<string, string[]>()
   for (const e of entries) {
@@ -112,6 +130,7 @@ export function getFilms(): Film[] {
       rating: m.tmdbRating, times: Math.max(m.timesWatched, watched.length, 1),
       overview: m.overview, watched, posterKey: key,
       tmdb: m.tmdbId ? { id: m.tmdbId, type: m.tmdbType ?? 'movie' } : null,
+      holiday: holidayList.remove.has(key) ? false : !!m.holiday || holidayList.add.has(key),
     }
   })
   // The same film logged under two spellings ("American Beauty" and "American Beauty ") is one title.
@@ -122,6 +141,7 @@ export function getFilms(): Film[] {
     prev.watched = [...new Set([...prev.watched, ...f.watched])].sort().reverse()
     prev.times = Math.max(prev.times, f.times, prev.watched.length)
     prev.tmdb ??= f.tmdb
+    prev.holiday ||= f.holiday
   }
   films = [...bySlug.values()]
   return films

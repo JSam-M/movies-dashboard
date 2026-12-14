@@ -20,6 +20,8 @@ export interface Movie {
   ratingSource: 'imdb' | 'tmdb'
   /** The film's TMDB id when the ratings job has matched it; posters use it. */
   tmdbId?: number
+  /** TMDB tags it with Christmas keywords (for Home's December shelf). */
+  holiday?: boolean
   /** 'tv' when that TMDB entry is a series (an anthology IMDb lists as one). */
   tmdbType?: 'movie' | 'tv'
   releaseYear: number
@@ -41,7 +43,7 @@ interface OmdbDetails { overview?: string; genre?: string; director?: string; ru
 interface RatingMeta { year?: number; overview?: string; genre?: string; director?: string; runtime?: number }
 interface RatingsFile {
   updatedAt?: string
-  films?: Record<string, { tmdbId?: number | null; tmdbType?: 'movie' | 'tv'; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta; omdb?: OmdbDetails }>
+  films?: Record<string, { tmdbId?: number | null; tmdbType?: 'movie' | 'tv'; imdb?: number | null; tmdb?: number | null; votes?: number | null; meta?: RatingMeta; omdb?: OmdbDetails; holiday?: boolean }>
 }
 let cachedRatings: RatingsFile | null = null
 
@@ -99,6 +101,7 @@ export function getMovies(): Movie[] {
     if (r.imdb && r.imdb > 0) { m.tmdbRating = r.imdb; m.ratingSource = 'imdb' }
     else if (r.tmdb && r.tmdb > 0) m.tmdbRating = r.tmdb
     if (r.tmdbId) { m.tmdbId = r.tmdbId; m.tmdbType = r.tmdbType ?? 'movie' }
+    if (r.holiday) m.holiday = true
     // A pinned film (data/imdb-ids.json) brings its own facts, replacing the CSV's wrong match.
     const meta = r.meta
     if (meta) {

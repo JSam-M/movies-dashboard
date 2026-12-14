@@ -1,0 +1,15 @@
+{
+ "_note": "Films for Home's 'For the holidays' shelf (1 December to 6 January), as 'Name|Release year' exactly as in ratings.json. The ratings updater also finds films TMDB tags with Christmas keywords; 'add' puts others on the shelf (winter watches too), 'remove' takes a film off it.",
+ "add": [
+  "Love Actually|2003",
+  "The Holiday|2006",
+  "Last Christmas|2019",
+  "Arthur Christmas|2011",
+  "Klaus|2019",
+  "The Holdovers|2023",
+  "The Baltimorons|2025",
+  "While You Were Sleeping|1995",
+  "Little Women|2019"
+ ],
+ "remove": []
+}

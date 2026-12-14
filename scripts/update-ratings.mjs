@@ -216,6 +216,27 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: CONCURRENCY }, worker))
 
+// Holiday films for Home's December shelf: TMDB's keywords, checked once per film (they don't change).
+// data/holiday-films.json adds or removes films by hand. Uses TMDB only, so OMDb's daily limit doesn't matter.
+const HOLIDAY = /christmas|santa claus|holiday season|hanukkah|xmas/i
+const unchecked = Object.entries(next).filter(([k, e]) => {
+  if (!e.tmdbId) return false
+  const was = previous[k]
+  if (typeof was?.holiday === 'boolean' && was.tmdbId === e.tmdbId) { e.holiday = was.holiday; return false }
+  return true
+})
+async function holidayWorker() {
+  while (unchecked.length) {
+    const [k, e] = unchecked.shift()
+    try {
+      const kw = await tmdb(`/${e.tmdbType ?? 'movie'}/${e.tmdbId}/keywords`)
+      e.holiday = (kw.keywords ?? kw.results ?? []).some(x => HOLIDAY.test(x.name))
+    } catch (err) { console.warn(`  ${k}: keywords: ${err.message}`) }
+  }
+}
+await Promise.all(Array.from({ length: CONCURRENCY }, holidayWorker))
+console.log(`Holiday films (TMDB keywords): ${Object.values(next).filter(e => e.holiday).length}`)
+
 console.log(
   `${films.size} films: ${tally.rated} rated on IMDb (${tally.changed} new or changed), ` +
   `${tally.noImdbRating} on IMDb without a rating yet, ${tally.notFound} not found on IMDb, ${Object.keys(pins).length} pinned, ` +

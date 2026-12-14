@@ -286,3 +286,8 @@ button:disabled { cursor: not-allowed; }
 .provider-link span { text-decoration: underline; text-decoration-color: var(--text-muted); text-underline-offset: 3px; }
 .provider-link:hover span { text-decoration-color: currentColor; }
 .provider-link:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; border-radius: var(--r-s); }
+
+/* Home's holiday shelf: every film in one row on wide screens (up to nine). */
+.holiday-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 640px)  { .holiday-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .holiday-grid { grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); } }

@@ -4,7 +4,9 @@ import AskBox from '@/components/AskBox'
 import RecentStrip from '@/components/RecentStrip'
 import TodaysPicks, { type Pick } from '@/components/TodaysPicks'
 import TitleRows from '@/components/TitleRows'
-import { getFilms, getShows, getRecent, getShelves, postersEnabled, type LibItem, type Film, type Show } from '@/lib/catalog'
+import HolidayShelf from '@/components/HolidayShelf'
+import Snow from '@/components/Snow'
+import { getFilms, getHolidayFilms, getShows, getRecent, getShelves, postersEnabled, type LibItem, type Film, type Show } from '@/lib/catalog'
 import { listOf } from '@/lib/format'
 import { airedLabel } from '@/lib/seriesFormat'
 
@@ -29,6 +31,7 @@ export default function Home() {
   const shelf = (id: string) => shelves.find(s => s.id === id)
   const columns = ['again', 'series', 'short'].map(shelf).filter(Boolean) as NonNullable<ReturnType<typeof shelf>>[]
   const languages = shelves.filter(s => s.id.startsWith('lang-'))
+  const holiday = getHolidayFilms().map(f => ({ href: href(f), title: f.name, sub: [f.releaseYear || '', f.rating > 0 ? `IMDb ${f.rating.toFixed(1)}` : ''].filter(Boolean).join(', '), posterKey: f.posterKey }))
 
   const pool: Pick[] = [
     ...films.filter(f => f.rating >= 7.5 && f.overview).map(f => ({
@@ -44,7 +47,9 @@ export default function Home() {
   return (
     <Shell askInPage footerNote={`${films.length} films and ${shows.length} series logged since 2019.`}>
       {/* HERO */}
-      <section className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)', paddingBottom: 'var(--s-8)' }}>
+      <section className="relative">
+      <Snow />
+      <div className="relative max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)', paddingBottom: 'var(--s-8)' }}>
         <h1 className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
           A life on <em>screen</em>
         </h1>
@@ -56,7 +61,11 @@ export default function Home() {
           <RecentStrip postersOn={postersOn} className="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:self-end" style={{ marginTop: 'var(--s-7)' }}
             items={recent.map(r => ({ href: href(r.item), title: r.item.title, poster: r.item.poster, posterKey: r.item.posterKey }))} />
         </div>
+      </div>
       </section>
+
+      {/* DECEMBER TO 6 JANUARY ONLY */}
+      <HolidayShelf items={holiday} postersOn={postersOn} />
 
       {/* TODAY'S PICKS */}
       <section aria-labelledby="picks-heading" style={{ background: 'var(--surface)' }}>
