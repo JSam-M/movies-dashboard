@@ -12,7 +12,8 @@
     "genre": "Drama, Family",
     "director": "Rojin Thomas",
     "runtime": 158
-   }
+   },
+   "holiday": false
   },
   "#SkyKing|2026": {
    "tmdbId": 1616400,
@@ -25,7 +26,8 @@
     "genre": "Documentary, Thriller",
     "director": "Patricia E. Gillespie",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "1 Mile to You|2017": {
    "tmdbId": 342472,
@@ -38,7 +40,8 @@
     "genre": "Drama, Romance, Sport",
     "director": "Leif Tilden",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "1/1|2018": {
    "tmdbId": 413576,
@@ -51,7 +54,8 @@
     "genre": "Drama",
     "director": "Jeremy Phillips",
     "runtime": 85
-   }
+   },
+   "holiday": false
   },
   "10 Things I Hate About You|1999": {
    "tmdbId": 4951,
@@ -64,7 +68,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Gil Junger",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "100|2021": {
    "tmdbId": 534963,
@@ -86,7 +91,8 @@
     "genre": "Action",
     "director": "Sam Anton",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "12 Angry Men|1957": {
    "tmdbId": 389,
@@ -99,7 +105,8 @@
     "genre": "Crime, Drama",
     "director": "Sidney Lumet",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "120 Bahadur|2025": {
    "tmdbId": 1351923,
@@ -112,7 +119,8 @@
     "genre": "Action, Drama, History",
     "director": "Razneesh Ghai",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "12th Fail|2023": {
    "tmdbId": 1163258,
@@ -125,7 +133,8 @@
     "genre": "Biography, Drama",
     "director": "Vidhu Vinod Chopra",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "13 Going on 30|2004": {
    "tmdbId": 10096,
@@ -138,7 +147,8 @@
     "genre": "Comedy, Fantasy, Romance",
     "director": "Gary Winick",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "1917|2019": {
    "tmdbId": 530915,
@@ -151,7 +161,8 @@
     "genre": "Drama, War",
     "director": "Sam Mendes",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "2001: A Space Odyssey|1968": {
    "tmdbId": 62,
@@ -164,7 +175,8 @@
     "genre": "Adventure, Sci-Fi",
     "director": "Stanley Kubrick",
     "runtime": 149
-   }
+   },
+   "holiday": false
   },
   "28 Days Later|2002": {
    "tmdbId": 170,
@@ -177,7 +189,8 @@
     "genre": "Drama, Horror, Sci-Fi",
     "director": "Danny Boyle",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "28 Weeks Later|2007": {
    "tmdbId": 1562,
@@ -190,7 +203,8 @@
     "genre": "Horror, Sci-Fi",
     "director": "Juan Carlos Fresnadillo",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "28 Years Later|2025": {
    "tmdbId": 1100988,
@@ -203,7 +217,8 @@
     "genre": "Horror, Sci-Fi, Thriller",
     "director": "Danny Boyle",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "3 Idiots|2009": {
    "tmdbId": 20453,
@@ -216,7 +231,8 @@
     "genre": "Comedy, Drama",
     "director": "Rajkumar Hirani",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "3-Iron|2004": {
    "tmdbId": 1280,
@@ -229,7 +245,8 @@
     "genre": "Crime, Drama, Romance",
     "director": "Kim Ki-duk",
     "runtime": 88
-   }
+   },
+   "holiday": false
   },
   "50/50|2011": {
    "tmdbId": 40807,
@@ -242,7 +259,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Jonathan Levine",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "500 Days of Summer|2009": {
    "tmdbId": 19913,
@@ -255,7 +273,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Marc Webb",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "500 Miles|2026": {
    "tmdbId": 1242876,
@@ -267,7 +286,8 @@
     "overview": "Two brothers run away from home in England to reach their estranged grandfather on Ireland's west coast.",
     "genre": "Drama",
     "director": "Morgan Matthews"
-   }
+   },
+   "holiday": false
   },
   "6 Underground|2019": {
    "tmdbId": 509967,
@@ -280,7 +300,8 @@
     "genre": "Action, Thriller",
     "director": "Michael Bay",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "777 Charlie|2022": {
    "tmdbId": 634120,
@@ -293,7 +314,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Kiranraj K",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "8 Mile|2002": {
    "tmdbId": 65,
@@ -306,7 +328,8 @@
     "genre": "Drama, Music",
     "director": "Curtis Hanson",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "8 Thottakkal|2017": {
    "tmdbId": 450496,
@@ -319,7 +342,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Sri Ganesh, Sundaramurthy Ks, T Siva",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "A Beautiful Mind|2001": {
    "tmdbId": 453,
@@ -332,7 +356,8 @@
     "genre": "Biography, Drama, Mystery",
     "director": "Ron Howard",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "A Deadly American Marriage|2025": {
    "tmdbId": 1466938,
@@ -345,7 +370,8 @@
     "genre": "Documentary, Crime",
     "director": "Jessica Burgess, Jenny Popplewell",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "A Good Person|2023": {
    "tmdbId": 800787,
@@ -358,7 +384,8 @@
     "genre": "Drama",
     "director": "Zach Braff",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "A House of Dynamite|2025": {
    "tmdbId": 1290159,
@@ -371,7 +398,8 @@
     "genre": "Drama, Thriller",
     "director": "Kathryn Bigelow",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "A Little Prayer|2025": {
    "tmdbId": 1043766,
@@ -384,7 +412,8 @@
     "genre": "Drama",
     "director": "Angus MacLachlan",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "A Man Called Otto|2022": {
    "tmdbId": 937278,
@@ -397,7 +426,8 @@
     "genre": "Comedy, Drama",
     "director": "Marc Forster",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "A Quiet Place Part II|2021": {
    "tmdbId": 520763,
@@ -410,7 +440,8 @@
     "genre": "Drama, Horror, Sci-Fi",
     "director": "John Krasinski",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "A Quiet Place: Day One|2024": {
    "tmdbId": 762441,
@@ -423,7 +454,8 @@
     "genre": "Drama, Horror, Sci-Fi",
     "director": "Michael Sarnoski",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "A Silent Voice|2016": {
    "tmdbId": 378064,
@@ -436,7 +468,8 @@
     "genre": "Animation, Drama",
     "director": "Naoko Yamada",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "A Toxic Love Story|2026": {
    "tmdbId": 1723460,
@@ -449,7 +482,8 @@
     "genre": "Documentary, Crime",
     "director": "Alexandra Lacey",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "A Wednesday|2008": {
    "tmdbId": 19703,
@@ -462,7 +496,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Neeraj Pandey",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "AI Rising|2018": {
    "tmdbId": 505914,
@@ -475,7 +510,8 @@
     "genre": "Drama, Romance, Sci-Fi",
     "director": "Lazar Bodroza",
     "runtime": 85
-   }
+   },
+   "holiday": false
   },
   "AK vs AK|2020": {
    "tmdbId": 735919,
@@ -488,7 +524,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Vikramaditya Motwane",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Aanandam|2016": {
    "tmdbId": 422603,
@@ -501,7 +538,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Ganesh Raj",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Aandavan Kattalai|2016": {
    "tmdbId": 410432,
@@ -514,7 +552,8 @@
     "genre": "Drama",
     "director": "M. Manikandan",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Aaranya Kaandam |2011": {
    "tmdbId": 119123,
@@ -527,7 +566,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Thiagarajan Kumararaja",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "Aaromaley|2025": {
    "tmdbId": 1489510,
@@ -537,7 +577,8 @@
    "tmdb": 6.778,
    "omdb": {
     "genre": "Comedy, Drama, Romance"
-   }
+   },
+   "holiday": false
   },
   "Aaryan|2025": {
    "tmdbId": 1318308,
@@ -550,7 +591,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Praveen K.",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Aavesham|2024": {
    "tmdbId": 1084812,
@@ -563,7 +605,8 @@
     "genre": "Action, Comedy",
     "director": "Jithu Madhavan",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Aayirathil Oruvan|2010": {
    "tmdbId": 69597,
@@ -576,7 +619,8 @@
     "genre": "Action, Adventure, Musical",
     "director": "K. Selvaraghavan",
     "runtime": 183
-   }
+   },
+   "holiday": false
   },
   "Aaytha Ezhuthu|2004": {
    "tmdbId": 63825,
@@ -589,7 +633,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Mani Ratnam",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Abominable|2019": {
    "tmdbId": 431580,
@@ -602,7 +647,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Jill Culton, Todd Wilderman",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "About Time|2013": {
    "tmdbId": 122906,
@@ -615,7 +661,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Richard Curtis",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Ad Astra|2019": {
    "tmdbId": 419704,
@@ -628,14 +675,16 @@
     "genre": "Adventure, Drama, Mystery",
     "director": "James Gray",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Air Force One: America's Flagship|2018": {
    "tmdbId": 518787,
    "imdbId": null,
    "imdb": null,
    "votes": null,
-   "tmdb": 8
+   "tmdb": 8,
+   "holiday": false
   },
   "Air|2023": {
    "tmdbId": 964980,
@@ -648,7 +697,8 @@
     "genre": "Drama, Sport",
     "director": "Ben Affleck",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Alaipayuthey|2000": {
    "tmdbId": 49035,
@@ -661,7 +711,8 @@
     "genre": "Drama, Musical, Romance",
     "director": "Mani Ratnam",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Alien Vs. Predator|2004": {
    "tmdbId": 395,
@@ -674,7 +725,8 @@
     "genre": "Action, Adventure, Horror",
     "director": "Paul W.S. Anderson",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Alien3|1992": {
    "tmdbId": 8077,
@@ -687,7 +739,8 @@
     "genre": "Action, Horror, Sci-Fi",
     "director": "David Fincher",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Alien: Covenant|2017": {
    "tmdbId": 126889,
@@ -700,7 +753,8 @@
     "genre": "Horror, Sci-Fi, Thriller",
     "director": "Ridley Scott",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Alien: Resurrection|1997": {
    "tmdbId": 8078,
@@ -713,7 +767,8 @@
     "genre": "Action, Horror, Sci-Fi",
     "director": "Jean-Pierre Jeunet",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Alien: Romulus|2024": {
    "tmdbId": 945961,
@@ -726,7 +781,8 @@
     "genre": "Horror, Sci-Fi, Thriller",
     "director": "Fede Alvarez",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Aliens|1986": {
    "tmdbId": 679,
@@ -739,7 +795,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "James Cameron",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Alien|1979": {
    "tmdbId": 348,
@@ -752,7 +809,8 @@
     "genre": "Sci-Fi",
     "director": "Ridley Scott",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "Alita : Battle Angel|2019": {
    "tmdbId": 399579,
@@ -765,7 +823,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Robert Rodriguez",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Always be my maybe|2019": {
    "tmdbId": 513576,
@@ -778,7 +837,8 @@
     "genre": "Comedy, Romance",
     "director": "Nahnatchka Khan",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Amaran|2024": {
    "tmdbId": 927342,
@@ -791,7 +851,8 @@
     "genre": "Action, Biography, Drama",
     "director": "Rajkumar Periasamy",
     "runtime": 167
-   }
+   },
+   "holiday": false
   },
   "Amelie|2001": {
    "tmdbId": 194,
@@ -804,7 +865,8 @@
     "genre": "Comedy, Romance",
     "director": "Jean-Pierre Jeunet",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "American Animals|2018": {
    "tmdbId": 489931,
@@ -817,7 +879,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Bart Layton",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "American Beauty |1999": {
    "tmdbId": 14,
@@ -830,7 +893,8 @@
     "genre": "Drama",
     "director": "Sam Mendes",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "American Beauty|1999": {
    "tmdbId": 14,
@@ -843,7 +907,8 @@
     "genre": "Drama",
     "director": "Sam Mendes",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "American Pie 2|2001": {
    "tmdbId": 2770,
@@ -856,7 +921,8 @@
     "genre": "Comedy",
     "director": "J.B. Rogers",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "American Pie|1999": {
    "tmdbId": 2105,
@@ -869,7 +935,8 @@
     "genre": "Comedy",
     "director": "Paul Weitz",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "American Psycho|2000": {
    "tmdbId": 1359,
@@ -882,7 +949,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "Mary Harron",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Anatomy of a Fall|2023": {
    "tmdbId": 915935,
@@ -895,7 +963,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Justine Triet",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Andhadhun|2018": {
    "tmdbId": 534780,
@@ -908,7 +977,8 @@
     "genre": "Comedy, Crime, Mystery",
     "director": "Sriram Raghavan",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Andhaghaaram|2020": {
    "tmdbId": 759216,
@@ -921,7 +991,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "V. Vignarajan",
     "runtime": 171
-   }
+   },
+   "holiday": false
   },
   "Angamaly Diaries|2017": {
    "tmdbId": 442000,
@@ -934,7 +1005,8 @@
     "genre": "Action, Comedy, Thriller",
     "director": "Lijo Jose Pellissery",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Angel has fallen|2019": {
    "tmdbId": 423204,
@@ -947,7 +1019,8 @@
     "genre": "Action, Thriller",
     "director": "Ric Roman Waugh",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "Annabelle Comes Home|2019": {
    "tmdbId": 521029,
@@ -960,7 +1033,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Gary Dauberman",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Annayum Rasoolum|2013": {
    "tmdbId": 155518,
@@ -973,7 +1047,8 @@
     "genre": "Drama, Romance",
     "director": "Rajeev Ravi",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Ante Sundaraniki|2022": {
    "tmdbId": 834654,
@@ -986,7 +1061,8 @@
     "genre": "Comedy, Romance",
     "director": "Vivek Athreya",
     "runtime": 173
-   }
+   },
+   "holiday": false
   },
   "Anyone But You|2023": {
    "tmdbId": 1072790,
@@ -999,7 +1075,8 @@
     "genre": "Comedy, Romance",
     "director": "Will Gluck",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "Apollo 11|2019": {
    "tmdbId": 549559,
@@ -1012,7 +1089,8 @@
     "genre": "Documentary, History",
     "director": "Todd Douglas Miller",
     "runtime": 93
-   }
+   },
+   "holiday": false
   },
   "Apollo 13|1995": {
    "tmdbId": 568,
@@ -1025,7 +1103,8 @@
     "genre": "Adventure, Drama, History",
     "director": "Ron Howard",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Aquaman|2018": {
    "tmdbId": 297802,
@@ -1038,7 +1117,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "James Wan",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Are You There God? It's Me, Margaret.|2023": {
    "tmdbId": 555285,
@@ -1051,7 +1131,8 @@
     "genre": "Comedy, Drama, Family",
     "director": "Kelly Fremon Craig",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Argo|2012": {
    "tmdbId": 68734,
@@ -1064,7 +1145,8 @@
     "genre": "Biography, Drama, History",
     "director": "Ben Affleck",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Army of the Dead|2021": {
    "tmdbId": 503736,
@@ -1077,7 +1159,8 @@
     "genre": "Action, Adventure, Crime",
     "director": "Zack Snyder",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Arthur Christmas|2011": {
    "tmdbId": 51052,
@@ -1090,7 +1173,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Barry Cook, Sarah Smith",
     "runtime": 97
-   }
+   },
+   "holiday": true
   },
   "Arthur The King|2024": {
    "tmdbId": 618588,
@@ -1103,7 +1187,8 @@
     "genre": "Adventure, Drama, Sport",
     "director": "Simon Cellan Jones",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Article 15|2019": {
    "tmdbId": 597089,
@@ -1116,7 +1201,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Anubhav Sinha",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Artic|2018": {
    "tmdbId": 453755,
@@ -1129,7 +1215,8 @@
     "genre": "Adventure, Drama",
     "director": "Joe Penna",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "As Above, So Below|2014": {
    "tmdbId": 256274,
@@ -1142,7 +1229,8 @@
     "genre": "Adventure, Horror, Mystery",
     "director": "John Erick Dowdle",
     "runtime": 93
-   }
+   },
+   "holiday": false
   },
   "Ask Me Anything|2014": {
    "tmdbId": 271185,
@@ -1155,7 +1243,8 @@
     "genre": "Comedy, Drama, Mystery",
     "director": "Allison Burnett",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Astro Boy|2009": {
    "tmdbId": 16577,
@@ -1168,7 +1257,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "David Bowers",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Asuran|2019": {
    "tmdbId": 576928,
@@ -1181,7 +1271,8 @@
     "genre": "Action, Drama",
     "director": "Vetrimaaran",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Atonement|2007": {
    "tmdbId": 4347,
@@ -1194,7 +1285,8 @@
     "genre": "Drama, Mystery, Romance",
     "director": "Joe Wright",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Atrangi Re|2021": {
    "tmdbId": 618911,
@@ -1207,7 +1299,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Aanand L Rai",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Avatar: Fire and Ash|2025": {
    "tmdbId": 83533,
@@ -1220,7 +1313,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "James Cameron",
     "runtime": 197
-   }
+   },
+   "holiday": false
   },
   "Avatar: The Way of Water|2022": {
    "tmdbId": 76600,
@@ -1233,7 +1327,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "James Cameron",
     "runtime": 192
-   }
+   },
+   "holiday": false
   },
   "Avengers Endgame|2019": {
    "tmdbId": 299534,
@@ -1246,7 +1341,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Anthony Russo, Joe Russo",
     "runtime": 181
-   }
+   },
+   "holiday": false
   },
   "Ayogya|2018": {
    "tmdbId": 581104,
@@ -1268,7 +1364,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Venkat Mohan",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Ayyappanum Koshiyum|2020": {
    "tmdbId": 657996,
@@ -1281,7 +1378,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Sachy",
     "runtime": 177
-   }
+   },
+   "holiday": false
   },
   "Baahubali 2: The Conclusion|2017": {
    "tmdbId": 350312,
@@ -1294,7 +1392,8 @@
     "genre": "Action, Drama",
     "director": "S.S. Rajamouli",
     "runtime": 167
-   }
+   },
+   "holiday": false
   },
   "Baahubali: The Beginning|2015": {
    "tmdbId": 256040,
@@ -1307,7 +1406,8 @@
     "genre": "Action, Drama",
     "director": "S.S. Rajamouli",
     "runtime": 159
-   }
+   },
+   "holiday": false
   },
   "Back to the Future III|1990": {
    "tmdbId": 196,
@@ -1320,7 +1420,8 @@
     "genre": "Adventure, Comedy, Sci-Fi",
     "director": "Robert Zemeckis",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Back to the Future II|1989": {
    "tmdbId": 165,
@@ -1333,7 +1434,8 @@
     "genre": "Adventure, Comedy, Sci-Fi",
     "director": "Robert Zemeckis",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Back to the Future I|1985": {
    "tmdbId": 105,
@@ -1346,7 +1448,8 @@
     "genre": "Adventure, Comedy, Sci-Fi",
     "director": "Robert Zemeckis",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Bad Apples|2026": {
    "tmdbId": 1198654,
@@ -1359,7 +1462,8 @@
     "genre": "Comedy, Mystery, Thriller",
     "director": "Jonatan Etzler",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Bad Boys for Life|2020": {
    "tmdbId": 38700,
@@ -1372,7 +1476,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Adil El Arbi, Bilall Fallah",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Bad Girl|2025": {
    "tmdbId": 1403839,
@@ -1385,7 +1490,8 @@
     "genre": "Drama, Romance",
     "director": "Varsha Bharath",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Badhaai Do|2022": {
    "tmdbId": 754716,
@@ -1398,7 +1504,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Harshavardhan Kulkarni, Kirti Nakhwa, Sehgal Raj",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "Badhaai Ho|2018": {
    "tmdbId": 547654,
@@ -1411,7 +1518,8 @@
     "genre": "Comedy, Drama",
     "director": "Amit Ravindernath Sharma",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Ballerina|2025": {
    "tmdbId": 541671,
@@ -1424,7 +1532,8 @@
     "genre": "Action, Adventure, Crime",
     "director": "Len Wiseman",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Bangalore Days|2014": {
    "tmdbId": 268660,
@@ -1437,7 +1546,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Anjali Menon",
     "runtime": 171
-   }
+   },
+   "holiday": false
   },
   "Barbie|2023": {
    "tmdbId": 346698,
@@ -1450,7 +1560,8 @@
     "genre": "Adventure, Comedy, Fantasy",
     "director": "Greta Gerwig",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Basic Instinct|1992": {
    "tmdbId": 402,
@@ -1463,7 +1574,8 @@
     "genre": "Drama, Mystery, Romance",
     "director": "Paul Verhoeven",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Baththa|2026": {
    "tmdbId": 1515692,
@@ -1476,7 +1588,8 @@
     "genre": "Action, Drama, Family",
     "director": "Balaji Tharaneetharan",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "Before Midnight|2013": {
    "tmdbId": 132344,
@@ -1489,7 +1602,8 @@
     "genre": "Drama, Romance",
     "director": "Richard Linklater",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Before Sunrise|1995": {
    "tmdbId": 76,
@@ -1502,7 +1616,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Richard Linklater",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Before Sunset|2004": {
    "tmdbId": 80,
@@ -1515,7 +1630,8 @@
     "genre": "Drama, Romance",
     "director": "Richard Linklater",
     "runtime": 80
-   }
+   },
+   "holiday": false
   },
   "Begin Again|2014": {
    "tmdbId": 198277,
@@ -1528,7 +1644,8 @@
     "genre": "Comedy, Drama, Music",
     "director": "John Carney",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Behind the Curve|2018": {
    "tmdbId": 520777,
@@ -1541,7 +1658,8 @@
     "genre": "Documentary",
     "director": "Daniel J. Clark",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "Bethlehem Kudumba Unit|2026": {
    "tmdbId": 1508168,
@@ -1553,7 +1671,8 @@
     "overview": "Follows a couple with a significant age difference as they navigate their romantic relationship.",
     "genre": "Comedy, Drama, Romance",
     "director": "Girish A.D."
-   }
+   },
+   "holiday": false
   },
   "Bhool Bhulaiyaa|2007": {
    "tmdbId": 19025,
@@ -1566,7 +1685,8 @@
     "genre": "Comedy, Horror, Mystery",
     "director": "Priyadarshan",
     "runtime": 159
-   }
+   },
+   "holiday": false
   },
   "Big Fish|2003": {
    "tmdbId": 587,
@@ -1579,7 +1699,8 @@
     "genre": "Adventure, Drama, Fantasy",
     "director": "Tim Burton",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Big Hero 6|2014": {
    "tmdbId": 177572,
@@ -1592,7 +1713,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Don Hall, Chris Williams",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Bird Box|2018": {
    "tmdbId": 405774,
@@ -1605,7 +1727,8 @@
     "genre": "Horror, Mystery, Sci-Fi",
     "director": "Susanne Bier",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)|2020": {
    "tmdbId": 495764,
@@ -1618,7 +1741,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Cathy Yan",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Black Friday|2004": {
    "tmdbId": 28740,
@@ -1631,7 +1755,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Anurag Kashyap",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Black Widow|2021": {
    "tmdbId": 497698,
@@ -1644,7 +1769,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Cate Shortland",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Blackkklansman|2018": {
    "tmdbId": 487558,
@@ -1657,14 +1783,15 @@
     "genre": "Biography, Comedy, Crime",
     "director": "Spike Lee",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Black|2024": {
    "tmdbId": 1340332,
    "imdbId": "tt33298502",
-   "imdb": 7.1,
-   "votes": 3389,
-   "tmdb": null,
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.864,
    "omdb": {
     "overview": "A young couple move into a serene row house, eager for peace and privacy. A violent storm and unsettling forces unravel their marriage. Vasanth must uncover the truth behind these supernatural occurrences before everything falls a...",
     "genre": "Horror, Mystery, Sci-Fi",
@@ -1672,14 +1799,15 @@
     "runtime": 115
    },
    "pinned": true,
-   "imdbTitle": "Black (2024)",
    "meta": {
     "year": 2024,
     "overview": "Vasanth and Aaranya, a couple move into a serene row house, eager for peace and privacy, but a violent storm leaves them trapped inside, unsettling supernatural disturbances threaten to unravel their marriage. Vasanth must uncover the truth behind these supernatural occurrences before everything falls apart.",
     "genre": "Mystery, Thriller, Horror",
     "director": "Balasubramani KG",
     "runtime": 115
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Bohemian Rhapsody|2018": {
    "tmdbId": 424694,
@@ -1692,7 +1820,8 @@
     "genre": "Biography, Drama, Music",
     "director": "Bryan Singer",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Boogie Nights|1997": {
    "tmdbId": 4995,
@@ -1705,7 +1834,8 @@
     "genre": "Drama",
     "director": "Paul Thomas Anderson",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Booksmart|2019": {
    "tmdbId": 505600,
@@ -1718,7 +1848,8 @@
     "genre": "Comedy",
     "director": "Olivia Wilde",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Bottoms|2023": {
    "tmdbId": 814776,
@@ -1731,7 +1862,8 @@
     "genre": "Comedy",
     "director": "Emma Seligman",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Breaking Boundaries: The Science of Our Planet|2021": {
    "tmdbId": 828146,
@@ -1744,7 +1876,8 @@
     "genre": "Documentary",
     "director": "Jonathan Clay",
     "runtime": 73
-   }
+   },
+   "holiday": false
   },
   "Bridesmaids|2011": {
    "tmdbId": 55721,
@@ -1757,7 +1890,8 @@
     "genre": "Comedy",
     "director": "Paul Feig",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Bridge to Terabithia|2007": {
    "tmdbId": 1265,
@@ -1770,7 +1904,8 @@
     "genre": "Drama, Family, Fantasy",
     "director": "Gabor Csupo",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "Bring Her Back|2025": {
    "tmdbId": 1151031,
@@ -1783,7 +1918,8 @@
     "genre": "Horror, Mystery",
     "director": "Danny Philippou, Michael Philippou",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Brooklyn|2015": {
    "tmdbId": 167073,
@@ -1796,7 +1932,8 @@
     "genre": "Drama, Romance",
     "director": "John Crowley",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "Bugonia|2025": {
    "tmdbId": 701387,
@@ -1809,7 +1946,8 @@
     "genre": "Comedy, Crime, Sci-Fi",
     "director": "Yorgos Lanthimos",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Bulbbul|2020": {
    "tmdbId": 714338,
@@ -1822,7 +1960,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Anvita Dutt",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Bullet Train Explosio|2025": {
    "tmdbId": 1276073,
@@ -1835,7 +1974,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Shinji Higuchi",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Bullet Train|2022": {
    "tmdbId": 718930,
@@ -1848,7 +1988,8 @@
     "genre": "Action, Comedy, Thriller",
     "director": "David Leitch",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "BumbleBee|2018": {
    "tmdbId": 424783,
@@ -1861,7 +2002,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Travis Knight",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Burning|2021": {
    "tmdbId": 491584,
@@ -1883,7 +2025,8 @@
     "genre": "Mystery, Drama, Thriller",
     "director": "Lee Chang-dong",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "C/o Kancharapalem|2018": {
    "tmdbId": 544795,
@@ -1896,7 +2039,8 @@
     "genre": "Drama",
     "director": "Venkatesh Maha",
     "runtime": 152
-   }
+   },
+   "holiday": false
   },
   "CODA|2021": {
    "tmdbId": 776503,
@@ -1909,7 +2053,8 @@
     "genre": "Comedy, Drama, Music",
     "director": "Sian Heder",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Captain Marvel|2019": {
    "tmdbId": 299537,
@@ -1922,7 +2067,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Anna Boden, Ryan Fleck",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Captive State|2019": {
    "tmdbId": 429471,
@@ -1935,7 +2081,8 @@
     "genre": "Sci-Fi, Thriller",
     "director": "Rupert Wyatt",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Care of Kancharapalem|2018": {
    "tmdbId": 544795,
@@ -1948,7 +2095,8 @@
     "genre": "Drama",
     "director": "Venkatesh Maha",
     "runtime": 152
-   }
+   },
+   "holiday": false
   },
   "Career Opportunities|1991": {
    "tmdbId": 16270,
@@ -1961,7 +2109,8 @@
     "genre": "Comedy, Romance",
     "director": "Bryan Gordon",
     "runtime": 83
-   }
+   },
+   "holiday": false
   },
   "Cars|2006": {
    "tmdbId": 920,
@@ -1974,7 +2123,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "John Lasseter, Joe Ranft",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Cashback|2007": {
    "tmdbId": 12225,
@@ -1987,7 +2137,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Sean Ellis",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Cast Away|2000": {
    "tmdbId": 8358,
@@ -2000,7 +2151,8 @@
     "genre": "Adventure, Drama, Romance",
     "director": "Robert Zemeckis",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Catch Me If You Can|2002": {
    "tmdbId": 640,
@@ -2013,7 +2165,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Steven Spielberg",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Caught Stealing|2025": {
    "tmdbId": 1245993,
@@ -2026,7 +2179,8 @@
     "genre": "Comedy, Crime, Thriller",
     "director": "Darren Aronofsky",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Cha Cha Real Smooth|2022": {
    "tmdbId": 814340,
@@ -2039,7 +2193,8 @@
     "genre": "Comedy, Drama",
     "director": "Cooper Raiff",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Chase|2019": {
    "tmdbId": 604975,
@@ -2052,7 +2207,8 @@
     "genre": "Thriller",
     "director": "Michael Matteo Rossi",
     "runtime": 84
-   }
+   },
+   "holiday": false
   },
   "Chef|2014": {
    "tmdbId": 212778,
@@ -2065,7 +2221,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Jon Favreau",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Chemical Hearts|2020": {
    "tmdbId": 621013,
@@ -2078,7 +2235,8 @@
     "genre": "Drama, Romance",
     "director": "Richard Tanne",
     "runtime": 93
-   }
+   },
+   "holiday": false
   },
   "Chennai 600028|2007": {
    "tmdbId": 76839,
@@ -2091,7 +2249,8 @@
     "genre": "Comedy, Romance, Sport",
     "director": "Venkat Prabhu",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Chhichhore|2019": {
    "tmdbId": 596650,
@@ -2104,7 +2263,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Nitesh Tiwari",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Chithha|2023": {
    "tmdbId": 1115253,
@@ -2117,7 +2277,8 @@
     "genre": "Drama, Thriller",
     "director": "S.U. Arun Kumar",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Christopher Robin|2018": {
    "tmdbId": 420814,
@@ -2130,7 +2291,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Marc Forster",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Cinema Bandi|2021": {
    "tmdbId": 824387,
@@ -2143,7 +2305,8 @@
     "genre": "Comedy, Drama",
     "director": "Praveen Kandregula",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Civil War|2024": {
    "tmdbId": 929590,
@@ -2156,7 +2319,8 @@
     "genre": "Action, Thriller, War",
     "director": "Alex Garland",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Class of '83|2020": {
    "tmdbId": 730428,
@@ -2169,7 +2333,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Atul Sabharwal",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Closer|2004": {
    "tmdbId": 2288,
@@ -2182,7 +2347,8 @@
     "genre": "Drama, Romance",
     "director": "Mike Nichols",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Clueless|1995": {
    "tmdbId": 9603,
@@ -2195,7 +2361,8 @@
     "genre": "Comedy, Romance",
     "director": "Amy Heckerling",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Cold Storage|2026": {
    "tmdbId": 696393,
@@ -2208,7 +2375,8 @@
     "genre": "Comedy, Horror, Sci-Fi",
     "director": "Jonny Campbell",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "Columbus|2017": {
    "tmdbId": 414453,
@@ -2221,7 +2389,8 @@
     "genre": "Drama",
     "director": "Kogonada",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Conclave|2024": {
    "tmdbId": 974576,
@@ -2234,7 +2403,8 @@
     "genre": "Drama, Thriller",
     "director": "Edward Berger",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Contagion|2011": {
    "tmdbId": 39538,
@@ -2247,7 +2417,8 @@
     "genre": "Drama, Thriller",
     "director": "Steven Soderbergh",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Coolie|2025": {
    "tmdbId": 1153399,
@@ -2260,7 +2431,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Lokesh Kanagaraj",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Cours privé|1986": {
    "tmdbId": 296435,
@@ -2273,7 +2445,8 @@
     "genre": "Drama",
     "director": "Pierre Granier-Deferre",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Court - State Vs. A Nobody|2025": {
    "tmdbId": 1424217,
@@ -2286,7 +2459,8 @@
     "genre": "Drama",
     "director": "Ram Jagadeesh",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Crawl|2019": {
    "tmdbId": 511987,
@@ -2299,7 +2473,8 @@
     "genre": "Action, Horror, Thriller",
     "director": "Alexandre Aja",
     "runtime": 87
-   }
+   },
+   "holiday": false
   },
   "Crazy Rich Asians|2018": {
    "tmdbId": 455207,
@@ -2312,7 +2487,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Jon M. Chu",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Crazy, Stupid, Love|2011": {
    "tmdbId": 50646,
@@ -2325,7 +2501,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Glenn Ficarra, John Requa",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Creed II|2018": {
    "tmdbId": 480530,
@@ -2338,7 +2515,8 @@
     "genre": "Action, Drama, Sport",
     "director": "Steven Caple Jr.",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Cruella|2021": {
    "tmdbId": 337404,
@@ -2351,7 +2529,8 @@
     "genre": "Adventure, Comedy, Crime",
     "director": "Craig Gillespie",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "DC|2026": {
    "tmdbId": 1479832,
@@ -2364,14 +2543,15 @@
     "director": "Arun Matheswaran"
    },
    "pinned": true,
-   "imdbTitle": "DC (2026)",
    "meta": {
     "year": 2026,
     "overview": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
     "genre": "Romance, Action, Drama",
     "director": "Arun Matheswaran",
     "runtime": 142
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Dada|2023": {
    "tmdbId": 965979,
@@ -2384,7 +2564,8 @@
     "genre": "Drama, Family, Romance",
     "director": "Ganesh K. Babu",
     "runtime": 133
-   }
+   },
+   "holiday": false
   },
   "Dangerous Animals|2025": {
    "tmdbId": 1285965,
@@ -2397,7 +2578,8 @@
     "genre": "Horror, Thriller",
     "director": "Sean Byrne",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Dangerous Beauty|1998": {
    "tmdbId": 8583,
@@ -2410,7 +2592,8 @@
     "genre": "Biography, Drama, Romance",
     "director": "Marshall Herskovitz",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Dark Phoenix|2019": {
    "tmdbId": 320288,
@@ -2423,7 +2606,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Simon Kinberg",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Dark Waters|2019": {
    "tmdbId": 552178,
@@ -2436,7 +2620,8 @@
     "genre": "Biography, Drama, History",
     "director": "Todd Haynes",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "Dating Amber|2020": {
    "tmdbId": 635918,
@@ -2449,7 +2634,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "David Freyne",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "David|2024": {
    "tmdbId": null,
@@ -2484,7 +2670,8 @@
     "genre": "Comedy, Drama",
     "director": "Peter Weir",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Dead don't die|2019": {
    "tmdbId": 535581,
@@ -2497,7 +2684,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Jim Jarmusch",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Deadpool & Wolverine|2024": {
    "tmdbId": 533535,
@@ -2510,7 +2698,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Shawn Levy",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Death on the Nile|2022": {
    "tmdbId": 505026,
@@ -2523,7 +2712,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Kenneth Branagh",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Definitely, Maybe|2008": {
    "tmdbId": 8390,
@@ -2536,7 +2726,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Adam Brooks",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Delhi Belly|2011": {
    "tmdbId": 67109,
@@ -2549,7 +2740,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Abhinay Deo, Akshat Verma",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "Demonte Colony 2|2024": {
    "tmdbId": 979250,
@@ -2562,7 +2754,8 @@
     "genre": "Horror, Thriller",
     "director": "R. Ajay Gnanamuthu",
     "runtime": 144
-   }
+   },
+   "holiday": false
   },
   "Demonte Colony|2015": {
    "tmdbId": 341420,
@@ -2575,7 +2768,8 @@
     "genre": "Horror, Thriller",
     "director": "R. Ajay Gnanamuthu",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Den of Thieves|2018": {
    "tmdbId": 449443,
@@ -2588,7 +2782,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Christian Gudegast",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Dhurandhar: The Revenge|2026": {
    "tmdbId": 1582770,
@@ -2601,7 +2796,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Aditya Dhar",
     "runtime": 235
-   }
+   },
+   "holiday": false
   },
   "Dhurandhar|2025": {
    "tmdbId": 1291608,
@@ -2614,7 +2810,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Aditya Dhar",
     "runtime": 214
-   }
+   },
+   "holiday": false
   },
   "Dhuruvangal Pathinaaru|2016": {
    "tmdbId": 414523,
@@ -2627,7 +2824,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Karthick Naren",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Dia|2020": {
    "tmdbId": 672128,
@@ -2649,7 +2847,8 @@
     "genre": "Drama, Romance",
     "director": "K. S. Ashoka",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Dil Bechara|2020": {
    "tmdbId": 645484,
@@ -2662,7 +2861,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Mukesh Chhabra",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Dil Chahta Hai|2001": {
    "tmdbId": 14752,
@@ -2675,7 +2875,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Farhan Akhtar",
     "runtime": 183
-   }
+   },
+   "holiday": false
   },
   "Dil Dhadakne Do|2015": {
    "tmdbId": 338065,
@@ -2688,7 +2889,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Zoya Akhtar",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Disclosure Day|2026": {
    "tmdbId": 1275779,
@@ -2701,7 +2903,8 @@
     "genre": "Action, Mystery, Sci-Fi",
     "director": "Steven Spielberg",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "District 9|2009": {
    "tmdbId": 17654,
@@ -2714,7 +2917,8 @@
     "genre": "Action, Sci-Fi, Thriller",
     "director": "Neill Blomkamp",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Do Deewane Seher Mein|2026": {
    "tmdbId": 1241693,
@@ -2726,7 +2930,8 @@
     "overview": "Two socially awkward millennials in Mumbai find love while struggling with self-acceptance. As they battle insecurities and societal pressure, their journey takes them from city chaos to mountain serenity.",
     "genre": "Drama, Romance",
     "director": "Ravi Udyawar"
-   }
+   },
+   "holiday": false
   },
   "Doctor|2021": {
    "tmdbId": 673692,
@@ -2739,7 +2944,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Nelson Dilipkumar",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Don't Look Up|2021": {
    "tmdbId": 646380,
@@ -2752,7 +2958,8 @@
     "genre": "Comedy, Drama, Sci-Fi",
     "director": "Adam McKay",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Don't Say Good Luck|2026": {
    "tmdbId": 1504358,
@@ -2764,7 +2971,8 @@
     "overview": "Sophie Birenbaum gets the lead in her high school show, but at the same time, her mom's cancer comes back.",
     "genre": "Comedy",
     "director": "Julia Hart"
-   }
+   },
+   "holiday": false
   },
   "Don|2022": {
    "tmdbId": 895033,
@@ -2777,7 +2985,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Cibi Chakravarthi",
     "runtime": 165
-   }
+   },
+   "holiday": false
   },
   "Dorothy|2026": {
    "tmdbId": 1578079,
@@ -2790,7 +2999,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Karthik Subbaraj",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Dragon|2025": {
    "tmdbId": 1273049,
@@ -2803,14 +3013,15 @@
     "director": "Ashwath Marimuthu"
    },
    "pinned": true,
-   "imdbTitle": "Dragon (2024)",
    "meta": {
     "year": 2025,
     "overview": "Raghavan transforms from a school topper into a “bad boy” to score girls in college, but ends up a heartbroken dropout. He then cons his way into a successful finance career, but the lies keep building and maintaining the facade proves tricky.",
     "genre": "Comedy, Romance, Drama",
     "director": "Ashwath Marimuthu",
     "runtime": 157
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Dream Girl|2019": {
    "tmdbId": 579224,
@@ -2823,7 +3034,8 @@
     "genre": "Comedy, Romance",
     "director": "Raaj Shaandilyaa",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Drishyam 2|2021": {
    "tmdbId": 706872,
@@ -2836,7 +3048,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Jeethu Joseph",
     "runtime": 152
-   }
+   },
+   "holiday": false
   },
   "Drishyam 3|2026": {
    "tmdbId": 847742,
@@ -2849,14 +3062,15 @@
     "director": "Jeethu Joseph"
    },
    "pinned": true,
-   "imdbTitle": "Drishyam 3 (2026)",
    "meta": {
     "year": 2026,
     "overview": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
     "genre": "Crime, Drama, Thriller",
     "director": "Jeethu Joseph",
     "runtime": 157
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Drishyam: The Conclusion|2026": {
    "tmdbId": 1269325,
@@ -2869,7 +3083,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Abhishek Pathak",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Drive|2011": {
    "tmdbId": 64690,
@@ -2882,7 +3097,8 @@
     "genre": "Action, Drama",
     "director": "Nicolas Winding Refn",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Dune 2|2024": {
    "tmdbId": 693134,
@@ -2895,7 +3111,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Denis Villeneuve",
     "runtime": 166
-   }
+   },
+   "holiday": false
   },
   "Dune|2021": {
    "tmdbId": 438631,
@@ -2908,7 +3125,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Denis Villeneuve",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Easy A|2010": {
    "tmdbId": 37735,
@@ -2921,7 +3139,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Will Gluck",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "Edge Of Tomorrow|2014": {
    "tmdbId": 137113,
@@ -2934,7 +3153,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Doug Liman",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "El Camino: A Breaking Bad Movie|2019": {
    "tmdbId": 559969,
@@ -2947,7 +3167,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Vince Gilligan",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Emma|2020": {
    "tmdbId": 556678,
@@ -2960,7 +3181,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Autumn de Wilde",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "English Vinglish|2012": {
    "tmdbId": 118628,
@@ -2973,7 +3195,8 @@
     "genre": "Comedy, Drama, Family",
     "director": "Gauri Shinde",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Enola Holmes 2|2022": {
    "tmdbId": 829280,
@@ -2986,7 +3209,8 @@
     "genre": "Action, Adventure, Crime",
     "director": "Harry Bradbeer",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "Enola Holmes 3|2026": {
    "tmdbId": 1202033,
@@ -2999,7 +3223,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Philip Barantini",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Enola Holmes|2020": {
    "tmdbId": 497582,
@@ -3012,7 +3237,8 @@
     "genre": "Adventure, Crime, Drama",
     "director": "Harry Bradbeer",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Escape Room|2019": {
    "tmdbId": 522681,
@@ -3025,7 +3251,8 @@
     "genre": "Action, Adventure, Horror",
     "director": "Adam Robitel",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "Eternal Sunshine of the Spotless Mind|2004": {
    "tmdbId": 38,
@@ -3038,7 +3265,8 @@
     "genre": "Drama, Romance, Sci-Fi",
     "director": "Michel Gondry",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Eternals|2021": {
    "tmdbId": 524434,
@@ -3051,7 +3279,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Chloé Zhao",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Eternity|2025": {
    "tmdbId": 1259102,
@@ -3064,7 +3293,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "David Freyne",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Everything Everywhere All at Once|2022": {
    "tmdbId": 545611,
@@ -3077,7 +3307,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Daniel Kwan, Daniel Scheinert",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Extinction: The Facts|2020": {
    "tmdbId": 742637,
@@ -3090,7 +3321,8 @@
     "genre": "Documentary, Family",
     "director": "Serena Davies",
     "runtime": 58
-   }
+   },
+   "holiday": false
   },
   "F1 The Movie|2025": {
    "tmdbId": 911430,
@@ -3103,7 +3335,8 @@
     "genre": "Drama, Sport",
     "director": "Joseph Kosinski",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "F9|2021": {
    "tmdbId": 385128,
@@ -3116,7 +3349,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Justin Lin",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Fantastic Beasts: The Crimes of Grindelwald|2018": {
    "tmdbId": 338952,
@@ -3129,7 +3363,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "David Yates",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Fargo|1996": {
    "tmdbId": 275,
@@ -3142,7 +3377,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Joel Coen, Ethan Coen",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Ferris Bueller's Day Off|1986": {
    "tmdbId": 9377,
@@ -3155,7 +3391,8 @@
     "genre": "Comedy",
     "director": "John Hughes",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "Fighting with My Family|2019": {
    "tmdbId": 445629,
@@ -3168,7 +3405,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Stephen Merchant",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Final Destination: Bloodlines|2025": {
    "tmdbId": 574475,
@@ -3181,7 +3419,8 @@
     "genre": "Horror, Thriller",
     "director": "Zach Lipovsky, Adam B. Stein",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "Finch|2021": {
    "tmdbId": 522402,
@@ -3194,7 +3433,8 @@
     "genre": "Adventure, Drama, Sci-Fi",
     "director": "Miguel Sapochnik",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Finding Emily|2026": {
    "tmdbId": 1339588,
@@ -3207,7 +3447,8 @@
     "genre": "Comedy, Romance",
     "director": "Alicia MacDonald",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "First Reformed|2018": {
    "tmdbId": 458737,
@@ -3220,7 +3461,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "Paul Schrader",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Five Feet Apart|2019": {
    "tmdbId": 527641,
@@ -3233,7 +3475,8 @@
     "genre": "Drama, Romance",
     "director": "Justin Baldoni",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Flower|2017": {
    "tmdbId": 421471,
@@ -3246,7 +3489,8 @@
     "genre": "Comedy, Drama",
     "director": "Max Winkler",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Ford v Ferrari|2019": {
    "tmdbId": 359724,
@@ -3259,7 +3503,8 @@
     "genre": "Action, Biography, Drama",
     "director": "James Mangold",
     "runtime": 152
-   }
+   },
+   "holiday": false
   },
   "Forgetting Sarah Marshall|2008": {
    "tmdbId": 9870,
@@ -3272,7 +3517,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Nicholas Stoller",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Forrest Gump|1994": {
    "tmdbId": 13,
@@ -3285,7 +3531,8 @@
     "genre": "Drama, Romance",
     "director": "Robert Zemeckis",
     "runtime": 142
-   }
+   },
+   "holiday": false
   },
   "Free Guy|2021": {
    "tmdbId": 550988,
@@ -3298,7 +3545,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Shawn Levy",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Friends with Benefits|2011": {
    "tmdbId": 50544,
@@ -3311,7 +3559,8 @@
     "genre": "Comedy, Romance",
     "director": "Will Gluck",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Fukushima: A Nuclear Nightmare|2026": {
    "tmdbId": 1439660,
@@ -3324,7 +3573,8 @@
     "genre": "Documentary",
     "director": "James Jones",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Fundamentals of Caring|2016": {
    "tmdbId": 318121,
@@ -3337,7 +3587,8 @@
     "genre": "Comedy, Drama",
     "director": "Rob Burnett",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Furiosa: A Mad Max Saga|2024": {
    "tmdbId": 786892,
@@ -3350,7 +3601,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "George Miller",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Fury|2014": {
    "tmdbId": 228150,
@@ -3363,7 +3615,8 @@
     "genre": "Action, Drama, War",
     "director": "David Ayer",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Gail Daughtry and the Celebrity Sex Pass|2026": {
    "tmdbId": 1476682,
@@ -3376,7 +3629,8 @@
     "genre": "Comedy",
     "director": "David Wain",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Game Over|2019": {
    "tmdbId": 553456,
@@ -3389,7 +3643,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "Ashwin Saravanan",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Gangs of Wasseypur - Part 1|2012": {
    "tmdbId": 117691,
@@ -3402,7 +3657,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Anurag Kashyap",
     "runtime": 321
-   }
+   },
+   "holiday": false
   },
   "Gangs of Wasseypur - Part 2|2012": {
    "tmdbId": 126400,
@@ -3411,7 +3667,8 @@
    "votes": 115832,
    "tmdb": null,
    "pinned": true,
-   "imdbTitle": "Gangs of Wasseypur (2012)"
+   "imdbTitle": "Gangs of Wasseypur (2012)",
+   "holiday": false
   },
   "Garuda Gamana Vrishabha Vahana|2021": {
    "tmdbId": 678466,
@@ -3424,7 +3681,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Raj B. Shetty",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Gatta Kusthi|2022": {
    "tmdbId": 959163,
@@ -3437,7 +3695,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Chella Ayyavu, Saji Saleem",
     "runtime": 144
-   }
+   },
+   "holiday": false
   },
   "Get Out|2017": {
    "tmdbId": 419430,
@@ -3450,7 +3709,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Jordan Peele",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Ghostbusters: Afterlife|2021": {
    "tmdbId": 425909,
@@ -3463,7 +3723,8 @@
     "genre": "Adventure, Comedy, Fantasy",
     "director": "Jason Reitman",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Giant Little Ones|2019": {
    "tmdbId": 537681,
@@ -3476,7 +3737,8 @@
     "genre": "Drama",
     "director": "Keith Behrman",
     "runtime": 93
-   }
+   },
+   "holiday": false
   },
   "Girls Like Girls|2026": {
    "tmdbId": 1397485,
@@ -3489,7 +3751,8 @@
     "genre": "Drama, Romance",
     "director": "Hayley Kiyoko",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Gladiator|2000": {
    "tmdbId": 98,
@@ -3502,7 +3765,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Ridley Scott",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Glass Onion: A Knives Out Mystery|2022": {
    "tmdbId": 661374,
@@ -3515,7 +3779,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Rian Johnson",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Godzilla Minus One|2023": {
    "tmdbId": 940721,
@@ -3528,7 +3793,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Takashi Yamazaki",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Godzilla Vs. Kong|2021": {
    "tmdbId": 399566,
@@ -3541,7 +3807,8 @@
     "genre": "Action, Sci-Fi, Thriller",
     "director": "Adam Wingard",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Godzilla x Kong: The New Empire|2024": {
    "tmdbId": 823464,
@@ -3554,7 +3821,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Adam Wingard",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Godzilla: King of Monsters|2019": {
    "tmdbId": 373571,
@@ -3567,7 +3835,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Michael Dougherty",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Gold|2016": {
    "tmdbId": 334524,
@@ -3580,7 +3849,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Stephen Gaghan",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Gone Girl |2014": {
    "tmdbId": 210577,
@@ -3593,7 +3863,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "David Fincher",
     "runtime": 149
-   }
+   },
+   "holiday": false
   },
   "Good Luck, Have Fun, Don't Die|2026": {
    "tmdbId": 1119449,
@@ -3606,7 +3877,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Gore Verbinski",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Good Night|2023": {
    "tmdbId": 1090969,
@@ -3619,7 +3891,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Vinayak Chandrasekaran",
     "runtime": 142
-   }
+   },
+   "holiday": false
   },
   "Goodfellas|1990": {
    "tmdbId": 769,
@@ -3632,7 +3905,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Martin Scorsese",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Gravity|2013": {
    "tmdbId": 49047,
@@ -3645,7 +3919,8 @@
     "genre": "Drama, Sci-Fi, Thriller",
     "director": "Alfonso Cuarón",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Green Book|2018": {
    "tmdbId": 490132,
@@ -3658,7 +3933,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Peter Farrelly",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Greyhound|2020": {
    "tmdbId": 516486,
@@ -3671,7 +3947,8 @@
     "genre": "Action, Drama, History",
     "director": "Aaron Schneider",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Groundhog Day|1993": {
    "tmdbId": 137,
@@ -3684,7 +3961,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Harold Ramis",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Guardians of the Galaxy Vol. 3|2023": {
    "tmdbId": 447365,
@@ -3697,7 +3975,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "James Gunn",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Guernsey literary and Potato peel Society|2018": {
    "tmdbId": 451480,
@@ -3710,7 +3989,8 @@
     "genre": "Drama, Romance, War",
     "director": "Mike Newell",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Guy Ritchie's The Covenant|2023": {
    "tmdbId": 882569,
@@ -3723,7 +4003,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Guy Ritchie",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "HIT: The 3rd Case|2025": {
    "tmdbId": 1060046,
@@ -3736,7 +4017,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Sailesh Kolanu",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Haider|2014": {
    "tmdbId": 280795,
@@ -3749,7 +4031,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vishal Bhardwaj",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Halloween|2018": {
    "tmdbId": 424139,
@@ -3762,7 +4045,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "David Gordon Green",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Hamnet|2025": {
    "tmdbId": 858024,
@@ -3775,7 +4059,8 @@
     "genre": "Biography, Drama, History",
     "director": "Chloé Zhao",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Happy Death Day 2U|2019": {
    "tmdbId": 512196,
@@ -3788,7 +4073,8 @@
     "genre": "Comedy, Horror, Mystery",
     "director": "Christopher Landon",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Chamber of Secrets|2002": {
    "tmdbId": 672,
@@ -3801,7 +4087,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "Chris Columbus",
     "runtime": 161
-   }
+   },
+   "holiday": true
   },
   "Harry Potter and the Deathly Hallows – Part 1|2010": {
    "tmdbId": 12444,
@@ -3814,7 +4101,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "David Yates",
     "runtime": 146
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Deathly Hallows – Part 2|2011": {
    "tmdbId": 12445,
@@ -3827,7 +4115,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "David Yates",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Goblet of Fire|2005": {
    "tmdbId": 674,
@@ -3840,7 +4129,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "Mike Newell",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Half-Blood Prince|2009": {
    "tmdbId": 767,
@@ -3853,7 +4143,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "David Yates",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Order of the Phoenix|2007": {
    "tmdbId": 675,
@@ -3866,7 +4157,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "David Yates",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Prisoner of Azkaban|2004": {
    "tmdbId": 673,
@@ -3879,7 +4171,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "Alfonso Cuarón",
     "runtime": 142
-   }
+   },
+   "holiday": false
   },
   "Harry Potter and the Sorcerer's Stone|2001": {
    "tmdbId": 671,
@@ -3892,7 +4185,8 @@
     "genre": "Adventure, Family, Fantasy",
     "director": "Chris Columbus",
     "runtime": 152
-   }
+   },
+   "holiday": true
   },
   "Hearts Beat Loud|2018": {
    "tmdbId": 470333,
@@ -3905,7 +4199,8 @@
     "genre": "Comedy, Drama, Music",
     "director": "Brett Haley",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Heat|1995": {
    "tmdbId": 949,
@@ -3918,7 +4213,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Michael Mann",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Heidi|2015": {
    "tmdbId": 365045,
@@ -3931,7 +4227,8 @@
     "genre": "Drama, Family",
     "director": "Alain Gsponer",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Helen|2019": {
    "tmdbId": 640052,
@@ -3944,7 +4241,8 @@
     "genre": "Drama, Thriller",
     "director": "Mathukutty Xavier",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "Hello, Love, Goodbye|2019": {
    "tmdbId": 593961,
@@ -3957,7 +4255,8 @@
     "genre": "Drama, Romance",
     "director": "Cathy Garcia-Sampana",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Hereditary|2018": {
    "tmdbId": 493922,
@@ -3970,7 +4269,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Ari Aster",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Heroin(e)|2017": {
    "tmdbId": 475345,
@@ -3983,7 +4283,8 @@
     "genre": "Documentary, Short",
     "director": "Elaine McMillion Sheldon",
     "runtime": 39
-   }
+   },
+   "holiday": false
   },
   "Her|2013": {
    "tmdbId": 152601,
@@ -3996,7 +4297,8 @@
     "genre": "Drama, Romance, Sci-Fi",
     "director": "Spike Jonze",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "Hi Nanna|2023": {
    "tmdbId": 1068452,
@@ -4009,7 +4311,8 @@
     "genre": "Drama, Family, Romance",
     "director": "Shouryuv",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Hit Man|2024": {
    "tmdbId": 974635,
@@ -4022,7 +4325,8 @@
     "genre": "Comedy, Crime, Romance",
     "director": "Richard Linklater",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Hobbs & Shaw|2019": {
    "tmdbId": 384018,
@@ -4035,7 +4339,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "David Leitch",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Honor Society|2022": {
    "tmdbId": 929170,
@@ -4048,7 +4353,8 @@
     "genre": "Comedy, Romance",
     "director": "Oran Zegman",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Hopeu|2026": {
    "tmdbId": 1058424,
@@ -4061,7 +4367,8 @@
     "genre": "Action, Drama, Horror",
     "director": "Na Hong-jin",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Hoppers|2026": {
    "tmdbId": 1327819,
@@ -4074,7 +4381,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Daniel Chong",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "How to Lose a Guy in 10 Days|2003": {
    "tmdbId": 9919,
@@ -4087,7 +4395,8 @@
     "genre": "Comedy, Romance",
     "director": "Donald Petrie",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "How to Make a Killing|2026": {
    "tmdbId": 467905,
@@ -4100,7 +4409,8 @@
     "genre": "Comedy, Drama, Thriller",
     "director": "John Patton Ford",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "How to train your dragon : Hidden world|2019": {
    "tmdbId": 166428,
@@ -4113,7 +4423,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Dean DeBlois",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Hridayam|2022": {
    "tmdbId": 653221,
@@ -4126,7 +4437,8 @@
     "genre": "Drama, Musical, Romance",
     "director": "Vineeth Sreenivasan",
     "runtime": 172
-   }
+   },
+   "holiday": false
   },
   "Hustlers|2019": {
    "tmdbId": 540901,
@@ -4139,7 +4451,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Lorene Scafaria",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "IT Chapter Two|2019": {
    "tmdbId": 474350,
@@ -4152,7 +4465,8 @@
     "genre": "Drama, Fantasy, Horror",
     "director": "Andy Muschietti",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Ike: Countdown to D-Day|2004": {
    "tmdbId": 31065,
@@ -4165,7 +4479,8 @@
     "genre": "Drama, History, War",
     "director": "Robert Harmon",
     "runtime": 89
-   }
+   },
+   "holiday": false
   },
   "In The Grey|2026": {
    "tmdbId": 1122573,
@@ -4178,7 +4493,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Guy Ritchie",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Incendies|2010": {
    "tmdbId": 46738,
@@ -4191,7 +4507,8 @@
     "genre": "Drama, Mystery, War",
     "director": "Denis Villeneuve",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "Indiana Jones And The Dial Of Destiny|2023": {
    "tmdbId": 335977,
@@ -4204,7 +4521,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "James Mangold",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Inglourious Bastards|2009": {
    "tmdbId": 16869,
@@ -4217,7 +4535,8 @@
     "genre": "Drama, War",
     "director": "Quentin Tarantino",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Inside Job|2010": {
    "tmdbId": 44639,
@@ -4230,7 +4549,8 @@
     "genre": "Documentary, Crime",
     "director": "Charles Ferguson",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Instant Family|2018": {
    "tmdbId": 491418,
@@ -4243,7 +4563,8 @@
     "genre": "Comedy, Drama",
     "director": "Sean Anders",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Interstellar|2014": {
    "tmdbId": 157336,
@@ -4256,7 +4577,8 @@
     "genre": "Adventure, Sci-Fi",
     "director": "Christopher Nolan",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Into the Wild|2007": {
    "tmdbId": 5915,
@@ -4269,7 +4591,8 @@
     "genre": "Adventure, Biography, Drama",
     "director": "Sean Penn",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Iraivi|2016": {
    "tmdbId": 369094,
@@ -4282,7 +4605,8 @@
     "genre": "Crime, Drama",
     "director": "Karthik Subbaraj",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Irudhi Suttru|2016": {
    "tmdbId": 357706,
@@ -4295,7 +4619,8 @@
     "genre": "Action, Drama, Sport",
     "director": "Sudha Kongara",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Is Love Enough? - Sir|2018": {
    "tmdbId": 518497,
@@ -4308,7 +4633,8 @@
     "genre": "Drama, Romance",
     "director": "Rohena Gera",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "Ishq|2019": {
    "tmdbId": 603340,
@@ -4321,7 +4647,8 @@
     "genre": "Drama, Romance, Thriller",
     "director": "Anuraj Manohar",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Isle of Dogs|2018": {
    "tmdbId": 399174,
@@ -4334,7 +4661,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Wes Anderson",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "It ends with us|2024": {
    "tmdbId": 1079091,
@@ -4347,7 +4675,8 @@
     "genre": "Drama, Romance",
     "director": "Justin Baldoni",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Jab We Met|2007": {
    "tmdbId": 11807,
@@ -4360,7 +4689,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Imtiaz Ali",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Jack Reacher|2012": {
    "tmdbId": 75780,
@@ -4373,7 +4703,8 @@
     "genre": "Action, Thriller",
     "director": "Christopher McQuarrie",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Jack Ryan: Ghost War|2026": {
    "tmdbId": 1380291,
@@ -4386,7 +4717,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Andrew Bernstein",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Jagame Thandhiram|2021": {
    "tmdbId": 656113,
@@ -4399,7 +4731,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Karthik Subbaraj",
     "runtime": 158
-   }
+   },
+   "holiday": false
   },
   "Jai Bhim|2021": {
    "tmdbId": 855400,
@@ -4412,7 +4745,8 @@
     "genre": "Crime, Drama",
     "director": "T.J. Gnanavel",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "Jailer 2|2026": {
    "tmdbId": 1234139,
@@ -4424,7 +4758,8 @@
     "overview": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy.",
     "genre": "Action, Comedy, Crime",
     "director": "Nelson Dilipkumar"
-   }
+   },
+   "holiday": false
   },
   "Jailer|2023": {
    "tmdbId": 937020,
@@ -4437,7 +4772,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Nelson Dilipkumar",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Jallikattu|2019": {
    "tmdbId": 564704,
@@ -4450,7 +4786,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Lijo Jose Pellissery",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Jana Gana Mana|2022": {
    "tmdbId": 792358,
@@ -4463,7 +4800,8 @@
     "genre": "Drama, Thriller",
     "director": "Dijo Jose Antony",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "Jathi Ratnalu|2021": {
    "tmdbId": 796368,
@@ -4476,7 +4814,8 @@
     "genre": "Comedy",
     "director": "Anudeep K.V.",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Jersey|2019": {
    "tmdbId": 592898,
@@ -4489,7 +4828,8 @@
     "genre": "Drama, Sport",
     "director": "Gowtam Tinnanuri",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "Jigarthanda|2014": {
    "tmdbId": 270766,
@@ -4502,7 +4842,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Karthik Subbaraj",
     "runtime": 171
-   }
+   },
+   "holiday": false
   },
   "Jiivi|2019": {
    "tmdbId": 610296,
@@ -4515,7 +4856,8 @@
     "genre": "Drama, Thriller",
     "director": "V.J. Gopinath",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "John Wick Chapter 3 - Parabellum|2019": {
    "tmdbId": 458156,
@@ -4528,7 +4870,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Chad Stahelski",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "John Wick: Chapter 4|2023": {
    "tmdbId": 603692,
@@ -4541,7 +4884,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Chad Stahelski",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Joji|2021": {
    "tmdbId": 791779,
@@ -4554,7 +4898,8 @@
     "genre": "Crime, Drama",
     "director": "Saheed Arafath, Dileesh Pothan",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Jojo Rabbit|2019": {
    "tmdbId": 515001,
@@ -4567,7 +4912,8 @@
     "genre": "Comedy, Drama, War",
     "director": "Taika Waititi",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Joker|2019": {
    "tmdbId": 475557,
@@ -4580,7 +4926,8 @@
     "genre": "Drama",
     "director": "Todd Phillips",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Joy|2024": {
    "tmdbId": 1184495,
@@ -4593,7 +4940,8 @@
     "genre": "Biography, Drama, History",
     "director": "Ben Taylor",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "June|2019": {
    "tmdbId": 580896,
@@ -4615,7 +4963,8 @@
     "genre": "Family, Drama",
     "director": "Ahammed Khabeer",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Juno|2007": {
    "tmdbId": 7326,
@@ -4628,7 +4977,8 @@
     "genre": "Comedy, Drama",
     "director": "Jason Reitman",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "Jurassic World Rebirth|2025": {
    "tmdbId": 1234821,
@@ -4641,7 +4991,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Gareth Edwards",
     "runtime": 133
-   }
+   },
+   "holiday": false
   },
   "Justice League Dark: Apokolips War|2020": {
    "tmdbId": 618344,
@@ -4654,7 +5005,8 @@
     "genre": "Animation, Action, Sci-Fi",
     "director": "Matt Peters, Christina Sotta",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Justice League Dark|2017": {
    "tmdbId": 408220,
@@ -4667,7 +5019,8 @@
     "genre": "Animation, Action, Adventure, Family, Fantasy, Horror, Sci-Fi",
     "director": "Jay Oliva",
     "runtime": 75
-   }
+   },
+   "holiday": false
   },
   "Justice League: The Flashpoint Paradox|2013": {
    "tmdbId": 183011,
@@ -4680,7 +5033,8 @@
     "genre": "Animation, Action, Adventure, Fantasy, Sci-Fi",
     "director": "Jay Oliva",
     "runtime": 75
-   }
+   },
+   "holiday": false
   },
   "Justice League: War|2014": {
    "tmdbId": 217993,
@@ -4693,7 +5047,8 @@
     "genre": "Animation, Action, Adventure, Family, Fantasy, Sci-Fi",
     "director": "Jay Oliva",
     "runtime": 79
-   }
+   },
+   "holiday": false
   },
   "K.G.F: Chapter 2|2022": {
    "tmdbId": 587412,
@@ -4706,7 +5061,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Prashanth Neel",
     "runtime": 166
-   }
+   },
+   "holiday": false
   },
   "KD|2018": {
    "tmdbId": 589964,
@@ -4728,7 +5084,8 @@
     "genre": "Drama",
     "director": "Madhumita",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "KGF : Chapter 1|2018": {
    "tmdbId": 564147,
@@ -4741,7 +5098,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Prashanth Neel",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Kaala|2018": {
    "tmdbId": 410611,
@@ -4754,7 +5112,8 @@
     "genre": "Action",
     "director": "M. Nagarajan",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Kadaisi Vivasayi|2022": {
    "tmdbId": 613703,
@@ -4767,7 +5126,8 @@
     "genre": "Drama",
     "director": "M. Manikandan",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Kadal|2013": {
    "tmdbId": 147815,
@@ -4789,7 +5149,8 @@
     "genre": "Action, Drama, Romance",
     "director": "Mani Ratnam",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "Kadaseela Biriyani|2021": {
    "tmdbId": 877587,
@@ -4802,7 +5163,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Nishanth Kalidindi",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Kadhalum Kadandhu Pogum|2016": {
    "tmdbId": 387252,
@@ -4815,7 +5177,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Nalan Kumarasamy",
     "runtime": 136
-   }
+   },
+   "holiday": false
   },
   "Kaithi|2019": {
    "tmdbId": 587030,
@@ -4828,7 +5191,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Lokesh Kanagaraj",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Kannum Kannum Kollaiyadithaal|2020": {
    "tmdbId": 505951,
@@ -4841,7 +5205,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Desingh Periyasamy",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Kantara: A Legend - Chapter 1|2025": {
    "tmdbId": 1083637,
@@ -4854,7 +5219,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Rishab Shetty",
     "runtime": 165
-   }
+   },
+   "holiday": false
   },
   "Kantara|2022": {
    "tmdbId": 858485,
@@ -4867,7 +5233,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Rishab Shetty",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Kapoor & Sons|2016": {
    "tmdbId": 374173,
@@ -4880,7 +5247,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Shakun Batra",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Kappela|2020": {
    "tmdbId": 713854,
@@ -4893,7 +5261,8 @@
     "genre": "Comedy, Romance",
     "director": "Muhammed Musthafa",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Karnan|2021": {
    "tmdbId": 680652,
@@ -4906,7 +5275,8 @@
     "genre": "Action, Drama",
     "director": "Mari Selvaraj",
     "runtime": 158
-   }
+   },
+   "holiday": false
   },
   "Karwaan|2018": {
    "tmdbId": 533237,
@@ -4919,7 +5289,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Akarsh Khurana",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Kathal - A Jackfruit Mystery|2023": {
    "tmdbId": 946025,
@@ -4932,7 +5303,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Yashowardhan Mishra",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Katheyondu Shuruvagide|2018": {
    "tmdbId": 539877,
@@ -4945,7 +5317,8 @@
     "genre": "Comedy, Romance",
     "director": "Senna Hegde",
     "runtime": 133
-   }
+   },
+   "holiday": false
   },
   "Kaththi|2014": {
    "tmdbId": 263475,
@@ -4958,7 +5331,8 @@
     "genre": "Action, Drama",
     "director": "A.R. Murugadoss",
     "runtime": 166
-   }
+   },
+   "holiday": false
   },
   "Kesari|2023": {
    "tmdbId": 498448,
@@ -4980,7 +5354,8 @@
     "genre": "Action, Drama, History, War",
     "director": "Anurag Singh",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Kill Bill: Vol. 1|2003": {
    "tmdbId": 24,
@@ -4993,7 +5368,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Quentin Tarantino",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Kill Bill: Vol. 2|2004": {
    "tmdbId": 393,
@@ -5006,7 +5382,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Quentin Tarantino",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Kill|2024": {
    "tmdbId": 1160018,
@@ -5019,7 +5396,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Nikhil Nagesh Bhat",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Kingdom of the Planet of the Apes|2024": {
    "tmdbId": 653346,
@@ -5032,7 +5410,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Wes Ball",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Klaus|2019": {
    "tmdbId": 508965,
@@ -5045,7 +5424,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Carlos Martínez López, Sergio Pablos",
     "runtime": 96
-   }
+   },
+   "holiday": true
   },
   "Knives out|2019": {
    "tmdbId": 546554,
@@ -5058,7 +5438,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Rian Johnson",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Kodachrome|2017": {
    "tmdbId": 419635,
@@ -5071,7 +5452,8 @@
     "genre": "Drama",
     "director": "Mark Raso",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Koode|2018": {
    "tmdbId": 531723,
@@ -5084,7 +5466,8 @@
     "genre": "Drama, Fantasy",
     "director": "Anjali Menon",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Koozhangal|2021": {
    "tmdbId": 778660,
@@ -5097,7 +5480,8 @@
     "genre": "Drama",
     "director": "P.S. Vinothraj",
     "runtime": 75
-   }
+   },
+   "holiday": false
   },
   "Kottukkaali|2024": {
    "tmdbId": 1098332,
@@ -5110,7 +5494,8 @@
     "genre": "Drama",
     "director": "P.S. Vinothraj",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Ko|2011": {
    "tmdbId": 63654,
@@ -5123,7 +5508,8 @@
     "genre": "Action, Musical, Thriller",
     "director": "K.V. Anand",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Kudumbasthan|2025": {
    "tmdbId": 1357713,
@@ -5136,7 +5522,8 @@
     "genre": "Comedy, Drama",
     "director": "Rajeshwar Kaliswamy",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Kumbalangi Nights|2019": {
    "tmdbId": 575351,
@@ -5149,7 +5536,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Madhu C. Narayanan",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Kung Fu Panda 4|2024": {
    "tmdbId": 1011985,
@@ -5162,7 +5550,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Mike Mitchell, Stephanie Stine",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Kurup|2021": {
    "tmdbId": 785585,
@@ -5175,7 +5564,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Srinath Rajendran",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Kuruthi|2021": {
    "tmdbId": 813808,
@@ -5188,7 +5578,8 @@
     "genre": "Thriller",
     "director": "Manu Warrier",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "L.A. Confidential|1997": {
    "tmdbId": 2118,
@@ -5201,7 +5592,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Curtis Hanson",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "L2 Empuraan|2025": {
    "tmdbId": 627336,
@@ -5214,7 +5606,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Prithviraj Sukumaran",
     "runtime": 179
-   }
+   },
+   "holiday": false
   },
   "LKG|2019": {
    "tmdbId": 526191,
@@ -5227,7 +5620,8 @@
     "genre": "Comedy",
     "director": "Prabhu",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "La La Land|2016": {
    "tmdbId": 313369,
@@ -5240,7 +5634,8 @@
     "genre": "Comedy, Drama, Music",
     "director": "Damien Chazelle",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Last Christmas|2019": {
    "tmdbId": 549053,
@@ -5253,7 +5648,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Paul Feig",
     "runtime": 103
-   }
+   },
+   "holiday": true
   },
   "Last Summer|2021": {
    "tmdbId": 502292,
@@ -5275,7 +5671,8 @@
     "genre": "Romance, Comedy",
     "director": "William Bindley",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Leap Year|2010": {
    "tmdbId": 25195,
@@ -5288,7 +5685,8 @@
     "genre": "Comedy, Romance",
     "director": "Anand Tucker",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Leo: Bloody Sweet|2023": {
    "tmdbId": 949229,
@@ -5301,7 +5699,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Lokesh Kanagaraj",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "Leon: The Professional|1994": {
    "tmdbId": 101,
@@ -5314,7 +5713,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Luc Besson",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "Liberal Art|2012": {
    "tmdbId": 84306,
@@ -5327,7 +5727,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Josh Radnor",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Life in a... Metro|2007": {
    "tmdbId": 20492,
@@ -5340,7 +5741,8 @@
     "genre": "Comedy, Drama, Musical",
     "director": "Anurag Basu",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Lift|2021": {
    "tmdbId": 879803,
@@ -5353,7 +5755,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Vineeth Varaprasad",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Lion King|2019": {
    "tmdbId": 420818,
@@ -5366,7 +5769,8 @@
     "genre": "Animation, Adventure, Drama",
     "director": "Jon Favreau",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Little Miss Sunshine|2006": {
    "tmdbId": 773,
@@ -5379,7 +5783,8 @@
     "genre": "Comedy, Drama",
     "director": "Jonathan Dayton, Valerie Faris",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Little Women|2019": {
    "tmdbId": 331482,
@@ -5392,7 +5797,8 @@
     "genre": "Drama, Romance",
     "director": "Greta Gerwig",
     "runtime": 135
-   }
+   },
+   "holiday": true
   },
   "Lock up|2020": {
    "tmdbId": 732927,
@@ -5405,7 +5811,8 @@
     "genre": "Drama",
     "director": "S.G. Charles",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Lokah: Chapter 1 - Chandra|2025": {
    "tmdbId": 1290190,
@@ -5418,7 +5825,8 @@
     "genre": "Action, Fantasy",
     "director": "Dominic Arun",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Lolita|1997": {
    "tmdbId": 9769,
@@ -5431,7 +5839,8 @@
     "genre": "Drama, Romance",
     "director": "Adrian Lyne",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "London Fields|2018": {
    "tmdbId": 220882,
@@ -5444,7 +5853,8 @@
     "genre": "Crime, Mystery, Thriller",
     "director": "Mathew Cullen",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Long Shot|2019": {
    "tmdbId": 459992,
@@ -5457,7 +5867,8 @@
     "genre": "Comedy, Romance",
     "director": "Jonathan Levine",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Longlegs|2024": {
    "tmdbId": 1226578,
@@ -5470,7 +5881,8 @@
     "genre": "Crime, Horror, Mystery",
     "director": "Osgood Perkins",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Love & Other Drugs|2010": {
    "tmdbId": 43347,
@@ -5483,7 +5895,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Edward Zwick",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Love Actually|2003": {
    "tmdbId": 508,
@@ -5496,7 +5909,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Richard Curtis",
     "runtime": 135
-   }
+   },
+   "holiday": true
   },
   "Love Today|2022": {
    "tmdbId": 1032627,
@@ -5509,7 +5923,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Pradeep Ranganathan, S.Vinoth",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Love and Monsters|2020": {
    "tmdbId": 590223,
@@ -5522,7 +5937,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Michael Matthews",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Love in the Big City|2024": {
    "tmdbId": 1154154,
@@ -5535,7 +5951,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "E.oni",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Love, Rosie|2014": {
    "tmdbId": 200727,
@@ -5548,14 +5965,15 @@
     "genre": "Comedy, Romance",
     "director": "Christian Ditter",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Lover|2024": {
    "tmdbId": 1219158,
    "imdbId": "tt28566478",
-   "imdb": 7,
-   "votes": 2613,
-   "tmdb": null,
+   "imdb": null,
+   "votes": null,
+   "tmdb": 7.143,
    "omdb": {
     "overview": "Arun and Divya's six-year relationship starts unraveling as they drift apart, raising the question of whether love can withstand such differences.",
     "genre": "Drama",
@@ -5563,14 +5981,15 @@
     "runtime": 145
    },
    "pinned": true,
-   "imdbTitle": "Lover (2024)",
    "meta": {
     "year": 2024,
     "overview": "An alcoholic designer struggles to save his six-year relationship while facing personal challenges and misunderstandings. As their bond is tested, he begins to confront his past and question whether love alone is enough to hold them together.",
     "genre": "Romance, Drama",
     "director": "Prabhuram Vyas",
     "runtime": 145
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Lubber Pandhu|2024": {
    "tmdbId": 1097000,
@@ -5583,7 +6002,8 @@
     "genre": "Comedy, Drama, Sport",
     "director": "Tamizharasan Pachamuthu",
     "runtime": 146
-   }
+   },
+   "holiday": false
   },
   "Luca|2021": {
    "tmdbId": 508943,
@@ -5596,7 +6016,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Enrico Casarosa",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Lucifer|2019": {
    "tmdbId": 564701,
@@ -5609,7 +6030,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Prithviraj Sukumaran",
     "runtime": 175
-   }
+   },
+   "holiday": false
   },
   "Ludo|2019": {
    "tmdbId": 658412,
@@ -5631,7 +6053,8 @@
     "genre": "Crime, Comedy",
     "director": "Anurag Basu",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Maanaadu|2021": {
    "tmdbId": 535156,
@@ -5644,7 +6067,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Venkat Prabhu",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "Maara|2021": {
    "tmdbId": 751858,
@@ -5657,7 +6081,8 @@
     "genre": "Adventure, Mystery, Romance",
     "director": "Dhilip Kumar",
     "runtime": 149
-   }
+   },
+   "holiday": false
   },
   "Maareesan|2025": {
    "tmdbId": 1022074,
@@ -5670,7 +6095,8 @@
     "genre": "Comedy, Drama, Thriller",
     "director": "Sudheesh Sankar",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Maayavan|2017": {
    "tmdbId": 408927,
@@ -5683,7 +6109,8 @@
     "genre": "Action, Crime, Mystery",
     "director": "C.V. Kumar",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Magamuni|2019": {
    "tmdbId": 603110,
@@ -5696,7 +6123,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Santhakumar",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Mahaan|2022": {
    "tmdbId": 804337,
@@ -5709,7 +6137,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Karthik Subbaraj",
     "runtime": 163
-   }
+   },
+   "holiday": false
   },
   "Maharaja|2024": {
    "tmdbId": 1118224,
@@ -5722,7 +6151,8 @@
     "genre": "Action, Crime, Drama",
     "director": "R. Nandhakumar, Nithilan Saminathan, T. Suresh",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Maheshinte Prathikaaram|2016": {
    "tmdbId": 381691,
@@ -5735,7 +6165,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Dileesh Pothan",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Main Hoon Na|2004": {
    "tmdbId": 14134,
@@ -5748,7 +6179,8 @@
     "genre": "Action, Comedy, Drama",
     "director": "Farah Khan",
     "runtime": 182
-   }
+   },
+   "holiday": false
   },
   "Makkal Kaavalan|2026": {
    "tmdbId": 1503283,
@@ -5760,7 +6192,8 @@
     "overview": "A simple man determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a lea...",
     "genre": "Action, Drama, Thriller",
     "director": "Santhosh Kumar"
-   }
+   },
+   "holiday": false
   },
   "Malaysia to Amnesia|2021": {
    "tmdbId": 833401,
@@ -5773,7 +6206,8 @@
     "genre": "Comedy, Drama",
     "director": "Radha Mohan",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Malik|2021": {
    "tmdbId": 665133,
@@ -5786,7 +6220,8 @@
     "genre": "Action, Biography, Crime",
     "director": "Mahesh Narayanan",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "Malèna|2000": {
    "tmdbId": 10867,
@@ -5799,7 +6234,8 @@
     "genre": "Drama, Romance, War",
     "director": "Giuseppe Tornatore",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Mandela|2021": {
    "tmdbId": 806067,
@@ -5812,7 +6248,8 @@
     "genre": "Comedy, Drama",
     "director": "Madonne Ashwin",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Manjummel Boys|2024": {
    "tmdbId": 1069945,
@@ -5825,7 +6262,8 @@
     "genre": "Adventure, Drama, Thriller",
     "director": "Chidambaram",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Mankatha|2011": {
    "tmdbId": 76788,
@@ -5838,7 +6276,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Venkat Prabhu",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Maranamass|2025": {
    "tmdbId": 1272121,
@@ -5851,7 +6290,8 @@
     "genre": "Comedy",
     "director": "Sivaprasad, Binu Narayan",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Marriage Story|2019": {
    "tmdbId": 492188,
@@ -5864,7 +6304,8 @@
     "genre": "Drama, Romance",
     "director": "Noah Baumbach",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Mars: One Day on the Red Planet |2020": {
    "tmdbId": 664027,
@@ -5877,7 +6318,8 @@
     "genre": "Documentary",
     "director": "Martin Johnson",
     "runtime": 88
-   }
+   },
+   "holiday": false
   },
   "Mary Poppins|1964": {
    "tmdbId": 433,
@@ -5890,7 +6332,8 @@
     "genre": "Comedy, Family, Fantasy",
     "director": "Robert Stevenson",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Masaan|2015": {
    "tmdbId": 336203,
@@ -5903,7 +6346,8 @@
     "genre": "Drama",
     "director": "Neeraj Ghaywan",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Master|2021": {
    "tmdbId": 626392,
@@ -5925,7 +6369,8 @@
     "genre": "Action, Drama",
     "director": "Lokesh Kanagaraj",
     "runtime": 179
-   }
+   },
+   "holiday": false
   },
   "Materialists|2025": {
    "tmdbId": 1136867,
@@ -5938,7 +6383,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Celine Song",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Maternal Instinct|2026": {
    "tmdbId": 1699155,
@@ -5951,7 +6397,8 @@
     "genre": "Documentary, Crime",
     "director": "Jessica Dimmock",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Mayanadi|2017": {
    "tmdbId": 458741,
@@ -5964,7 +6411,8 @@
     "genre": "Drama, Romance",
     "director": "Aashiq Abu",
     "runtime": 136
-   }
+   },
+   "holiday": false
   },
   "Mayday|2026": {
    "tmdbId": 1137844,
@@ -5977,7 +6425,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "John Francis Daley, Jonathan Goldstein",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "Me and Earl and the Dying Girl|2015": {
    "tmdbId": 308369,
@@ -5990,7 +6439,8 @@
     "genre": "Comedy, Drama",
     "director": "Alfonso Gomez-Rejon",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Mehandi Circus|2019": {
    "tmdbId": 595490,
@@ -6003,7 +6453,8 @@
     "genre": "Drama",
     "director": "Raju Saravanan",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Meiyazhagan|2024": {
    "tmdbId": 1136423,
@@ -6016,7 +6467,8 @@
     "genre": "Drama, Family",
     "director": "C. Prem Kumar",
     "runtime": 177
-   }
+   },
+   "holiday": false
   },
   "Memories of Murder|2003": {
    "tmdbId": 11423,
@@ -6029,7 +6481,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Bong Joon Ho",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "Meri Pyaari Bindu|2017": {
    "tmdbId": 455470,
@@ -6042,7 +6495,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Akshay Roy",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "Meyaadha Maan|2017": {
    "tmdbId": 463293,
@@ -6055,7 +6509,8 @@
     "genre": "Comedy, Romance",
     "director": "Rathna Kumar",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "Midnight Diner|2014": {
    "tmdbId": 309028,
@@ -6068,7 +6523,8 @@
     "genre": "Comedy, Drama",
     "director": "Joji Matsuoka",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Midnight Sun|2018": {
    "tmdbId": 419478,
@@ -6081,7 +6537,8 @@
     "genre": "Drama, Romance",
     "director": "Scott Speer",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Midnight in Paris|2011": {
    "tmdbId": 59436,
@@ -6094,7 +6551,8 @@
     "genre": "Comedy, Fantasy, Romance",
     "director": "Woody Allen",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Midsommar|2019": {
    "tmdbId": 530385,
@@ -6107,7 +6565,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Ari Aster",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Mimi|2021": {
    "tmdbId": 653457,
@@ -6120,7 +6579,8 @@
     "genre": "Comedy, Drama",
     "director": "Laxman Utekar",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Minions & Monsters|2026": {
    "tmdbId": 1315772,
@@ -6133,7 +6593,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Pierre Coffin, Patrick Delage",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Minnal Murali|2021": {
    "tmdbId": 657644,
@@ -6146,7 +6607,8 @@
     "genre": "Action, Comedy, Drama",
     "director": "Basil Joseph",
     "runtime": 158
-   }
+   },
+   "holiday": false
   },
   "Minority Report|2002": {
    "tmdbId": 180,
@@ -6159,7 +6621,8 @@
     "genre": "Action, Crime, Mystery",
     "director": "Steven Spielberg",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Mirai|2025": {
    "tmdbId": 1222479,
@@ -6171,7 +6634,8 @@
     "overview": "A warrior is tasked with the protection nine sacred scriptures that can turn any mortal into a deity.",
     "genre": "Action, Sci-Fi, Thriller",
     "director": "Karthik Gattamneni"
-   }
+   },
+   "holiday": false
   },
   "Mission Impossible - Dead Reckoning Part One|2023": {
    "tmdbId": 575264,
@@ -6184,7 +6648,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "Christopher McQuarrie",
     "runtime": 163
-   }
+   },
+   "holiday": false
   },
   "Mission Impossible - The Final Reckoning|2025": {
    "tmdbId": 575265,
@@ -6197,7 +6662,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "Christopher McQuarrie",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Moana 2|2024": {
    "tmdbId": 1241982,
@@ -6210,7 +6676,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "David G. Derrick Jr., Jason Hand, Dana Ledoux Miller",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Modha Rathri|2026": {
    "tmdbId": 1685882,
@@ -6223,7 +6690,8 @@
     "genre": "Comedy, Drama",
     "director": "Raja Karupasammy",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Moneyball|2011": {
    "tmdbId": 60308,
@@ -6236,7 +6704,8 @@
     "genre": "Biography, Drama, Sport",
     "director": "Bennett Miller",
     "runtime": 133
-   }
+   },
+   "holiday": false
   },
   "Monkey Man|2024": {
    "tmdbId": 560016,
@@ -6249,7 +6718,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Dev Patel",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "Monster|2003": {
    "tmdbId": 562696,
@@ -6271,7 +6741,8 @@
     "genre": "Drama, Comedy, Family",
     "director": "Nelson Venkatesan",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Moon|2009": {
    "tmdbId": 17431,
@@ -6284,7 +6755,8 @@
     "genre": "Drama, Mystery, Sci-Fi",
     "director": "Duncan Jones",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Mudhal Nee Mudivum Nee|2022": {
    "tmdbId": 861996,
@@ -6297,7 +6769,8 @@
     "genre": "Drama, Fantasy, Romance",
     "director": "Darbuka Siva",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Mukundan Unni Associates|2022": {
    "tmdbId": 880018,
@@ -6310,7 +6783,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Abhinav Sunder Nayak",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Mulholland Drive|2001": {
    "tmdbId": 1018,
@@ -6323,7 +6797,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "David Lynch",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "My Girl|1991": {
    "tmdbId": 4032,
@@ -6336,7 +6811,8 @@
     "genre": "Comedy, Drama, Family",
     "director": "Howard Zieff",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "My Old Ass|2024": {
    "tmdbId": 947891,
@@ -6349,7 +6825,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Megan Park",
     "runtime": 89
-   }
+   },
+   "holiday": false
   },
   "Mystic River|2003": {
    "tmdbId": 322,
@@ -6362,7 +6839,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Clint Eastwood",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "NGK|2019": {
    "tmdbId": 532869,
@@ -6375,7 +6853,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "K. Selvaraghavan, D. Prabakaran",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "National Bird|2016": {
    "tmdbId": 384673,
@@ -6388,7 +6867,8 @@
     "genre": "Documentary",
     "director": "Sonia Kennebeck",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "National Treasure|2004": {
    "tmdbId": 2059,
@@ -6401,7 +6881,8 @@
     "genre": "Action, Adventure, Mystery",
     "director": "Jon Turteltaub",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "Navarasa|2016": {
    "tmdbId": 120395,
@@ -6424,7 +6905,8 @@
     "genre": "Drama",
     "director": "Mani Ratnam",
     "runtime": 306
-   }
+   },
+   "holiday": false
   },
   "Nayakan|1987": {
    "tmdbId": 29971,
@@ -6437,7 +6919,8 @@
     "genre": "Crime, Drama",
     "director": "Mani Ratnam",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Nayattu|2021": {
    "tmdbId": 753946,
@@ -6450,7 +6933,8 @@
     "genre": "Crime, Thriller",
     "director": "Martin Prakkat",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Neram|2013": {
    "tmdbId": 190742,
@@ -6463,7 +6947,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Alphonse Puthren",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "Never Rarely Sometimes Always|2020": {
    "tmdbId": 595671,
@@ -6476,7 +6961,8 @@
     "genre": "Drama",
     "director": "Eliza Hittman",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Nice Guys|2016": {
    "tmdbId": 290250,
@@ -6489,7 +6975,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Shane Black",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Nimona|2023": {
    "tmdbId": 961323,
@@ -6502,7 +6989,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Nick Bruno, Troy Quane",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Ninnila Ninnila|2021": {
    "tmdbId": 755166,
@@ -6515,7 +7003,8 @@
     "genre": "Comedy, Romance",
     "director": "Ani. I.V. Sasi",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Nna Thaan Case Kodu|2022": {
    "tmdbId": 864761,
@@ -6528,7 +7017,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Ratheesh Balakrishnan Poduval",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "No Country for Old Men|2007": {
    "tmdbId": 6977,
@@ -6541,7 +7031,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Ethan Coen, Joel Coen",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "No Doubt|2019": {
    "tmdbId": 592966,
@@ -6554,7 +7045,8 @@
     "genre": "Comedy, Romance",
     "director": "Clarence Williams IV",
     "runtime": 71
-   }
+   },
+   "holiday": false
   },
   "No Strings Attached|2011": {
    "tmdbId": 41630,
@@ -6567,7 +7059,8 @@
     "genre": "Comedy, Romance",
     "director": "Ivan Reitman",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "No Time To Die|2021": {
    "tmdbId": 370172,
@@ -6580,7 +7073,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "Cary Joji Fukunaga",
     "runtime": 163
-   }
+   },
+   "holiday": false
   },
   "Nobody 2|2025": {
    "tmdbId": 1007734,
@@ -6593,7 +7087,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Timo Tjahjanto",
     "runtime": 89
-   }
+   },
+   "holiday": false
   },
   "Nobody|2021": {
    "tmdbId": 615457,
@@ -6606,7 +7101,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Ilya Naishuller",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "Normal|2026": {
    "tmdbId": 1242332,
@@ -6619,7 +7115,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Ben Wheatley",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Nosferatu|2024": {
    "tmdbId": 426063,
@@ -6632,7 +7129,8 @@
     "genre": "Fantasy, Horror, Mystery",
     "director": "Robert Eggers",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Notting Hill|1999": {
    "tmdbId": 509,
@@ -6645,7 +7143,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Roger Michell",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Now You See Me: Now You Don't|2025": {
    "tmdbId": 425274,
@@ -6658,7 +7157,8 @@
     "genre": "Crime, Thriller",
     "director": "Ruben Fleischer",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Obsession|2026": {
    "tmdbId": 1339713,
@@ -6671,7 +7171,8 @@
     "genre": "Horror, Thriller",
     "director": "Curry Barker",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "October|2018": {
    "tmdbId": 496527,
@@ -6684,7 +7185,8 @@
     "genre": "Drama, Romance",
     "director": "Shoojit Sircar",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "Odum Kuthira Chadum Kuthira|2025": {
    "tmdbId": 945836,
@@ -6697,7 +7199,8 @@
     "genre": "Comedy, Romance",
     "director": "Althaf Salim",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Official Secrets|2019": {
    "tmdbId": 393624,
@@ -6710,7 +7213,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Gavin Hood",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Oh Hi|2025": {
    "tmdbId": 1339658,
@@ -6723,7 +7227,8 @@
     "genre": "Comedy",
     "director": "Sophie Brooks",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Oh Manapenne!|2021": {
    "tmdbId": 884000,
@@ -6736,7 +7241,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Kaarthikk Sundar",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Oh My Kadavule|2020": {
    "tmdbId": 631637,
@@ -6749,7 +7255,8 @@
     "genre": "Comedy, Fantasy, Romance",
     "director": "Ashwath Marimuthu",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Ok Kanmani|2015": {
    "tmdbId": 329135,
@@ -6762,7 +7269,8 @@
     "genre": "Drama, Musical, Romance",
     "director": "Mani Ratnam",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Old Guard 2|2025": {
    "tmdbId": 846422,
@@ -6775,7 +7283,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Victoria Mahoney",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Oldboy|2003": {
    "tmdbId": 670,
@@ -6788,7 +7297,8 @@
     "genre": "Action, Drama, Mystery",
     "director": "Park Chan-wook",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Older|2020": {
    "tmdbId": 730972,
@@ -6801,7 +7311,8 @@
     "genre": "Drama, Romance",
     "director": "Guy Pigden",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Om Shanti Om |2007": {
    "tmdbId": 8079,
@@ -6814,7 +7325,8 @@
     "genre": "Action, Comedy, Drama",
     "director": "Farah Khan",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "On the Basis of Sex|2018": {
    "tmdbId": 339380,
@@ -6827,7 +7339,8 @@
     "genre": "Biography, Drama, History",
     "director": "Mimi Leder",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "Once upon a time in Hollywood|2019": {
    "tmdbId": 466272,
@@ -6840,7 +7353,8 @@
     "genre": "Comedy, Drama",
     "director": "Quentin Tarantino",
     "runtime": 161
-   }
+   },
+   "holiday": false
   },
   "One Battle After Another|2025": {
    "tmdbId": 1054867,
@@ -6853,7 +7367,8 @@
     "genre": "Crime, Thriller",
     "director": "Paul Thomas Anderson",
     "runtime": 161
-   }
+   },
+   "holiday": false
   },
   "One Cut of the Dead|2017": {
    "tmdbId": 513434,
@@ -6866,7 +7381,8 @@
     "genre": "Comedy, Drama, Horror",
     "director": "Shin&apos;ichiro Ueda",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "One Night Only|2026": {
    "tmdbId": 1433367,
@@ -6879,7 +7395,8 @@
     "genre": "Comedy, Romance",
     "director": "Will Gluck",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "One Night in Miami|2020": {
    "tmdbId": 661914,
@@ -6892,7 +7409,8 @@
     "genre": "Drama",
     "director": "Regina King",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Onward|2020": {
    "tmdbId": 508439,
@@ -6905,7 +7423,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Dan Scanlon",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Operation Mincemeat|2022": {
    "tmdbId": 661231,
@@ -6918,7 +7437,8 @@
     "genre": "Drama, War",
     "director": "John Madden",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Oppenheimer|2023": {
    "tmdbId": 872585,
@@ -6931,7 +7451,8 @@
     "genre": "Biography, Drama, History",
     "director": "Christopher Nolan",
     "runtime": 180
-   }
+   },
+   "holiday": false
   },
   "Over Your Dead Body|2026": {
    "tmdbId": 1390300,
@@ -6944,7 +7465,8 @@
     "genre": "Action, Comedy, Thriller",
     "director": "Jorma Taccone",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Overlord|2018": {
    "tmdbId": 438799,
@@ -6957,7 +7479,8 @@
     "genre": "Action, Horror, Sci-Fi",
     "director": "Julius Avery",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "PK|2014": {
    "tmdbId": 297222,
@@ -6970,7 +7493,8 @@
     "genre": "Comedy, Drama, Musical",
     "director": "Rajkumar Hirani",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Pachuvum Athbutha Vilakkum|2023": {
    "tmdbId": 816590,
@@ -6983,7 +7507,8 @@
     "genre": "Comedy, Drama",
     "director": "Akhil Sathyan",
     "runtime": 171
-   }
+   },
+   "holiday": false
   },
   "Palm Springs|2020": {
    "tmdbId": 587792,
@@ -6996,7 +7521,8 @@
     "genre": "Comedy, Fantasy, Mystery",
     "director": "Max Barbakow",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Pannaiyarum Padminiyum|2014": {
    "tmdbId": 251636,
@@ -7009,7 +7535,8 @@
     "genre": "Comedy, Drama",
     "director": "S.U. Arun Kumar",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Papanasam|2015": {
    "tmdbId": 330421,
@@ -7022,7 +7549,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Jeethu Joseph",
     "runtime": 179
-   }
+   },
+   "holiday": false
   },
   "Parasite|2019": {
    "tmdbId": 496243,
@@ -7035,7 +7563,8 @@
     "genre": "Drama, Thriller",
     "director": "Bong Joon Ho",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Past Lives|2023": {
    "tmdbId": 666277,
@@ -7048,7 +7577,8 @@
     "genre": "Drama, Romance",
     "director": "Celine Song",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Peaky Blinders: The Immortal Man|2026": {
    "tmdbId": 875828,
@@ -7061,7 +7591,8 @@
     "genre": "Crime, Drama, History",
     "director": "Tom Harper",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Pelli Choopulu|2016": {
    "tmdbId": 393841,
@@ -7074,7 +7605,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Tharun Bhascker Dhaassyam",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "People We Meet on Vacation|2026": {
    "tmdbId": 1034716,
@@ -7086,7 +7618,8 @@
     "overview": "Poppy wants to explore the world and Alex prefers to stay home with a good book, but somehow they are the very best of friends. They live far apart, but for a decade they have spent one week of summer vacation together.",
     "genre": "Romance",
     "director": "Brett Haley"
-   }
+   },
+   "holiday": false
   },
   "Perfect Days|2023": {
    "tmdbId": 976893,
@@ -7099,7 +7632,8 @@
     "genre": "Drama",
     "director": "Wim Wenders",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Pet Sematary|2019": {
    "tmdbId": 157433,
@@ -7112,7 +7646,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Kevin Kölsch, Dennis Widmyer",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Petta|2024": {
    "tmdbId": 534993,
@@ -7134,7 +7669,8 @@
     "genre": "Action",
     "director": "Karthik Subbaraj",
     "runtime": 172
-   }
+   },
+   "holiday": false
   },
   "Photograph|2018": {
    "tmdbId": 514586,
@@ -7156,7 +7692,8 @@
     "genre": "Drama, Romance",
     "director": "Ritesh Batra",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Piku|2015": {
    "tmdbId": 332835,
@@ -7169,7 +7706,8 @@
     "genre": "Comedy, Drama",
     "director": "Shoojit Sircar",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Pirates of the Caribbean: At World's End|2007": {
    "tmdbId": 285,
@@ -7182,7 +7720,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Gore Verbinski",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Pirates of the Caribbean: Dead Man's Chest|2006": {
    "tmdbId": 58,
@@ -7195,7 +7734,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Gore Verbinski",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Pirates of the Caribbean: The Curse of the Black Pearl|2003": {
    "tmdbId": 22,
@@ -7208,7 +7748,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Gore Verbinski",
     "runtime": 143
-   }
+   },
+   "holiday": false
   },
   "Pizza|2012": {
    "tmdbId": 139357,
@@ -7221,7 +7762,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Karthik Subbaraj",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Pokémon Detective Pikachu|2019": {
    "tmdbId": 447404,
@@ -7234,7 +7776,8 @@
     "genre": "Adventure, Comedy, Family",
     "director": "Rob Letterman",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Police Destination Oasis|1981": {
    "tmdbId": 167066,
@@ -7247,7 +7790,8 @@
     "genre": "Action, Drama",
     "director": "José Jara",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Polladhavan|2007": {
    "tmdbId": 69516,
@@ -7260,7 +7804,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vetrimaaran",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Ponniyin Selvan: II|2023": {
    "tmdbId": 858082,
@@ -7273,7 +7818,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Mani Ratnam",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "Ponniyin Selvan: I|2022": {
    "tmdbId": 660046,
@@ -7286,7 +7832,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Mani Ratnam, Sruti Harihara Subramanian",
     "runtime": 167
-   }
+   },
+   "holiday": false
   },
   "Predator: Badlands|2025": {
    "tmdbId": 1242898,
@@ -7299,7 +7846,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Dan Trachtenberg",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Predator: Killer of Killers|2025": {
    "tmdbId": 1376434,
@@ -7312,7 +7860,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Dan Trachtenberg, Joshua Wassung",
     "runtime": 85
-   }
+   },
+   "holiday": false
   },
   "Predestination|2014": {
    "tmdbId": 206487,
@@ -7325,7 +7874,8 @@
     "genre": "Action, Drama, Sci-Fi",
     "director": "Michael Spierig, Peter Spierig",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Premalu|2024": {
    "tmdbId": 1149791,
@@ -7338,7 +7888,8 @@
     "genre": "Comedy, Romance",
     "director": "Girish A.D.",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Premam|2015": {
    "tmdbId": 341895,
@@ -7351,7 +7902,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Alphonse Puthren",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Pressure|2026": {
    "tmdbId": 1318413,
@@ -7364,7 +7916,8 @@
     "genre": "Drama, History, Thriller",
     "director": "Anthony Maras",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Project Hail Mary|2026": {
    "tmdbId": 687163,
@@ -7377,7 +7930,8 @@
     "genre": "Adventure, Comedy, Sci-Fi",
     "director": "Phil Lord, Christopher Miller",
     "runtime": 156
-   }
+   },
+   "holiday": false
   },
   "Prometheus|2012": {
    "tmdbId": 70981,
@@ -7390,7 +7944,8 @@
     "genre": "Adventure, Sci-Fi",
     "director": "Ridley Scott",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Psycho Therapy: The Shallow Tale of a Writer Who Decided to Write About a Serial Killer|2025": {
    "tmdbId": 681434,
@@ -7403,7 +7958,8 @@
     "genre": "Comedy, Drama",
     "director": "Tolga Karaçelik",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Psycho|2020": {
    "tmdbId": 642889,
@@ -7416,7 +7972,8 @@
     "genre": "Crime, Thriller",
     "director": "Mysskin",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "Puss in Boots: The Last Wish|2022": {
    "tmdbId": 315162,
@@ -7429,7 +7986,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Joel Crawford, Januel P. Mercado",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Putham Pudhu Kaalai|2020": {
    "tmdbId": 749032,
@@ -7442,7 +8000,8 @@
     "genre": "Drama",
     "director": "Sudha Kongara, Gautham Vasudev Menon, Rajiv Menon",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "Raanjhanaa|2013": {
    "tmdbId": 191121,
@@ -7455,7 +8014,8 @@
     "genre": "Drama, Romance",
     "director": "Aanand L. Rai",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Raatchasan|2018": {
    "tmdbId": 412862,
@@ -7468,7 +8028,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Ram Kumar",
     "runtime": 146
-   }
+   },
+   "holiday": false
   },
   "Raavanan|2010": {
    "tmdbId": 54456,
@@ -7481,7 +8042,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Mani Ratnam",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Raayan|2024": {
    "tmdbId": 1136418,
@@ -7494,14 +8056,16 @@
     "genre": "Action, Crime, Drama",
     "director": "Dhanush",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Rafale: Top Secret Plane|2016": {
    "tmdbId": 741923,
    "imdbId": null,
    "imdb": null,
    "votes": null,
-   "tmdb": 8
+   "tmdb": 8,
+   "holiday": false
   },
   "Ralph breaks the internet|2018": {
    "tmdbId": 404368,
@@ -7514,7 +8078,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Phil Johnston, Rich Moore",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Raman Raghav 2.0|2016": {
    "tmdbId": 393562,
@@ -7527,7 +8092,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Anurag Kashyap",
     "runtime": 133
-   }
+   },
+   "holiday": false
   },
   "Raya and the Last Dragon|2021": {
    "tmdbId": 527774,
@@ -7540,7 +8106,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Paul Briggs, Don Hall, Carlos López Estrada",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Ready or Not 2: Here I Come|2026": {
    "tmdbId": 1266127,
@@ -7553,7 +8120,8 @@
     "genre": "Comedy, Horror, Thriller",
     "director": "Matt Bettinelli-Olpin, Tyler Gillett",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Ready or not|2019": {
    "tmdbId": 567609,
@@ -7566,7 +8134,8 @@
     "genre": "Comedy, Horror, Mystery",
     "director": "Matt Bettinelli-Olpin, Tyler Gillett",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Red Joan|2018": {
    "tmdbId": 494974,
@@ -7579,7 +8148,8 @@
     "genre": "Biography, Drama, History",
     "director": "Trevor Nunn",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Red Notice|2021": {
    "tmdbId": 512195,
@@ -7592,7 +8162,8 @@
     "genre": "Action, Comedy, Thriller",
     "director": "Rawson Marshall Thurber",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Regretting You|2025": {
    "tmdbId": 1327862,
@@ -7605,7 +8176,8 @@
     "genre": "Drama, Romance",
     "director": "Josh Boone",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Remarkably Bright Creatures|2026": {
    "tmdbId": 1330021,
@@ -7618,7 +8190,8 @@
     "genre": "Comedy, Drama",
     "director": "Olivia Newman",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Rental Family|2025": {
    "tmdbId": 1208348,
@@ -7631,7 +8204,8 @@
     "genre": "Comedy, Drama",
     "director": "Hikari",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Reservoir Dogs|1992": {
    "tmdbId": 500,
@@ -7644,7 +8218,8 @@
     "genre": "Crime, Thriller",
     "director": "Quentin Tarantino",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "Resident Evil|2026": {
    "tmdbId": 1423191,
@@ -7657,7 +8232,8 @@
     "genre": "Action, Horror, Sci-Fi",
     "director": "Zach Cregger",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Retro|2025": {
    "tmdbId": 1265827,
@@ -7670,14 +8246,15 @@
     "genre": "Action, Crime, Drama",
     "director": "Karthik Subbaraj",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Revenge|2018": {
    "tmdbId": 467938,
    "imdbId": "tt6738136",
-   "imdb": 6.4,
-   "votes": 67505,
-   "tmdb": null,
+   "imdb": null,
+   "votes": null,
+   "tmdb": 6.5,
    "omdb": {
     "overview": "Never take your mistress on an annual guys' getaway, especially one devoted to hunting - a violent lesson for three wealthy married men.",
     "genre": "Action, Drama, Horror",
@@ -7685,14 +8262,15 @@
     "runtime": 108
    },
    "pinned": true,
-   "imdbTitle": "Revenge (2018)",
    "meta": {
     "year": 2017,
     "overview": "Jen's romantic getaway with her wealthy married boyfriend is disrupted when his friends arrive for an impromptu hunting trip. Tension mounts at the house until the situation culminates in an unexpected way.",
     "genre": "Action, Horror, Thriller, Drama",
     "director": "Coralie Fargeat",
     "runtime": 108
-   }
+   },
+   "imdbPending": true,
+   "holiday": false
   },
   "Revolutionary Road|2008": {
    "tmdbId": 4148,
@@ -7705,7 +8283,8 @@
     "genre": "Drama, Romance",
     "director": "Sam Mendes",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Rocketman|2019": {
    "tmdbId": 504608,
@@ -7718,7 +8297,8 @@
     "genre": "Biography, Drama, Music",
     "director": "Dexter Fletcher",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "Rockstar|2011": {
    "tmdbId": 79464,
@@ -7731,7 +8311,8 @@
     "genre": "Drama, Music, Romance",
     "director": "Imtiaz Ali",
     "runtime": 159
-   }
+   },
+   "holiday": false
   },
   "Rocky Aur Rani Kii Prem Kahaani|2023": {
    "tmdbId": 848116,
@@ -7744,7 +8325,8 @@
     "genre": "Comedy, Drama, Family",
     "director": "Karan Johar, Gurbir Singh",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Rocky|2021": {
    "tmdbId": 636901,
@@ -7757,7 +8339,8 @@
     "genre": "Action, Drama",
     "director": "Arun Matheswaran",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "Ron's Gone Wrong|2021": {
    "tmdbId": 482321,
@@ -7770,7 +8353,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Octavio E. Rodriguez, Sarah Smith, Jean-Philippe Vine",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Rush|2013": {
    "tmdbId": 96721,
@@ -7783,7 +8367,8 @@
     "genre": "Biography, Drama, Sport",
     "director": "Ron Howard",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Sardar Udham|2021": {
    "tmdbId": 598826,
@@ -7796,7 +8381,8 @@
     "genre": "Crime, Drama, History",
     "director": "Shoojit Sircar",
     "runtime": 164
-   }
+   },
+   "holiday": false
   },
   "Saripodhaa Sanivaaram|2024": {
    "tmdbId": 1194915,
@@ -7809,7 +8395,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vivek Athreya",
     "runtime": 166
-   }
+   },
+   "holiday": false
   },
   "Sarpatta Parambarai|2021": {
    "tmdbId": 796011,
@@ -7822,7 +8409,8 @@
     "genre": "Action, Drama, Sport",
     "director": "Pa. Ranjith",
     "runtime": 173
-   }
+   },
+   "holiday": false
   },
   "Sathuranga Vettai|2014": {
    "tmdbId": 281992,
@@ -7835,7 +8423,8 @@
     "genre": "Crime, Thriller",
     "director": "H. Vinoth",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Saving Private Ryan|1998": {
    "tmdbId": 857,
@@ -7848,7 +8437,8 @@
     "genre": "Drama, War",
     "director": "Steven Spielberg",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Saw X|2023": {
    "tmdbId": 951491,
@@ -7861,7 +8451,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "Kevin Greutert",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Scarface|1983": {
    "tmdbId": 111,
@@ -7874,7 +8465,8 @@
     "genre": "Crime, Drama",
     "director": "Brian De Palma",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Scene|2026": {
    "tmdbId": 1402181,
@@ -7886,7 +8478,8 @@
     "overview": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
     "genre": "Action, Comedy, Crime",
     "director": "Jithu Madhavan"
-   }
+   },
+   "holiday": false
   },
   "Scream|2022": {
    "tmdbId": 646385,
@@ -7899,7 +8492,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Matt Bettinelli-Olpin, Tyler Gillett",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Searching|2018": {
    "tmdbId": 489999,
@@ -7912,7 +8506,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "Aneesh Chaganty",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Seaspiracy|2021": {
    "tmdbId": 801058,
@@ -7925,7 +8520,8 @@
     "genre": "Documentary, Adventure",
     "director": "Ali Tabrizi",
     "runtime": 89
-   }
+   },
+   "holiday": false
   },
   "Secretary|2002": {
    "tmdbId": 11013,
@@ -7938,7 +8534,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Steven Shainberg",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "Sector 36|2024": {
    "tmdbId": 1245700,
@@ -7951,7 +8548,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Aditya Nimbalkar",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "Send Help|2026": {
    "tmdbId": 1198994,
@@ -7964,7 +8562,8 @@
     "genre": "Adventure, Horror, Thriller",
     "director": "Sam Raimi",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Senna|2010": {
    "tmdbId": 58496,
@@ -7977,7 +8576,8 @@
     "genre": "Documentary, Biography, Sport",
     "director": "Asif Kapadia",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Serenity|2005": {
    "tmdbId": 16320,
@@ -7990,7 +8590,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Joss Whedon",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Sex Appeal|2022": {
    "tmdbId": 803104,
@@ -8003,7 +8604,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Talia Osteen",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "Sharmajee Ki Beti|2023": {
    "tmdbId": 1196095,
@@ -8016,7 +8618,8 @@
     "genre": "Comedy, Drama",
     "director": "Tahira Kashyap Khurrana",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Shazam|2019": {
    "tmdbId": 287947,
@@ -8029,7 +8632,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "David F. Sandberg",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "She's Out of My League|2010": {
    "tmdbId": 34016,
@@ -8042,7 +8646,8 @@
     "genre": "Comedy, Romance",
     "director": "Jim Field Smith",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "She's the Man|2006": {
    "tmdbId": 9655,
@@ -8055,7 +8660,8 @@
     "genre": "Comedy, Romance, Sport",
     "director": "Andy Fickman",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Shithouse|2020": {
    "tmdbId": 637053,
@@ -8068,7 +8674,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Cooper Raiff",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Shoplifters|2018": {
    "tmdbId": 505192,
@@ -8081,7 +8688,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Hirokazu Koreeda",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "Short Term 12|2013": {
    "tmdbId": 169813,
@@ -8094,7 +8702,8 @@
     "genre": "Drama",
     "director": "Destin Daniel Cretton",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "Shutter Island|2010": {
    "tmdbId": 11324,
@@ -8107,7 +8716,8 @@
     "genre": "Mystery, Thriller",
     "director": "Martin Scorsese",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Sillu Karuppatti |2019": {
    "tmdbId": 659086,
@@ -8120,7 +8730,8 @@
     "genre": "Drama, Romance",
     "director": "Halitha Shameem",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Sinners|2025": {
    "tmdbId": 1233413,
@@ -8133,7 +8744,8 @@
     "genre": "Horror",
     "director": "Ryan Coogler",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Sirai|2025": {
    "tmdbId": 1487142,
@@ -8143,7 +8755,8 @@
    "tmdb": 7.063,
    "omdb": {
     "overview": "A cop escorts a prisoner during a transfer from Vellore prison to Sivagangai court, leading to unexpected interactions between them."
-   }
+   },
+   "holiday": false
   },
   "Sisu: Road to Revenge|2025": {
    "tmdbId": 1223601,
@@ -8156,7 +8769,8 @@
     "genre": "Action, Thriller, War",
     "director": "Jalmari Helander",
     "runtime": 89
-   }
+   },
+   "holiday": false
   },
   "Sita Ramam|2022": {
    "tmdbId": 894803,
@@ -8169,7 +8783,8 @@
     "genre": "Action, Drama, Musical",
     "director": "Hanu Raghavapudi",
     "runtime": 163
-   }
+   },
+   "holiday": false
   },
   "Sivappu Manjal Pachai|2019": {
    "tmdbId": 596652,
@@ -8182,7 +8797,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "Sasi",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "Slaughterhouse rulez|2018": {
    "tmdbId": 457943,
@@ -8195,7 +8811,8 @@
     "genre": "Action, Comedy, Fantasy",
     "director": "Crispian Mills",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Sleepless in Seattle|1993": {
    "tmdbId": 858,
@@ -8208,7 +8825,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Nora Ephron",
     "runtime": 105
-   }
+   },
+   "holiday": true
   },
   "Snack Shack|2024": {
    "tmdbId": 1037113,
@@ -8221,7 +8839,8 @@
     "genre": "Comedy, Drama",
     "director": "Adam Rehmeier",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Snatch|2000": {
    "tmdbId": 107,
@@ -8234,7 +8853,8 @@
     "genre": "Comedy, Crime",
     "director": "Guy Ritchie",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Snowpiercer|2013": {
    "tmdbId": 110415,
@@ -8247,7 +8867,8 @@
     "genre": "Action, Drama, Sci-Fi",
     "director": "Bong Joon Ho",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "Soodhu Kavvum|2013": {
    "tmdbId": 189227,
@@ -8260,7 +8881,8 @@
     "genre": "Comedy, Crime, Thriller",
     "director": "Nalan Kumarasamy",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Soorarai Pottru|2020": {
    "tmdbId": 595228,
@@ -8273,7 +8895,8 @@
     "genre": "Drama",
     "director": "Sudha Kongara",
     "runtime": 153
-   }
+   },
+   "holiday": false
   },
   "Sore: A Wife from the Future|2025": {
    "tmdbId": 1385536,
@@ -8286,7 +8909,8 @@
     "genre": "Drama, Fantasy, Romance",
     "director": "Yandy Laurens",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Sorry to Bother You|2018": {
    "tmdbId": 424781,
@@ -8299,7 +8923,8 @@
     "genre": "Comedy, Drama, Fantasy",
     "director": "Boots Riley",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Sorry, Baby|2025": {
    "tmdbId": 1205515,
@@ -8312,7 +8937,8 @@
     "genre": "Comedy, Drama",
     "director": "Eva Victor",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "Soul|2020": {
    "tmdbId": 508442,
@@ -8325,7 +8951,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Pete Docter, Kemp Powers",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Spider-Man: Brand New Day|2026": {
    "tmdbId": 969681,
@@ -8338,7 +8965,8 @@
     "genre": "Action, Adventure",
     "director": "Destin Daniel Cretton",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Spider-Man: No Way Home|2021": {
    "tmdbId": 634649,
@@ -8351,7 +8979,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Jon Watts",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Spiderman : Far from home|2019": {
    "tmdbId": 429617,
@@ -8364,7 +8993,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Jon Watts",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "Spirited Away|2001": {
    "tmdbId": 129,
@@ -8377,7 +9007,8 @@
     "genre": "Animation, Adventure, Family",
     "director": "Hayao Miyazaki",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Star Trek Into Darkness|2013": {
    "tmdbId": 54138,
@@ -8390,7 +9021,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "J.J. Abrams",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Star Wars I - The Phantom Menace|1999": {
    "tmdbId": 1893,
@@ -8403,7 +9035,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "George Lucas",
     "runtime": 136
-   }
+   },
+   "holiday": false
   },
   "Star Wars II - Attack of the Clones|2002": {
    "tmdbId": 1894,
@@ -8416,7 +9049,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "George Lucas",
     "runtime": 142
-   }
+   },
+   "holiday": false
   },
   "Star Wars IV - A New Hope|1977": {
    "tmdbId": 11,
@@ -8429,7 +9063,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "George Lucas",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "Star Wars The Rise of Skywalker|2019": {
    "tmdbId": 181812,
@@ -8442,7 +9077,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "J.J. Abrams",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Star Wars V - The Empire strikes back|1980": {
    "tmdbId": 1891,
@@ -8455,7 +9091,8 @@
     "genre": "Adventure, Fantasy, Sci-Fi",
     "director": "Irvin Kershner",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "Star Wars VI - The Return of the Jedi|1983": {
    "tmdbId": 1892,
@@ -8468,7 +9105,8 @@
     "genre": "Action, Adventure, Fantasy",
     "director": "Richard Marquand",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "Stolen|2023": {
    "tmdbId": 1156202,
@@ -8481,7 +9119,8 @@
     "genre": "Drama, Thriller",
     "director": "Karan Tejpal",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "Stree 2|2024": {
    "tmdbId": 1112426,
@@ -8494,7 +9133,8 @@
     "genre": "Comedy, Horror",
     "director": "Amar Kaushik",
     "runtime": 147
-   }
+   },
+   "holiday": false
   },
   "Stuck in Love|2013": {
    "tmdbId": 111969,
@@ -8507,7 +9147,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Josh Boone",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Su from So|2025": {
    "tmdbId": 1513656,
@@ -8520,7 +9161,8 @@
     "genre": "Comedy, Horror",
     "director": "J.P. Tuminadu",
     "runtime": 137
-   }
+   },
+   "holiday": false
   },
   "Subramaniapuram|2008": {
    "tmdbId": 76850,
@@ -8533,7 +9175,8 @@
     "genre": "Action, Drama, Thriller",
     "director": "M. Sasikumar",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Summer '03|2018": {
    "tmdbId": 501630,
@@ -8546,7 +9189,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Becca Gleason",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Sunny Dancer|2026": {
    "tmdbId": 1280015,
@@ -8559,7 +9203,8 @@
     "genre": "Comedy, Drama",
     "director": "George Jaques",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Super 30|2019": {
    "tmdbId": 534075,
@@ -8572,7 +9217,8 @@
     "genre": "Biography, Drama",
     "director": "Vikas Bahl",
     "runtime": 154
-   }
+   },
+   "holiday": false
   },
   "Super Deluxe|2019": {
    "tmdbId": 432011,
@@ -8585,7 +9231,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Thiagarajan Kumararaja",
     "runtime": 176
-   }
+   },
+   "holiday": false
   },
   "SuperGirl|2026": {
    "tmdbId": 1081003,
@@ -8598,7 +9245,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Craig Gillespie",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Superbad|2007": {
    "tmdbId": 8363,
@@ -8611,7 +9259,8 @@
     "genre": "Comedy",
     "director": "Greg Mottola",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "Superboys of Malegaon|2025": {
    "tmdbId": 1226572,
@@ -8624,7 +9273,8 @@
     "genre": "Comedy, Drama",
     "director": "Reema Kagti",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Superman|2025": {
    "tmdbId": 1061474,
@@ -8637,7 +9287,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "James Gunn",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "Swapped|2026": {
    "tmdbId": 1007757,
@@ -8650,7 +9301,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Nathan Greno",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Taare Zameen Par|2007": {
    "tmdbId": 7508,
@@ -8663,7 +9315,8 @@
     "genre": "Drama, Family",
     "director": "Aamir Khan",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "Tag|2018": {
    "tmdbId": 455980,
@@ -8676,7 +9329,8 @@
     "genre": "Action, Comedy",
     "director": "Jeff Tomsic",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Talk to Me|2023": {
    "tmdbId": 1008042,
@@ -8689,7 +9343,8 @@
     "genre": "Horror, Thriller",
     "director": "Danny Philippou, Michael Philippou",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "Talvar|2015": {
    "tmdbId": 353464,
@@ -8702,7 +9357,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Meghna Gulzar",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "Tamasha|2015": {
    "tmdbId": 339274,
@@ -8715,7 +9371,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Imtiaz Ali",
     "runtime": 139
-   }
+   },
+   "holiday": false
   },
   "Taramani|2017": {
    "tmdbId": 280167,
@@ -8728,7 +9385,8 @@
     "genre": "Drama, Romance",
     "director": "Ram",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Taxi Driver|1976": {
    "tmdbId": 103,
@@ -8741,7 +9399,8 @@
     "genre": "Crime, Drama",
     "director": "Martin Scorsese",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "Tenet|2020": {
    "tmdbId": 577922,
@@ -8754,7 +9413,8 @@
     "genre": "Action, Sci-Fi, Thriller",
     "director": "Christopher Nolan",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Terminator Dark Fate|2019": {
    "tmdbId": 290859,
@@ -8767,7 +9427,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Tim Miller",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Thaai Kizhavi|2026": {
    "tmdbId": 1602783,
@@ -8779,7 +9440,8 @@
     "overview": "Pavunuthayi is a fiercely independent, intimidating elderly woman in a rural village, known for being tough, ruthless, and blunt-especially as a moneylender whose strict enforcement of dues makes her feared by locals.",
     "genre": "Comedy, Drama",
     "director": "Sivakumar Murugesan"
-   }
+   },
+   "holiday": false
   },
   "Thadam|2019": {
    "tmdbId": 505971,
@@ -8792,7 +9454,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "Magizh Thirumeni",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Thaen|2021": {
    "tmdbId": 777614,
@@ -8805,7 +9468,8 @@
     "genre": "Drama",
     "director": "Ganesh Vinayak",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "That Awkward Moment|2014": {
    "tmdbId": 225565,
@@ -8818,7 +9482,8 @@
     "genre": "Comedy, Romance",
     "director": "Tom Gormican",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "The AI Doc: Or How I Became an Apocaloptimist|2026": {
    "tmdbId": 1596335,
@@ -8831,7 +9496,8 @@
     "genre": "Documentary, Animation",
     "director": "Daniel Roher, Charlie Tyrell",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "The Abyss|1989": {
    "tmdbId": 2756,
@@ -8844,7 +9510,8 @@
     "genre": "Adventure, Drama, Mystery",
     "director": "James Cameron",
     "runtime": 140
-   }
+   },
+   "holiday": false
   },
   "The Accountant 2|2025": {
    "tmdbId": 870028,
@@ -8857,7 +9524,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Gavin O&apos;Connor",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "The Accountant|2016": {
    "tmdbId": 302946,
@@ -8870,7 +9538,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Gavin O&apos;Connor",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "The Accused|1988": {
    "tmdbId": 10868,
@@ -8883,7 +9552,8 @@
     "genre": "Crime, Drama",
     "director": "Jonathan Kaplan",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "The Adam Project|2022": {
    "tmdbId": 696806,
@@ -8896,7 +9566,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "Shawn Levy",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "The Age of Adaline|2015": {
    "tmdbId": 293863,
@@ -8909,7 +9580,8 @@
     "genre": "Drama, Fantasy, Romance",
     "director": "Lee Toland Krieger",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "The Age of Disclosure|2025": {
    "tmdbId": 1422166,
@@ -8922,7 +9594,8 @@
     "genre": "Documentary",
     "director": "Dan Farah",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Artifice Girl|2023": {
    "tmdbId": 983282,
@@ -8935,7 +9608,8 @@
     "genre": "Mystery, Sci-Fi, Thriller",
     "director": "Franklin Ritch",
     "runtime": 93
-   }
+   },
+   "holiday": false
   },
   "The Astronaut|2025": {
    "tmdbId": 1086260,
@@ -8948,7 +9622,8 @@
     "genre": "Horror, Sci-Fi, Thriller",
     "director": "Jess Varley",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "The Baltimorons|2025": {
    "tmdbId": 1421990,
@@ -8961,7 +9636,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Jay Duplass",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "The Banshees of Inisherin|2022": {
    "tmdbId": 674324,
@@ -8974,7 +9650,8 @@
     "genre": "Comedy, Drama",
     "director": "Martin McDonagh",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "The Batman|2022": {
    "tmdbId": 414906,
@@ -8996,7 +9673,8 @@
     "genre": "Crime, Mystery, Thriller",
     "director": "Matt Reeves",
     "runtime": 177
-   }
+   },
+   "holiday": false
   },
   "The Best You Can|2025": {
    "tmdbId": 1238379,
@@ -9009,7 +9687,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Michael J. Weithorn",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "The Big Lebowski|1998": {
    "tmdbId": 115,
@@ -9022,7 +9701,8 @@
     "genre": "Comedy, Crime",
     "director": "Joel Coen, Ethan Coen",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "The Big Short|2015": {
    "tmdbId": 318846,
@@ -9035,7 +9715,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Adam McKay",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "The Birds|1963": {
    "tmdbId": 571,
@@ -9048,7 +9729,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Alfred Hitchcock",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "The Blind Side|2009": {
    "tmdbId": 22881,
@@ -9061,7 +9743,8 @@
     "genre": "Biography, Drama, Sport",
     "director": "John Lee Hancock",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "The Bourne Identity|2002": {
    "tmdbId": 2501,
@@ -9074,7 +9757,8 @@
     "genre": "Action, Mystery, Thriller",
     "director": "Doug Liman",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "The Boy Who Harnessed the Wind|2019": {
    "tmdbId": 491480,
@@ -9087,7 +9771,8 @@
     "genre": "Biography, Drama, History",
     "director": "Chiwetel Ejiofor",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "The Breakfast Club|1985": {
    "tmdbId": 2108,
@@ -9100,7 +9785,8 @@
     "genre": "Comedy, Drama",
     "director": "John Hughes",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "The Chronicles of Narnia: Prince Caspian|2008": {
    "tmdbId": 2454,
@@ -9113,7 +9799,8 @@
     "genre": "Action, Adventure, Family",
     "director": "Andrew Adamson",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "The Conjuring: The Devil Made Me Do It|2021": {
    "tmdbId": 423108,
@@ -9126,7 +9813,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Michael Chaves",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "The Crash|2026": {
    "tmdbId": 1662317,
@@ -9139,7 +9827,8 @@
     "genre": "Documentary, Crime",
     "director": "Gareth Johnson",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "The Croods: A New Age|2020": {
    "tmdbId": 529203,
@@ -9152,7 +9841,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Joel Crawford",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "The Curious Case of Benjamin Button |2008": {
    "tmdbId": 4922,
@@ -9165,7 +9855,8 @@
     "genre": "Drama, Fantasy, Romance",
     "director": "David Fincher",
     "runtime": 166
-   }
+   },
+   "holiday": false
   },
   "The Death of Superman|2018": {
    "tmdbId": 487670,
@@ -9178,7 +9869,8 @@
     "genre": "Animation, Action, Family, Sci-Fi",
     "director": "Jake Castorena, Sam Liu",
     "runtime": 81
-   }
+   },
+   "holiday": false
   },
   "The Departed|2006": {
    "tmdbId": 1422,
@@ -9191,7 +9883,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Martin Scorsese",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "The Dig|2021": {
    "tmdbId": 532865,
@@ -9204,7 +9897,8 @@
     "genre": "Biography, Drama, History",
     "director": "Simon Stone",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "The Dreamers|2003": {
    "tmdbId": 1278,
@@ -9217,7 +9911,8 @@
     "genre": "Drama, Romance",
     "director": "Bernardo Bertolucci",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "The Edge of Seventeen|2016": {
    "tmdbId": 376660,
@@ -9230,7 +9925,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Kelly Fremon Craig",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "The Elephant Whisperers|2022": {
    "tmdbId": 1041580,
@@ -9243,7 +9939,8 @@
     "genre": "Documentary, Short",
     "director": "Kartiki Gonsalves",
     "runtime": 41
-   }
+   },
+   "holiday": false
   },
   "The Equalizer 3|2023": {
    "tmdbId": 926393,
@@ -9256,7 +9953,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Antoine Fuqua",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Fall Guy|2024": {
    "tmdbId": 746036,
@@ -9269,7 +9967,8 @@
     "genre": "Action, Comedy, Drama",
     "director": "David Leitch",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "The Fallout|2021": {
    "tmdbId": 795514,
@@ -9282,7 +9981,8 @@
     "genre": "Drama",
     "director": "Megan Park",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "The Father|2020": {
    "tmdbId": 600354,
@@ -9295,7 +9995,8 @@
     "genre": "Drama, Mystery",
     "director": "Florian Zeller",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "The Fault in Our Stars|2014": {
    "tmdbId": 222935,
@@ -9308,7 +10009,8 @@
     "genre": "Drama, Romance",
     "director": "Josh Boone",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "The Favourite|2018": {
    "tmdbId": 375262,
@@ -9321,7 +10023,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Yorgos Lanthimos",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "The Founder|2016": {
    "tmdbId": 310307,
@@ -9334,7 +10037,8 @@
     "genre": "Biography, Drama",
     "director": "John Lee Hancock",
     "runtime": 115
-   }
+   },
+   "holiday": false
   },
   "The Fugitive|1993": {
    "tmdbId": 5503,
@@ -9347,7 +10051,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Andrew Davis",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "The Fundamentals of Caring|2016": {
    "tmdbId": 318121,
@@ -9360,7 +10065,8 @@
     "genre": "Comedy, Drama",
     "director": "Rob Burnett",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "The Gentlemen|2020": {
    "tmdbId": 522627,
@@ -9373,7 +10079,8 @@
     "genre": "Action, Comedy, Crime",
     "director": "Guy Ritchie",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "The Girl Next Door|2004": {
    "tmdbId": 10591,
@@ -9386,7 +10093,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Luke Greenfield",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Godfather Part III|1990": {
    "tmdbId": 242,
@@ -9399,7 +10107,8 @@
     "genre": "Crime, Drama",
     "director": "Francis Ford Coppola",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "The Godfather Part II|1974": {
    "tmdbId": 240,
@@ -9412,7 +10121,8 @@
     "genre": "Crime, Drama",
     "director": "Francis Ford Coppola",
     "runtime": 202
-   }
+   },
+   "holiday": false
   },
   "The Godfather|1972": {
    "tmdbId": 238,
@@ -9425,7 +10135,8 @@
     "genre": "Crime, Drama",
     "director": "Francis Ford Coppola",
     "runtime": 175
-   }
+   },
+   "holiday": false
   },
   "The Grand Budapest Hotel|2014": {
    "tmdbId": 120467,
@@ -9438,7 +10149,8 @@
     "genre": "Comedy, Drama",
     "director": "Wes Anderson",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "The Great Hack|2019": {
    "tmdbId": 566222,
@@ -9451,7 +10163,8 @@
     "genre": "Documentary, Biography, History",
     "director": "Karim Amer, Jehane Noujaim",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "The Great Indian Kitchen|2021": {
    "tmdbId": 786064,
@@ -9464,7 +10177,8 @@
     "genre": "Comedy, Drama",
     "director": "Jeo Baby",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "The Green Mile|1999": {
    "tmdbId": 497,
@@ -9477,7 +10191,8 @@
     "genre": "Crime, Drama, Fantasy",
     "director": "Frank Darabont",
     "runtime": 189
-   }
+   },
+   "holiday": false
   },
   "The Guardians of the Galaxy Holiday Special|2022": {
    "tmdbId": 774752,
@@ -9490,7 +10205,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "James Gunn",
     "runtime": 42
-   }
+   },
+   "holiday": true
   },
   "The Half of It|2020": {
    "tmdbId": 597219,
@@ -9503,7 +10219,8 @@
     "genre": "Comedy, Drama",
     "director": "Alice Wu",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "The Handmaiden|2016": {
    "tmdbId": 290098,
@@ -9516,7 +10233,8 @@
     "genre": "Drama, Romance, Thriller",
     "director": "Park Chan-wook",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "The Hangover Part III|2013": {
    "tmdbId": 109439,
@@ -9529,7 +10247,8 @@
     "genre": "Comedy, Crime",
     "director": "Todd Phillips",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "The Hangover|2009": {
    "tmdbId": 18785,
@@ -9542,7 +10261,8 @@
     "genre": "Comedy",
     "director": "Todd Phillips",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "The Hitchhiker's Guide to the Galaxy|2005": {
    "tmdbId": 7453,
@@ -9555,7 +10275,8 @@
     "genre": "Adventure, Comedy, Sci-Fi",
     "director": "Garth Jennings",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Hobbit: An Unexpected Journey|2012": {
    "tmdbId": 49051,
@@ -9568,7 +10289,8 @@
     "genre": "Adventure, Fantasy",
     "director": "Peter Jackson",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "The Hobbit: The Battle of the Five Armies|2014": {
    "tmdbId": 122917,
@@ -9581,7 +10303,8 @@
     "genre": "Adventure, Fantasy",
     "director": "Peter Jackson",
     "runtime": 144
-   }
+   },
+   "holiday": false
   },
   "The Hobbit: The Desolation of Smaug|2013": {
    "tmdbId": 57158,
@@ -9594,7 +10317,8 @@
     "genre": "Adventure, Fantasy",
     "director": "Peter Jackson",
     "runtime": 161
-   }
+   },
+   "holiday": false
   },
   "The Holdovers|2023": {
    "tmdbId": 840430,
@@ -9607,7 +10331,8 @@
     "genre": "Comedy, Drama",
     "director": "Alexander Payne",
     "runtime": 133
-   }
+   },
+   "holiday": true
   },
   "The Holiday|2006": {
    "tmdbId": 1581,
@@ -9620,7 +10345,8 @@
     "genre": "Comedy, Romance",
     "director": "Nancy Meyers",
     "runtime": 136
-   }
+   },
+   "holiday": true
   },
   "The House That Jack Built|2018": {
    "tmdbId": 398173,
@@ -9633,7 +10359,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "Lars von Trier",
     "runtime": 152
-   }
+   },
+   "holiday": false
   },
   "The Hows of Us|2018": {
    "tmdbId": 543688,
@@ -9646,7 +10373,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Cathy Garcia-Sampana",
     "runtime": 117
-   }
+   },
+   "holiday": false
   },
   "The Hurt Locker|2008": {
    "tmdbId": 12162,
@@ -9659,7 +10387,8 @@
     "genre": "Drama, Thriller, War",
     "director": "Kathryn Bigelow",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "The Imitation Game|2014": {
    "tmdbId": 205596,
@@ -9672,7 +10401,8 @@
     "genre": "Biography, Drama, Thriller",
     "director": "Morten Tyldum",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "The Insider|1999": {
    "tmdbId": 9008,
@@ -9685,7 +10415,8 @@
     "genre": "Biography, Drama, History",
     "director": "Michael Mann",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "The Intern|2015": {
    "tmdbId": 257211,
@@ -9698,7 +10429,8 @@
     "genre": "Comedy, Drama",
     "director": "Nancy Meyers",
     "runtime": 121
-   }
+   },
+   "holiday": false
   },
   "The Invisible Man|2020": {
    "tmdbId": 570670,
@@ -9711,7 +10443,8 @@
     "genre": "Drama, Horror, Mystery",
     "director": "Leigh Whannell",
     "runtime": 124
-   }
+   },
+   "holiday": false
   },
   "The Irishman|2019": {
    "tmdbId": 398978,
@@ -9724,7 +10457,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Martin Scorsese",
     "runtime": 209
-   }
+   },
+   "holiday": false
   },
   "The Iron Giant|1999": {
    "tmdbId": 10386,
@@ -9737,7 +10471,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Brad Bird",
     "runtime": 86
-   }
+   },
+   "holiday": false
   },
   "The King of Staten Island|2020": {
    "tmdbId": 579583,
@@ -9750,7 +10485,8 @@
     "genre": "Comedy, Drama",
     "director": "Judd Apatow",
     "runtime": 136
-   }
+   },
+   "holiday": false
   },
   "The King's Man|2021": {
    "tmdbId": 476669,
@@ -9763,7 +10499,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "Matthew Vaughn",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "The Kings of Summer|2013": {
    "tmdbId": 156700,
@@ -9776,7 +10513,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Jordan Vogt-Roberts",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "The Kissing Booth 2|2020": {
    "tmdbId": 583083,
@@ -9789,7 +10527,8 @@
     "genre": "Comedy, Romance",
     "director": "Vince Marcello",
     "runtime": 134
-   }
+   },
+   "holiday": false
   },
   "The Kissing Booth 3|2021": {
    "tmdbId": 727745,
@@ -9802,7 +10541,8 @@
     "genre": "Comedy, Romance",
     "director": "Vince Marcello",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "The Legend of Aang: The Last Airbender|2026": {
    "tmdbId": 980431,
@@ -9815,7 +10555,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Steve Ahn, William Mata, Lauren Montgomery",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "The Lord of the Rings: The Fellowship of the Ring|2001": {
    "tmdbId": 120,
@@ -9828,7 +10569,8 @@
     "genre": "Adventure, Drama, Fantasy",
     "director": "Peter Jackson",
     "runtime": 178
-   }
+   },
+   "holiday": false
   },
   "The Lord of the Rings: The Two Towers|2002": {
    "tmdbId": 121,
@@ -9841,7 +10583,8 @@
     "genre": "Adventure, Drama, Fantasy",
     "director": "Peter Jackson",
     "runtime": 179
-   }
+   },
+   "holiday": false
   },
   "The Lord of the Rings: The return of the King|2003": {
    "tmdbId": 122,
@@ -9854,7 +10597,8 @@
     "genre": "Adventure, Drama, Fantasy",
     "director": "Peter Jackson",
     "runtime": 201
-   }
+   },
+   "holiday": false
   },
   "The Lost Bus|2025": {
    "tmdbId": 1236470,
@@ -9867,7 +10611,8 @@
     "genre": "Biography, Drama, History",
     "director": "Paul Greengrass",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "The Man in the Moon|1991": {
    "tmdbId": 17474,
@@ -9880,7 +10625,8 @@
     "genre": "Drama, Romance",
     "director": "Robert Mulligan",
     "runtime": 99
-   }
+   },
+   "holiday": false
   },
   "The Map of Tiny Perfect Things|2021": {
    "tmdbId": 672647,
@@ -9893,7 +10639,8 @@
     "genre": "Comedy, Fantasy, Romance",
     "director": "Ian Samuels",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "The Martian|2015": {
    "tmdbId": 286217,
@@ -9906,7 +10653,8 @@
     "genre": "Adventure, Drama, Sci-Fi",
     "director": "Ridley Scott",
     "runtime": 144
-   }
+   },
+   "holiday": false
   },
   "The Matrix Reloaded|2003": {
    "tmdbId": 604,
@@ -9919,7 +10667,8 @@
     "genre": "Action, Sci-Fi",
     "director": "Lana Wachowski, Lilly Wachowski",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "The Matrix Resurrections|2021": {
    "tmdbId": 624860,
@@ -9932,7 +10681,8 @@
     "genre": "Action, Sci-Fi",
     "director": "Lana Wachowski",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "The Matrix Revolutions|2003": {
    "tmdbId": 605,
@@ -9945,7 +10695,8 @@
     "genre": "Action, Sci-Fi",
     "director": "Lana Wachowski, Lilly Wachowski",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "The Matrix|1999": {
    "tmdbId": 603,
@@ -9958,7 +10709,8 @@
     "genre": "Action, Sci-Fi",
     "director": "Lana Wachowski, Lilly Wachowski",
     "runtime": 136
-   }
+   },
+   "holiday": false
   },
   "The Meg|2018": {
    "tmdbId": 345940,
@@ -9971,7 +10723,8 @@
     "genre": "Action, Adventure, Horror",
     "director": "Jon Turteltaub",
     "runtime": 113
-   }
+   },
+   "holiday": false
   },
   "The Menu|2022": {
    "tmdbId": 593643,
@@ -9984,7 +10737,8 @@
     "genre": "Comedy, Horror, Thriller",
     "director": "Mark Mylod",
     "runtime": 107
-   }
+   },
+   "holiday": false
   },
   "The Ministry of Ungentlemanly Warfare|2024": {
    "tmdbId": 799583,
@@ -9997,7 +10751,8 @@
     "genre": "Action, Comedy, War",
     "director": "Guy Ritchie",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "The Notebook|2004": {
    "tmdbId": 11036,
@@ -10010,7 +10765,8 @@
     "genre": "Drama, Romance",
     "director": "Nick Cassavetes",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "The Nun II|2023": {
    "tmdbId": 968051,
@@ -10023,7 +10779,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Michael Chaves",
     "runtime": 110
-   }
+   },
+   "holiday": false
   },
   "The Nun|2018": {
    "tmdbId": 439079,
@@ -10036,7 +10793,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Corin Hardy",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "The Odyssey: The Making of an Epic|2026": {
    "tmdbId": 1731494,
@@ -10048,7 +10806,8 @@
     "overview": "A preview of Christopher Nolan's epic adaptation of The Odyssey, with a look at the cast, the ambitious production and Odysseus' legendary journey home after the Trojan War.",
     "genre": "Documentary, Short",
     "runtime": 22
-   }
+   },
+   "holiday": false
   },
   "The Odyssey|2026": {
    "tmdbId": 1368337,
@@ -10061,7 +10820,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Christopher Nolan",
     "runtime": 172
-   }
+   },
+   "holiday": false
   },
   "The Old Guard|2020": {
    "tmdbId": 547016,
@@ -10074,7 +10834,8 @@
     "genre": "Action, Fantasy, Thriller",
     "director": "Gina Prince-Bythewood",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "The Peanut Butter Falcon|2019": {
    "tmdbId": 463257,
@@ -10087,7 +10848,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Tyler Nilson, Michael Schwartz",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "The Perks of Being a Wallflower|2012": {
    "tmdbId": 84892,
@@ -10100,7 +10862,8 @@
     "genre": "Drama",
     "director": "Stephen Chbosky",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "The Platform|2019": {
    "tmdbId": 619264,
@@ -10113,7 +10876,8 @@
     "genre": "Horror, Mystery, Sci-Fi",
     "director": "Galder Gaztelu-Urrutia",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "The Professor|2018": {
    "tmdbId": 467956,
@@ -10135,7 +10899,8 @@
     "genre": "Comedy, Drama",
     "director": "Wayne Roberts",
     "runtime": 90
-   }
+   },
+   "holiday": false
   },
   "The Red Sea Diving Resort|2019": {
    "tmdbId": 465003,
@@ -10148,7 +10913,8 @@
     "genre": "Drama, History, Thriller",
     "director": "Gideon Raff",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "The Report|2019": {
    "tmdbId": 524348,
@@ -10161,7 +10927,8 @@
     "genre": "Biography, Crime, Drama",
     "director": "Scott Z. Burns",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "The Road|2009": {
    "tmdbId": 20766,
@@ -10174,7 +10941,8 @@
     "genre": "Drama, Thriller",
     "director": "John Hillcoat",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "The Roses|2025": {
    "tmdbId": 1267905,
@@ -10187,7 +10955,8 @@
     "genre": "Comedy",
     "director": "Jay Roach",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "The Secret Life of Walter Mitty|2013": {
    "tmdbId": 116745,
@@ -10200,7 +10969,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Ben Stiller",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "The Sheep Detectives|2026": {
    "tmdbId": 1301421,
@@ -10213,7 +10983,8 @@
     "genre": "Comedy, Family, Mystery",
     "director": "Kyle Balda",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Shining|1980": {
    "tmdbId": 694,
@@ -10226,7 +10997,8 @@
     "genre": "Drama, Horror",
     "director": "Stanley Kubrick",
     "runtime": 146
-   }
+   },
+   "holiday": false
   },
   "The Silence of the Lambs|1991": {
    "tmdbId": 274,
@@ -10239,7 +11011,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "Jonathan Demme",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "The Social Dilemma|2020": {
    "tmdbId": 656690,
@@ -10252,7 +11025,8 @@
     "genre": "Documentary, Drama",
     "director": "Jeff Orlowski-Yang",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "The Social Network|2010": {
    "tmdbId": 37799,
@@ -10265,7 +11039,8 @@
     "genre": "Biography, Drama",
     "director": "David Fincher",
     "runtime": 120
-   }
+   },
+   "holiday": false
   },
   "The Spectacular Now|2013": {
    "tmdbId": 157386,
@@ -10278,7 +11053,8 @@
     "genre": "Drama, Romance",
     "director": "James Ponsoldt",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "The Substance|2024": {
    "tmdbId": 933260,
@@ -10291,7 +11067,8 @@
     "genre": "Drama, Horror, Sci-Fi",
     "director": "Coralie Fargeat",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "The Suicide Squad|2021": {
    "tmdbId": 436969,
@@ -10304,7 +11081,8 @@
     "genre": "Action, Adventure, Comedy",
     "director": "James Gunn",
     "runtime": 132
-   }
+   },
+   "holiday": false
   },
   "The Super Mario Bros. Movie|2023": {
    "tmdbId": 502356,
@@ -10317,7 +11095,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Aaron Horvath, Michael Jelenic, Pierre Leduc",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "The Tale|2018": {
    "tmdbId": 369523,
@@ -10330,7 +11109,8 @@
     "genre": "Biography, Drama, Mystery",
     "director": "Jennifer Fox",
     "runtime": 114
-   }
+   },
+   "holiday": false
   },
   "The Tender Bar|2021": {
    "tmdbId": 727293,
@@ -10343,7 +11123,8 @@
     "genre": "Biography, Drama, Romance",
     "director": "George Clooney",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "The Terminal|2004": {
    "tmdbId": 594,
@@ -10356,7 +11137,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Steven Spielberg",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "The Theory of Everything|2014": {
    "tmdbId": 266856,
@@ -10369,7 +11151,8 @@
     "genre": "Biography, Drama, Romance",
     "director": "James Marsh",
     "runtime": 123
-   }
+   },
+   "holiday": false
   },
   "The Thing|1982": {
    "tmdbId": 1091,
@@ -10382,7 +11165,8 @@
     "genre": "Horror, Mystery, Sci-Fi",
     "director": "John Carpenter",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "The Threesome|2025": {
    "tmdbId": 993708,
@@ -10395,7 +11179,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Chad Hartigan",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "The Thursday Murder Club|2025": {
    "tmdbId": 744653,
@@ -10408,7 +11193,8 @@
     "genre": "Comedy, Crime, Mystery",
     "director": "Chris Columbus",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "The Tomorrow War|2021": {
    "tmdbId": 588228,
@@ -10421,7 +11207,8 @@
     "genre": "Action, Adventure, Drama",
     "director": "Chris McKay",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "The Trial of the Chicago 7|2020": {
    "tmdbId": 556984,
@@ -10434,7 +11221,8 @@
     "genre": "Drama, History, Thriller",
     "director": "Aaron Sorkin",
     "runtime": 129
-   }
+   },
+   "holiday": false
   },
   "The Truman Show|1998": {
    "tmdbId": 37165,
@@ -10447,7 +11235,8 @@
     "genre": "Comedy, Drama",
     "director": "Peter Weir",
     "runtime": 103
-   }
+   },
+   "holiday": false
   },
   "The White Tiger|2021": {
    "tmdbId": 628534,
@@ -10460,7 +11249,8 @@
     "genre": "Crime, Drama",
     "director": "Ramin Bahrani",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "The Wild Robot|2024": {
    "tmdbId": 1184918,
@@ -10473,7 +11263,8 @@
     "genre": "Animation, Adventure, Family",
     "director": "Chris Sanders",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "The Woman in Cabin 10|2025": {
    "tmdbId": 1290879,
@@ -10486,7 +11277,8 @@
     "genre": "Drama, Mystery, Thriller",
     "director": "Simon Stone",
     "runtime": 92
-   }
+   },
+   "holiday": false
   },
   "The Worst Person in the World|2021": {
    "tmdbId": 660120,
@@ -10499,7 +11291,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Joachim Trier",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Then came you|2018": {
    "tmdbId": 375785,
@@ -10512,7 +11305,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Peter Hutchings",
     "runtime": 97
-   }
+   },
+   "holiday": false
   },
   "Theri|2016": {
    "tmdbId": 370076,
@@ -10525,7 +11319,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Atlee",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "The Bourne Supremacy|2004": {
    "tmdbId": 2502,
@@ -10538,7 +11333,8 @@
     "genre": "Action, Mystery, Thriller",
     "director": "Paul Greengrass",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Thiruchitrambalam|2022": {
    "tmdbId": 858067,
@@ -10551,7 +11347,8 @@
     "genre": "Comedy, Drama, Musical",
     "director": "Mithran Jawahar",
     "runtime": 131
-   }
+   },
+   "holiday": false
   },
   "Thrishanku|2023": {
    "tmdbId": 945825,
@@ -10564,7 +11361,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Achyuth Vinayak",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Thunderbolts|2025": {
    "tmdbId": 986056,
@@ -10577,7 +11375,8 @@
     "genre": "Action, Adventure, Crime",
     "director": "Jake Schreier",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Time freak|2018": {
    "tmdbId": 451925,
@@ -10590,7 +11389,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Andrew Bowler",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "To All the Boys: Always and Forever|2021": {
    "tmdbId": 614409,
@@ -10603,7 +11403,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Michael Fimognari",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "To all the boys P.S. I still love you|2020": {
    "tmdbId": 565426,
@@ -10616,7 +11417,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Michael Fimognari",
     "runtime": 101
-   }
+   },
+   "holiday": false
   },
   "Tony|2026": {
    "tmdbId": 1329016,
@@ -10629,7 +11431,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Matt Johnson",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Top Gun: Maverick|2022": {
    "tmdbId": 361743,
@@ -10642,7 +11445,8 @@
     "genre": "Action, Drama",
     "director": "Joseph Kosinski",
     "runtime": 130
-   }
+   },
+   "holiday": false
   },
   "Tourist Family|2025": {
    "tmdbId": 1398359,
@@ -10655,7 +11459,8 @@
     "genre": "Comedy, Drama",
     "director": "Abishan Jeevinth, Gowtham Sivaraman",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Toy Story 4|2019": {
    "tmdbId": 301528,
@@ -10668,7 +11473,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Josh Cooley",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Toy Story 5|2026": {
    "tmdbId": 1084244,
@@ -10681,7 +11487,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "McKenna Harris, Andrew Stanton",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Train Dreams|2025": {
    "tmdbId": 1241983,
@@ -10694,7 +11501,8 @@
     "genre": "Drama",
     "director": "Clint Bentley",
     "runtime": 102
-   }
+   },
+   "holiday": false
   },
   "Train to Busan|2016": {
    "tmdbId": 396535,
@@ -10707,7 +11515,8 @@
     "genre": "Action, Horror, Thriller",
     "director": "Yeon Sang-ho",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Trance|2020": {
    "tmdbId": 590077,
@@ -10720,7 +11529,8 @@
     "genre": "Drama, Thriller",
     "director": "Anwar Rasheed",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Transformers One|2024": {
    "tmdbId": 698687,
@@ -10733,7 +11543,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Josh Cooley",
     "runtime": 104
-   }
+   },
+   "holiday": false
   },
   "Transformers: Rise of the Beasts|2023": {
    "tmdbId": 667538,
@@ -10746,7 +11557,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Steven Caple Jr.",
     "runtime": 127
-   }
+   },
+   "holiday": false
   },
   "Triple Frontier|2019": {
    "tmdbId": 399361,
@@ -10759,7 +11571,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "J.C. Chandor",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Tron: Ares|2025": {
    "tmdbId": 533533,
@@ -10772,7 +11585,8 @@
     "genre": "Action, Adventure, Sci-Fi",
     "director": "Joachim Rønning",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Troop Zero|2019": {
    "tmdbId": 525946,
@@ -10785,7 +11599,8 @@
     "genre": "Comedy, Drama, Family",
     "director": "Bertie Ellwood, Amber Templemore",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Tu Hai Mera Sunday|2017": {
    "tmdbId": 413771,
@@ -10798,7 +11613,8 @@
     "genre": "Comedy, Drama",
     "director": "Milind Dhaimade",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Tumbbad|2018": {
    "tmdbId": 538858,
@@ -10811,7 +11627,8 @@
     "genre": "Drama, Fantasy, Horror",
     "director": "Rahi Anil Barve, Anand Gandhi, Adesh Prasad",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "Turning Red|2022": {
    "tmdbId": 508947,
@@ -10824,7 +11641,8 @@
     "genre": "Animation, Action, Adventure",
     "director": "Domee Shi",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Turtles All the Way Down|2024": {
    "tmdbId": 574451,
@@ -10837,7 +11655,8 @@
     "genre": "Drama, Mystery, Romance",
     "director": "Hannah Marks",
     "runtime": 111
-   }
+   },
+   "holiday": false
   },
   "Twisters|2024": {
    "tmdbId": 718821,
@@ -10850,7 +11669,8 @@
     "genre": "Action, Adventure, Thriller",
     "director": "Lee Isaac Chung",
     "runtime": 122
-   }
+   },
+   "holiday": false
   },
   "Udta Punjab|2016": {
    "tmdbId": 398535,
@@ -10863,7 +11683,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Abhishek Chaubey",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Uncut Gems|2019": {
    "tmdbId": 473033,
@@ -10876,7 +11697,8 @@
     "genre": "Crime, Drama, Thriller",
     "director": "Benny Safdie, Josh Safdie",
     "runtime": 135
-   }
+   },
+   "holiday": false
   },
   "Unknown Number The High School Catfish|2025": {
    "tmdbId": 1517772,
@@ -10889,7 +11711,8 @@
     "genre": "Documentary, Crime",
     "director": "Skye Borgman",
     "runtime": 94
-   }
+   },
+   "holiday": false
   },
   "Unknown: Cosmic Time Machine|2023": {
    "tmdbId": 1128719,
@@ -10902,7 +11725,8 @@
     "genre": "Documentary",
     "director": "Shai Gal",
     "runtime": 64
-   }
+   },
+   "holiday": false
   },
   "Up in the Air|2009": {
    "tmdbId": 22947,
@@ -10915,7 +11739,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Jason Reitman",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Uri: The Surgical Strike|2019": {
    "tmdbId": 554600,
@@ -10928,7 +11753,8 @@
     "genre": "Action, Drama, History",
     "director": "Aditya Dhar",
     "runtime": 138
-   }
+   },
+   "holiday": false
   },
   "Uriyadi 2|2019": {
    "tmdbId": 592875,
@@ -10941,7 +11767,8 @@
     "genre": "Action, Thriller",
     "director": "Vijay Kumar",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Uriyadi|2016": {
    "tmdbId": 400391,
@@ -10954,7 +11781,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vijay Kumar",
     "runtime": 91
-   }
+   },
+   "holiday": false
   },
   "Ustad Hotel|2012": {
    "tmdbId": 117751,
@@ -10967,7 +11795,8 @@
     "genre": "Comedy, Drama",
     "director": "Anwar Rasheed",
     "runtime": 151
-   }
+   },
+   "holiday": false
   },
   "Us|2019": {
    "tmdbId": 458723,
@@ -10980,7 +11809,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Jordan Peele",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "Uttama Villain|2015": {
    "tmdbId": 273870,
@@ -10993,7 +11823,8 @@
     "genre": "Comedy, Drama",
     "director": "Ramesh Aravind",
     "runtime": 171
-   }
+   },
+   "holiday": false
   },
   "V1 Murder Case|2019": {
    "tmdbId": 663174,
@@ -11006,7 +11837,8 @@
     "genre": "Drama, Thriller",
     "director": "Pavel Navageethan",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Vaaranam Aayiram|2008": {
    "tmdbId": 38637,
@@ -11019,7 +11851,8 @@
     "genre": "Action, Drama, Musical",
     "director": "Gautham Vasudev Menon",
     "runtime": 169
-   }
+   },
+   "holiday": false
   },
   "Vaazha II: Biopic of a Billion Bros|2026": {
    "tmdbId": 1336770,
@@ -11030,7 +11863,8 @@
    "omdb": {
     "genre": "Drama",
     "director": "Savin S.A."
-   }
+   },
+   "holiday": false
   },
   "Vaazha: Biopic of a Billion Boys|2024": {
    "tmdbId": 1189518,
@@ -11043,7 +11877,8 @@
     "genre": "Comedy, Drama",
     "director": "Anand Menon",
     "runtime": 125
-   }
+   },
+   "holiday": false
   },
   "Vaazhl|2021": {
    "tmdbId": 616448,
@@ -11056,7 +11891,8 @@
     "genre": "Drama",
     "director": "Arun Prabhu Purushothaman",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Vadakkan|2025": {
    "tmdbId": 1225475,
@@ -11069,7 +11905,8 @@
     "genre": "Fantasy, Horror, Thriller",
     "director": "Sajeed A",
     "runtime": 112
-   }
+   },
+   "holiday": false
   },
   "Varane Avashyamund|2020": {
    "tmdbId": 659731,
@@ -11082,7 +11919,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Anoop Sathyan",
     "runtime": 145
-   }
+   },
+   "holiday": false
   },
   "Veer-Zaara|2004": {
    "tmdbId": 4251,
@@ -11095,7 +11933,8 @@
     "genre": "Drama, Family, Musical",
     "director": "Yash Chopra",
     "runtime": 192
-   }
+   },
+   "holiday": false
   },
   "Veera Dheera Sooran: Part 2|2025": {
    "tmdbId": 1198208,
@@ -11105,7 +11944,8 @@
    "tmdb": 6.9,
    "omdb": {
     "director": "S.U. Arun Kumar"
-   }
+   },
+   "holiday": false
   },
   "Vettaiyan|2024": {
    "tmdbId": 1093966,
@@ -11118,7 +11958,8 @@
     "genre": "Action, Crime, Drama",
     "director": "T.J. Gnanavel",
     "runtime": 163
-   }
+   },
+   "holiday": false
   },
   "Vice|2015": {
    "tmdbId": 307663,
@@ -11131,7 +11972,8 @@
     "genre": "Action, Sci-Fi, Thriller",
     "director": "Brian A. Miller",
     "runtime": 96
-   }
+   },
+   "holiday": false
   },
   "Viduthalai Part 1|2023": {
    "tmdbId": 786345,
@@ -11144,7 +11986,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vetrimaaran",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "Viduthalai Part 2|2024": {
    "tmdbId": 1020354,
@@ -11157,7 +12000,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Vetrimaaran",
     "runtime": 170
-   }
+   },
+   "holiday": false
   },
   "Vikram|2022": {
    "tmdbId": 743563,
@@ -11170,7 +12014,8 @@
     "genre": "Action, Crime, Mystery",
     "director": "Lokesh Kanagaraj",
     "runtime": 175
-   }
+   },
+   "holiday": false
   },
   "Virumaandi|2004": {
    "tmdbId": 66340,
@@ -11183,7 +12028,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Kamal Haasan",
     "runtime": 175
-   }
+   },
+   "holiday": false
   },
   "Vishwanath and Sons|2026": {
    "tmdbId": 1408162,
@@ -11196,7 +12042,8 @@
     "genre": "Drama, Family, Romance",
     "director": "Venky Atluri",
     "runtime": 161
-   }
+   },
+   "holiday": false
   },
   "Vishwaroopam|2013": {
    "tmdbId": 117319,
@@ -11209,7 +12056,8 @@
     "genre": "Action, Thriller",
     "director": "Kamal Haasan",
     "runtime": 148
-   }
+   },
+   "holiday": false
   },
   "Voicemails for Isabelle|2026": {
    "tmdbId": 614945,
@@ -11222,7 +12070,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Leah McKendrick",
     "runtime": 118
-   }
+   },
+   "holiday": false
   },
   "Wake Up Dead Man: A Knives Out Mystery|2025": {
    "tmdbId": 812583,
@@ -11235,7 +12084,8 @@
     "genre": "Comedy, Crime, Drama",
     "director": "Rian Johnson",
     "runtime": 144
-   }
+   },
+   "holiday": false
   },
   "Wall-E|2008": {
    "tmdbId": 10681,
@@ -11248,7 +12098,8 @@
     "genre": "Animation, Adventure, Family",
     "director": "Andrew Stanton",
     "runtime": 98
-   }
+   },
+   "holiday": false
   },
   "Watchmen|2009": {
    "tmdbId": 13183,
@@ -11261,7 +12112,8 @@
     "genre": "Action, Drama, Mystery",
     "director": "Zack Snyder",
     "runtime": 162
-   }
+   },
+   "holiday": false
   },
   "Weapons|2025": {
    "tmdbId": 1078605,
@@ -11274,7 +12126,8 @@
     "genre": "Horror, Mystery",
     "director": "Zach Cregger",
     "runtime": 128
-   }
+   },
+   "holiday": false
   },
   "Wedding Crashers|2005": {
    "tmdbId": 9522,
@@ -11287,7 +12140,8 @@
     "genre": "Comedy, Romance",
     "director": "David Dobkin",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Welcome Home|2020": {
    "tmdbId": 761226,
@@ -11300,7 +12154,8 @@
     "genre": "Crime, Drama, Horror",
     "director": "Pushkar Mahabal",
     "runtime": 126
-   }
+   },
+   "holiday": false
   },
   "Welcome to Marwen|2018": {
    "tmdbId": 351044,
@@ -11313,7 +12168,8 @@
     "genre": "Biography, Comedy, Drama",
     "director": "Robert Zemeckis",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "When Harry Met Sally...|1989": {
    "tmdbId": 639,
@@ -11326,7 +12182,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Rob Reiner",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "When Harry Met Sally…|1989": {
    "tmdbId": 639,
@@ -11339,7 +12196,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Rob Reiner",
     "runtime": 95
-   }
+   },
+   "holiday": false
   },
   "While You Were Sleeping|1995": {
    "tmdbId": 2064,
@@ -11352,7 +12210,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Jon Turteltaub",
     "runtime": 103
-   }
+   },
+   "holiday": true
   },
   "Whiplash|2014": {
    "tmdbId": 244786,
@@ -11365,7 +12224,8 @@
     "genre": "Drama, Music",
     "director": "Damien Chazelle",
     "runtime": 106
-   }
+   },
+   "holiday": false
   },
   "Wicked Little Letters|2024": {
    "tmdbId": 975773,
@@ -11378,7 +12238,8 @@
     "genre": "Biography, Comedy, Crime",
     "director": "Thea Sharrock",
     "runtime": 100
-   }
+   },
+   "holiday": false
   },
   "Wildlife|2018": {
    "tmdbId": 417812,
@@ -11391,7 +12252,8 @@
     "genre": "Drama",
     "director": "Paul Dano",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "With Love|2026": {
    "tmdbId": 1508564,
@@ -11404,7 +12266,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Madhan",
     "runtime": 141
-   }
+   },
+   "holiday": false
   },
   "Wrath of Man|2021": {
    "tmdbId": 637649,
@@ -11417,7 +12280,8 @@
     "genre": "Action, Crime, Thriller",
     "director": "Guy Ritchie",
     "runtime": 119
-   }
+   },
+   "holiday": false
   },
   "Writer|2021": {
    "tmdbId": 874207,
@@ -11439,7 +12303,8 @@
     "genre": "Drama",
     "director": "Franklin Jacob",
     "runtime": 150
-   }
+   },
+   "holiday": false
   },
   "X|2022": {
    "tmdbId": 760104,
@@ -11452,7 +12317,8 @@
     "genre": "Horror, Mystery, Thriller",
     "director": "Ti West",
     "runtime": 105
-   }
+   },
+   "holiday": false
   },
   "Yennai Arindhaal|2015": {
    "tmdbId": 300983,
@@ -11465,7 +12331,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Gautham Vasudev Menon",
     "runtime": 168
-   }
+   },
+   "holiday": false
   },
   "Yes Day|2021": {
    "tmdbId": 638597,
@@ -11478,7 +12345,8 @@
     "genre": "Comedy, Family",
     "director": "Miguel Arteta",
     "runtime": 86
-   }
+   },
+   "holiday": false
   },
   "Yesterday|2019": {
    "tmdbId": 515195,
@@ -11491,7 +12359,8 @@
     "genre": "Comedy, Fantasy, Music",
     "director": "Danny Boyle",
     "runtime": 116
-   }
+   },
+   "holiday": false
   },
   "You Can See Everything|2026": {
    "tmdbId": 1765072,
@@ -11504,7 +12373,8 @@
     "genre": "Documentary, Biography",
     "director": "Nathan Fielder, Lance Oppenheim",
     "runtime": 174
-   }
+   },
+   "holiday": false
   },
   "You are the apple of my eye|2011": {
    "tmdbId": 84111,
@@ -11517,7 +12387,8 @@
     "genre": "Comedy, Drama, Romance",
     "director": "Giddens Ko",
     "runtime": 109
-   }
+   },
+   "holiday": false
   },
   "Yutham Sei|2011": {
    "tmdbId": 70988,
@@ -11530,7 +12401,8 @@
     "genre": "Action, Crime, Drama",
     "director": "Mysskin",
     "runtime": 160
-   }
+   },
+   "holiday": false
   },
   "Zack Snyder's Justice League|2021": {
    "tmdbId": 791373,
@@ -11543,7 +12415,8 @@
     "genre": "Adventure, Fantasy, Sci-Fi",
     "director": "Zack Snyder",
     "runtime": 242
-   }
+   },
+   "holiday": false
   },
   "Zebra Girl|2021": {
    "tmdbId": 802884,
@@ -11556,7 +12429,8 @@
     "genre": "Mystery, Thriller",
     "director": "Stephanie Zari",
     "runtime": 79
-   }
+   },
+   "holiday": false
   },
   "Zindagi Na Milegi Dobara|2011": {
    "tmdbId": 61202,
@@ -11569,7 +12443,8 @@
     "genre": "Adventure, Comedy, Drama",
     "director": "Zoya Akhtar",
     "runtime": 155
-   }
+   },
+   "holiday": false
   },
   "Zodiac|2007": {
    "tmdbId": 1949,
@@ -11582,7 +12457,8 @@
     "genre": "Crime, Drama, Mystery",
     "director": "David Fincher",
     "runtime": 157
-   }
+   },
+   "holiday": false
   },
   "Zombieland Double Tap|2019": {
    "tmdbId": 338967,
@@ -11595,7 +12471,8 @@
     "genre": "Action, Comedy, Horror",
     "director": "Ruben Fleischer",
     "runtime": 99
-   }
+   },
+   "holiday": true
   },
   "Zombieland: Double Tap|2019": {
    "tmdbId": 338967,
@@ -11608,7 +12485,8 @@
     "genre": "Action, Comedy, Horror",
     "director": "Ruben Fleischer",
     "runtime": 99
-   }
+   },
+   "holiday": true
   },
   "Zombieland|2009": {
    "tmdbId": 19908,
@@ -11621,7 +12499,8 @@
     "genre": "Action, Comedy, Horror",
     "director": "Ruben Fleischer",
     "runtime": 88
-   }
+   },
+   "holiday": false
   },
   "Zootopia 2|2025": {
    "tmdbId": 1084242,
@@ -11634,7 +12513,8 @@
     "genre": "Animation, Adventure, Comedy",
     "director": "Jared Bush, Byron Howard",
     "runtime": 108
-   }
+   },
+   "holiday": false
   },
   "`96|2018": {
    "tmdbId": 441717,
@@ -11647,7 +12527,8 @@
     "genre": "Drama, Romance",
     "director": "C. Prem Kumar",
     "runtime": 158
-   }
+   },
+   "holiday": false
   }
  }
 }
