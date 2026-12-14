@@ -77,10 +77,26 @@ export async function watchProviders(id: number, type: 'movie' | 'tv', country: 
   const c = data.results?.[country] ?? {}
   const list = (...groups: (RawProvider[] | undefined)[]) => {
     const seen = new Set<number>()
-    return groups.flatMap(g => g ?? []).sort((a, b) => a.display_priority - b.display_priority)
+    const all = groups.flatMap(g => g ?? []).sort((a, b) => a.display_priority - b.display_priority)
       .filter(p => !seen.has(p.provider_id) && seen.add(p.provider_id))
-      .slice(0, 6)
-      .map(p => ({ name: p.provider_name, logo: p.logo_path }))
+    // A service's ad-supported plan ("Amazon Prime Video with Ads", "Netflix Standard with Ads") is the same
+    // app and link as the service: show it only when the service itself isn't listed, as "Name (with ads)".
+    const full = new Set(all.filter(p => !adPlan(p.provider_name)).map(p => p.provider_name.toLowerCase()))
+    const names = new Set<string>()
+    return all.flatMap(p => {
+      const base = adPlan(p.provider_name)
+      const name = base ? `${base} (with ads)` : p.provider_name
+      if (base && full.has(base.toLowerCase())) return []
+      if (names.has(name)) return []
+      names.add(name)
+      return [{ name, logo: p.logo_path }]
+    }).slice(0, 6)
   }
   return { link: c.link ?? null, stream: list(c.flatrate), free: list(c.free, c.ads), rent: list(c.rent), buy: list(c.buy) }
+}
+
+/** The service behind an ad-supported plan ("Netflix Standard with Ads" → "Netflix"), or null if it isn't one. */
+function adPlan(name: string): string | null {
+  const m = name.match(/^(.*?)\s+(?:standard\s+|basic\s+)?with\s+ads$/i)
+  return m ? m[1] : null
 }
