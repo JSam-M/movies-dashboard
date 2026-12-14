@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { genresToShow } from '@/lib/format'
 
 interface Props {
   /** Left out in the pop-up, which has its own close button. */
@@ -38,7 +39,7 @@ export default function TitleHeader({ back, poster, title, facts, figures, overv
             {overview || 'No synopsis on file for this one yet.'}
           </p>
           {genres.length > 0 && (
-            <p style={{ marginTop: 'var(--s-4)', color: 'var(--text-muted)' }}>Filed under {genres.slice(0, 3).join(', ').toLowerCase()}.</p>
+            <p style={{ marginTop: 'var(--s-4)', color: 'var(--text-muted)' }}>Filed under {genresToShow(genres).slice(0, 3).join(', ').toLowerCase()}.</p>
           )}
           {action && <div style={{ marginTop: 'var(--s-6)' }}>{action}</div>}
           {after}

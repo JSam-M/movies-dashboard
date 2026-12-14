@@ -26,3 +26,20 @@ export const toMonth = (iso: string | null | undefined) => iso ? iso.slice(0, 7)
 export const hours = (mins: number) => Math.round(mins / 60)
 export const firstOf = (list: string) => (list || '').split(',')[0].trim()
 export const listOf = (list: string) => (list || '').split(',').map(s => s.trim()).filter(s => s && s !== 'N/A')
+
+/** Neither TMDB nor IMDb has a rom-com genre: a title tagged both Romance and Comedy gets this one too. */
+export const ROM_COM = 'Romantic comedy'
+
+/** The genre list with "Romantic comedy" added when the title is tagged Romance and Comedy (in either list). */
+export function withRomCom(genre: string, alsoTagged = ''): string {
+  const all = [...listOf(genre), ...listOf(alsoTagged)].map(g => g.toLowerCase())
+  const list = listOf(genre)
+  if (all.includes('romance') && all.includes('comedy') && !list.includes(ROM_COM)) list.push(ROM_COM)
+  return list.join(', ')
+}
+
+/** Genres to name on a title: "Romantic comedy" stands for Romance and Comedy instead of repeating them. */
+export function genresToShow(genres: string[]): string[] {
+  if (!genres.includes(ROM_COM)) return genres
+  return [ROM_COM, ...genres.filter(g => g !== ROM_COM && !/^(romance|comedy)$/i.test(g))]
+}

@@ -9,7 +9,7 @@ import MultiSelect from '@/components/MultiSelect'
 import Poster from '@/components/Poster'
 import TitleCard from '@/components/TitleCard'
 import { usePosters, useLazyPosters } from '@/lib/usePosters'
-import { monthLabel } from '@/lib/format'
+import { genresToShow, monthLabel } from '@/lib/format'
 
 type Sort = 'last' | 'rating' | 'year' | 'title' | 'times'
 const SORTS: { key: Sort; label: string }[] = [
@@ -192,7 +192,7 @@ export default function Library({ kind, items, postersOn }: Props) {
                       {[i.year || '', i.language, i.people.split(',')[0].trim(), i.times >= 2 ? `watched ${i.times} times` : ''].filter(Boolean).join(', ')}
                     </span>
                   </span>
-                  <span className="hidden md:block truncate" style={{ color: 'var(--text-muted)' }}>{i.genres.slice(0, 2).join(', ')}</span>
+                  <span className="hidden md:block truncate" style={{ color: 'var(--text-muted)' }}>{genresToShow(i.genres).slice(0, 2).join(', ')}</span>
                   <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{i.length}</span>
                   <span className="hidden md:block num" style={{ color: 'var(--text-muted)' }}>{i.last ? monthLabel(i.last, { short: true }) : ''}</span>
                 </Link>
