@@ -30,7 +30,7 @@ export default function HolidayShelf({ items, postersOn }: { items: HolidayItem[
           </button>
         </p>
       </div>
-      <ul className="holiday-grid gap-x-4 gap-y-6" style={{ ['--cols' as string]: Math.min(items.length, 9) }}>
+      <ul className="holiday-grid gap-x-4 gap-y-6" style={{ ['--cols' as string]: items.length <= 9 ? items.length : Math.ceil(items.length / 2) }}>
         {items.map(i => (
           <li key={i.href} className="min-w-0">
             <Link href={i.href} className="feature-btn block no-underline" style={{ color: 'inherit' }}>
