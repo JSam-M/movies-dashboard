@@ -73,9 +73,32 @@ export default function Snow() {
       star(x, y, size, turn, 0.12); ctx.fill()
       star(x, y, size * 0.5, turn + Math.PI / 4, 0.2); ctx.fill()
     }
+    // Glows are small soft discs drawn once per colour and stamped, not the canvas's shadowBlur:
+    // shadowBlur left green smears behind moving sparkles on some phones (iOS Safari).
+    const sprites = new Map<string, HTMLCanvasElement>()
+    const glowSprite = (c: string) => {
+      let sp = sprites.get(c)
+      if (!sp) {
+        sp = document.createElement('canvas'); sp.width = sp.height = 64
+        const g = sp.getContext('2d')!
+        const fill = g.createRadialGradient(32, 32, 0, 32, 32, 32)
+        fill.addColorStop(0, `rgba(${c}, 0.7)`); fill.addColorStop(0.4, `rgba(${c}, 0.25)`); fill.addColorStop(1, `rgba(${c}, 0)`)
+        g.fillStyle = fill; g.fillRect(0, 0, 64, 64)
+        sprites.set(c, sp)
+      }
+      return sp
+    }
+    const glow = (c: string, x: number, y: number, radius: number, alpha: number) => {
+      ctx.globalAlpha = Math.min(1, alpha)
+      ctx.drawImage(glowSprite(c), x - radius, y - radius, radius * 2, radius * 2)
+      ctx.globalAlpha = 1
+    }
     const draw = () => {
       if (frame++ % 60 === 0) readInk()
-      ctx.clearRect(0, 0, w, h)
+      ctx.setTransform(1, 0, 0, 1, 0, 0)
+      ctx.clearRect(0, 0, canvas.width, canvas.height)
+      const dpr = window.devicePixelRatio || 1
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
       const dark = document.documentElement.classList.contains('dark')
       for (const f of flakes) {
         f.y += f.speed
@@ -88,28 +111,35 @@ export default function Snow() {
           // Red and green glitter: pulses quickly, with a glow of its own colour, and flares on a glint.
           const c = f.sparkle === 'red' ? red : green
           const pulse = 0.35 + 0.65 * Math.max(0, Math.sin(f.twinkle)) ** 2
-          ctx.shadowColor = `rgba(${c}, 0.9)`
-          ctx.shadowBlur = 6 + 8 * Math.max(pulse, e)
-          ctx.fillStyle = `rgba(${c}, ${0.6 + 0.4 * Math.max(pulse, e)})`
+          const lit = Math.max(pulse, e)
+          glow(c, f.x, f.y, (f.r + 6) * (1 + lit), 0.4 + 0.5 * lit)
+          ctx.fillStyle = `rgba(${c}, ${0.6 + 0.4 * lit})`
           if (e > 0) twinkleStar(f.x, f.y, (f.r + 5) * (1 + 1.2 * e), f.spin)
           else { star(f.x, f.y, (f.r + 4) * (0.75 + 0.45 * pulse), f.spin); ctx.fill() }
           continue
         }
-        // White snow: on the pale light theme a faint ink shadow lets white flakes read as white.
-        ctx.shadowColor = dark ? 'rgba(255, 255, 255, 0.6)' : `rgba(${ink}, 0.6)`
-        ctx.shadowBlur = dark ? 4 + 10 * e : 5
+        // White snow. On the pale light theme a thin ink rim lets white flakes read as white.
+        const r = dark ? f.r : f.r + 0.6
+        if (dark) glow('255, 255, 255', f.x, f.y, r * 2.5 + 12 * e, 0.35 + 0.6 * e)
+        else {
+          ctx.beginPath(); ctx.arc(f.x, f.y, r + 0.8, 0, Math.PI * 2)
+          ctx.fillStyle = `rgba(${ink}, 0.22)`; ctx.fill()
+        }
         ctx.beginPath()
-        ctx.arc(f.x, f.y, dark ? f.r : f.r + 0.6, 0, Math.PI * 2)
+        ctx.arc(f.x, f.y, r, 0, Math.PI * 2)
         ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, f.alpha + 0.4 * e)})`
         ctx.fill()
         if (e > 0) {
-          // On the light theme a tight ink edge keeps the white flash visible against the paper.
-          if (!dark) { ctx.shadowColor = `rgba(${ink}, ${0.75 * e})`; ctx.shadowBlur = 2 }
+          const size = (f.r + 8) * e
+          if (!dark) {
+            // A slightly larger ink star behind keeps the white flash visible against the paper.
+            ctx.fillStyle = `rgba(${ink}, ${0.45 * e})`
+            twinkleStar(f.x, f.y, size + 1.2, f.spin)
+          }
           ctx.fillStyle = `rgba(255, 255, 255, ${e})`
-          twinkleStar(f.x, f.y, (f.r + 8) * e, f.spin)
+          twinkleStar(f.x, f.y, size, f.spin)
         }
       }
-      ctx.shadowBlur = 0
       raf = requestAnimationFrame(draw)
     }
     readInk(); size(); draw()
