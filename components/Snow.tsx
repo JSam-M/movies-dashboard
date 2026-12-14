@@ -6,7 +6,7 @@ import { useHolidaySeason, useSnow } from '@/lib/holidaySeason'
 interface Flake { x: number; y: number; r: number; speed: number; sway: number; phase: number; alpha: number }
 
 /**
- * A light snowfall behind the section it sits in (December to early January only). Flakes are drawn in the
+ * A light snowfall behind the whole page (December to early January only). Flakes are drawn in the
  * page's own ink, faintly, so it stays ink and paper in both themes. Off for reduced motion, or by the visitor.
  */
 export default function Snow() {
@@ -62,5 +62,7 @@ export default function Snow() {
   }, [season, on])
 
   if (!season || !on) return null
-  return <canvas ref={ref} aria-hidden="true" className="absolute inset-0 w-full h-full pointer-events-none" style={{ zIndex: 0 }} />
+  // Fixed behind the whole page (z-index -1, above only the page's own background): it falls all the way down
+  // as you scroll, and posters, buttons and shaded bands sit in front of it.
+  return <canvas ref={ref} aria-hidden="true" className="fixed inset-0 w-full h-full pointer-events-none" style={{ zIndex: -1 }} />
 }

@@ -47,9 +47,9 @@ export default function Home() {
   return (
     <Shell askInPage footerNote={`${films.length} films and ${shows.length} series logged since 2019.`}>
       {/* HERO */}
-      <section className="relative">
       <Snow />
-      <div className="relative max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)', paddingBottom: 'var(--s-8)' }}>
+      <section>
+      <div className="max-w-[1200px] mx-auto px-4 sm:px-8" style={{ paddingTop: 'var(--s-8)', paddingBottom: 'var(--s-8)' }}>
         <h1 className="font-display" style={{ fontSize: 'var(--step-display)', lineHeight: 0.95, letterSpacing: '-0.01em' }}>
           A life on <em>screen</em>
         </h1>

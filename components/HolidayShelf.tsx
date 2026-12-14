@@ -41,8 +41,8 @@ export default function HolidayShelf({ items, postersOn }: { items: HolidayItem[
   return (
     <section aria-labelledby="holiday-heading" className="max-w-[1200px] mx-auto px-4 sm:px-8 animate-fade-in" style={{ paddingBottom: 'var(--s-8)' }}>
       <div className="relative flex items-end justify-between gap-x-6" style={{ borderTop: '1px solid var(--text)', paddingTop: 'var(--s-6)' }}>
-        {/* Stands on the rule: its hooves sit on the line. */}
-        <Reindeer className="absolute w-14 md:w-[84px]" style={{ right: 'var(--s-6)', bottom: '100%', marginBottom: -1 }} />
+        {/* Walks along the rule: its hooves sit on the line. */}
+        <Reindeer moving={snow} />
         <h2 id="holiday-heading" className="font-display" style={{ fontSize: 'var(--step-4)', lineHeight: 1.1 }}>For the <em>holidays</em></h2>
         <div className="hidden md:flex gap-2">
           <button type="button" className="icon-btn" onClick={() => move(-1)} disabled={ends.start} aria-label="Earlier films on the shelf" style={{ opacity: ends.start ? 0.35 : 1 }}>
@@ -57,7 +57,7 @@ export default function HolidayShelf({ items, postersOn }: { items: HolidayItem[
         <p style={{ color: 'var(--text-muted)' }}>
           Christmas and winter films from the list, here until 6 January.{' '}
           <button type="button" className="link" onClick={() => setSnow(!snow)} style={{ padding: '12px 0', margin: '-12px 0' }}>
-            {snow ? 'Stop the snow' : 'Let it snow'}
+            {snow ? 'Stop the snow and reindeer' : 'Let it snow'}
           </button>
         </p>
       </div>
