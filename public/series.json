@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-16",
  "shows": {
   "13 Reasons Why": {
    "matchedBy": "title match",
@@ -82,9 +82,15 @@
    "language": "English",
    "overview": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges.",
    "posterPath": "/ykZ7hlShkdRQaL2aiieXdEMmrLb.jpg",
-   "tmdb": 7.5,
+   "tmdb": 7.501,
    "imdb": 7.5,
-   "votes": 185889
+   "votes": 185889,
+   "imdbTitle": "3 Body Problem (2024–)",
+   "omdb": {
+    "overview": "A fateful decision made in 1960s China reverberates in the present, where a group of scientists partner with a detective to confront an existential planetary threat.",
+    "genre": "Adventure, Drama, Fantasy",
+    "creators": "David Benioff, D.B. Weiss, Alexander Woo"
+   }
   },
   "30 Rock": {
    "matchedBy": "title match",
@@ -147,7 +153,14 @@
    "posterPath": "/eYYQWACx7ttUzRwTNYuo6zveqpE.jpg",
    "tmdb": 7.5,
    "imdb": 8.3,
-   "votes": 140300
+   "votes": 140300,
+   "imdbTitle": "30 Rock (2006–2013)",
+   "omdb": {
+    "overview": "Liz Lemon, head writer of the sketch-comedy show \"TGS with Tracy Jordan\", must deal with an arrogant new boss and a crazy new star while trying to run a successful television show without losing her mind.",
+    "genre": "Comedy",
+    "creators": "Tina Fey",
+    "episodeRuntime": 22
+   }
   },
   "Adolescence": {
    "matchedBy": "title match",
@@ -174,7 +187,13 @@
    "posterPath": "/20i4nShZZg1g1VFHSB8xpaYM4r7.jpg",
    "tmdb": 7.824,
    "imdb": 8.1,
-   "votes": 318380
+   "votes": 318380,
+   "imdbTitle": "Adolescence (2025)",
+   "omdb": {
+    "overview": "When a 13-year-old is accused of the murder of a classmate, his family, therapist and the detective in charge are all left asking what really happened.",
+    "genre": "Crime, Drama, Thriller",
+    "creators": "Stephen Graham, Jack Thorne, Philip Barantini"
+   }
   },
   "Attack on Titan": {
    "matchedBy": "title match",
@@ -217,9 +236,16 @@
    "language": "Japanese",
    "overview": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
    "posterPath": "/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
-   "tmdb": 8.7,
+   "tmdb": 8.69,
    "imdb": 9.1,
-   "votes": 746262
+   "votes": 746262,
+   "imdbTitle": "Attack on Titan (2013–2023)",
+   "omdb": {
+    "overview": "In a world where humanity shelters behind towering walls from man-eating Titans, a determined teen joins the elite Survey Corps to fight the giants and uncover the secrets of their origin.",
+    "genre": "Animation, Action, Adventure",
+    "creators": "Yasuko Kobayashi, Hiroshi Seko",
+    "episodeRuntime": 24
+   }
   },
   "Avatar: The Last Airbender": {
    "matchedBy": "title match",
@@ -258,7 +284,14 @@
    "posterPath": "/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
    "tmdb": 8.789,
    "imdb": 9.3,
-   "votes": 457457
+   "votes": 457457,
+   "imdbTitle": "Avatar: The Last Airbender (2005–2008)",
+   "omdb": {
+    "overview": "After a century frozen in ice, young Avatar Aang journeys with friends to master the four elements and bring balance to a world at war with the Fire Nation.",
+    "genre": "Animation, Action, Adventure",
+    "creators": "Michael Dante DiMartino, Bryan Konietzko",
+    "episodeRuntime": 23
+   }
   },
   "Bad Boy Billionaires: India": {
    "matchedBy": "title match",
@@ -285,7 +318,13 @@
    "posterPath": "/kJXXPtjsFQxuohh2GVX6jSG95GW.jpg",
    "tmdb": 7.9,
    "imdb": 7.8,
-   "votes": 3761
+   "votes": 3761,
+   "imdbTitle": "Bad Boy Billionaires: India (2020–2026)",
+   "omdb": {
+    "overview": "This investigative docuseries explores the greed, fraud and corruption that built up - and ultimately brought down - India's most infamous tycoons.",
+    "genre": "Documentary, Biography, Crime",
+    "episodeRuntime": 59
+   }
   },
   "Band of Brothers": {
    "matchedBy": "title match",
@@ -312,7 +351,14 @@
    "posterPath": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
    "tmdb": 8.617,
    "imdb": 9.4,
-   "votes": 608176
+   "votes": 608176,
+   "imdbTitle": "Band of Brothers (2001)",
+   "omdb": {
+    "overview": "The men of Easy Company, 506th Parachute Infantry Regiment, train for war and fight across Europe during World War II, forging bonds of brotherhood amid the brutal realities of combat.",
+    "genre": "Action, Drama, History",
+    "creators": "Tom Hanks, Steven Spielberg",
+    "episodeRuntime": 594
+   }
   },
   "Beckham": {
    "matchedBy": "title match",
@@ -339,7 +385,12 @@
    "posterPath": "/y9d3trMAczZWFqYvGSW6V695vf3.jpg",
    "tmdb": 8.032,
    "imdb": 8.1,
-   "votes": 40800
+   "votes": 40800,
+   "imdbTitle": "Beckham (2023)",
+   "omdb": {
+    "overview": "With never-before-seen footage, this docuseries follows David Beckham's meteoric rise from humble beginnings to global football stardom.",
+    "genre": "Documentary, Biography, Sport"
+   }
   },
   "Better Call Saul": {
    "matchedBy": "title match",
@@ -464,9 +515,16 @@
    "language": "English",
    "overview": "Shrewd, savvy U.S. Attorney Chuck Rhoades and the brilliant, ambitious hedge fund king Bobby \"Axe\" Axelrod are on an explosive collision course, with each using all of his considerable smarts, power and influence to outmaneuver the other. The stakes are in the billions in this timely, provocative series.",
    "posterPath": "/edwYPQdZE998d748AdwWLsfy0rl.jpg",
-   "tmdb": 7.765,
+   "tmdb": 7.8,
    "imdb": 8.3,
-   "votes": 119412
+   "votes": 119412,
+   "imdbTitle": "Billions (2016–2023)",
+   "omdb": {
+    "overview": "A complex drama about power politics in the world of New York high finance.",
+    "genre": "Drama",
+    "creators": "Brian Koppelman, David Levien, Andrew Ross Sorkin",
+    "episodeRuntime": 60
+   }
   },
   "Black Mirror": {
    "matchedBy": "title match",
@@ -529,7 +587,14 @@
    "posterPath": "/seN6rRfN0I6n8iDXjlSMk1QjNcq.jpg",
    "tmdb": 8.295,
    "imdb": 8.7,
-   "votes": 750977
+   "votes": 750977,
+   "imdbTitle": "Black Mirror (2011–)",
+   "omdb": {
+    "overview": "Featuring stand-alone dramas -- sharp, suspenseful, satirical tales that explore techno-paranoia -- \"Black Mirror\" is a contemporary reworking of \"The Twilight Zone\" with stories that tap into the collective unease about the moder...",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Charlie Brooker",
+    "episodeRuntime": 60
+   }
   },
   "Black Warrant": {
    "matchedBy": "title match",
@@ -556,7 +621,13 @@
    "posterPath": "/u6Gs1IzzPJsmXKdc9alGaxtChQu.jpg",
    "tmdb": 7.744,
    "imdb": 7.9,
-   "votes": 8765
+   "votes": 8765,
+   "imdbTitle": "Black Warrant (2025–)",
+   "omdb": {
+    "overview": "A newly appointed jailer at Tihar Prison confronts widespread corruption and injustice within its walls, forcing him to choose between maintaining the status quo or fighting for reform.",
+    "genre": "Crime, Drama",
+    "creators": "Vikramaditya Motwane, Satyanshu Singh"
+   }
   },
   "Bodyguard": {
    "matchedBy": "title match",
@@ -687,7 +758,14 @@
    "posterPath": "/2NhBFUTg5KVBmGwafxtLwVdsqrr.jpg",
    "tmdb": 7.899,
    "imdb": 8.3,
-   "votes": 144662
+   "votes": 144662,
+   "imdbTitle": "Broadchurch (2013–2017)",
+   "omdb": {
+    "overview": "Follows DI Alec Hardy and DS Ellie Miller as they solve crime in the fictional coastal town of Broadchurch.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Chris Chibnall",
+    "episodeRuntime": 48
+   }
   },
   "Brooklyn Nine-Nine": {
    "matchedBy": "title match",
@@ -754,9 +832,16 @@
    "language": "English",
    "overview": "A single-camera ensemble comedy following the lives of an eclectic group of detectives in a New York precinct, including one slacker who is forced to shape up when he gets a new boss.",
    "posterPath": "/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
-   "tmdb": 8.205,
+   "tmdb": 8.2,
    "imdb": 8.4,
-   "votes": 425022
+   "votes": 425022,
+   "imdbTitle": "Brooklyn Nine-Nine (2013–2021)",
+   "omdb": {
+    "overview": "Comedy series following the exploits of Det. Jake Peralta and his diverse, lovable colleagues as they police the NYPD's 99th Precinct.",
+    "genre": "Comedy, Crime",
+    "creators": "Dan Goor, Michael Schur",
+    "episodeRuntime": 22
+   }
   },
   "Chernobyl": {
    "matchedBy": "title match",
@@ -887,7 +972,14 @@
    "posterPath": "/3KUjDt8XY7w2Ku70UE0SECmv1zP.jpg",
    "tmdb": 7.991,
    "imdb": 8.5,
-   "votes": 315180
+   "votes": 315180,
+   "imdbTitle": "Community (2009–2015)",
+   "omdb": {
+    "overview": "A suspended lawyer is forced to enroll in a community college with an eccentric staff and student body.",
+    "genre": "Comedy",
+    "creators": "Dan Harmon",
+    "episodeRuntime": 22
+   }
   },
   "Dark": {
    "matchedBy": "title match",
@@ -924,9 +1016,16 @@
    "language": "German",
    "overview": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations.",
    "posterPath": "/wiiyc3m6HKaQhFBYeuM7ySCNQsG.jpg",
-   "tmdb": 8.428,
+   "tmdb": 8.4,
    "imdb": 8.7,
-   "votes": 564441
+   "votes": 564441,
+   "imdbTitle": "Dark (2017–2020)",
+   "omdb": {
+    "overview": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Baran bo Odar, Jantje Friese",
+    "episodeRuntime": 60
+   }
   },
   "Death Note": {
    "matchedBy": "title match",
@@ -951,9 +1050,15 @@
    "language": "Japanese",
    "overview": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
    "posterPath": "/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
-   "tmdb": 8.614,
+   "tmdb": 8.615,
    "imdb": 8.9,
-   "votes": 502096
+   "votes": 502096,
+   "imdbTitle": "Death Note (2006–2007)",
+   "omdb": {
+    "overview": "An intelligent high school student goes on a secret crusade to eliminate criminals from the world after discovering a notebook capable of killing anyone whose name is written into it.",
+    "genre": "Animation, Crime, Drama",
+    "episodeRuntime": 24
+   }
   },
   "Derry Girls": {
    "matchedBy": "title match",
@@ -992,7 +1097,14 @@
    "posterPath": "/ix9lphODnzRCAVG5F6w3jEyaGj1.jpg",
    "tmdb": 8.143,
    "imdb": 8.5,
-   "votes": 80241
+   "votes": 80241,
+   "imdbTitle": "Derry Girls (2018–2022)",
+   "omdb": {
+    "overview": "The personal exploits of a 16-year-old girl and her family and friends during the Troubles in the early 1990s in Northern Ireland.",
+    "genre": "Comedy",
+    "creators": "Lisa McGee",
+    "episodeRuntime": 30
+   }
   },
   "Don't F**k with Cats: Hunting an Internet Killer": {
    "matchedBy": "title match",
@@ -1017,9 +1129,15 @@
    "language": "English",
    "overview": "A twisted criminal's gruesome videos drive a group of amateur online sleuths to launch a risky manhunt that pulls them into a dark underworld.",
    "posterPath": "/Crc4XkhLddMTNJfj1iLca0w1Bb.jpg",
-   "tmdb": 7.59,
+   "tmdb": 7.593,
    "imdb": 8,
-   "votes": 70861
+   "votes": 70861,
+   "imdbTitle": "Don't F**k with Cats: Hunting an Internet Killer (2019)",
+   "omdb": {
+    "overview": "A group of online justice seekers track down a guy who posted a video of himself killing kittens.",
+    "genre": "Documentary, Crime, Mystery",
+    "episodeRuntime": 187
+   }
   },
   "Dopesick": {
    "matchedBy": "title match",
@@ -1046,7 +1164,14 @@
    "posterPath": "/qW8Gpddy29faTcD7VuyKjwLXbKU.jpg",
    "tmdb": 8.027,
    "imdb": 8.6,
-   "votes": 95064
+   "votes": 95064,
+   "imdbTitle": "Dopesick (2021)",
+   "omdb": {
+    "overview": "The series takes viewers to the epicenter of America's struggle with opioid addiction, from the boardrooms of Purdue Pharma, to a distressed Virginia mining community, to the hallways of the DEA.",
+    "genre": "Drama",
+    "creators": "Danny Strong",
+    "episodeRuntime": 31
+   }
   },
   "Euphoria": {
    "matchedBy": "title match",
@@ -1085,7 +1210,14 @@
    "posterPath": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
    "tmdb": 8.3,
    "imdb": 8.1,
-   "votes": 326186
+   "votes": 326186,
+   "imdbTitle": "Euphoria (2019–2026)",
+   "omdb": {
+    "overview": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+    "genre": "Drama",
+    "creators": "Sam Levinson",
+    "episodeRuntime": 55
+   }
   },
   "Farzi": {
    "matchedBy": "title match",
@@ -1112,7 +1244,12 @@
    "posterPath": "/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
    "tmdb": 7.781,
    "imdb": 8.3,
-   "votes": 58056
+   "votes": 58056,
+   "imdbTitle": "Farzi (2023–)",
+   "omdb": {
+    "overview": "Talented artist Sunny creates a flawless counterfeit bill, thrusting him into a dangerous world. Unconventional task force officer Michael is determined to eliminate counterfeiting. In this high-stakes chase, neither can afford to...",
+    "genre": "Comedy, Crime, Drama"
+   }
   },
   "Fear City: New York vs. the Mafia": {
    "matchedBy": "title match",
@@ -1139,7 +1276,13 @@
    "posterPath": "/jQntaJvCakqbGJs8ihahXV8xk9f.jpg",
    "tmdb": 6.7,
    "imdb": 7.1,
-   "votes": 9146
+   "votes": 9146,
+   "imdbTitle": "Fear City: New York vs the Mafia (2020)",
+   "omdb": {
+    "overview": "Five Mafia families ruled New York with a bloody fist in the 1970s and '80s, until a group of federal agents tried the unthinkable: taking them down.",
+    "genre": "Documentary, Crime",
+    "episodeRuntime": 156
+   }
   },
   "Firefly": {
    "matchedBy": "title match",
@@ -1166,7 +1309,14 @@
    "posterPath": "/vZcKsy4sGAvWMVqLluwYuoi11Kj.jpg",
    "tmdb": 8.356,
    "imdb": 8.9,
-   "votes": 304834
+   "votes": 304834,
+   "imdbTitle": "Firefly (2002–2003)",
+   "omdb": {
+    "overview": "A renegade crew aboard a small spacecraft tries to survive as they travel the unknown parts of the galaxy and evade warring factions as well as authority agents out to get them.",
+    "genre": "Adventure, Sci-Fi",
+    "creators": "Joss Whedon",
+    "episodeRuntime": 44
+   }
   },
   "Formula 1: Drive to Survive": {
    "matchedBy": "title match",
@@ -1235,7 +1385,13 @@
    "posterPath": "/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
    "tmdb": 8.2,
    "imdb": 8.5,
-   "votes": 60908
+   "votes": 60908,
+   "imdbTitle": "Formula 1: Drive to Survive (2019–)",
+   "omdb": {
+    "overview": "Docuseries following the FIA Formula One World Championship across multiple seasons.",
+    "genre": "Documentary, Sport",
+    "episodeRuntime": 1
+   }
   },
   "Four More Shots Please!": {
    "matchedBy": "title match",
@@ -1278,7 +1434,7 @@
    "language": "Hindi",
    "overview": "Four unapologetically flawed women live, love, blunder and discover what really makes them tick through friendship and tequila in millennial Mumbai.",
    "posterPath": "/a4UNvDfbgk3AY7452dr9uGhulzB.jpg",
-   "tmdb": 5.758,
+   "tmdb": 5.824,
    "imdb": 5.6,
    "votes": 54915,
    "imdbTitle": "Four More Shots Please (2019–2022)",
@@ -1444,7 +1600,14 @@
    "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
    "tmdb": 8.476,
    "imdb": 9.2,
-   "votes": 2671155
+   "votes": 2671155,
+   "imdbTitle": "Game of Thrones (2011–2019)",
+   "omdb": {
+    "overview": "Nine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir.",
+    "genre": "Drama, Fantasy",
+    "creators": "David Benioff, D.B. Weiss",
+    "episodeRuntime": 57
+   }
   },
   "Gilmore Girls": {
    "matchedBy": "title match",
@@ -1505,9 +1668,16 @@
    "language": "English",
    "overview": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of.",
    "posterPath": "/gwtzCwU2wdLLf8oejQu2TINiWfQ.jpg",
-   "tmdb": 7.864,
+   "tmdb": 7.9,
    "imdb": 8.2,
-   "votes": 178341
+   "votes": 178341,
+   "imdbTitle": "Gilmore Girls (2000–2007)",
+   "omdb": {
+    "overview": "A dramedy centering around the relationship between a thirtysomething single mother and her teen daughter living in Stars Hollow, Connecticut.",
+    "genre": "Comedy, Drama",
+    "creators": "Amy Sherman-Palladino",
+    "episodeRuntime": 57
+   }
   },
   "Gilmore Girls: A Year in the Life": {
    "matchedBy": "title match",
@@ -1534,7 +1704,14 @@
    "posterPath": "/8vqjelflnBJAsfRWRQVGDkGfCFb.jpg",
    "tmdb": 7.3,
    "imdb": 7.4,
-   "votes": 51004
+   "votes": 51004,
+   "imdbTitle": "Gilmore Girls: A Year in the Life (2016)",
+   "omdb": {
+    "overview": "Set nearly a decade after the finale of the original series, this revival follows Lorelai, Rory and Emily Gilmore through four seasons of change.",
+    "genre": "Comedy, Drama",
+    "creators": "Amy Sherman-Palladino",
+    "episodeRuntime": 2
+   }
   },
   "Good Omens": {
    "matchedBy": "title match",
@@ -1573,7 +1750,14 @@
    "posterPath": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
    "tmdb": 8.013,
    "imdb": 8,
-   "votes": 127827
+   "votes": 127827,
+   "imdbTitle": "Good Omens (2019–2026)",
+   "omdb": {
+    "overview": "The End of the World is coming, which means a fussy Angel and a loose-living Demon who've become overly fond of life on Earth are forced to form an unlikely alliance to stop Armageddon.",
+    "genre": "Comedy, Drama, Fantasy",
+    "creators": "Neil Gaiman",
+    "episodeRuntime": 328
+   }
   },
   "Gossip Girl": {
    "matchedBy": "pinned",
@@ -1630,7 +1814,14 @@
    "posterPath": "/ep03M6KKZGeljOizPEbt3Geja5n.jpg",
    "tmdb": 8.108,
    "imdb": 7.5,
-   "votes": 217393
+   "votes": 217393,
+   "imdbTitle": "Gossip Girl (2007–2012)",
+   "omdb": {
+    "overview": "Narrated by a mysterious vicious blogger, this show follows a set of wealthy teenagers through their day-to-day scandalous lives as Manhattans Elite, and how they betray each other for each other's gain.",
+    "genre": "Drama, Romance",
+    "creators": "Stephanie Savage, Josh Schwartz",
+    "episodeRuntime": 42
+   }
   },
   "House": {
    "matchedBy": "title match",
@@ -1699,7 +1890,14 @@
    "posterPath": "/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
    "tmdb": 8.556,
    "imdb": 8.7,
-   "votes": 602002
+   "votes": 602002,
+   "imdbTitle": "House (2004–2012)",
+   "omdb": {
+    "overview": "Using a crack team of doctors and his wits, an antisocial maverick doctor specializing in diagnostic medicine does whatever it takes to solve puzzling cases that come his way.",
+    "genre": "Drama",
+    "creators": "David Shore",
+    "episodeRuntime": 44
+   }
   },
   "House of Cards": {
    "matchedBy": "title match",
@@ -1756,7 +1954,14 @@
    "posterPath": "/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg",
    "tmdb": 7.997,
    "imdb": 8.6,
-   "votes": 564142
+   "votes": 564142,
+   "imdbTitle": "House of Cards (2013–2018)",
+   "omdb": {
+    "overview": "A Congressman works with his equally conniving wife to exact revenge on the people who betrayed him.",
+    "genre": "Drama, Thriller",
+    "creators": "Beau Willimon",
+    "episodeRuntime": 51
+   }
   },
   "How I Met Your Mother": {
    "matchedBy": "title match",
@@ -1829,9 +2034,16 @@
    "language": "English",
    "overview": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother.",
    "posterPath": "/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-   "tmdb": 8.108,
+   "tmdb": 8.1,
    "imdb": 8.3,
-   "votes": 790886
+   "votes": 790886,
+   "imdbTitle": "How I Met Your Mother (2005–2014)",
+   "omdb": {
+    "overview": "A father recounts to his children the journey he and his four best friends took leading up to him meeting their mother.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Carter Bays, Craig Thomas",
+    "episodeRuntime": 22
+   }
   },
   "IC 814: The Kandahar Hijack": {
    "matchedBy": "title match",
@@ -1858,7 +2070,13 @@
    "posterPath": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
    "tmdb": 6.345,
    "imdb": 5.8,
-   "votes": 23685
+   "votes": 23685,
+   "imdbTitle": "IC 814: The Kandahar Hijack (2024)",
+   "omdb": {
+    "overview": "Indian Airlines flight hijacked en route Kathmandu-Delhi on Dec 24, 1999, diverting to Kandahar under Taliban control.",
+    "genre": "Drama, History, Thriller",
+    "creators": "Anubhav Sinha, Trishant Srivastava"
+   }
   },
   "India: The Modi Question": {
    "matchedBy": "title match",
@@ -1885,7 +2103,12 @@
    "posterPath": "/d1kvGuqmzm6kS5IfxqEcgklhtmz.jpg",
    "tmdb": 6.2,
    "imdb": 7.5,
-   "votes": 1145
+   "votes": 1145,
+   "imdbTitle": "India: The Modi Question (2023)",
+   "omdb": {
+    "overview": "Tensions in the world's largest democracy. India's Prime Minister Narendra Modi has been dogged by accusations over his attitude to the nation's Muslim minority. What's the truth?",
+    "genre": "Documentary"
+   }
   },
   "Inside Bill's Brain: Decoding Bill Gates": {
    "matchedBy": "title match",
@@ -1912,7 +2135,13 @@
    "posterPath": "/5RIVJnpIkPt90EwJQwPzqS1UTPG.jpg",
    "tmdb": 7.324,
    "imdb": 7.8,
-   "votes": 12176
+   "votes": 12176,
+   "imdbTitle": "Inside Bill's Brain: Decoding Bill Gates (2019)",
+   "omdb": {
+    "overview": "A documentary that tells Bill Gates' life story as he pursues solutions to some of the world's most complex problems.",
+    "genre": "Documentary, Biography",
+    "episodeRuntime": 52
+   }
   },
   "Jack Ryan": {
    "matchedBy": "closest search result",
@@ -1955,7 +2184,7 @@
    "language": "English",
    "overview": "When CIA analyst Jack Ryan stumbles upon a suspicious series of bank transfers his search for answers pulls him from the safety of his desk job and catapults him into a deadly game of cat and mouse throughout Europe and the Middle East, with a rising terrorist figurehead preparing for a massive attack against the US and her allies.",
    "posterPath": "/cO4py3L3q5GNPrA0qr1wVDrosK1.jpg",
-   "tmdb": 7.662,
+   "tmdb": 7.663,
    "check": "title differs",
    "imdb": 8,
    "votes": 197426,
@@ -2004,7 +2233,14 @@
    "posterPath": "/fMBookmwL6HjIgIVTjQ6EMr3pCH.jpg",
    "tmdb": 8.107,
    "imdb": 9,
-   "votes": 93742
+   "votes": 93742,
+   "imdbTitle": "Kota Factory (2019–2021)",
+   "omdb": {
+    "overview": "In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life.",
+    "genre": "Comedy, Drama",
+    "creators": "Saurabh Khanna, Arunabh Kumar, Raghav Subbu",
+    "episodeRuntime": 45
+   }
   },
   "Little Things": {
    "matchedBy": "title match",
@@ -2049,7 +2285,14 @@
    "posterPath": "/kQGpyOZ93Mgr1sRFfKr8Yydp87M.jpg",
    "tmdb": 7.559,
    "imdb": 8.2,
-   "votes": 8788
+   "votes": 8788,
+   "imdbTitle": "Little Things (2016–)",
+   "omdb": {
+    "overview": "A cohabiting couple in their 20s navigate the ups and downs of work, modern-day relationships and finding themselves in contemporary Mumbai.",
+    "genre": "Comedy, Romance",
+    "creators": "Dhruv Sehgal, Abhinandan Sridhar",
+    "episodeRuntime": 16
+   }
   },
   "Made in India: A Titan Story": {
    "matchedBy": "title match",
@@ -2076,7 +2319,12 @@
    "posterPath": "/zAWOvPc6gdA9WvssVrxaOkuSHOx.jpg",
    "tmdb": 9.25,
    "imdb": 8.5,
-   "votes": 13516
+   "votes": 13516,
+   "imdbTitle": "Made in India: A Titan Story (2026–)",
+   "omdb": {
+    "overview": "A visionary man Xerxes Desai with his team turns humiliation into history by building India's first world-class watch brand, proving that time itself can be reclaimed through courage, failure, and innovation.",
+    "genre": "Biography, Drama, History"
+   }
   },
   "Mare of Easttown": {
    "matchedBy": "title match",
@@ -2103,7 +2351,14 @@
    "posterPath": "/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg",
    "tmdb": 8.153,
    "imdb": 8.4,
-   "votes": 228488
+   "votes": 228488,
+   "imdbTitle": "Mare of Easttown (2021)",
+   "omdb": {
+    "overview": "A small-town police detective tries to keep her professional and personal lives separate while investigating the death of a teenage mother.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Brad Ingelsby",
+    "episodeRuntime": 403
+   }
   },
   "Masters of the Air": {
    "matchedBy": "title match",
@@ -2128,9 +2383,15 @@
    "language": "English",
    "overview": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph.",
    "posterPath": "/rSAmgcoA74371rplbqM27yVsd3y.jpg",
-   "tmdb": 7.8,
+   "tmdb": 7.773,
    "imdb": 7.8,
-   "votes": 72551
+   "votes": 72551,
+   "imdbTitle": "Masters of the Air (2024)",
+   "omdb": {
+    "overview": "During World War II, five miles above the ground and behind enemy lines, ten men inside an aluminum bomber known as a \"Flying Fortress\" battle antiaircraft fire and unrelenting flocks of German fighters.",
+    "genre": "Action, Drama, History",
+    "creators": "John Orloff"
+   }
   },
   "Mindhunter": {
    "matchedBy": "title match",
@@ -2163,7 +2424,14 @@
    "posterPath": "/fbKE87mojpIETWepSbD5Qt741fp.jpg",
    "tmdb": 8.151,
    "imdb": 8.6,
-   "votes": 407457
+   "votes": 407457,
+   "imdbTitle": "Mindhunter (2017–2019)",
+   "omdb": {
+    "overview": "In the late 1970s, two FBI agents broaden the realm of criminal science by investigating the psychology behind murder and end up getting too close to real-life monsters.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Joe Penhall",
+    "episodeRuntime": 60
+   }
   },
   "Mirzapur": {
    "matchedBy": "title match",
@@ -2202,7 +2470,14 @@
    "posterPath": "/qpXfFi4lWkuHdThFkPWtUmU1OWc.jpg",
    "tmdb": 8,
    "imdb": 8.4,
-   "votes": 95458
+   "votes": 95458,
+   "imdbTitle": "Mirzapur (2018–)",
+   "omdb": {
+    "overview": "A shocking incident at a wedding procession ignites a series of events entangling the lives of two families in the lawless city of Mirzapur.",
+    "genre": "Action, Crime, Drama",
+    "creators": "Puneet Krishna, Karan Anshuman, Apurva Dhar Badgaiyan",
+    "episodeRuntime": 60
+   }
   },
   "Modern Family": {
    "matchedBy": "title match",
@@ -2323,7 +2598,13 @@
    "posterPath": "/AuKtpbcL1OS2S7kIFRkHXvjcBr7.jpg",
    "tmdb": 6.333,
    "imdb": 7.1,
-   "votes": 887
+   "votes": 887,
+   "imdbTitle": "Modern Love Chennai (2023–)",
+   "omdb": {
+    "overview": "An eclectic bouquet of six love stories irrespective of race, age, class and gender in the city of Chennai.",
+    "genre": "Comedy",
+    "creators": "Thiagarajan Kumararaja"
+   }
   },
   "Mr. Robot": {
    "matchedBy": "title match",
@@ -2366,9 +2647,16 @@
    "language": "English",
    "overview": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America.",
    "posterPath": "/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-   "tmdb": 8.265,
+   "tmdb": 8.266,
    "imdb": 8.5,
-   "votes": 475884
+   "votes": 475884,
+   "imdbTitle": "Mr. Robot (2015–2019)",
+   "omdb": {
+    "overview": "Elliot, a brilliant but unstable cyber-security engineer and vigilante hacker, becomes a key figure in a complex game of global chaos when he and his shadowy allies try to take down the corrupt corporation his company is paid to p...",
+    "genre": "Crime, Drama, Thriller",
+    "creators": "Sam Esmail",
+    "episodeRuntime": 49
+   }
   },
   "Narcos": {
    "matchedBy": "title match",
@@ -2405,7 +2693,7 @@
    "language": "English",
    "overview": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels.",
    "posterPath": "/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
-   "tmdb": 8.098,
+   "tmdb": 8.099,
    "imdb": 8.7,
    "votes": 537587,
    "imdbTitle": "Narcos (2015–2017)",
@@ -2477,7 +2765,14 @@
    "posterPath": "/8oCqMlKKomCArVtyOjRzMN6g40Z.jpg",
    "tmdb": 7.357,
    "imdb": 7.8,
-   "votes": 266540
+   "votes": 266540,
+   "imdbTitle": "New Girl (2011–2018)",
+   "omdb": {
+    "overview": "After a bad break-up, Jess, an offbeat young woman, moves into an apartment loft with three single men. Although they find her behavior very unusual, the men support her - most of the time.",
+    "genre": "Comedy, Romance",
+    "creators": "Elizabeth Meriwether",
+    "episodeRuntime": 22
+   }
   },
   "Nobody Wants This": {
    "matchedBy": "title match",
@@ -2514,9 +2809,15 @@
    "language": "English",
    "overview": "An agnostic sex podcaster and a newly single rabbi fall in love, but can their relationship survive their wildly different lives and meddling families?",
    "posterPath": "/1RNtqMeSNNBkXqK8WPUMf72vGrt.jpg",
-   "tmdb": 7.267,
+   "tmdb": 7.27,
    "imdb": 7.7,
-   "votes": 85426
+   "votes": 85426,
+   "imdbTitle": "Nobody Wants This (2024–)",
+   "omdb": {
+    "overview": "An agnostic sex podcaster and a newly single rabbi fall in love; discovering if their relationship can survive their wildly different lives and meddling families.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Erin Foster"
+   }
   },
   "Normal People": {
    "matchedBy": "title match",
@@ -2543,7 +2844,14 @@
    "posterPath": "/tbKSsFd4ImzUgbYolttkq4pmOPQ.jpg",
    "tmdb": 8.127,
    "imdb": 8.4,
-   "votes": 119404
+   "votes": 119404,
+   "imdbTitle": "Normal People (2020)",
+   "omdb": {
+    "overview": "A man and a woman embark on an on-again/off-again romance that starts at school and continues through college, testing their relationship as they explore different versions of themselves.",
+    "genre": "Drama, Romance",
+    "creators": "Catherine Magee",
+    "episodeRuntime": 339
+   }
   },
   "Off Campus": {
    "matchedBy": "title match",
@@ -2574,9 +2882,15 @@
    "language": "English",
    "overview": "Hannah Wells tutors hockey captain Garrett Graham to win over her crush. Their deal becomes real connection as they face their pasts. Friends Logan, Dean, Tucker, and Allie navigate college life and love.",
    "posterPath": "/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
-   "tmdb": 8.823,
+   "tmdb": 8.8,
    "imdb": 7.8,
-   "votes": 57639
+   "votes": 57639,
+   "imdbTitle": "Off Campus (2026–)",
+   "omdb": {
+    "overview": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b...",
+    "genre": "Drama, Romance, Sport",
+    "creators": "Louisa Levy"
+   }
   },
   "Only Murders in the Building": {
    "matchedBy": "title match",
@@ -2621,7 +2935,7 @@
      "n": 6,
      "episodes": 10,
      "aired": "2026-12-08",
-     "minutes": 364
+     "minutes": 363
     }
    ],
    "episodeRuntime": 36,
@@ -2633,7 +2947,13 @@
    "posterPath": "/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "tmdb": 8.386,
    "imdb": 8,
-   "votes": 208715
+   "votes": 208715,
+   "imdbTitle": "Only Murders in the Building (2021–)",
+   "omdb": {
+    "overview": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+    "genre": "Comedy, Crime, Drama",
+    "creators": "John Hoffman, Steve Martin"
+   }
   },
   "Operation Safed Sagar": {
    "matchedBy": "closest search result",
@@ -2657,12 +2977,16 @@
    "network": "Netflix",
    "language": "Hindi",
    "overview": "As the Kargil War erupts between India and Pakistan, the Golden Arrows squadron of the Air Force takes flight on a dangerous mission behind enemy lines.",
-   "posterPath": "/v4i6T3oDXMYJsYMKFH0Dvnd1laD.jpg",
-   "tmdb": 7.294,
+   "posterPath": "/xe5Cbvwh0PTTzTO7qXpsMJbBcpa.jpg",
+   "tmdb": 7.3,
    "check": "title differs",
    "imdb": null,
    "votes": null,
-   "imdbPending": true
+   "imdbTitle": "Operation Safed Sagar (2026–)",
+   "omdb": {
+    "overview": "Indian Air Force pilots take on a risky mission that tests their capabilities to the extreme.",
+    "genre": "Action, Drama, War"
+   }
   },
   "Paatal Lok": {
    "matchedBy": "title match",
@@ -2695,7 +3019,14 @@
    "posterPath": "/8Hcq3HoJE4shH7BWkp9UNSFCE3O.jpg",
    "tmdb": 7.504,
    "imdb": 8.1,
-   "votes": 66205
+   "votes": 66205,
+   "imdbTitle": "Paatal Lok (2020–)",
+   "omdb": {
+    "overview": "A down-and-out cop lands the case of a lifetime when four suspects are nabbed in the assassination attempt of a journalist. The pursuit leads him to 'Paatal Lok' and to shocking discoveries in the four suspects' pasts.",
+    "genre": "Crime, Drama, Thriller",
+    "creators": "Sudip Sharma",
+    "episodeRuntime": 2
+   }
   },
   "Panchayat": {
    "matchedBy": "title match",
@@ -2746,7 +3077,14 @@
    "posterPath": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
    "tmdb": 8.233,
    "imdb": 9,
-   "votes": 119639
+   "votes": 123349,
+   "imdbTitle": "Panchayat (2020–)",
+   "omdb": {
+    "overview": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh.",
+    "genre": "Comedy, Drama",
+    "creators": "Chandan Kumar, Deepak Kumar Mishra, Arunabh Kumar",
+    "episodeRuntime": 35
+   }
   },
   "Parks and Recreation": {
    "matchedBy": "title match",
@@ -2809,7 +3147,14 @@
    "posterPath": "/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg",
    "tmdb": 8.042,
    "imdb": 8.6,
-   "votes": 320027
+   "votes": 320027,
+   "imdbTitle": "Parks and Recreation (2009–2015)",
+   "omdb": {
+    "overview": "The absurd antics of an Indiana town's public officials as they pursue sundry projects to make their city a better place.",
+    "genre": "Comedy",
+    "creators": "Greg Daniels, Michael Schur",
+    "episodeRuntime": 22
+   }
   },
   "Peaky Blinders": {
    "matchedBy": "title match",
@@ -2866,7 +3211,14 @@
    "posterPath": "/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
    "tmdb": 8.521,
    "imdb": 8.7,
-   "votes": 795530
+   "votes": 795530,
+   "imdbTitle": "Peaky Blinders (2013–2022)",
+   "omdb": {
+    "overview": "A gangster family epic set in 1919 Birmingham, England; centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+    "genre": "Crime, Drama",
+    "creators": "Steven Knight",
+    "episodeRuntime": 60
+   }
   },
   "Pluribus": {
    "matchedBy": "title match",
@@ -2891,9 +3243,15 @@
    "language": "English",
    "overview": "The most miserable person on Earth must save the world from happiness.",
    "posterPath": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
-   "tmdb": 7.926,
+   "tmdb": 7.928,
    "imdb": 7.9,
-   "votes": 179061
+   "votes": 179061,
+   "imdbTitle": "Pluribus (2025–)",
+   "omdb": {
+    "overview": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
+    "genre": "Drama, Sci-Fi",
+    "creators": "Vince Gilligan"
+   }
   },
   "Prison Break": {
    "matchedBy": "title match",
@@ -2944,7 +3302,14 @@
    "posterPath": "/wnmNPaLvhnMeOqnWlhNkYCZxtda.jpg",
    "tmdb": 8.06,
    "imdb": 8.3,
-   "votes": 684795
+   "votes": 684795,
+   "imdbTitle": "Prison Break (2005–2017)",
+   "omdb": {
+    "overview": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+    "genre": "Action, Crime, Drama",
+    "creators": "Paul T. Scheuring",
+    "episodeRuntime": 44
+   }
   },
   "Rick and Morty": {
    "matchedBy": "title match",
@@ -3017,9 +3382,16 @@
    "language": "English",
    "overview": "Follows a sociopathic genius scientist who drags his inherently timid grandson on adventures across the universe.",
    "posterPath": "/owhkU6KRqdXoUQpjV8uyZGPtX58.jpg",
-   "tmdb": 8.677,
+   "tmdb": 8.7,
    "imdb": 9,
-   "votes": 716348
+   "votes": 716348,
+   "imdbTitle": "Rick and Morty (2013–)",
+   "omdb": {
+    "overview": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures.",
+    "genre": "Animation, Adventure, Comedy",
+    "creators": "Dan Harmon, Justin Roiland",
+    "episodeRuntime": 23
+   }
   },
   "Sacred Games": {
    "matchedBy": "title match",
@@ -3086,7 +3458,12 @@
    "posterPath": "/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
    "tmdb": 8.344,
    "imdb": 9.2,
-   "votes": 175440
+   "votes": 175440,
+   "imdbTitle": "Scam 1992: The Harshad Mehta Story (2020)",
+   "omdb": {
+    "overview": "The rise and fall of Harshad Mehta, a stockbroker who single-handedly took the stock market to great heights, is depicted.",
+    "genre": "Biography, Crime, Drama"
+   }
   },
   "Severance": {
    "matchedBy": "title match",
@@ -3117,9 +3494,15 @@
    "language": "English",
    "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
    "posterPath": "/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg",
-   "tmdb": 8.386,
+   "tmdb": 8.387,
    "imdb": 8.6,
-   "votes": 410618
+   "votes": 410618,
+   "imdbTitle": "Severance (2022–)",
+   "omdb": {
+    "overview": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+    "genre": "Drama, Mystery, Sci-Fi",
+    "creators": "Dan Erickson"
+   }
   },
   "Sex Education": {
    "matchedBy": "title match",
@@ -3164,7 +3547,14 @@
    "posterPath": "/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
    "tmdb": 8.185,
    "imdb": 8.2,
-   "votes": 404883
+   "votes": 404883,
+   "imdbTitle": "Sex Education (2019–2023)",
+   "omdb": {
+    "overview": "A teenage boy with a sex-therapist mother teams up with a high-school classmate to set up an underground sex-therapy clinic at school.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Laurie Nunn",
+    "episodeRuntime": 45
+   }
   },
   "Sherlock": {
    "matchedBy": "title match",
@@ -3209,7 +3599,14 @@
    "posterPath": "/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
    "tmdb": 8.506,
    "imdb": 9,
-   "votes": 1102281
+   "votes": 1102281,
+   "imdbTitle": "Sherlock (2010–2017)",
+   "omdb": {
+    "overview": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Mark Gatiss, Steven Moffat",
+    "episodeRuntime": 88
+   }
   },
   "Silicon Valley": {
    "matchedBy": "title match",
@@ -3264,7 +3661,7 @@
    "language": "English",
    "overview": "In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. Partially inspired by Mike Judge’s own experiences as a Silicon Valley engineer in the late ‘80s, Silicon Valley is an American sitcom that centers around six programmers who are living together and trying to make it big in the Silicon Valley.",
    "posterPath": "/4ptpmWBVD9HY9hMh8Cbs6SMiy7p.jpg",
-   "tmdb": 8.154,
+   "tmdb": 8.2,
    "imdb": 8.5,
    "votes": 184747,
    "imdbTitle": "Silicon Valley (2014–2019)",
@@ -3318,7 +3715,13 @@
    "posterPath": "/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
    "tmdb": 8.232,
    "imdb": 8.1,
-   "votes": 247661
+   "votes": 247661,
+   "imdbTitle": "Silo (2023–)",
+   "omdb": {
+    "overview": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+    "genre": "Adventure, Drama, Mystery",
+    "creators": "Graham Yost"
+   }
   },
   "Slow Horses": {
    "matchedBy": "title match",
@@ -3373,9 +3776,16 @@
    "language": "English",
    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
    "posterPath": "/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-   "tmdb": 8.094,
+   "tmdb": 8.097,
    "imdb": 8.4,
-   "votes": 162097
+   "votes": 162097,
+   "imdbTitle": "Slow Horses (2022–)",
+   "omdb": {
+    "overview": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
+    "genre": "Drama, Thriller",
+    "creators": "Mick Herron",
+    "episodeRuntime": 31
+   }
   },
   "Stranger Things": {
    "matchedBy": "title match",
@@ -3426,7 +3836,14 @@
    "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
    "tmdb": 8.536,
    "imdb": 8.6,
-   "votes": 1740231
+   "votes": 1740231,
+   "imdbTitle": "Stranger Things (2016–2025)",
+   "omdb": {
+    "overview": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.",
+    "genre": "Drama, Fantasy, Horror",
+    "creators": "Matt Duffer, Ross Duffer",
+    "episodeRuntime": 51
+   }
   },
   "Succession": {
    "matchedBy": "title match",
@@ -3469,9 +3886,16 @@
    "language": "English",
    "overview": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control.",
    "posterPath": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg",
-   "tmdb": 8.311,
+   "tmdb": 8.3,
    "imdb": 8.8,
-   "votes": 369529
+   "votes": 369529,
+   "imdbTitle": "Succession (2018–2023)",
+   "omdb": {
+    "overview": "The Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company.",
+    "genre": "Comedy, Drama",
+    "creators": "Jesse Armstrong",
+    "episodeRuntime": 60
+   }
   },
   "TVF Tripling": {
    "matchedBy": "title match",
@@ -3510,7 +3934,14 @@
    "posterPath": "/nnW7gEhZB3CcJkRgWgoQTfPDaIO.jpg",
    "tmdb": 7.605,
    "imdb": 8.5,
-   "votes": 20781
+   "votes": 20781,
+   "imdbTitle": "TVF Tripling (2016–)",
+   "omdb": {
+    "overview": "Divorced, jobless, hopeless. Three siblings plan a road trip together. Chandan, Chanchal &amp; Chitvan. Together they start a hilarious journey, to find themselves and their relations..",
+    "genre": "Comedy, Drama",
+    "creators": "Arunabh Kumar, Sameer Saxena",
+    "episodeRuntime": 30
+   }
   },
   "The Bear": {
    "matchedBy": "title match",
@@ -3559,9 +3990,15 @@
    "language": "English",
    "overview": "Carmy, a young fine-dining chef, comes home to Chicago to run his family sandwich shop. As he fights to transform the shop and himself, he works alongside a rough-around-the-edges crew that ultimately reveal themselves as his chosen family.",
    "posterPath": "/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
-   "tmdb": 8.147,
+   "tmdb": 8.1,
    "imdb": 8.5,
-   "votes": 327658
+   "votes": 327658,
+   "imdbTitle": "The Bear (2022–2026)",
+   "omdb": {
+    "overview": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
+    "genre": "Comedy, Drama",
+    "creators": "Christopher Storer"
+   }
   },
   "The Big Bang Theory": {
    "matchedBy": "title match",
@@ -3688,7 +4125,12 @@
    "posterPath": "/blyObONhcnleib1xqcwS9uvAfIM.jpg",
    "tmdb": 6.956,
    "imdb": 7.2,
-   "votes": 2017
+   "votes": 2017,
+   "imdbTitle": "The Business of Drugs (2020)",
+   "omdb": {
+    "overview": "To understand the origins and true impact of the business of drugs, a former CIA analyst investigates the economics of six illicit substances.",
+    "genre": "Documentary"
+   }
   },
   "The Crown": {
    "matchedBy": "title match",
@@ -3743,7 +4185,7 @@
    "language": "English",
    "overview": "The gripping, decades-spanning inside story of Her Majesty Queen Elizabeth II and the Prime Ministers who shaped Britain's post-war destiny. The Crown tells the inside story of two of the most famous addresses in the world – Buckingham Palace and 10 Downing Street – and the intrigues, love lives and machinations behind the great events that shaped the second half of the 20th century. Two houses, two courts, one Crown.",
    "posterPath": "/1M876KPjulVwppEpldhdc8V4o68.jpg",
-   "tmdb": 8.179,
+   "tmdb": 8.178,
    "imdb": 8.6,
    "votes": 285454,
    "imdbTitle": "The Crown (2016–2023)",
@@ -3785,7 +4227,14 @@
    "posterPath": "/f1OV9xEJCZVYcYSDRr5xOD8NJw3.jpg",
    "tmdb": 8.017,
    "imdb": 8,
-   "votes": 250099
+   "votes": 250099,
+   "imdbTitle": "The End of the F***ing World (2017–2019)",
+   "omdb": {
+    "overview": "James is 17 and is pretty sure he is a psychopath. Alyssa, also 17, is the cool and moody new girl at school. The pair make a connection and she persuades him to embark on a road trip in search of her real father.",
+    "genre": "Adventure, Comedy, Crime",
+    "creators": "Jonathan Entwistle",
+    "episodeRuntime": 25
+   }
   },
   "The Family Man": {
    "matchedBy": "title match",
@@ -3824,7 +4273,14 @@
    "posterPath": "/tE1NUJqw9gV6AVjQ1GTK78LbWJ9.jpg",
    "tmdb": 7.723,
    "imdb": 8.6,
-   "votes": 114385
+   "votes": 114385,
+   "imdbTitle": "The Family Man (2019–)",
+   "omdb": {
+    "overview": "A working man from the National Investigation Agency tries to protect the nation from terrorism, but he also needs to keep his family safe from his secret job.",
+    "genre": "Action, Comedy, Crime",
+    "creators": "Krishna D.K., Raj Nidimoru",
+    "episodeRuntime": 2
+   }
   },
   "The Grand Tour": {
    "matchedBy": "title match",
@@ -3879,9 +4335,16 @@
    "language": "English",
    "overview": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure.",
    "posterPath": "/3Pcqu6QliBWJ8vsOVClVLddPnZw.jpg",
-   "tmdb": 8.031,
+   "tmdb": 8.032,
    "imdb": 8.7,
-   "votes": 96503
+   "votes": 96503,
+   "imdbTitle": "The Grand Tour (2016–2024)",
+   "omdb": {
+    "overview": "Jeremy, Richard and James embark on an adventure across the globe, driving new and exciting automobiles from manufacturers all over the world.",
+    "genre": "Adventure, Comedy, Sport",
+    "creators": "Andy Wilman",
+    "episodeRuntime": 2
+   }
   },
   "The Last of Us": {
    "matchedBy": "title match",
@@ -3914,7 +4377,14 @@
    "posterPath": "/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg",
    "tmdb": 8.387,
    "imdb": 8.4,
-   "votes": 756620
+   "votes": 756620,
+   "imdbTitle": "The Last of Us (2023–)",
+   "omdb": {
+    "overview": "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity's last hope.",
+    "genre": "Action, Adventure, Drama",
+    "creators": "Neil Druckmann, Craig Mazin",
+    "episodeRuntime": 18
+   }
   },
   "The Legend of Korra": {
    "matchedBy": "title match",
@@ -3959,7 +4429,14 @@
    "posterPath": "/dZgYvSfuh1YHDrJuILlVQ5oA2hF.jpg",
    "tmdb": 8.222,
    "imdb": 8.3,
-   "votes": 154904
+   "votes": 154904,
+   "imdbTitle": "The Legend of Korra (2012–2014)",
+   "omdb": {
+    "overview": "Avatar Korra fights to keep Republic City safe from the evil forces of both the physical and spiritual worlds.",
+    "genre": "Animation, Action, Adventure",
+    "creators": "Michael Dante DiMartino, Bryan Konietzko",
+    "episodeRuntime": 1
+   }
   },
   "The Newsroom": {
    "matchedBy": "title match",
@@ -3998,7 +4475,14 @@
    "posterPath": "/pOC3DmU47X98Sv5vaPnmgjG30eY.jpg",
    "tmdb": 8.086,
    "imdb": 8.6,
-   "votes": 136800
+   "votes": 136800,
+   "imdbTitle": "The Newsroom (2012–2014)",
+   "omdb": {
+    "overview": "A newsroom undergoes some changes in its workings and morals as a new team is brought in, bringing unexpected results for its existing news anchor.",
+    "genre": "Drama",
+    "creators": "Aaron Sorkin",
+    "episodeRuntime": 55
+   }
   },
   "The Office (US)": {
    "matchedBy": "pinned",
@@ -4073,7 +4557,14 @@
    "posterPath": "/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg",
    "tmdb": 8.583,
    "imdb": 9,
-   "votes": 854105
+   "votes": 854105,
+   "imdbTitle": "The Office (2005–2013)",
+   "omdb": {
+    "overview": "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, tedium and romance.",
+    "genre": "Comedy",
+    "creators": "Greg Daniels",
+    "episodeRuntime": 22
+   }
   },
   "The Penguin": {
    "matchedBy": "title match",
@@ -4098,9 +4589,15 @@
    "language": "English",
    "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
    "posterPath": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
-   "tmdb": 8.355,
+   "tmdb": 8.354,
    "imdb": 8.6,
-   "votes": 251105
+   "votes": 251105,
+   "imdbTitle": "The Penguin (2024)",
+   "omdb": {
+    "overview": "Following the events of The Batman (2022), Oz Cobb, a.k.a. the Penguin, makes a play to seize the reins of the crime world in Gotham.",
+    "genre": "Crime, Drama",
+    "creators": "Lauren LeFranc"
+   }
   },
   "The Pitt": {
    "matchedBy": "title match",
@@ -4139,7 +4636,13 @@
    "posterPath": "/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
    "tmdb": 8.706,
    "imdb": 8.9,
-   "votes": 168895
+   "votes": 182219,
+   "imdbTitle": "The Pitt (2025–)",
+   "omdb": {
+    "overview": "The daily lives of healthcare professionals in a Pittsburgh hospital as they juggle personal crises, workplace politics, and the emotional toll of treating critically ill patients, revealing the resilience required in their noble ...",
+    "genre": "Drama",
+    "creators": "R. Scott Gemmill"
+   }
   },
   "The Queen's Gambit": {
    "matchedBy": "title match",
@@ -4166,7 +4669,14 @@
    "posterPath": "/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
    "tmdb": 8.423,
    "imdb": 8.5,
-   "votes": 680749
+   "votes": 680749,
+   "imdbTitle": "The Queen's Gambit (2020)",
+   "omdb": {
+    "overview": "Orphaned at the tender age of nine, prodigious introvert Beth Harmon discovers and masters the game of chess in 1960s USA. But child stardom comes at a price.",
+    "genre": "Drama",
+    "creators": "Scott Frank, Allan Scott",
+    "episodeRuntime": 395
+   }
   },
   "The Sopranos": {
    "matchedBy": "title match",
@@ -4181,37 +4691,37 @@
      "n": 1,
      "episodes": 13,
      "aired": "1999-01-10",
-     "minutes": 679
+     "minutes": 682
     },
     {
      "n": 2,
      "episodes": 13,
      "aired": "2000-01-16",
-     "minutes": 694
+     "minutes": 703
     },
     {
      "n": 3,
      "episodes": 13,
      "aired": "2001-03-04",
-     "minutes": 723
+     "minutes": 727
     },
     {
      "n": 4,
      "episodes": 13,
      "aired": "2002-09-15",
-     "minutes": 738
+     "minutes": 744
     },
     {
      "n": 5,
      "episodes": 13,
      "aired": "2004-03-07",
-     "minutes": 709
+     "minutes": 711
     },
     {
      "n": 6,
      "episodes": 21,
      "aired": "2006-03-12",
-     "minutes": 1150
+     "minutes": 1160
     }
    ],
    "episodeRuntime": 55,
@@ -4221,9 +4731,16 @@
    "language": "English",
    "overview": "The story of New Jersey-based Italian-American mobster Tony Soprano and the difficulties he faces as he tries to balance the conflicting requirements of his home life and the criminal organization he heads. Those difficulties are often highlighted through his ongoing professional relationship with psychiatrist Jennifer Melfi. The show features Tony's family members and Mafia associates in prominent roles and story arcs, most notably his wife Carmela and his cousin and protégé Christopher Moltisanti.",
    "posterPath": "/rTc7ZXdroqjkKivFPvCPX0Ru7uw.jpg",
-   "tmdb": 8.68,
+   "tmdb": 8.7,
    "imdb": 9.2,
-   "votes": 600509
+   "votes": 600509,
+   "imdbTitle": "The Sopranos (1999–2007)",
+   "omdb": {
+    "overview": "New Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling.",
+    "genre": "Crime, Drama",
+    "creators": "David Chase",
+    "episodeRuntime": 55
+   }
   },
   "The Spy": {
    "matchedBy": "title match",
@@ -4250,7 +4767,14 @@
    "posterPath": "/bCGC6cAEKzm45J7SPsApAnp9mNx.jpg",
    "tmdb": 7.393,
    "imdb": 7.9,
-   "votes": 58606
+   "votes": 58606,
+   "imdbTitle": "The Spy (2019)",
+   "omdb": {
+    "overview": "Based on the life of Israeli spy Eli Cohen.",
+    "genre": "Biography, Drama, History",
+    "creators": "Gideon Raff",
+    "episodeRuntime": 53
+   }
   },
   "The Wire": {
    "matchedBy": "title match",
@@ -4299,9 +4823,16 @@
    "language": "English",
    "overview": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated.",
    "posterPath": "/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
-   "tmdb": 8.6,
+   "tmdb": 8.642,
    "imdb": 9.3,
-   "votes": 441233
+   "votes": 441233,
+   "imdbTitle": "The Wire (2002–2008)",
+   "omdb": {
+    "overview": "The Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement.",
+    "genre": "Crime, Drama, Thriller",
+    "creators": "David Simon",
+    "episodeRuntime": 59
+   }
   },
   "This Is Us": {
    "matchedBy": "title match",
@@ -4358,7 +4889,14 @@
    "posterPath": "/huxmY6Dmzwpv5Q2hnNft0UMK7vf.jpg",
    "tmdb": 8.223,
    "imdb": 8.7,
-   "votes": 177002
+   "votes": 177002,
+   "imdbTitle": "This Is Us (2016–2022)",
+   "omdb": {
+    "overview": "A heartwarming and emotional story about a unique set of triplets, their struggles, and their wonderful parents.",
+    "genre": "Comedy, Drama, Romance",
+    "creators": "Dan Fogelman",
+    "episodeRuntime": 45
+   }
   },
   "Unbelievable": {
    "matchedBy": "title match",
@@ -4385,7 +4923,14 @@
    "posterPath": "/jHOrNJNM03Lsjdw7nsw7TlqBOhd.jpg",
    "tmdb": 7.889,
    "imdb": 8.3,
-   "votes": 139787
+   "votes": 139787,
+   "imdbTitle": "Unbelievable (2019)",
+   "omdb": {
+    "overview": "A teenager is charged with lying about being raped, but two detectives follow the path to the truth.",
+    "genre": "Crime, Drama",
+    "creators": "Susannah Grant, Michael Chabon, Ayelet Waldman",
+    "episodeRuntime": 385
+   }
   },
   "WandaVision": {
    "matchedBy": "title match",
@@ -4410,9 +4955,16 @@
    "language": "English",
    "overview": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems.",
    "posterPath": "/glKDfE6btIRcVB5zrjspRIs4r52.jpg",
-   "tmdb": 8.177,
+   "tmdb": 8.2,
    "imdb": 7.9,
-   "votes": 426431
+   "votes": 426431,
+   "imdbTitle": "WandaVision (2021)",
+   "omdb": {
+    "overview": "Blends the style of classic sitcoms with the MCU, in which Wanda Maximoff and Vision - two super-powered beings living their ideal suburban lives - begin to suspect that everything is not as it seems.",
+    "genre": "Action, Comedy, Drama",
+    "creators": "Jac Schaeffer",
+    "episodeRuntime": 350
+   }
   },
   "Watchmen": {
    "matchedBy": "title match",
@@ -4439,7 +4991,14 @@
    "posterPath": "/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
    "tmdb": 7.618,
    "imdb": 8.2,
-   "votes": 148708
+   "votes": 148708,
+   "imdbTitle": "Watchmen (2019)",
+   "omdb": {
+    "overview": "Set in an alternate history where masked vigilantes are treated as outlaws, Watchmen embraces the nostalgia of the original groundbreaking graphic novel of the same name, while attempting to break new ground of its own.",
+    "genre": "Crime, Drama, Mystery",
+    "creators": "Damon Lindelof",
+    "episodeRuntime": 527
+   }
   },
   "You": {
    "matchedBy": "title match",
@@ -4488,7 +5047,7 @@
    "language": "English",
    "overview": "A dangerously charming, obsessive man goes to extreme measures to insert himself into the lives of women who fascinate him.",
    "posterPath": "/oANi0vEE92nuijiZQgPZ88FSxqQ.jpg",
-   "tmdb": 8,
+   "tmdb": 7.986,
    "imdb": 7.6,
    "votes": 376827,
    "imdbTitle": "You (2018–2025)",
@@ -4558,9 +5117,16 @@
    "language": "English",
    "overview": "The early life of child genius Sheldon Cooper, later seen in The Big Bang Theory.",
    "posterPath": "/42dEkEZRVy1x36JH2LP12k6c9A.jpg",
-   "tmdb": 8.014,
+   "tmdb": 8,
    "imdb": 7.8,
-   "votes": 153353
+   "votes": 153353,
+   "imdbTitle": "Young Sheldon (2017–2024)",
+   "omdb": {
+    "overview": "Meet a child genius named Sheldon Cooper (already seen as an adult in The Big Bang Theory (2007)) and his family. Some unique challenges face Sheldon, who is socially impaired.",
+    "genre": "Comedy",
+    "creators": "Chuck Lorre, Steven Molaro",
+    "episodeRuntime": 30
+   }
   }
  }
 }
