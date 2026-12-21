@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-21",
  "films": {
   "#Home|2021": {
    "tmdbId": 859987,
@@ -281,7 +281,7 @@
    "imdbId": "tt31216533",
    "imdb": null,
    "votes": null,
-   "tmdb": 6.9,
+   "tmdb": 6.911,
    "omdb": {
     "overview": "Two brothers run away from home in England to reach their estranged grandfather on Ireland's west coast.",
     "genre": "Drama",
@@ -1666,7 +1666,7 @@
    "imdbId": "tt37535100",
    "imdb": null,
    "votes": null,
-   "tmdb": 8.3,
+   "tmdb": 8.317,
    "omdb": {
     "overview": "Follows a couple with a significant age difference as they navigate their romantic relationship.",
     "genre": "Comedy, Drama, Romance",
@@ -1789,9 +1789,9 @@
   "Black|2024": {
    "tmdbId": 1340332,
    "imdbId": "tt33298502",
-   "imdb": null,
-   "votes": null,
-   "tmdb": 6.864,
+   "imdb": 7.1,
+   "votes": 3389,
+   "tmdb": null,
    "omdb": {
     "overview": "A young couple move into a serene row house, eager for peace and privacy. A violent storm and unsettling forces unravel their marriage. Vasanth must uncover the truth behind these supernatural occurrences before everything falls a...",
     "genre": "Horror, Mystery, Sci-Fi",
@@ -1799,6 +1799,7 @@
     "runtime": 115
    },
    "pinned": true,
+   "imdbTitle": "Black (2024)",
    "meta": {
     "year": 2024,
     "overview": "Vasanth and Aaranya, a couple move into a serene row house, eager for peace and privacy, but a violent storm leaves them trapped inside, unsettling supernatural disturbances threaten to unravel their marriage. Vasanth must uncover the truth behind these supernatural occurrences before everything falls apart.",
@@ -1806,7 +1807,6 @@
     "director": "Balasubramani KG",
     "runtime": 115
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Bohemian Rhapsody|2018": {
@@ -2060,7 +2060,7 @@
    "tmdbId": 299537,
    "imdbId": "tt4154664",
    "imdb": 6.7,
-   "votes": 675018,
+   "votes": 681150,
    "tmdb": null,
    "omdb": {
     "overview": "Carol Danvers becomes one of the universe's most powerful heroes when Earth is caught in the middle of a galactic war between two alien races.",
@@ -2228,7 +2228,7 @@
    "tmdbId": 621013,
    "imdbId": "tt5843876",
    "imdb": 6.3,
-   "votes": 18677,
+   "votes": 19351,
    "tmdb": null,
    "omdb": {
     "overview": "A teenage boy falls in love with a troubled girl who transfers to his high school.",
@@ -2312,7 +2312,7 @@
    "tmdbId": 929590,
    "imdbId": "tt17279496",
    "imdb": 7,
-   "votes": 275036,
+   "votes": 277967,
    "tmdb": null,
    "omdb": {
     "overview": "In the midst of a U.S. civil war, four reporters make the dangerous trip to the capital to interview the president before he is overthrown.",
@@ -2543,6 +2543,7 @@
     "director": "Arun Matheswaran"
    },
    "pinned": true,
+   "imdbTitle": "DC (2026)",
    "meta": {
     "year": 2026,
     "overview": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
@@ -2550,7 +2551,6 @@
     "director": "Arun Matheswaran",
     "runtime": 142
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Dada|2023": {
@@ -2966,7 +2966,7 @@
    "imdbId": "tt36590417",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.2,
+   "tmdb": 7.18,
    "omdb": {
     "overview": "Sophie Birenbaum gets the lead in her high school show, but at the same time, her mom's cancer comes back.",
     "genre": "Comedy",
@@ -3013,6 +3013,7 @@
     "director": "Ashwath Marimuthu"
    },
    "pinned": true,
+   "imdbTitle": "Dragon (2024)",
    "meta": {
     "year": 2025,
     "overview": "Raghavan transforms from a school topper into a “bad boy” to score girls in college, but ends up a heartbroken dropout. He then cons his way into a successful finance career, but the lies keep building and maintaining the facade proves tricky.",
@@ -3020,7 +3021,6 @@
     "director": "Ashwath Marimuthu",
     "runtime": 157
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Dream Girl|2019": {
@@ -3062,6 +3062,7 @@
     "director": "Jeethu Joseph"
    },
    "pinned": true,
+   "imdbTitle": "Drishyam 3 (2026)",
    "meta": {
     "year": 2026,
     "overview": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
@@ -3069,7 +3070,6 @@
     "director": "Jeethu Joseph",
     "runtime": 157
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Drishyam: The Conclusion|2026": {
@@ -3077,7 +3077,7 @@
    "imdbId": "tt27050858",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.794,
+   "tmdb": 7.8,
    "omdb": {
     "overview": "Follows the Salgaonkar family as they try to cover up a murder.",
     "genre": "Crime, Drama, Mystery",
@@ -4711,7 +4711,7 @@
    "imdbId": "tt34378301",
    "imdb": null,
    "votes": null,
-   "tmdb": 6.875,
+   "tmdb": 6.872,
    "omdb": {
     "overview": "Follows Jack Ryan who reunites with CIA operatives to navigate a treacherous web of betrayal against an enemy who knows their every move, facing a past they thought was long put to rest.",
     "genre": "Action, Drama, Thriller",
@@ -4753,7 +4753,7 @@
    "imdbId": "tt33318732",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.542,
+   "tmdb": 7.434,
    "omdb": {
     "overview": "A retired officer's peaceful life is disrupted when a dangerous criminal organization threatens his family. He must use his skills one final time to protect his loved ones and preserve his legacy.",
     "genre": "Action, Comedy, Crime",
@@ -5916,7 +5916,7 @@
    "tmdbId": 1032627,
    "imdbId": "tt22488728",
    "imdb": 8,
-   "votes": 18781,
+   "votes": 19112,
    "tmdb": null,
    "omdb": {
     "overview": "Two young lovers, who are made to exchange their phones for a day and what happens due to that.",
@@ -5971,9 +5971,9 @@
   "Lover|2024": {
    "tmdbId": 1219158,
    "imdbId": "tt28566478",
-   "imdb": null,
-   "votes": null,
-   "tmdb": 7.143,
+   "imdb": 7,
+   "votes": 2613,
+   "tmdb": null,
    "omdb": {
     "overview": "Arun and Divya's six-year relationship starts unraveling as they drift apart, raising the question of whether love can withstand such differences.",
     "genre": "Drama",
@@ -5981,6 +5981,7 @@
     "runtime": 145
    },
    "pinned": true,
+   "imdbTitle": "Lover (2024)",
    "meta": {
     "year": 2024,
     "overview": "An alcoholic designer struggles to save his six-year relationship while facing personal challenges and misunderstandings. As their bond is tested, he begins to confront his past and question whether love alone is enough to hold them together.",
@@ -5988,7 +5989,6 @@
     "director": "Prabhuram Vyas",
     "runtime": 145
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Lubber Pandhu|2024": {
@@ -6088,7 +6088,7 @@
    "tmdbId": 1022074,
    "imdbId": "tt29383191",
    "imdb": 7.4,
-   "votes": 10070,
+   "votes": 10384,
    "tmdb": null,
    "omdb": {
     "overview": "In an unusual situation , Velayudham sets out on a journey with Dhaya from Nagercoil to Tiruvannamalai-a journey that will alter both their lives in ways they never imagined. What unfolds becomes the heart of the story.",
@@ -6391,7 +6391,7 @@
    "imdbId": "tt42863533",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.175,
+   "tmdb": 7.192,
    "omdb": {
     "overview": "When a Texas state trooper pulled over a woman driving erratically on the highway in 2020, she claimed she had just given birth, but her story didn't add up.",
     "genre": "Documentary, Crime",
@@ -7613,7 +7613,7 @@
    "imdbId": "tt22740896",
    "imdb": null,
    "votes": null,
-   "tmdb": 6.932,
+   "tmdb": 6.9,
    "omdb": {
     "overview": "Poppy wants to explore the world and Alex prefers to stay home with a good book, but somehow they are the very best of friends. They live far apart, but for a decade they have spent one week of summer vacation together.",
     "genre": "Romance",
@@ -7952,7 +7952,7 @@
    "imdbId": "tt17492148",
    "imdb": null,
    "votes": 35,
-   "tmdb": 6.9,
+   "tmdb": 6.818,
    "omdb": {
     "overview": "A struggling writer in the midst of a divorce befriends a retired serial killer who incidentally becomes his marriage counselor by day, and killing counselor for his next book by night.",
     "genre": "Comedy, Drama",
@@ -8085,7 +8085,7 @@
    "tmdbId": 393562,
    "imdbId": "tt5662932",
    "imdb": 7.3,
-   "votes": 17601,
+   "votes": 17748,
    "tmdb": null,
    "omdb": {
     "overview": "Ramanna, a maniac murderer, finds a soulmate in Raghavan, a policeman, who inspects his murder cases. He tries to make Raghavan realize how they both are similar.",
@@ -8226,7 +8226,7 @@
    "imdbId": "tt35538033",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.524,
+   "tmdb": 7.511,
    "omdb": {
     "overview": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
     "genre": "Action, Horror, Sci-Fi",
@@ -8252,9 +8252,9 @@
   "Revenge|2018": {
    "tmdbId": 467938,
    "imdbId": "tt6738136",
-   "imdb": null,
-   "votes": null,
-   "tmdb": 6.5,
+   "imdb": 6.4,
+   "votes": 67505,
+   "tmdb": null,
    "omdb": {
     "overview": "Never take your mistress on an annual guys' getaway, especially one devoted to hunting - a violent lesson for three wealthy married men.",
     "genre": "Action, Drama, Horror",
@@ -8262,6 +8262,7 @@
     "runtime": 108
    },
    "pinned": true,
+   "imdbTitle": "Revenge (2018)",
    "meta": {
     "year": 2017,
     "overview": "Jen's romantic getaway with her wealthy married boyfriend is disrupted when his friends arrive for an impromptu hunting trip. Tension mounts at the house until the situation culminates in an unexpected way.",
@@ -8269,7 +8270,6 @@
     "director": "Coralie Fargeat",
     "runtime": 108
    },
-   "imdbPending": true,
    "holiday": false
   },
   "Revolutionary Road|2008": {
@@ -8473,7 +8473,7 @@
    "imdbId": "tt38192494",
    "imdb": null,
    "votes": null,
-   "tmdb": 7.581,
+   "tmdb": 7.755,
    "omdb": {
     "overview": "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
     "genre": "Action, Comedy, Crime",
@@ -9238,11 +9238,11 @@
    "tmdbId": 1081003,
    "imdbId": "tt8814476",
    "imdb": 5.8,
-   "votes": 89480,
+   "votes": 126655,
    "tmdb": null,
    "omdb": {
     "overview": "Kara Zor-El, aka Supergirl, joins forces with an unlikely companion on an interstellar journey of vengeance and justice when an unexpected adversary strikes too close to home.",
-    "genre": "Action, Adventure, Drama",
+    "genre": "Action, Adventure, Sci-Fi",
     "director": "Craig Gillespie",
     "runtime": 108
    },
@@ -9559,7 +9559,7 @@
    "tmdbId": 696806,
    "imdbId": "tt2463208",
    "imdb": 6.7,
-   "votes": 263145,
+   "votes": 265477,
    "tmdb": null,
    "omdb": {
     "overview": "After accidentally crash-landing in 2022, time-traveling fighter pilot Adam Reed teams up with his 12-year-old self for a mission to save the future.",
@@ -10142,7 +10142,7 @@
    "tmdbId": 120467,
    "imdbId": "tt2278388",
    "imdb": 8.1,
-   "votes": 988783,
+   "votes": 995371,
    "tmdb": null,
    "omdb": {
     "overview": "The owner of an aging high-class hotel regales a writer with tales of serving as a lobby boy under an exceptional concierge in the hotel's glory years.",
@@ -10549,7 +10549,7 @@
    "imdbId": "tt18259538",
    "imdb": null,
    "votes": null,
-   "tmdb": 8.908,
+   "tmdb": 8.903,
    "omdb": {
     "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands.",
     "genre": "Animation, Action, Adventure",
@@ -11200,7 +11200,7 @@
    "tmdbId": 588228,
    "imdbId": "tt9777666",
    "imdb": 6.6,
-   "votes": 260027,
+   "votes": 260336,
    "tmdb": null,
    "omdb": {
     "overview": "A family man travels to the year 2051 to join a global war against a deadly alien species.",
@@ -11536,7 +11536,7 @@
    "tmdbId": 698687,
    "imdbId": "tt8864596",
    "imdb": 7.6,
-   "votes": 70745,
+   "votes": 71378,
    "tmdb": null,
    "omdb": {
     "overview": "The untold origin story of Optimus Prime and Megatron, better known as sworn enemies, but who once were friends bonded like brothers who changed the fate of Cybertron forever.",
